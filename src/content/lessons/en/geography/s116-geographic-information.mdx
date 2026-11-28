@@ -1,0 +1,252 @@
+---
+title: Geographic information and GIS
+description: A review of what geographic information is made of and its properties, how remote sensing and aerial photographs collect data, spatial resolution, the query and analysis functions of a GIS, digital terrain models, and using geographic information on an everyday problem.
+goals:
+  - Explain what a piece of geographic information is made of, and what its properties are
+  - Tell remote sensing, aerial photographs and GIS apart, and choose the GIS function a problem needs
+  - Read satellite images and digital terrain models, and use geographic information to plan the answer to an everyday problem
+aha: Remote sensing and aerial photographs collect data about the Earth's surface; a GIS stores all kinds of data that carry a location, lays them on top of each other, queries them and analyses them. First sort out who collects and who analyses, then ask which kind of analysis the question wants.
+minutes: 30
+status: reviewed
+lastVerified: 2026-11-28
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter we read paper maps: scale, legend, contours. This chapter puts the map into a computer.
+S: Like the map app on my phone? It can search for shops nearby.
+T: Yes. A map in a computer is not just a picture: it is a set of records, each with a location, so you can ask it questions. But the data has to come from somewhere first. Let's start with a guess; a wrong one costs nothing.
+T: An image taken by a satellite covers some farmland beside a river. Which of these is hardest to get from the image alone?
+>> turn: q-turn
+S: Who owns a field isn't written on the field, so the image can't capture it.
+T: Right. The image records only what the surface looks like; who owns the field comes from records such as the land register. Put the two kinds of data together by location, and you can answer "whose field is this?". This chapter starts with what a piece of geographic information is made of.
+```
+
+This is a 116 sprint review: it assumes you studied the geographic information unit of required geography (<Zh>必修地理</Zh>) in school and have read the last chapter, [Maps: elements, projections, map types and contours](/en/geography/s116-maps-contours/). The GSAT tests only the required courses; the advanced elective "Spatial information technology" (<Zh>空間資訊科技</Zh>), taken in years 11 and 12, belongs to the scope of the Advanced Subjects Test in geography (<Zh>分科測驗地理</Zh>), not the GSAT. Figures marked "schematic" below show only rough shapes, not real positions or distances; numbers marked "illustrative data" were made up to explain an idea.
+
+## A piece of geographic information: location plus content
+
+A clinic on a map is one record in the computer. It has two parts: **where** it is (its location, such as coordinates or latitude and longitude) and **what** it is (its content, such as its type and opening hours). Any information that can go on a map has both parts; without a location it is just ordinary data, which can't be put on a map or used to measure a distance.
+
+Below is a schematic map of a small town, with a table of the data for its three points (illustrative data).
+
+<Graph desc="Schematic map of a small town. Near the top a blue river winds from left to right; lower down a road runs across. On the road is a blue point labelled Station. Three red points: A up and to the left of the station, B on the north bank of the river, C down and to the right of the station." x={[0, 10]} y={[0, 7.4]} height={250} axes={false} equal={false}
+  segments={[{ from: [0, 5.2], to: [3, 4.6], color: 'blue' }, { from: [3, 4.6], to: [6, 5], color: 'blue' }, { from: [6, 5], to: [10, 4.4], color: 'blue' }, { from: [0, 2], to: [10, 2] }]}
+  points={[{ at: [5, 2], color: 'blue' }, { at: [2, 3] }, { at: [7, 6] }, { at: [8, 1] }]}
+  labels={[{ at: [0.2, 5.5], text: 'River', color: 'blue' }, { at: [0.2, 2.15], text: 'Road' }, { at: [5.15, 1.2], text: 'Station', color: 'blue' }, { at: [2.15, 3.1], text: 'A', color: 'red' }, { at: [7.15, 6.1], text: 'B', color: 'red' }, { at: [8.15, 1.1], text: 'C', color: 'red' }]} />
+
+| Point | Location (schematic) | Type | Hours |
+|---|---|---|---|
+| A | (2, 3) | clinic | 9:00–18:00 |
+| B | (7, 6) | convenience store | 24 hours |
+| C | (8, 1) | clinic | 14:00–21:00 |
+
+Read the map and the table: to answer "where is a clinic still open at 8 p.m., and how far is it from the station?", which columns do you need? Is the map alone enough?
+
+First use the "Type" and "Opening hours" columns to find C (A closes at 18:00), then use the "Location" column, or the point on the map, to measure the distance from C to the station. The map shows only where the points are, not which one is a clinic or when it closes; the table holds only words and numbers, and measuring a distance needs the location. **Only location and content together answer "what is where".**
+
+From this you can list some properties of geographic information:
+
+- **It is tied to a location**: each record belongs to some place on the Earth's surface, so it can go on a map, be used to measure distances and be compared with other data.
+- **It can be stored by theme**: one place has data on many themes, such as rivers, roads, shops and population; they can be stored separately and laid together when needed.
+- **It has a date and a level of detail**: the data was surveyed or photographed at some time, and it is only so detailed; data that is too old or too coarse can lead to a wrong conclusion.
+
+<StudentAsks q="Does an ordinary landscape photo count as geographic information?">
+
+It depends on whether it has a location. If all you know is "a beautiful beach", the photo can't go on a map; if the coordinates of the spot where it was taken were recorded, the photo becomes content for that place and can be compared with other data.
+
+</StudentAsks>
+
+<Perspective title="Another view: split one place into layers">
+
+So far we looked at the data record by record. From another angle, put all the data on one theme into one layer: a layer of rivers, a layer of roads, a layer of shops. Every layer lines up with the same set of locations, so you can pick any layers and stack them. Below is a schematic.
+
+<Graph desc="Schematic: three slanted parallelograms, one above another, stand for three layers of the same place. The top, blue layer has a winding river, labelled Rivers; the middle, amber layer has a straight road, labelled Roads; the bottom, green layer has four red points, labelled Shops." x={[0, 10]} y={[0, 7]} height={250} axes={false} equal={false}
+  polygons={[{ points: [[1, 4.9], [6.5, 4.9], [7.8, 6.3], [2.3, 6.3]], color: 'blue' }, { points: [[1, 2.7], [6.5, 2.7], [7.8, 4.1], [2.3, 4.1]], color: 'amber' }, { points: [[1, 0.5], [6.5, 0.5], [7.8, 1.9], [2.3, 1.9]], color: 'green' }]}
+  segments={[{ from: [2.2, 5.3], to: [4.2, 5.9], color: 'blue' }, { from: [4.2, 5.9], to: [6.8, 5.5], color: 'blue' }, { from: [1.7, 3.1], to: [7.1, 3.7] }]}
+  points={[{ at: [3, 1.1] }, { at: [4.1, 1.5] }, { at: [5.2, 0.9] }, { at: [6.3, 1.4] }]}
+  labels={[{ at: [8.1, 5.4], text: 'Rivers', color: 'blue' }, { at: [8.1, 3.2], text: 'Roads', color: 'amber' }, { at: [8.1, 1], text: 'Shops', color: 'green' }]} />
+
+Think it through with this figure: to find "which stretches of road need a bridge", which two layers do you stack? And to find "the shop nearest the river"?
+
+Bridges: stack the rivers and roads layers; wherever a road crosses the river it needs a bridge. Nearest shop: stack the rivers and shops layers, then measure the distance from each point to the river. Each question needs only the layers it uses; **the layers stack only because they line up with the same locations.**
+
+</Perspective>
+
+## Where the data comes from: remote sensing, aerial photographs and spatial resolution
+
+<Term t="geography.remote-sensing">Remote sensing</Term> records information about the Earth's surface from a distance with sensors, without touching the ground; the sensors can be carried by satellites or aircraft. What comes from a satellite is a satellite image; a photograph taken looking down from an aircraft is an <Term t="geography.aerial-photograph">aerial photograph</Term>. The satellite cloud images in the Earth science chapter [What drives the wind, and weather maps](/en/earth/s116-wind-weather-maps/) are one kind of satellite image. Different surfaces, such as water, plants, buildings and bare soil, have different colours and textures in an image; reading an image means telling features apart by colour, shape and position.
+
+The CEEC's exam specification (<Zh>考試說明</Zh>) lists "reading all kinds of maps, aerial photographs and satellite images" among the geography test goals, and item 19 of the [115 GSAT](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0Q105359543716106563&sid=0Q105616965176736879) used a satellite image.
+
+Zoom into a satellite image and you see it is made of small squares; each square shows a single colour and stands for an area of ground. The size of ground one square stands for is the <Term t="geography.spatial-resolution">spatial resolution</Term>: "a resolution of 10 metres" means one square stands for 10 metres × 10 metres of ground. The schematic below draws one piece of ground with two grids.
+
+<Graph desc="Schematic: the same 80 m × 80 m piece of ground drawn with two grids. On the left each cell is 10 m, 8 × 8 cells; a house 20 m wide and 30 m long is shaded amber and fills a rectangle of cells. On the right each cell is 40 m, 2 × 2 cells; the whole cell the house is in is shaded pale amber." x={[-0.2, 9.2]} y={[-0.3, 4.8]} height={230} axes={false}
+  polygons={[{ points: [[0.5, 0.5], [1.5, 0.5], [1.5, 2], [0.5, 2]], color: 'amber' }, { points: [[5, 0], [7, 0], [7, 2], [5, 2]], color: 'amber' }]}
+  segments={[{ from: [0, 0], to: [0, 4] }, { from: [0.5, 0], to: [0.5, 4] }, { from: [1, 0], to: [1, 4] }, { from: [1.5, 0], to: [1.5, 4] }, { from: [2, 0], to: [2, 4] }, { from: [2.5, 0], to: [2.5, 4] }, { from: [3, 0], to: [3, 4] }, { from: [3.5, 0], to: [3.5, 4] }, { from: [4, 0], to: [4, 4] }, { from: [0, 0], to: [4, 0] }, { from: [0, 0.5], to: [4, 0.5] }, { from: [0, 1], to: [4, 1] }, { from: [0, 1.5], to: [4, 1.5] }, { from: [0, 2], to: [4, 2] }, { from: [0, 2.5], to: [4, 2.5] }, { from: [0, 3], to: [4, 3] }, { from: [0, 3.5], to: [4, 3.5] }, { from: [0, 4], to: [4, 4] }, { from: [5, 0], to: [5, 4] }, { from: [7, 0], to: [7, 4] }, { from: [9, 0], to: [9, 4] }, { from: [5, 0], to: [9, 0] }, { from: [5, 2], to: [9, 2] }, { from: [5, 4], to: [9, 4] }]}
+  labels={[{ at: [0, 4.25], text: '10 m cells' }, { at: [5, 4.25], text: '40 m cells' }]} />
+
+Read the figure: how many cells show the house on the left, and on the right? In which one can you tell it is a rectangle?
+
+The left uses 6 cells (2 wide, 3 long), and you can see a rectangle; on the right the whole house falls inside one cell, which only changes colour a little, and you can't see its shape. **A feature smaller than one cell can't show its shape, and may not be told apart at all.**
+
+<Predict id="field-cells" prompt="Illustrative data: a satellite image has a spatial resolution of 30 metres. A rectangular field 300 metres long and 150 metres wide, with its sides lined up exactly on the grid lines, covers how many cells in the image?" answer={50} unit="cells">
+
+Along the long side $300\div30=10$ cells, along the short side $150\div30=5$ cells, so $10\times5=50$ cells. Or use areas: $(300\times150)\div(30\times30)=45000\div900=50$.
+
+</Predict>
+
+<StudentAsks q="So is a finer resolution always better?">
+
+Not always. For the same area, halving the side of a cell makes $2\times2=4$ times as many cells, and the amount of data grows with them. To see the clouds over all of Taiwan, or the land use of a whole river basin, very fine data is more than you need. Choose data as fine as the question needs.
+
+</StudentAsks>
+
+```dialogue
+S: So satellite images, aerial photographs and GIS are all the same kind of "map technology"?
+T: Keep the three apart. Satellite images and aerial photographs are ways of collecting data: they record what the surface looks like from above.
+T: A GIS is a computer system that stores data with locations, lays the data on top of each other, queries it and analyses it. An image can go into a GIS as one layer, but taking the image is not itself analysis.
+S: Oh, one gets the data, and the other uses the data to answer questions.
+```
+
+<Perspective title="One place, two dates: compare two images">
+
+So far we asked how fine one image can see. From another angle, compare images of the same place at different times: line the two images up and the changes appear. Below is a schematic of the same stretch of river in years A and B; green is farmland, amber is built-up land and blue is the river.
+
+<Graph desc="Schematic: images of the same stretch of river in years A and B, side by side. Both have a green background of farmland, with a blue river running diagonally from lower left to upper right. On the left, year A, a small patch of amber built-up land sits in the top left corner above the river. On the right, year B, the amber built-up land above the river stretches much further to the right, over what was green farmland. The river is in the same place in both years." x={[-0.2, 9.2]} y={[-0.3, 4.8]} height={230} axes={false}
+  polygons={[{ points: [[0, 0], [4, 0], [4, 4], [0, 4]], color: 'green' }, { points: [[0, 1.2], [4, 2.2], [4, 2.8], [0, 1.8]], color: 'blue' }, { points: [[0, 2.6], [1.4, 2.95], [1.4, 4], [0, 4]], color: 'amber' }, { points: [[5, 0], [9, 0], [9, 4], [5, 4]], color: 'green' }, { points: [[5, 1.2], [9, 2.2], [9, 2.8], [5, 1.8]], color: 'blue' }, { points: [[5, 2.6], [7.6, 3.25], [7.6, 4], [5, 4]], color: 'amber' }]}
+  labels={[{ at: [0, 4.25], text: 'Year A' }, { at: [5, 4.25], text: 'Year B' }, { at: [5.2, 3.45], text: 'Built', color: 'amber' }, { at: [2.3, 0.4], text: 'Farm', color: 'green' }, { at: [0.15, 0.65], text: 'River', color: 'blue' }]} />
+
+Compare the two: which colour covers more ground, and what did it replace? Did the river change?
+
+The amber built-up land spread right from the top left corner, replacing green farmland; the river stayed where it was. You can infer that between years A and B the settlement grew outward onto farmland along the north side of the river. But the images tell you only **what changed and where**; why it changed, for example a new road or factory, needs other data.
+
+</Perspective>
+
+## What a GIS does
+
+A <Term t="geography.gis">geographic information system</Term> (GIS) is a computer system that stores, manages, queries and analyses data that carry a location, and then displays the results as maps or charts. Analysing how locations relate, for example by distance, range, overlap and clustering, is called <Term t="geography.spatial-analysis">spatial analysis</Term>.
+
+Take a house-hunting scenario (illustrative) to see two kinds of analysis: you want to rent near the station, within a 350-metre walk, and not in a low-lying place that floods easily. Step one: draw the 350-metre range around the station. Step two: lay the flood-prone layer on top and remove the rooms that fall inside it. Below is a schematic of the scenario.
+
+<Graph desc="Schematic. A blue point in the middle is the station, with an amber circle of radius r hundred metres centred on it; drag r to make the circle larger or smaller. A blue area in the lower left is low-lying, flood-prone land. Five red points are rooms to rent: A is close to the station, up and to the right; B is down and to the left, inside the flood-prone area; C is further away, down and to the right; D is above the station, slightly to the right; E is furthest away, in the top right. In the top left is a scale bar one unit long, labelled 100 m." x={[0, 10]} y={[0, 8.4]} height={300} axes={false}
+  params={[{ name: 'r', min: 0.5, max: 5, step: 0.5, value: 1, label: 'range r (100 m)' }]}
+  polygons={[{ points: [[0, 0], [4, 0], [3.2, 2.8], [0, 3.6]], color: 'blue' }]}
+  circles={[{ center: [5, 4], r: 'r', color: 'amber' }]}
+  segments={[{ from: [0.3, 7.6], to: [1.3, 7.6] }]}
+  points={[{ at: [5, 4], color: 'blue' }, { at: [6.5, 5] }, { at: [2.5, 2.5] }, { at: [7.5, 1] }, { at: [5.5, 7] }, { at: [9, 6] }]}
+  labels={[{ at: [0.3, 7.8], text: '100 m' }, { at: [5.15, 3.4], text: 'Station', color: 'blue' }, { at: [0.2, 0.4], text: 'Floods', color: 'blue' }, { at: [6.65, 5.1], text: 'A', color: 'red' }, { at: [2.65, 2.6], text: 'B', color: 'red' }, { at: [7.65, 1.1], text: 'C', color: 'red' }, { at: [5.65, 7.1], text: 'D', color: 'red' }, { at: [9.15, 6.1], text: 'E', color: 'red' }]} />
+
+<TryIt>
+
+Drag $r$ to 3.5 (350 metres): which rooms are inside the circle? Now remove the ones in the blue flood-prone area: which are left?
+
+</TryIt>
+
+A, D and B are inside the circle; C and E are outside. B lies in the flood-prone area, so removing it leaves **A and D**. Step one draws a distance range and step two overlays two layers and keeps the part that meets both conditions; both steps are spatial analysis.
+
+Another kind of analysis finds where points cluster. The figure below shows where "pothole reports" came from in one month in a city (illustrative data); the red points are reports and the two lines are roads.
+
+<Graph desc="Illustrative data: where pothole reports came from in one month in a city. Road A runs east–west across the middle; road B runs north–south, left of centre. The red points are reports: eight are crowded on both sides of a short stretch of the east part of road A, and the other six are scattered across the map." x={[0, 10]} y={[0, 7]} height={240} axes={false} equal={false}
+  segments={[{ from: [0, 3], to: [10, 3] }, { from: [4.5, 0], to: [4.5, 7] }]}
+  points={[{ at: [6.8, 3.2] }, { at: [7, 2.8] }, { at: [7.3, 3.1] }, { at: [7.5, 2.9] }, { at: [7.1, 3.4] }, { at: [7.6, 3.3] }, { at: [6.9, 2.6] }, { at: [7.4, 2.7] }, { at: [1.5, 3.4] }, { at: [3, 5.8] }, { at: [4.8, 1.2] }, { at: [2.4, 2.6] }, { at: [8.8, 6.2] }, { at: [5.8, 6.4] }]}
+  labels={[{ at: [0.2, 3.15], text: 'Road A' }, { at: [2.35, 6.4], text: 'Road B' }]} />
+
+Read the figure: on which road, and which stretch of it, are the reports densest? If you could repair only one stretch first, which would it be?
+
+The east part of road A, just right of the crossroads: eight points are crowded onto a short stretch, so repair that one first. A computer can count the points in each area, turning "looks crowded" into numbers you can compare. [Sample item 3-1](https://www.ceec.edu.tw/files/file_pool/1/0J305554304528923536/111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%B5%B7%E9%81%A9%E7%94%A8%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%80%83%E7%A7%91%E8%80%83%E8%A9%A6%E8%AA%AA%E6%98%8E%28%E5%AE%9A%E7%A8%BF%29-1101.pdf) (<Zh>例題3-1</Zh>) in the exam specification tests exactly this distinction: analysing large amounts of mobile-phone location data to see where people cluster is a GIS function, not remote sensing or aerial-photo interpretation.
+
+<StudentAsks q="Is what the computer works out always right?">
+
+The result is only as reliable as the data that went in. If the flood-prone layer was drawn many years ago, or too coarsely, the rooms it removes may be the wrong ones; the pothole reports record only places where someone reported a pothole. Before using data, ask: when was it made, and at how fine a scale?
+
+</StudentAsks>
+
+<Perspective title="No circles: answer it with a table query">
+
+The map method draws ranges and looks at where layers overlap. The same question can be answered entirely with a table: the GIS first works out each room's distance from the station from the locations, and checks whether each room is in the flood-prone area, and writes these as columns of a table (illustrative data).
+
+| Room | To station (m) | In flood-prone area | Rent per month (NT$) |
+|---|---|---|---|
+| A | 180 | no | 14,000 |
+| B | 292 | yes | 9,000 |
+| C | 390 | no | 8,500 |
+| D | 304 | no | 11,000 |
+| E | 447 | no | 10,000 |
+
+The query "to station ≤ 350 m, and not in the flood-prone area" picks out A and D, the same result as drawing the circle and overlaying. A table lets you add more conditions at once: add "rent ≤ NT$12,000" and only **D** is left. C and E are cheaper, but too far from the station. The map shows you where the range is, the table applies many conditions at once; both methods give the same answer.
+
+</Perspective>
+
+## Digital terrain models: terrain stored as numbers
+
+A <Term t="geography.digital-terrain-model">digital terrain model</Term> divides an area into a regular grid and stores one elevation for each cell. The contours, hillshade and terrain profiles from the last chapter can all be drawn by a computer from these numbers. Item 20 of the [115 GSAT](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0Q105359543716106563&sid=0Q105616965176736879) used a digital terrain model. Below is a small digital terrain model (illustrative data).
+
+<Graph desc="Illustrative data: a small digital terrain model, 4 rows by 4 columns, 16 cells, each 40 m on a side, with the elevation in metres written in each cell. From the top, row 1: 260, 250, 230, 200; row 2: 250, 240, 210, 190; row 3: 230, 220, 200, 170; row 4: 210, 200, 180, 160. The leftmost cell of row 2 is shaded amber and labelled A; the rightmost cell of the same row is shaded red and labelled B. At the top right an arrow points up, labelled N." x={[-0.9, 5.5]} y={[-0.9, 4.6]} height={280} axes={false}
+  polygons={[{ points: [[0, 2], [1, 2], [1, 3], [0, 3]], color: 'amber' }, { points: [[3, 2], [4, 2], [4, 3], [3, 3]], color: 'red' }]}
+  segments={[{ from: [0, 0], to: [0, 4] }, { from: [1, 0], to: [1, 4] }, { from: [2, 0], to: [2, 4] }, { from: [3, 0], to: [3, 4] }, { from: [4, 0], to: [4, 4] }, { from: [0, 0], to: [4, 0] }, { from: [0, 1], to: [4, 1] }, { from: [0, 2], to: [4, 2] }, { from: [0, 3], to: [4, 3] }, { from: [0, 4], to: [4, 4] }]}
+  vectors={[{ tail: [4.95, 3], tip: [4.95, 4], color: 'ink', label: 'N' }]}
+  labels={[{ at: [0.2, 3.35], text: '260' }, { at: [1.2, 3.35], text: '250' }, { at: [2.2, 3.35], text: '230' }, { at: [3.2, 3.35], text: '200' }, { at: [0.2, 2.35], text: '250' }, { at: [1.2, 2.35], text: '240' }, { at: [2.2, 2.35], text: '210' }, { at: [3.2, 2.35], text: '190' }, { at: [0.2, 1.35], text: '230' }, { at: [1.2, 1.35], text: '220' }, { at: [2.2, 1.35], text: '200' }, { at: [3.2, 1.35], text: '170' }, { at: [0.2, 0.35], text: '210' }, { at: [1.2, 0.35], text: '200' }, { at: [2.2, 0.35], text: '180' }, { at: [3.2, 0.35], text: '160' }, { at: [-0.7, 2.35], text: 'A', color: 'amber' }, { at: [4.15, 2.35], text: 'B', color: 'red' }, { at: [0, -0.7], text: 'cell: 40 m' }]} />
+
+Read the figure: in which corners are the highest and the lowest cells? If rain falls on this land, which way does it mostly flow?
+
+The highest, 260, is in the northwest corner and the lowest, 160, in the southeast: the land falls from northwest to southeast. Water flows downhill, so it mostly flows southeast. A gradient can be written as "rise ÷ horizontal distance"; guess a number first.
+
+<Predict id="dtm-slope" prompt="Illustrative data: cells A and B in the figure are in the same row, 3 cells apart (centre to centre). What is the average gradient (rise ÷ horizontal distance) from A to B, as a percentage?" answer={50} unit="%">
+
+The horizontal distance is $3\times40=120$ metres and the rise is $250-190=60$ metres, so the gradient is $60\div120=0.5$, that is 50%.
+
+</Predict>
+
+<Perspective title="One row of numbers, drawn as a terrain profile">
+
+So far we treated the digital terrain model as cells of numbers. From another view, draw the four numbers of the row from A to B as a profile: distance along the horizontal axis, elevation up the vertical axis (illustrative data).
+
+<Graph desc="Illustrative data: the terrain profile from A to B. The horizontal axis is distance, with ticks at 0, 40, 80 and 120 m; the vertical axis is elevation, with ticks at 150, 200 and 250 m. A red line joins four points: 250 m at 0 m, 240 m at 40 m, 210 m at 80 m and 190 m at 120 m. The start is labelled A and the end B. The vertical axis starts at 150 m, not at 0." x={[-40, 140]} y={[125, 275]} height={240} axes={false} equal={false}
+  segments={[{ from: [0, 150], to: [130, 150] }, { from: [0, 150], to: [0, 262] }, { from: [40, 147], to: [40, 150] }, { from: [80, 147], to: [80, 150] }, { from: [120, 147], to: [120, 150] }, { from: [-3, 200], to: [0, 200] }, { from: [-3, 250], to: [0, 250] }, { from: [0, 250], to: [40, 240], color: 'red' }, { from: [40, 240], to: [80, 210], color: 'red' }, { from: [80, 210], to: [120, 190], color: 'red' }]}
+  points={[{ at: [0, 250] }, { at: [40, 240] }, { at: [80, 210] }, { at: [120, 190] }]}
+  labels={[{ at: [-38, 145], text: '150' }, { at: [-38, 195], text: '200' }, { at: [-38, 245], text: '250' }, { at: [-3, 132], text: '0' }, { at: [35, 132], text: '40' }, { at: [75, 132], text: '80' }, { at: [112, 132], text: '120' }, { at: [-38, 265], text: 'elevation (m)' }, { at: [76, 156], text: 'distance (m)' }, { at: [5, 252], text: 'A', color: 'red' }, { at: [121, 194], text: 'B', color: 'red' }]} />
+
+Which part of the profile is steepest? Judge it first from the slant of the line, then check with the numbers.
+
+The line slants most between 40 and 80 metres, and the numbers agree: the elevation drops from 240 to 210, 30 metres in 40 metres; from 0 to 40 metres it drops only 10 metres, the gentlest part. The table of numbers suits calculation, the profile shows at a glance where it is steep and where it is gentle; both readings come from the same data.
+
+</Perspective>
+
+<StudentAsks q="Are a digital terrain model and a contour map the same thing?">
+
+No. A digital terrain model stores an elevation number for each cell; a contour map is one way of drawing it, joining points of the same height into lines. A computer can draw contours, hillshade or a profile from a digital terrain model; the other way round, a contour map gives you only the heights on the lines, and between the lines you have to estimate.
+
+</StudentAsks>
+
+## Inquiry: using geographic information on an everyday problem
+
+This item of the curriculum is an inquiry (<Zh>問題探究</Zh>): using geographic information on an everyday problem. A question such as "how do I rent a good room?" can be worked through in these steps:
+
+1. **Write the question as concrete conditions**: how far to walk, what budget, what to avoid.
+2. **Find the layers and data each condition needs**: where the station and the rooms are, the flood-prone areas, the rents; some come from maps and statistics, some need a field survey.
+3. **Analyse with a GIS**: draw distance ranges, overlay layers, query tables.
+4. **Display and check**: show the result as a map or table, check how old and how detailed the data is, and go and look on site if needed.
+
+<TryIt>
+
+Illustrative scenario: a neighbourhood wants a new public bike station, close to homes and a school, on a roadside with a wide enough pavement, and some distance from the existing stations. List the layers you need, and which kind of analysis each step uses.
+
+</TryIt>
+
+Model answer: the layers are homes, the school, roads with pavement widths, and the existing stations. Analysis: draw distance ranges around the school and the homes to find the road stretches close to them; query the stretches whose pavement is wide enough; draw distance ranges around the existing stations and remove places that are too close; overlay these results, and the stretches left are the candidates. Finally, go on site to check that the pavement really is wide enough.
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8']} />
+
+```dialogue
+S: Let me sum up. A piece of geographic information is a location plus content, and it also has a date and a level of detail; data on one theme can be kept as a layer, and layers line up by location so you can stack them.
+T: Where does the data come from?
+S: Remote sensing records the surface from a distance with sensors; satellite images and aerial photographs are both taken from above. Spatial resolution is the size of ground one cell stands for, and a feature smaller than a cell can't be seen; comparing images from two dates shows what changed.
+T: And a GIS?
+S: It stores, queries, analyses and displays: drawing distance ranges, overlaying layers, finding where points cluster, and table queries too. A digital terrain model stores one elevation per cell, so you can draw a profile and work out a gradient.
+T: Good. Next chapter, "The climate system: elements, circulation, climate types and biomes", we read another important kind of figure: the climograph.
+```

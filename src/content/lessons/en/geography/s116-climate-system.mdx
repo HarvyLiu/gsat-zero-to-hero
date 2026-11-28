@@ -1,0 +1,296 @@
+---
+title: "The climate system: elements, circulation, climate types and biomes"
+description: A review of climate elements and how to read a climograph; how pressure and wind belts, ocean currents, monsoons and relief decide how much rain falls; how to identify climate types and natural landscape zones from climographs; and how climate links to water resources and human life.
+goals:
+  - Read the temperature and rainfall on a climograph, and say how latitude, distance from the sea, altitude and ocean currents affect them
+  - Explain where climate types occur from pressure belts, wind belts, ocean currents, monsoons and relief
+  - Identify the climate type and natural landscape zone from a climograph, and explain how climate affects water resources and human life
+aha: Whether a place is wet or dry can usually be judged with one question, whether the air there is rising or sinking. Pressure belts, monsoons, relief and ocean currents are different ways of making air rise or sink.
+minutes: 30
+status: reviewed
+lastVerified: 2026-11-28
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter we used a GIS to stack layers lined up by position. This chapter stacks climate: temperature, rainfall, wind and moving seawater.
+S: Isn't climate just latitude? The closer to the equator, the hotter.
+T: Latitude matters, but it isn't everything. A guess first; a wrong one costs nothing.
+T: On one continent, at about 25° latitude, which is more likely to be a desert: the west coast or the east coast?
+>> turn: q-turn
+S: Off the west coast there's a cold current, and the subtropical high is often overhead, so the west coast is the likely desert, and the east coast is wet.
+T: Right. Where the wind comes from, whether the air rises or sinks, and where the water offshore flows from all change the rain. We read climographs first, then explain climate types with circulation and currents, then landscape zones and water.
+```
+
+This is a 116 sprint review: it assumes you studied the climate unit of required geography (<Zh>必修地理</Zh>) and read the previous chapter, [Geographic information and GIS](/en/geography/s116-geographic-information/). The physics of winds and currents was reviewed in the Earth science sprint; we use it and link to it. Figures marked "schematic" show rough shapes only, not real positions; numbers marked "illustrative data" are made up, not records from real stations.
+
+## Climate elements and climographs
+
+Weather is the short-term state of the atmosphere; climate is the long-term average. The main climate elements are **temperature** and **precipitation**, then wind, humidity and others. Climate is usually shown on a climograph: one station's monthly mean temperature (a line) and monthly precipitation (bars) for 12 months. Below is the climograph of station A (illustrative data).
+
+<Graph desc="Illustrative data: the climograph of station A. The horizontal axis runs from month 1 to month 12. The blue bars are monthly precipitation, read on the left scale of 0, 100, 200 and 300 mm; the red line is the monthly mean temperature, read on the right scale of 0, 10, 20 and 30 °C. The line stays between 20 and 30 °C on the right scale all year and hardly rises or falls; the bars are very short in months 1 to 3 and 12, and very tall in months 5 to 9." x={[-2.4, 15.2]} y={[-1.1, 7.1]} height={280} axes={false} equal={false}
+  polygons={[{ points: [[0.65, 0], [1.35, 0], [1.35, 0.1], [0.65, 0.1]], color: 'blue' }, { points: [[1.65, 0], [2.35, 0], [2.35, 0.2], [1.65, 0.2]], color: 'blue' }, { points: [[2.65, 0], [3.35, 0], [3.35, 0.4], [2.65, 0.4]], color: 'blue' }, { points: [[3.65, 0], [4.35, 0], [4.35, 1.1], [3.65, 1.1]], color: 'blue' }, { points: [[4.65, 0], [5.35, 0], [5.35, 2.8], [4.65, 2.8]], color: 'blue' }, { points: [[5.65, 0], [6.35, 0], [6.35, 4.0], [5.65, 4.0]], color: 'blue' }, { points: [[6.65, 0], [7.35, 0], [7.35, 4.6], [6.65, 4.6]], color: 'blue' }, { points: [[7.65, 0], [8.35, 0], [8.35, 4.8], [7.65, 4.8]], color: 'blue' }, { points: [[8.65, 0], [9.35, 0], [9.35, 3.0], [8.65, 3.0]], color: 'blue' }, { points: [[9.65, 0], [10.35, 0], [10.35, 2.0], [9.65, 2.0]], color: 'blue' }, { points: [[10.65, 0], [11.35, 0], [11.35, 0.8], [10.65, 0.8]], color: 'blue' }, { points: [[11.65, 0], [12.35, 0], [12.35, 0.2], [11.65, 0.2]], color: 'blue' }]}
+  segments={[{ from: [0.4, 0], to: [12.6, 0] }, { from: [0.4, 0], to: [0.4, 6] }, { from: [12.6, 0], to: [12.6, 6] }, { from: [0.25, 2], to: [0.4, 2] }, { from: [12.6, 2], to: [12.75, 2] }, { from: [0.25, 4], to: [0.4, 4] }, { from: [12.6, 4], to: [12.75, 4] }, { from: [0.25, 6], to: [0.4, 6] }, { from: [12.6, 6], to: [12.75, 6] }, { from: [1, 4.8], to: [2, 5.0], color: 'red' }, { from: [2, 5.0], to: [3, 5.4], color: 'red' }, { from: [3, 5.4], to: [4, 5.8], color: 'red' }, { from: [4, 5.8], to: [5, 5.8], color: 'red' }, { from: [5, 5.8], to: [6, 5.6], color: 'red' }, { from: [6, 5.6], to: [7, 5.4], color: 'red' }, { from: [7, 5.4], to: [8, 5.4], color: 'red' }, { from: [8, 5.4], to: [9, 5.4], color: 'red' }, { from: [9, 5.4], to: [10, 5.4], color: 'red' }, { from: [10, 5.4], to: [11, 5.2], color: 'red' }, { from: [11, 5.2], to: [12, 4.8], color: 'red' }]}
+  labels={[{ at: [-0.5, -0.25], text: '0' }, { at: [-1.5, 1.75], text: '100' }, { at: [-1.5, 3.75], text: '200' }, { at: [-1.5, 5.75], text: '300' }, { at: [-2.2, 6.45], text: 'mm', color: 'blue' }, { at: [12.9, -0.25], text: '0' }, { at: [12.9, 1.75], text: '10' }, { at: [12.9, 3.75], text: '20' }, { at: [12.9, 5.75], text: '30' }, { at: [12.9, 6.45], text: '°C', color: 'red' }, { at: [0.8, -0.95], text: '1' }, { at: [3.8, -0.95], text: '4' }, { at: [6.8, -0.95], text: '7' }, { at: [9.6, -0.95], text: '10' }, { at: [11.45, -0.95], text: '12' }, { at: [4.2, 6.45], text: 'Station A' }]} />
+
+Read the figure: does the red line rise and fall a lot or a little? In which months are the blue bars tall?
+
+The line stays between 20 and 30 °C all year: A is hot all year. The bars are tall in months 5 to 9 and short in winter: A has **summer rain and a dry winter**. Ask two questions: how hot, and how far apart are winter and summer; how much rain, and when. The difference between the warmest and coldest monthly means is the **annual temperature range**, a key clue to the climate type.
+
+<Perspective title="Turn the climograph back into a table: the annual range and the share of the wet season">
+
+The chart shows the shape; numbers come from the table. Station A's data (illustrative data):
+
+| Month | Mean temperature (°C) | Precipitation (mm) |
+|---|---|---|
+| 1 | 24 | 5 |
+| 2 | 25 | 10 |
+| 3 | 27 | 20 |
+| 4 | 29 | 55 |
+| 5 | 29 | 140 |
+| 6 | 28 | 200 |
+| 7 | 27 | 230 |
+| 8 | 27 | 240 |
+| 9 | 27 | 150 |
+| 10 | 27 | 100 |
+| 11 | 26 | 40 |
+| 12 | 24 | 10 |
+
+The warmest months (4 and 5) are 29 °C and the coldest (1 and 12) are 24 °C, so the annual range is $29-24=5$ °C. The 12 months add up to 1200 mm a year; months 5 to 9 give 960 mm, or $960\div1200=80\%$.
+
+</Perspective>
+
+<StudentAsks q="If the annual range is small, does that mean the climate is mild?">
+
+Not necessarily. Station A's range is only 5 °C, but it never drops below 24 °C. The range only says how far apart winter and summer are; you must also look at the temperatures themselves. In the next figure the coastal station also has a small range, but it is never hot: that is a mild winter and a cool summer.
+
+</StudentAsks>
+
+The controls on temperature, from junior high and Earth science:
+
+- **Latitude**: the lower the latitude, the higher the Sun and the more energy each unit of ground receives.
+- **Land and sea**: land heats and cools more easily than the sea, so far from the sea summers are hotter, winters colder and the annual range larger.
+- **Altitude**: the troposphere is heated from the ground, so it is colder higher up ("[Vertical structure of the atmosphere, water vapour and clouds](/en/earth/s116-air-vapour-clouds/)").
+- **Ocean currents**: warm currents warm a coast, cold currents cool it (next section).
+
+Below is a simplified model (illustrative data) of how distance from the sea changes the year's temperatures.
+
+<Graph desc="Illustrative data: a model of the monthly mean temperature at one place on a given latitude. The horizontal axis is the month, from 1 to 12; the vertical axis is temperature in °C, from −10 to 30. The blue curve is lowest in month 1 and highest in month 7. Drag d to change the distance from the sea: d = 0 is on the coast, d = 1 is deep inside the continent." x={[-1.6, 12.8]} y={[-21, 37]} height={280} axes={false}
+  params={[{ name: 'd', min: 0, max: 1, step: 0.25, value: 0, label: 'distance from sea d (0 coast, 1 inland)' }]}
+  functions={[{ expr: '12-2*d-(5+10*d)*cos(pi*(x-1)/6)', color: 'blue', domain: [1, 12] }]}
+  segments={[{ from: [0.5, -10], to: [12.5, -10] }, { from: [0.5, -10], to: [0.5, 30] }, { from: [0.5, 0], to: [12.5, 0], dashed: true }, { from: [0.3, -10], to: [0.5, -10] }, { from: [0.3, 0], to: [0.5, 0] }, { from: [0.3, 10], to: [0.5, 10] }, { from: [0.3, 20], to: [0.5, 20] }, { from: [0.3, 30], to: [0.5, 30] }, { from: [1, -10], to: [1, -11.2] }, { from: [2, -10], to: [2, -11.2] }, { from: [3, -10], to: [3, -11.2] }, { from: [4, -10], to: [4, -11.2] }, { from: [5, -10], to: [5, -11.2] }, { from: [6, -10], to: [6, -11.2] }, { from: [7, -10], to: [7, -11.2] }, { from: [8, -10], to: [8, -11.2] }, { from: [9, -10], to: [9, -11.2] }, { from: [10, -10], to: [10, -11.2] }, { from: [11, -10], to: [11, -11.2] }, { from: [12, -10], to: [12, -11.2] }]}
+  labels={[{ at: [-1.5, -11.48], text: '−10' }, { at: [-0.6, -1.48], text: '0' }, { at: [-1.06, 8.52], text: '10' }, { at: [-1.06, 18.52], text: '20' }, { at: [-1.06, 28.52], text: '30' }, { at: [0.78, -15], text: '1' }, { at: [2.78, -15], text: '3' }, { at: [4.78, -15], text: '5' }, { at: [6.78, -15], text: '7' }, { at: [8.78, -15], text: '9' }, { at: [10.56, -15], text: '11' }, { at: [5.38, -19.8], text: 'month' }, { at: [-1.5, 33.2], text: 'temp. (°C)' }]} />
+
+<TryIt>
+
+Drag $d$ from 0 to 1: what are the warmest and coldest monthly means, and how does the annual range change?
+
+</TryIt>
+
+At $d=0$: 17 °C and 7 °C, a range of 10 °C. At $d=1$: 25 °C and −5 °C, a range of 30 °C. At the same latitude, the farther from the sea, the larger the range.
+
+<Predict id="south-hottest-month" prompt="Move the station in that figure to the middle latitudes of the Southern Hemisphere. Which month is most likely to have the highest mean temperature?" answer={1}>
+
+The seasons are reversed. Around month 1 the Sun shines directly on the Southern Hemisphere, so it is summer there, and a southern mid-latitude station is usually warmest around month 1 (in some places month 2) and coldest around month 7. The seasons come mainly from the tilt of Earth's axis (from junior-high science).
+
+</Predict>
+
+## Atmospheric circulation: pressure belts and wind belts
+
+"[What drives the wind, and weather maps](/en/earth/s116-wind-weather-maps/)" showed that air converges and rises at a surface low, cooling to its dew point to form cloud and rain, while at a surface high it sinks, diverges and warms, so the weather is mostly fair. Lay out surface pressure by latitude and you see the belts that the <Term t="geography.general-circulation">general circulation</Term> forms (schematic below):
+
+- Near the equator heating is greatest and air rises: the **equatorial low**.
+- That air flows poleward aloft and sinks at about 30° N and S: the **subtropical highs**.
+- At about 60° N and S cold and warm air meet and rise: the **subpolar lows**; over the cold poles air sinks in polar highs.
+- Winds blow from high to low and are turned by the Coriolis force: trade winds between 0° and 30°, westerlies between 30° and 60°.
+
+<Graph desc="Schematic: pressure belts and wind belts. Up and down is latitude, labelled on the right 60°N, 30°N, 0°, 30°S and 60°S. Five horizontal dashed lines, from top to bottom, are the subpolar low, the subtropical high, the equatorial low, the subtropical high and the subpolar low; L marks a low-pressure belt and is blue, H marks a high-pressure belt and is red. The amber arrows between 0° and 30° are the trade winds, blowing from the north-east towards the south-west in the Northern Hemisphere and from the south-east towards the north-west in the Southern; the arrows between 30° and 60° are the westerlies. Point A is fixed at 10° N and point B at 40° N. Drag s to move the whole set of belts north or south: s = 1 is the northern summer, s = −1 the northern winter." x={[-0.2, 10.8]} y={[-7.4, 7.9]} height={360} axes={false} equal={false}
+  params={[{ name: 's', min: -1, max: 1, step: 0.5, value: 0, label: 'season s (−1 northern winter, 1 northern summer)' }]}
+  segments={[{ from: [0, '6+s'], to: [8.2, '6+s'], color: 'blue', dashed: true }, { from: [0, '3+s'], to: [8.2, '3+s'], color: 'red', dashed: true }, { from: [0, 's'], to: [8.2, 's'], color: 'blue', dashed: true }, { from: [0, '-3+s'], to: [8.2, '-3+s'], color: 'red', dashed: true }, { from: [0, '-6+s'], to: [8.2, '-6+s'], color: 'blue', dashed: true }]}
+  vectors={[{ tail: [6.6, '2.4+s'], tip: [5.4, '0.6+s'], color: 'amber' }, { tail: [6.6, '-2.4+s'], tip: [5.4, '-0.6+s'], color: 'amber' }, { tail: [5.4, '3.6+s'], tip: [6.6, '5.4+s'], color: 'amber' }, { tail: [5.4, '-3.6+s'], tip: [6.6, '-5.4+s'], color: 'amber' }]}
+  points={[{ at: [3.6, 1] }, { at: [3.6, 4] }]}
+  labels={[{ at: [0.1, '6.3+s'], text: 'subpolar L', color: 'blue' }, { at: [0.1, '3.3+s'], text: 'subtrop. H', color: 'red' }, { at: [0.1, '0.3+s'], text: 'equator L', color: 'blue' }, { at: [0.1, '-2.7+s'], text: 'subtrop. H', color: 'red' }, { at: [0.1, '-5.7+s'], text: 'subpolar L', color: 'blue' }, { at: [6.7, '1.3+s'], text: 'trades', color: 'amber' }, { at: [6.7, '-1.7+s'], text: 'trades', color: 'amber' }, { at: [6.7, '4.3+s'], text: 'westerlies', color: 'amber' }, { at: [6.7, '-4.7+s'], text: 'westerlies', color: 'amber' }, { at: [9.55, 5.75], text: '60°N' }, { at: [3.9, 1.1], text: 'A' }, { at: [3.9, 4.1], text: 'B' }, { at: [9.55, 2.75], text: '30°N' }, { at: [9.55, -0.25], text: '0°' }, { at: [9.55, -3.25], text: '30°S' }, { at: [9.55, -6.25], text: '60°S' }]} />
+
+Read the figure: at $s=0$, is the air rising or sinking on each belt, and which belts should be rainy? Then drag $s$ to 1: which way do the belts move?
+
+Air rises on the lows, which are cloudy and wet, and sinks on the subtropical highs, which are dry. At $s=1$ the whole set moves north and at −1 south: the belts shift during the year, following where the Sun is overhead (the schematic draws about 10°; the real shift varies).
+
+<StudentAsks q="The equator is the hottest place, so why are the big tropical deserts mostly at about 20° to 30° of latitude, not at the equator?">
+
+Wet or dry depends on rising or sinking air, not heat. Air rising in the equatorial low cools into cloud and rain; air sinking in the subtropical high warms, moves away from saturation and can hardly form cloud. So the big tropical deserts lie under the subtropical highs.
+
+</StudentAsks>
+
+## Ocean currents, monsoons and relief
+
+"[Seawater properties, surface currents and El Niño](/en/earth/s116-ocean-currents-el-nino/)" showed that the prevailing winds push surface water into clockwise gyres in the northern oceans. Geography calls these large, steady flows <Term t="geography.ocean-current">ocean currents</Term>. The schematic shows one northern ocean between two continents (coastlines only, no boundaries).
+
+<Graph desc="Schematic: one ocean in the Northern Hemisphere. The green areas on the left and right are continents, with the ocean between them. The amber arrow near the bottom points from east to west and is labelled trades; the amber arrow near the top points from west to east and is labelled westerlies. The ellipse in the middle of the ocean is the circulation of the surface water, and four arrows show that it turns clockwise: east along the top, south along the right, west along the bottom and north along the left. Point C is on the east coast of the left-hand continent and point D on the west coast of the right-hand continent, at the same latitude." x={[-0.3, 12.3]} y={[-0.3, 8.3]} height={300} axes={false} equal={false}
+  polygons={[{ points: [[0, 0], [2.4, 0], [2.9, 2.5], [2.5, 4.5], [3.1, 8], [0, 8]], color: 'green' }, { points: [[9.6, 0], [12, 0], [12, 8], [8.9, 8], [9.5, 5.5], [9.1, 3]], color: 'green' }]}
+  curves={[{ x: '6+2.4*cos(t)', y: '4+2.6*sin(t)', t: [0, 6.3], color: 'ink' }]}
+  vectors={[{ tail: [3.6, 3.4], tip: [3.6, 4.6], color: 'ink' }, { tail: [8.4, 4.6], tip: [8.4, 3.4], color: 'ink' }, { tail: [5.4, 6.6], tip: [6.6, 6.6], color: 'ink' }, { tail: [6.6, 1.4], tip: [5.4, 1.4], color: 'ink' }, { tail: [4.4, 7.5], tip: [7.6, 7.5], color: 'amber' }, { tail: [7.6, 0.5], tip: [4.4, 0.5], color: 'amber' }]}
+  points={[{ at: [2.68, 3.6] }, { at: [9.2, 3.6] }]}
+  labels={[{ at: [1.8, 3.7], text: 'C' }, { at: [9.6, 3.7], text: 'D' }, { at: [8.06, 7.3], text: 'westerlies', color: 'amber' }, { at: [2.2, 0.3], text: 'trades', color: 'amber' }]} />
+
+Follow the arrows round: does the water off C come from low or high latitudes? And off D?
+
+The water off C comes north from low latitudes: a warm current, making the air warm and moist, so C's coast is warmer and wetter. The water off D comes south from high latitudes: a cold current, which cools the air from below so it does not rise easily; it often makes fog but little rain. D also lies under the subtropical high much of the year, so the two causes add up: that answers the opening question. At low latitudes the west coast is the likely desert.
+
+```dialogue
+T: C, on the east coast, has one more source of rain. Think first.
+T: In summer the land and the sea are under the same Sun. Near the ground, where does the wind blow from, and to?
+>> turn: q-monsoon
+S: Land heats up more easily, so air over the land is heated and rises and a low forms near the ground; the sea has higher pressure by comparison, so the wind blows from sea to land.
+T: Right. In winter it reverses: the land is colder than the sea.
+```
+
+A wind that reverses with the seasons is a <Term t="geography.monsoon">monsoon</Term>: in summer it blows from sea to land with moisture and rain; in winter a high forms over the cold land and the wind blows out to sea, dry and cold. Below is a schematic.
+
+<Graph desc="Schematic: a monsoon. The green area on the left is land and the right is sea. The arrow in the middle is the wind near the ground. Drag s: at s = 0, winter, the arrow points from the land to the sea; at s = 1, summer, it points from the sea to the land, and a blue cloud with rain appears above the land." x={[0, 10]} y={[0, 6]} height={220} axes={false} equal={false}
+  params={[{ name: 's', min: 0, max: 1, step: 1, value: 0, label: 'season s (0 winter, 1 summer)' }]}
+  polygons={[{ points: [[0, 0.4], [4.2, 0.4], [4.8, 2.2], [4.3, 4], [4.9, 5.6], [0, 5.6]], color: 'green' }]}
+  vectors={[{ tail: ['3+4*s', 2.8], tip: ['7-4*s', 2.8], color: 'ink' }]}
+  curves={[{ x: '2+1.1*s*cos(t)', y: '4.3+0.45*s*sin(t)', t: [0, 6.3], color: 'blue' }]}
+  segments={[{ from: [1.5, 3.8], to: [1.4, '3.8-0.6*s'], color: 'blue', dashed: true }, { from: [2.1, 3.8], to: [2.0, '3.8-0.6*s'], color: 'blue', dashed: true }, { from: [2.7, 3.8], to: [2.6, '3.8-0.6*s'], color: 'blue', dashed: true }]}
+  labels={[{ at: [0.3, 1.0], text: 'land' }, { at: [7.2, 4.8], text: 'sea' }]} />
+
+Drag $s$ from 0 to 1: how does the arrow turn, and when and where does cloud appear? The summer wind carries sea moisture inland, so monsoon rain falls mostly in summer.
+
+Relief makes air rise too. Moist air meeting a mountain is forced up the slope, expands and cools to its dew point, and forms cloud and rain: <Term t="geography.orographic-rain">orographic rain</Term> (schematic below).
+
+<Graph desc="Schematic: a cross-section of a mountain. The green triangle is the mountain, with its two slopes labelled left and right. Moist air is labelled on the left; one arrow runs up the left slope and another runs down the right slope. Above the left slope, near the top, is a blue cloud with rain falling from it." x={[0, 10]} y={[0, 6]} height={220} axes={false} equal={false}
+  polygons={[{ points: [[0.6, 0.4], [5, 5], [9.4, 0.4]], color: 'green' }]}
+  segments={[{ from: [0, 0.4], to: [10, 0.4] }, { from: [2.6, 4.5], to: [2.4, 3.3], color: 'blue', dashed: true }, { from: [3.2, 4.5], to: [3.0, 3.6], color: 'blue', dashed: true }, { from: [3.8, 4.5], to: [3.6, 4.0], color: 'blue', dashed: true }]}
+  vectors={[{ tail: [1.8, 1.9], tip: [3.9, 4.1], color: 'ink' }, { tail: [6.1, 4.1], tip: [8.2, 1.9], color: 'ink' }]}
+  curves={[{ x: '3.1+0.9*cos(t)', y: '4.9+0.35*sin(t)', t: [0, 6.3], color: 'blue' }]}
+  labels={[{ at: [0.1, 2.2], text: 'moist air' }, { at: [1.9, 0.7], text: 'left' }, { at: [6.9, 0.7], text: 'right' }]} />
+
+Read the figure: which slope faces the wind? As the air sinks down the right slope, what happens to its temperature and its <Term t="earth.relative-humidity">relative humidity</Term>?
+
+The left slope faces the wind: the windward slope, which is wet. Sinking down the right slope the air is compressed and warms; most of its moisture has fallen already, so its relative humidity drops and the leeward slope is dry.
+
+<Perspective title="One table for wet and dry: is the air rising or sinking?">
+
+The four mechanisms answer one question. In two columns:
+
+| Air rises: wet | Air sinks or cannot rise: dry |
+|---|---|
+| Rising in the equatorial low | Sinking in the subtropical high |
+| Fronts in the subpolar low and westerlies | A cold current cooling the lowest air |
+| A summer monsoon from the sea | A winter monsoon from the continent |
+| Uplift on a windward slope | Sinking on a leeward slope |
+
+Then ask about moisture: the sea and warm currents supply it; deep interiors have little. Try it: hills on a mid-latitude west coast get westerlies from the sea all year, lifted on the windward slope. Both are in the left column, so it is wet. A low-latitude west coast has the subtropical high and a cold current, both in the right column, so it is dry.
+
+</Perspective>
+
+## Climate types
+
+<Term t="geography.climate-classification">Climate classification</Term> groups climates by their mix of temperature and precipitation. The common types in the required course (learn the features and usual locations; no threshold numbers):
+
+| Climate type | Temperature | Precipitation | Where |
+|---|---|---|---|
+| <Term t="geography.tropical-rainforest-climate">Tropical rainforest climate</Term> | Hot all year, small range | Wet all year | Near the equator |
+| <Term t="geography.tropical-savanna-climate">Tropical savanna climate</Term> | Hot all year | Summer rain, dry winter | Either side of the rainforest |
+| <Term t="geography.monsoon-climate">Monsoon climate</Term> | Tropical or temperate | Wet summer, drier winter | East, South-east and South Asia, where monsoons blow |
+| <Term t="geography.arid-climate">Arid climate</Term> | Tropical or temperate | Little all year; evaporation exceeds it | Subtropical highs, cold-current coasts, interiors, leeward sides |
+| <Term t="geography.mediterranean-climate">Mediterranean climate</Term> | Hot summer, mild winter | Dry summer, wet winter | West coasts at about 30° to 40° |
+| <Term t="geography.temperate-marine-climate">Temperate marine climate</Term> | Mild winter, cool summer | Rain all year | Mid- and high-latitude west coasts |
+| <Term t="geography.temperate-continental-climate">Temperate continental climate</Term> | Cold winter, hot summer | Less, mostly in summer | Mid-latitude interiors |
+
+Example 1-1 of the [exam specification](https://www.ceec.edu.tw/files/file_pool/1/0J305554304528923536/111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%B5%B7%E9%81%A9%E7%94%A8%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%80%83%E7%A7%91%E8%80%83%E8%A9%A6%E8%AA%AA%E6%98%8E%28%E5%AE%9A%E7%A8%BF%29-1101.pdf) asks you to identify the area around the Aral Sea as temperate arid from its climograph. With the table: temperature first (hot all year, or a real winter?), then the amount and season of rain. Station A is hot all year with summer rain and a dry winter. Both the savanna and a tropical monsoon climate fit that, so the climograph alone may not separate them; location does. Monsoon climates lie where monsoons blow; the savanna lies either side of the rainforest. The circulation Perspective below shows that at point A, 10° N, it is savanna.
+
+Below is the climograph of station B (illustrative data).
+
+<Graph desc="Illustrative data: the climograph of station B, drawn the same way as station A's. The blue bars are monthly precipitation, read on the left scale of 0, 100, 200 and 300 mm; the red line is the monthly mean temperature, read on the right scale of 0, 10, 20 and 30 °C. The line is lowest in month 1 and highest in months 7 and 8; the bars are taller from month 10 to month 3 of the next year, and almost invisible in months 6 to 8." x={[-2.4, 15.2]} y={[-1.1, 7.1]} height={280} axes={false} equal={false}
+  polygons={[{ points: [[0.65, 0], [1.35, 0], [1.35, 1.8], [0.65, 1.8]], color: 'blue' }, { points: [[1.65, 0], [2.35, 0], [2.35, 1.6], [1.65, 1.6]], color: 'blue' }, { points: [[2.65, 0], [3.35, 0], [3.35, 1.2], [2.65, 1.2]], color: 'blue' }, { points: [[3.65, 0], [4.35, 0], [4.35, 0.7], [3.65, 0.7]], color: 'blue' }, { points: [[4.65, 0], [5.35, 0], [5.35, 0.3], [4.65, 0.3]], color: 'blue' }, { points: [[5.65, 0], [6.35, 0], [6.35, 0.1], [5.65, 0.1]], color: 'blue' }, { points: [[6.65, 0], [7.35, 0], [7.35, 0.04], [6.65, 0.04]], color: 'blue' }, { points: [[7.65, 0], [8.35, 0], [8.35, 0.08], [7.65, 0.08]], color: 'blue' }, { points: [[8.65, 0], [9.35, 0], [9.35, 0.4], [8.65, 0.4]], color: 'blue' }, { points: [[9.65, 0], [10.35, 0], [10.35, 1.2], [9.65, 1.2]], color: 'blue' }, { points: [[10.65, 0], [11.35, 0], [11.35, 1.7], [10.65, 1.7]], color: 'blue' }, { points: [[11.65, 0], [12.35, 0], [12.35, 2.0], [11.65, 2.0]], color: 'blue' }]}
+  segments={[{ from: [0.4, 0], to: [12.6, 0] }, { from: [0.4, 0], to: [0.4, 6] }, { from: [12.6, 0], to: [12.6, 6] }, { from: [0.25, 2], to: [0.4, 2] }, { from: [12.6, 2], to: [12.75, 2] }, { from: [0.25, 4], to: [0.4, 4] }, { from: [12.6, 4], to: [12.75, 4] }, { from: [0.25, 6], to: [0.4, 6] }, { from: [12.6, 6], to: [12.75, 6] }, { from: [1, 2.0], to: [2, 2.2], color: 'red' }, { from: [2, 2.2], to: [3, 2.6], color: 'red' }, { from: [3, 2.6], to: [4, 3.2], color: 'red' }, { from: [4, 3.2], to: [5, 4.0], color: 'red' }, { from: [5, 4.0], to: [6, 4.8], color: 'red' }, { from: [6, 4.8], to: [7, 5.4], color: 'red' }, { from: [7, 5.4], to: [8, 5.4], color: 'red' }, { from: [8, 5.4], to: [9, 4.8], color: 'red' }, { from: [9, 4.8], to: [10, 3.8], color: 'red' }, { from: [10, 3.8], to: [11, 2.8], color: 'red' }, { from: [11, 2.8], to: [12, 2.2], color: 'red' }]}
+  labels={[{ at: [-0.5, -0.25], text: '0' }, { at: [-1.5, 1.75], text: '100' }, { at: [-1.5, 3.75], text: '200' }, { at: [-1.5, 5.75], text: '300' }, { at: [-2.2, 6.45], text: 'mm', color: 'blue' }, { at: [12.9, -0.25], text: '0' }, { at: [12.9, 1.75], text: '10' }, { at: [12.9, 3.75], text: '20' }, { at: [12.9, 5.75], text: '30' }, { at: [12.9, 6.45], text: '°C', color: 'red' }, { at: [0.8, -0.95], text: '1' }, { at: [3.8, -0.95], text: '4' }, { at: [6.8, -0.95], text: '7' }, { at: [9.6, -0.95], text: '10' }, { at: [11.45, -0.95], text: '12' }, { at: [4.2, 6.45], text: 'Station B' }]} />
+
+Classify station B: read the warmest and coldest monthly means, then find the rainy season.
+
+B is warmest in months 7 and 8 at about 27 °C and coldest in month 1 at about 10 °C, so its winter is not severe. Rain falls in the winter half-year and almost none in months 6 to 8: a dry summer and wet winter, a Mediterranean climate.
+
+<Perspective title="Work the climate out from the circulation: move with the pressure belts">
+
+The table says what; the circulation says why. In the pressure-belt figure, drag $s$ to 1 and then to −1 and watch the fixed points A (10° N) and B (40° N):
+
+- **A**: in the northern summer the equatorial low moves up to A and the air rises: the wet season. In winter the low moves south and A comes under the trades and the subtropical high: the dry season. Hot all year, with wet and dry seasons from the shifting belts, is the savanna; if station A stood here, its climograph would have A's shape.
+- **B**: in summer the subtropical high moves up to B and the air sinks: hot and dry. In winter the high moves south, B falls into the westerlies, and they bring rain with their fronts: the Mediterranean shape of climograph B.
+
+</Perspective>
+
+<StudentAsks q="A Mediterranean summer is so dry; why isn't it an arid climate?">
+
+Classification looks at the whole year. An arid climate is dry all year, with evaporation above precipitation; a Mediterranean climate gets a fair amount of rain, just in winter. Look at all 12 months, not only the driest.
+
+</StudentAsks>
+
+## Climate and natural landscape zones
+
+Plants need heat and water, so similar climates have similar natural vegetation, arranged in natural landscape zones:
+
+- Tropical rainforest climate: tall, evergreen, many-layered rainforest.
+- Tropical savanna climate: savanna, grassland with scattered trees that yellows in the dry season.
+- Arid climate: desert, with grassland on the wetter edges.
+- Mediterranean climate: drought-tolerant evergreen hard-leaved woodland and shrubs.
+- Temperate marine climate: temperate forest, mainly deciduous broadleaf.
+- Temperate continental climate: temperate grassland; colder, at higher latitudes, coniferous forest, then tundra towards the poles.
+
+The schematic below lays these zones out by precipitation and temperature.
+
+<Graph desc="Schematic: climate and natural landscape zones. Left to right is annual precipitation, more to the right; bottom to top is temperature, hotter towards the top. The blue area at the bottom is tundra; above it is green coniferous forest; the middle row, from left to right, is amber temperate grassland and green temperate forest; the top row, from left to right, is amber desert, amber savanna and green rainforest. The desert is at the far left and reaches from the middle row up to the top." x={[-1.9, 10.4]} y={[-1, 7.4]} height={300} axes={false} equal={false}
+  polygons={[{ points: [[0, 0], [4, 0], [4, 1.2], [0, 1.2]], color: 'blue' }, { points: [[0.8, 1.2], [6, 1.2], [6, 2.6], [0.8, 2.6]], color: 'green' }, { points: [[2.2, 2.6], [5.4, 2.6], [5.4, 4.4], [2.2, 4.4]], color: 'amber' }, { points: [[5.4, 2.6], [9.6, 2.6], [9.6, 4.4], [5.4, 4.4]], color: 'green' }, { points: [[0, 2.6], [2.2, 2.6], [2.2, 7], [0, 7]], color: 'amber' }, { points: [[2.2, 4.4], [5.6, 4.4], [5.6, 7], [2.2, 7]], color: 'amber' }, { points: [[5.6, 4.4], [10, 4.4], [10, 7], [5.6, 7]], color: 'green' }]}
+  vectors={[{ tail: [0, -0.3], tip: [10, -0.3], color: 'ink' }, { tail: [-0.3, 0], tip: [-0.3, 7], color: 'ink' }]}
+  labels={[{ at: [1.2, 0.35], text: 'tundra' }, { at: [2.4, 1.65], text: 'conifer' }, { at: [2.32, 3.3], text: 'grassland' }, { at: [5.55, 3.3], text: 'temp. forest' }, { at: [0.12, 5.3], text: 'desert' }, { at: [2.7, 5.5], text: 'savanna' }, { at: [6.6, 5.5], text: 'rainforest' }, { at: [6.4, -0.95], text: 'rainfall' }, { at: [-1.85, 6.3], text: 'hot' }, { at: [-1.85, 0.2], text: 'cold' }]} />
+
+Place climograph A here: hot all year, middling rain, dry winter. Which zone? And a hot place that is wet all year with more rain?
+
+A is in the top row with middling rain: savanna. More rain all year lies further right: rainforest. The figure shows only total rain; a dry season also separates savanna from rainforest. GSAT 112 item 50 asked students to judge a habitat's landform and landscape zone from latitude and longitude ([112 item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0N101514301867326634&sid=0N107309739293981261)).
+
+<Perspective title="Climb a high mountain: landscape zones also stack up vertically">
+
+Now climb a high mountain at low latitudes. The troposphere is colder higher up, so the vegetation changes in bands: tropical forest may give way to forest of a temperate kind, then conifers, then low grass and shrubs, with snow all year at the very top. A few kilometres of height look like a long journey towards the poles, so judge a landscape zone by altitude as well as latitude.
+
+Try it: part of this mountain's middle slope is coniferous forest. What comes next going up, and going down? Up it gets colder: low grass and shrubs. Down it gets warmer: forest of a temperate kind, the same order as travelling from the poles towards lower latitudes.
+
+</Perspective>
+
+## Climate, water resources and human life
+
+The curriculum makes this a problem inquiry. Whether a place is short of water depends on at least three things: total precipitation, how it is spread over the seasons, and whether the water can be kept (evaporation, rivers, groundwater).
+
+- Arid climates lose more by evaporation than they receive, so water often comes from oases, groundwater or rivers from far away.
+- Savanna, monsoon and Mediterranean climates have a dry season: reservoirs and irrigation keep wet-season water for it.
+- A Mediterranean summer is hot and dry, so farming needs irrigation or drought-tolerant crops.
+
+<Perspective title="More rain does not mean more water: look at when the rain falls">
+
+Illustrative data: island A gets 2400 mm a year, 2040 mm of it in months 5 to 10; inland place B gets 600 mm, an even 50 mm a month.
+
+A's wet season brings $2040\div2400=85\%$ of its rain; the dry half-year gets $2400-2040=360$ mm, or $360\div6=60$ mm a month. A gets 4 times B's yearly rain but only 10 mm a month more in its dry season, and if its rivers are short and steep the rain runs quickly to the sea. **Annual rainfall alone misleads**: ask when the rain falls and whether it can be kept.
+
+</Perspective>
+
+<StudentAsks q="An item asks me to name a hazard from a climograph, such as cold damage, drought or flooding. How do I read that off?">
+
+Match each hazard to a feature: very low winter monthly means can freeze crops (cold damage); several dry months in a row mean drought; rain packed into a few very wet months makes flooding likely. GSAT 114 item 63 asked students to choose a climograph, name one hazard (at most 5 Chinese characters) and give its cause (at most 20). State the evidence from the chart as the cause, not just the hazard's name. GSAT 115 item 23 read coffee-growing regions from a climograph ([115 paper](https://www.ceec.edu.tw/files/file_pool/1/0q054534130270752519/05-115%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%A9%A6%E5%8D%B7.pdf)).
+
+</StudentAsks>
+
+These conditions change too. <Term t="geography.climate-change">Climate change</Term> is a change in the long-term average climate. "[Climate change](/en/earth/s116-climate-change/)" reviewed how human activity adds greenhouse gases, strengthens the <Term t="chemistry.greenhouse-effect">greenhouse effect</Term> and warms the globe, and how a small shift in the average changes how often extremes occur. Shifts in wet seasons, dry seasons and extreme rain all affect how water and disaster prevention are planned.
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8']} />
+
+```dialogue
+S: Let me sum up. On a climograph, look at how hot it is and the annual range, then the amount and season of rain; a small range is not always mild.
+T: How do you judge wet or dry?
+S: Rising or sinking air: the equatorial low, fronts, the summer monsoon and windward slopes bring rain; the subtropical high, cold currents and leeward slopes cut it, and being far from the sea means little moisture. The belts also shift with the seasons, giving the savanna its summer rain and the Mediterranean climate its dry summer.
+T: And landscape zones and water?
+S: Vegetation follows climate in bands, and on high mountains it stacks up too. Water shortage depends on the total rain, its seasons, and whether it can be kept.
+T: Good. In the next chapter, "Landforms: processes, recognition and fieldwork", we look at how running water, glaciers, wind and waves shape the land.
+```

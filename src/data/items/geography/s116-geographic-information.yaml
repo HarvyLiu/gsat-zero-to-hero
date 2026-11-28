@@ -1,0 +1,183 @@
+# Practice items for geography/s116-geographic-information (116 sprint: 地Ab-Ⅴ-1~3: what geographic
+# information is made of and its properties, GIS functions, everyday uses incl. satellite images and DTMs).
+# All original; invented data are labelled 示意數據 / illustrative data in the stem. Settings differ from the
+# worked examples: q2 counts the cells of a LAKE at 20 m (the Predict counts a field at 30 m), q5 finds
+# VILLAGES within reach of a fire station from map distances and a scale (the figure draws a circle round a
+# station), q6 reads a road from a valley village to a pass, given in km (the Predict reads two DTM cells in
+# one row, in m), q7 is a small pavilion, q8 sites a day-care centre (the TryIt sites a bike station).
+# Computed keys (q2, q5, q6, q7) are recomputed by harness/checks/m_geography_s116_geographic_information.py.
+# Conceptual keys (q-turn, q1, q3, q4) carry no check: each explain gives the reason for the key and why
+# every other option fails, from the chapter's own teaching.
+chapter: geography/s116-geographic-information
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Ab-V-1]
+    text:
+      zh-tw:
+        stem: '一張人造衛星拍下的影像，涵蓋一片河邊的農田。下列哪一項資訊，光看這張影像最難得到？'
+        options: ['每塊農田的形狀與大小', '河流流經的位置', '每塊農田登記的主人是誰', '哪些田裡長著作物、哪些是裸露的土地']
+        hint: '衛星影像記下的是什麼？哪一項資訊根本沒有出現在地面上？'
+        explain: '衛星影像只記下地表的樣子。田的形狀和大小、河流的位置，都直接看得出來；長著作物的田和裸露的土地顏色與紋理不同，也分得出來。田的主人是誰並沒有出現在地面上，影像拍不到，要從土地登記之類的紀錄取得，再依位置和影像放在一起。'
+      en:
+        stem: 'An image taken by a satellite covers some farmland beside a river. Which of these is hardest to get from the image alone?'
+        options: ['The shape and size of each field', 'Where the river runs', 'Who is registered as the owner of each field', 'Which fields have crops growing and which are bare soil']
+        hint: 'What does a satellite image record? Which piece of information does not appear on the ground at all?'
+        explain: 'A satellite image records only what the surface looks like. The shape and size of the fields and where the river runs can be seen directly; fields with crops and bare soil have different colours and textures, so they can be told apart too. Who owns a field does not appear on the ground, so the image cannot capture it; it comes from records such as the land register, which are then put together with the image by location.'
+    answer: 2
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Ab-V-1]
+    text:
+      zh-tw:
+        stem: '某鄉公所把轄區內每一座橋的資料整理成表格，每座橋一列。下列哪一欄屬於「位置」，讓這些資料能放上地圖？'
+        options: ['橋的坐標（經緯度）', '橋的長度', '興建的年份', '最近一次檢查的結果']
+        hint: '一筆地理資訊由位置和內容組成。哪一欄說的是橋「在哪裡」，而不是橋「是什麼樣子」？'
+        explain: '坐標（經緯度）說的是橋在哪裡，有了它，每一列才能對到地圖上的一個點，才能量距離、和其他圖層疊合。橋的長度、興建年份和檢查結果都是內容：說的是橋是什麼樣子，不說它在哪裡；只有這些欄位，資料放不上地圖。'
+      en:
+        stem: 'A township office puts the data on every bridge in its area into a table, one row per bridge. Which column is the "location" that lets the data go on a map?'
+        options: ['The bridge''s coordinates (latitude and longitude)', 'The length of the bridge', 'The year it was built', 'The result of its latest inspection']
+        hint: 'A piece of geographic information is made of a location and content. Which column says where the bridge is, rather than what it is like?'
+        explain: 'The coordinates (latitude and longitude) say where the bridge is; with them each row matches a point on the map, so you can measure distances and overlay it with other layers. The length, the year built and the inspection result are all content: they say what the bridge is like, not where it is, and with only these columns the data cannot go on a map.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Ab-V-1]
+    verify: m_geography_s116_geographic_information:gi_lake_cells
+    text:
+      zh-tw:
+        stem: '示意數據：某張衛星影像的空間解析度為20公尺。一座長400公尺、寬200公尺的長方形湖泊，四邊對齊格線，在影像上占幾格？'
+        options: ['20格', '30格', '200格', '4000格']
+        hint: '先算長邊和短邊各有幾格，再相乘；也可以用「湖的面積÷一格的面積」。'
+        explain: '長邊 $400\div20=20$ 格，短邊 $200\div20=10$ 格，共 $20\times10=200$ 格；用面積算也一樣：$(400\times200)\div(20\times20)=80000\div400=200$。20格只算了長邊；30格是把兩邊的格數相加，不是相乘；4000格是把面積除以20，忘了一格的面積是 $20\times20$ 平方公尺。'
+      en:
+        stem: 'Illustrative data: a satellite image has a spatial resolution of 20 metres. A rectangular lake 400 metres long and 200 metres wide, with its sides lined up on the grid lines, covers how many cells in the image?'
+        options: ['20 cells', '30 cells', '200 cells', '4000 cells']
+        hint: 'First work out how many cells lie along the long side and along the short side, then multiply; or use "area of the lake ÷ area of one cell".'
+        explain: 'Along the long side $400\div20=20$ cells, along the short side $200\div20=10$ cells, so $20\times10=200$ cells; areas give the same: $(400\times200)\div(20\times20)=80000\div400=200$. 20 cells counts only the long side; 30 cells adds the two sides instead of multiplying; 4000 cells divides the area by 20, forgetting that one cell covers $20\times20$ square metres.'
+    answer: 2
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Ab-V-2]
+    text:
+      zh-tw:
+        stem: '下列哪一項工作，是在運用地理資訊系統的分析功能？'
+        options: ['用人造衛星拍下颱風過後的海岸', '從飛機上往下拍攝一片山區', '把各村落和醫院的位置放在一起，找出離醫院最遠的村落', '選一種地圖投影來畫世界地圖']
+        hint: '先分清楚：哪些是「取得」資料，哪一項是「用」帶著位置的資料回答問題？'
+        explain: '把村落和醫院兩種帶著位置的資料放在一起，計算距離、找出最遠的村落，是空間分析，屬於地理資訊系統的功能。用人造衛星拍攝海岸是遙測，從飛機上往下拍是航空照片，兩者都是取得資料，拍攝本身不是分析。選地圖投影是畫地圖時處理變形的問題，也不是分析位置之間的關係。'
+      en:
+        stem: 'Which of these tasks uses the analysis function of a GIS?'
+        options: ['Imaging a coast with a satellite after a typhoon', 'Photographing a mountain area looking down from an aircraft', 'Putting the locations of villages and hospitals together to find the village furthest from a hospital', 'Choosing a map projection to draw a world map']
+        hint: 'Sort them first: which tasks collect data, and which uses data with locations to answer a question?'
+        explain: 'Putting two kinds of located data, villages and hospitals, together to work out distances and find the furthest village is spatial analysis, a GIS function. Imaging the coast from a satellite is remote sensing and photographing from an aircraft gives aerial photographs: both collect data, and taking the pictures is not itself analysis. Choosing a map projection deals with distortion when drawing a map; it does not analyse how locations relate either.'
+    answer: 2
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [geo:Ab-V-2, geo:Ab-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：某縣要替新的資源回收場選址，條件是：離住宅區500公尺以上、不在易淹水區內、靠近主要道路。下列哪些是選址時要用到的地理資訊系統分析？（多選）'
+        options: ['以住宅區為中心畫出500公尺的範圍，排除範圍內的土地', '把易淹水區的圖層和候選土地疊合，排除重疊的部分', '查詢距主要道路一定距離內的土地', '換一種地圖投影，讓候選土地在圖上看起來比較大', '把地圖的比例尺放大，讓候選土地離住宅區變遠']
+        hint: '把三個條件各對到一種分析：距離範圍、疊合圖層、查詢。剩下的選項有沒有改變土地真正的位置？'
+        explain: '(1) 「離住宅區500公尺以上」要先畫出住宅區周圍500公尺的範圍，再排除範圍內的土地。(2) 「不在易淹水區內」要把易淹水區圖層和候選土地疊合，排除重疊的部分。(3) 「靠近主要道路」要查詢距道路一定距離內的土地。(4) 錯：換投影只改變地圖畫出來的樣子，不改變土地的真實大小，也不是選址的條件。(5) 錯：比例尺只改變圖上的長短，地面上的真實距離不會變。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Illustrative scenario: a county is siting a new recycling centre. The conditions are: at least 500 metres from residential areas, not in a flood-prone area, and close to a main road. Which of these GIS analyses are needed to choose the site? (multiple answers)'
+        options: ['Draw a 500-metre range around the residential areas and remove the land inside it', 'Overlay the flood-prone layer with the candidate land and remove the overlap', 'Query the land within a set distance of the main roads', 'Switch to another map projection so the candidate land looks larger on the map', 'Enlarge the map scale so the candidate land is further from the residential areas']
+        hint: 'Match each of the three conditions with an analysis: distance range, overlaying layers, query. Do the other options change where the land really is?'
+        explain: '(1) "At least 500 metres from residential areas" needs a 500-metre range drawn around them, with the land inside removed. (2) "Not in a flood-prone area" needs the flood-prone layer overlaid with the candidate land, with the overlap removed. (3) "Close to a main road" needs a query for land within a set distance of the roads. (4) is wrong: a projection changes only how the map is drawn, not the real size of the land, and it is not one of the conditions. (5) is wrong: the scale changes only lengths on the map; real distances on the ground stay the same. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Ab-V-2]
+    verify: m_geography_s116_geographic_information:gi_fire_station_range
+    text:
+      zh-tw:
+        stem: '示意數據：在比例尺1:25000的地圖上，消防分隊到甲、乙、丙、丁四個村落的圖上直線距離依序是4.8、5.6、6.4、7.2公分。若要找出離消防分隊直線距離1.5公里以內的村落，下列何者正確？'
+        options: ['只有甲', '甲、乙', '甲、乙、丙', '甲、乙、丙、丁']
+        hint: '先把1.5公里換成圖上的長度：1:25000表示圖上1公分代表實地多少公尺？'
+        explain: '比例尺1:25000表示圖上1公分代表實地25000公分，也就是250公尺。1.5公里是1500公尺，換成圖上是 $1500\div250=6$ 公分。甲4.8公分、乙5.6公分都不到6公分，在範圍內；丙6.4公分（實地1600公尺）和丁7.2公分（實地1800公尺）超過了。所以是甲、乙。「只有甲」漏了乙；選到丙或丁，是把範圍算得太大。'
+      en:
+        stem: 'Illustrative data: on a map at a scale of 1:25000, the straight-line map distances from a fire station to villages A, B, C and D are 4.8, 5.6, 6.4 and 7.2 cm. Which villages are within a straight-line distance of 1.5 km of the fire station?'
+        options: ['A only', 'A and B', 'A, B and C', 'A, B, C and D']
+        hint: 'First turn 1.5 km into a length on the map: at 1:25000, how many metres on the ground does 1 cm on the map stand for?'
+        explain: 'A scale of 1:25000 means 1 cm on the map stands for 25000 cm on the ground, that is 250 metres. 1.5 km is 1500 metres, which is $1500\div250=6$ cm on the map. A at 4.8 cm and B at 5.6 cm are under 6 cm, so they are within range; C at 6.4 cm (1600 metres on the ground) and D at 7.2 cm (1800 metres) are beyond it. So the answer is A and B. "A only" misses B; including C or D makes the range too large.'
+    answer: 1
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:Ab-V-1]
+    verify: m_geography_s116_geographic_information:gi_road_gradient
+    text:
+      zh-tw:
+        stem: '示意數據：由數值地形模型查得，谷底的乙村海拔350公尺，一條公路通往海拔410公尺的山口，兩地的水平距離是0.6公里。從乙村到山口，平均坡度（高度差÷水平距離）是多少？'
+        options: ['$\frac{1}{10}$', '$10$', '$60$', '$100$']
+        hint: '先算高度差，再除以水平距離；兩者要用同一種單位。'
+        explain: '高度差是 $410-350=60$ 公尺，水平距離是0.6公里，也就是600公尺，坡度 $=60\div600=\frac{1}{10}$。$10$ 是把水平距離除以高度差，上下顛倒了；$60$ 只算了高度差，沒有除以水平距離；$100$ 是 $60\div0.6$，把公尺和公里混在一起算。'
+      en:
+        stem: 'Illustrative data: a digital terrain model gives village B on a valley floor an elevation of 350 metres, and a road from it leads to a pass at 410 metres; the horizontal distance between them is 0.6 km. What is the average gradient (rise ÷ horizontal distance) from village B to the pass?'
+        options: ['$\frac{1}{10}$', '$10$', '$60$', '$100$']
+        hint: 'Work out the rise first, then divide by the horizontal distance; use the same unit for both.'
+        explain: 'The rise is $410-350=60$ metres and the horizontal distance is 0.6 km, that is 600 metres, so the gradient is $60\div600=\frac{1}{10}$. $10$ divides the horizontal distance by the rise, upside down; $60$ is the rise alone, not divided by the distance; $100$ is $60\div0.6$, mixing metres and kilometres.'
+    answer: 0
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [geo:Ab-V-1]
+    verify: m_geography_s116_geographic_information:gi_path_resolution
+    text:
+      zh-tw:
+        stem: '示意數據：想在衛星影像上看出一座邊長約5公尺的方形涼亭的形狀，下列哪一種空間解析度的影像最合適？'
+        options: ['1公尺', '10公尺', '30公尺', '250公尺']
+        hint: '空間解析度是一格代表的地面大小。地物比一格還小時，看得出它的形狀嗎？'
+        explain: '解析度1公尺時，一格只有1公尺寬，涼亭占約5×5格，看得出它是方形。解析度10公尺、30公尺和250公尺時，一格都比涼亭還大，涼亭落在一格（或跨在相鄰幾格）裡，只讓顏色變一點，看不出形狀。'
+      en:
+        stem: 'Illustrative data: to see the shape of a square pavilion about 5 metres on each side in a satellite image, which spatial resolution is the most suitable?'
+        options: ['1 metre', '10 metres', '30 metres', '250 metres']
+        hint: 'Spatial resolution is the size of ground one cell stands for. When a feature is smaller than one cell, can you see its shape?'
+        explain: 'At a resolution of 1 metre each cell is only 1 metre across, so the pavilion covers about 5 × 5 cells and you can see it is square. At 10, 30 and 250 metres each cell is larger than the pavilion, which falls inside one cell (or across a few neighbouring ones) and only changes their colour a little, so its shape cannot be seen.'
+    answer: 0
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Ab-V-2, geo:Ab-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：某社區想為長者新設一處日間照顧站，希望站址步行可到的範圍內住著最多長者，而且不在易淹水區內。請寫出：(1) 至少兩個需要的圖層；(2) 兩種要用的地理資訊系統分析，並各說明它處理哪一個條件。（非選擇題，4分，須寫出理由）'
+        explain: '先把每個條件對到一種分析：「步行可到的範圍內長者最多」要畫距離範圍並計算範圍內的人數；「不在易淹水區內」要疊合易淹水區圖層並排除。圖層要能支持這兩種分析。'
+      en:
+        stem: 'Illustrative scenario: a neighbourhood wants a new day-care centre for older residents, sited so that as many older people as possible live within walking range, and not in a flood-prone area. Write down: (1) at least two layers you need; (2) two GIS analyses you would use, and for each say which condition it handles. (Written item, 4 points: give your reasons.)'
+        explain: 'First match each condition with an analysis: "most older people within walking range" needs a distance range and a count of the people inside it; "not in a flood-prone area" needs the flood-prone layer overlaid and the overlap removed. The layers must support these two analyses.'
+    rubric:
+      criteria:
+        - id: layers
+          points: 2
+          text:
+            zh-tw: '寫出至少兩個合理的圖層，例如長者的住家（或各地區的長者人數）、候選站址、易淹水區、道路。寫出一個得1分。'
+            en: 'Names at least two sensible layers, for example where older residents live (or the number of older residents in each area), candidate sites, flood-prone areas, roads. One layer earns 1 point.'
+        - id: range
+          points: 1
+          text:
+            zh-tw: '寫出以候選站址為中心畫出步行距離範圍，計算範圍內的長者人數，並說明它處理「步行可到的範圍內長者最多」。'
+            en: 'Draws a walking-distance range around each candidate site and counts the older residents inside it, and says it handles "most older people within walking range".'
+        - id: overlay
+          points: 1
+          text:
+            zh-tw: '寫出把易淹水區圖層和候選站址疊合，排除落在易淹水區內的站址，並說明它處理「不在易淹水區內」。'
+            en: 'Overlays the flood-prone layer with the candidate sites and removes the sites inside it, and says it handles "not in a flood-prone area".'
+    model:
+      zh-tw: '(1) 圖層：長者的住家位置（或各地區的長者人數）、候選站址、易淹水區。(2) 分析一：以每個候選站址為中心，畫出步行可到的距離範圍，計算範圍內住著幾位長者，選人數最多的，處理「步行範圍內長者最多」。分析二：把易淹水區圖層和候選站址疊合，排除落在易淹水區內的站址，處理「不在易淹水區內」。'
+      en: '(1) Layers: where older residents live (or the number of older residents in each area), candidate sites, flood-prone areas. (2) Analysis one: around each candidate site draw the range reachable on foot, count the older residents living inside it, and pick the site with the most; this handles "most older people within walking range". Analysis two: overlay the flood-prone layer with the candidate sites and remove the sites inside the flood-prone area; this handles "not in a flood-prone area".'

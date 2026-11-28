@@ -1,0 +1,198 @@
+# Practice items for geography/s116-climate-system (116 sprint: 地Ba-Ⅴ-1~5: climate elements and climographs,
+# general circulation and ocean currents, climate types, climate and natural landscape zones, climate, water and
+# people). All original; invented data are labelled 示意數據 / illustrative data in the stem. Settings differ from
+# the worked examples: q1 is a cold-winter interior station (the chapter's stations are a hot savanna and a
+# Mediterranean one), q2 starts from the pressure belts rather than a climograph, q4 explains a foggy coastal
+# desert (the figure asks only where each current comes from), q6 is an inland Mediterranean farming valley
+# (the Perspective is a monsoon-type island), q7 has the wind from the east, the right of the drawing (the
+# chapter's figure has it from the left), q8 is a verbal scenario without numbers.
+# Only q1 has a computed key (annual range and annual precipitation from a table): it is recomputed by
+# harness/checks/m_geography_s116_climate_system.py. The other keys are conceptual; each explain gives the
+# reason for the key and why every other option fails, from the chapter's teaching.
+chapter: geography/s116-climate-system
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Ba-V-2, geo:Ba-V-3]
+    text:
+      zh-tw:
+        stem: '在同一塊大陸上，緯度約25°的西岸和東岸，哪一邊比較可能是沙漠？'
+        options: ['西岸', '東岸', '兩岸差不多，因為同緯度的氣候相同', '兩岸都不會，因為低緯度全年多雨']
+        hint: '想一想：緯度約25°常被哪一條氣壓帶籠罩？大陸東西兩岸的外海，海水各從哪裡流來？'
+        explain: '緯度約25°常在副熱帶高壓帶籠罩下，空氣下沉，本來就少雨；大陸西岸的外海又是大洋環流的東側，有從高緯度流來的寒流，把下層空氣冷卻、使它不易上升，所以西岸較可能是沙漠。東岸外海是從低緯度流來的暖流，使空氣溫暖潮濕、容易上升，比較濕潤，所以不是東岸。同緯度不代表氣候相同：兩岸的洋流與風向不同。低緯度也不是全年多雨：副熱帶高壓下沉的地方很乾。'
+      en:
+        stem: 'On one continent, at about 25° latitude, which is more likely to be a desert: the west coast or the east coast?'
+        options: ['The west coast', 'The east coast', 'About the same, because places at the same latitude have the same climate', 'Neither, because low latitudes are wet all year']
+        hint: 'Think: which pressure belt often lies over about 25°? Off the west and east coasts, where does the seawater come from?'
+        explain: 'At about 25° the subtropical high is often overhead, and its sinking air already brings little rain; off the west coast, on the eastern side of the ocean gyre, a cold current flows from high latitudes and cools the lowest air so that it hardly rises, so the west coast is the likely desert. Off the east coast a warm current flows from low latitudes and makes the air warm, moist and quick to rise, so the east coast is wetter. The same latitude does not mean the same climate: the currents and winds on the two coasts differ. Nor are low latitudes wet all year: where the subtropical high sinks, it is dry.'
+    answer: 0
+
+  - id: q-monsoon@1
+    type: single
+    origin: original
+    codes: [geo:Ba-V-2]
+    text:
+      zh-tw:
+        stem: '夏天，陸地和海洋一起曬太陽。近地面的風，會從哪裡吹向哪裡？'
+        options: ['陸地較熱，風由海洋吹向陸地', '陸地較熱，風由陸地吹向海洋', '海洋較熱，風由海洋吹向陸地', '兩邊一樣熱，沒有固定的風向']
+        hint: '陸地和海洋，哪一個比較容易變熱？受熱的空氣上升後，近地面的氣壓變高還是變低？風由高壓吹向哪裡？'
+        explain: '陸地比海洋容易變熱，夏季陸上的空氣受熱上升，近地面形成低壓；海上相對是高壓，風由高壓吹向低壓，所以由海洋吹向陸地。陸地較熱時，低壓在陸地上，風不會由陸地吹向海洋。海洋在夏季比陸地升溫慢，不是較熱的一方。兩邊受熱快慢不同，氣壓有差，所以會有固定的風向。'
+      en:
+        stem: 'In summer, the land and the sea are under the same Sun. Near the ground, where does the wind blow from, and to?'
+        options: ['The land is hotter; the wind blows from sea to land', 'The land is hotter; the wind blows from land to sea', 'The sea is hotter; the wind blows from sea to land', 'Both are equally hot; there is no steady wind direction']
+        hint: 'Which heats up more easily, land or sea? When heated air rises, does the pressure near the ground go up or down? Which way does wind blow from a high?'
+        explain: 'Land heats up more easily than the sea, so in summer the air over the land is heated and rises and a low forms near the ground; the sea has higher pressure by comparison, and wind blows from high to low, so it blows from sea to land. With the land hotter, the low is over the land, so the wind does not blow from land to sea. In summer the sea warms more slowly than the land, so it is not the hotter side. The two heat at different rates, so there is a pressure difference and a steady wind direction.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Ba-V-1]
+    verify: m_geography_s116_climate_system:cs_range_and_total
+    text:
+      zh-tw:
+        stem: '示意數據：某測站各月的平均氣溫（℃）與降水量（mm）如下表。這個測站的年較差與年降水量，最接近下列哪一組？$$\begin{array}{c|c|c}\text{月}&\text{氣溫}&\text{降水}\\ \hline 1&-12&10\\ 2&-9&10\\ 3&-2&15\\ 4&7&25\\ 5&14&45\\ 6&19&70\\ 7&21&85\\ 8&19&75\\ 9&13&45\\ 10&5&25\\ 11&-3&15\\ 12&-10&10\end{array}$$'
+        options: ['年較差33℃，年降水量430 mm', '年較差9℃，年降水量430 mm', '年較差33℃，年降水量85 mm', '年較差21℃，年降水量430 mm']
+        hint: '年較差是最熱月減最冷月的月均溫，注意負號；年降水量是12個月的降水量加起來。'
+        explain: '最熱月是7月的21℃，最冷月是1月的−12℃，年較差是 $21-(-12)=33$ ℃；12個月的降水量加起來是430 mm，答案是第一組。9℃是把 $21-12$ 算成年較差，漏了負號；85 mm只是最濕的7月，不是全年；21℃只是最熱月的月均溫，不是冬夏的差。'
+      en:
+        stem: 'Illustrative data: the table gives a station''s monthly mean temperature (°C) and precipitation (mm). Which pair is closest to this station''s annual temperature range and annual precipitation? $$\begin{array}{c|c|c}\text{Mo.}&\text{Temp.}&\text{Precip.}\\ \hline 1&-12&10\\ 2&-9&10\\ 3&-2&15\\ 4&7&25\\ 5&14&45\\ 6&19&70\\ 7&21&85\\ 8&19&75\\ 9&13&45\\ 10&5&25\\ 11&-3&15\\ 12&-10&10\end{array}$$'
+        options: ['Range 33 °C; precipitation 430 mm', 'Range 9 °C; precipitation 430 mm', 'Range 33 °C; precipitation 85 mm', 'Range 21 °C; precipitation 430 mm']
+        hint: 'The annual range is the warmest month''s mean minus the coldest month''s; watch the minus sign. Annual precipitation is the 12 months added up.'
+        explain: 'The warmest month is month 7 at 21 °C and the coldest is month 1 at −12 °C, so the range is $21-(-12)=33$ °C; the 12 months of precipitation add up to 430 mm, so the first pair is right. 9 °C comes from working out $21-12$ and dropping the minus sign; 85 mm is only the wettest month, 7, not the year; 21 °C is only the warmest month''s mean, not the gap between winter and summer.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Ba-V-3, geo:Ba-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某地夏季受副熱帶高壓帶籠罩，冬季位在盛行西風帶裡，常有鋒面經過。這個地方最可能屬於哪一種氣候？'
+        options: ['溫帶地中海型氣候', '溫帶海洋性氣候', '熱帶莽原氣候', '季風氣候']
+        hint: '夏季的空氣上升還是下沉？冬季的西風和鋒面帶來什麼？把雨季和乾季排出來。'
+        explain: '夏季受副熱帶高壓籠罩，空氣下沉，乾熱少雨；冬季在西風帶裡，從海上來的西風和鋒面帶來雨：夏乾冬雨，是溫帶地中海型氣候。溫帶海洋性氣候終年受西風影響，全年有雨，夏季不會乾。熱帶莽原氣候是夏季受赤道低壓帶影響而多雨、冬季乾，雨季正好相反。季風氣候是夏季吹從海洋來的季風而多雨，也是夏雨，和這裡的夏乾相反。'
+      en:
+        stem: 'Illustrative scenario: a place lies under the subtropical high in summer, and in winter it is in the westerlies, with fronts passing often. Which climate is it most likely to have?'
+        options: ['Mediterranean climate', 'Temperate marine climate', 'Tropical savanna climate', 'Monsoon climate']
+        hint: 'In summer, is the air rising or sinking? What do the westerlies and fronts bring in winter? Line up the wet and dry seasons.'
+        explain: 'In summer the subtropical high is overhead and its air sinks: hot, dry and almost rainless. In winter the westerlies from the sea and their fronts bring rain: a dry summer and a wet winter, the Mediterranean climate. A temperate marine climate is under the westerlies all year and has rain all year, so its summer is not dry. A tropical savanna climate gets its rain in summer from the equatorial low and is dry in winter, the opposite pattern. A monsoon climate gets its rain in summer from the wind off the sea, also the opposite of a dry summer.'
+    answer: 0
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [geo:Ba-V-2]
+    text:
+      zh-tw:
+        stem: '下列哪些情況，會使當地的降水較多？（多選）'
+        options: ['濕潤的氣流沿山坡上升的迎風坡', '終年受副熱帶高壓帶籠罩的地區', '夏季季風由海洋吹向陸地的地區', '外海有寒流流經的沿岸', '赤道低壓帶附近，空氣輻合上升的地區']
+        hint: '每一種情況，空氣是上升還是下沉？有沒有足夠的水氣？'
+        explain: '(1) 迎風坡的空氣被地形抬升，冷卻到露點而成雲致雨。(3) 夏季季風從海上帶來水氣，在陸上上升成雲。(5) 赤道低壓帶的空氣輻合上升，雲多雨多。(2) 錯：副熱帶高壓帶的空氣下沉增溫，雲很難形成，所以少雨。(4) 錯：寒流把下層空氣冷卻，空氣不易上升，常起霧卻少雨。答案是 (1)(3)(5)。'
+      en:
+        stem: 'Which of these situations make precipitation higher? (multiple answers)'
+        options: ['A windward slope where moist air is forced up the mountain', 'An area under the subtropical high all year', 'An area where the summer monsoon blows from the sea to the land', 'A coast with a cold current offshore', 'An area near the equatorial low, where air converges and rises']
+        hint: 'In each situation, is the air rising or sinking? Is there enough moisture?'
+        explain: '(1) On a windward slope the air is lifted by the relief and cools to its dew point, forming cloud and rain. (3) The summer monsoon brings moisture from the sea that rises into cloud over the land. (5) In the equatorial low the air converges and rises, giving plenty of cloud and rain. (2) is wrong: air in the subtropical high sinks and warms, so clouds hardly form and rain is scarce. (4) is wrong: a cold current cools the lowest air so it does not rise easily, giving fog but little rain. The answer is (1)(3)(5).'
+    answer: [0, 2, 4]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Ba-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某處低緯度的大陸西岸緊鄰海洋，沿岸卻是沙漠，而且常常起霧。下列哪一項最能解釋這裡「近海卻少雨、常有霧」？'
+        options: ['外海有寒流，把下層空氣冷卻，空氣不易上升', '外海有暖流，使空氣溫暖潮濕而容易上升', '當地位在赤道低壓帶，空氣輻合上升', '當地位在迎風坡，濕潤空氣被地形抬升']
+        hint: '起霧是空氣怎樣冷卻？少雨代表空氣上升還是不上升？'
+        explain: '寒流從下方冷卻貼近海面的空氣，空氣冷到露點就起霧；但下層空氣變冷、不易上升，水氣到不了高處成雲，所以少雨。暖流讓空氣溫暖潮濕、容易上升，會帶來雨，不會造成沙漠。赤道低壓帶的空氣輻合上升，雲多雨多，也不會是沙漠。迎風坡的地形抬升會造成地形雨，同樣和少雨相反。'
+      en:
+        stem: 'Illustrative scenario: on a low-latitude west coast right beside the sea, the coast is a desert and fog is common. Which best explains "beside the sea, yet little rain and frequent fog"?'
+        options: ['A cold current offshore cools the lowest air, so it does not rise easily', 'A warm current offshore makes the air warm and moist, so it rises easily', 'The place lies in the equatorial low, where air converges and rises', 'The place is on a windward slope where moist air is lifted by the relief']
+        hint: 'How does air cool to make fog? Does little rain mean the air rises or does not rise?'
+        explain: 'A cold current cools the air just above the sea from below; when that air cools to its dew point, fog forms. But the cooled lowest air does not rise easily, so the moisture never gets high enough to form rain clouds, and little rain falls. A warm current makes the air warm, moist and quick to rise, bringing rain rather than a desert. In the equatorial low the air converges and rises, with plenty of cloud and rain, so that is not a desert either. Uplift on a windward slope gives orographic rain, again the opposite of little rain.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Ba-V-4]
+    text:
+      zh-tw:
+        stem: '某地位在熱帶雨林帶的外側，全年高溫，一年中有明顯的乾季與雨季。當地的自然景觀最可能是下列哪一種？'
+        options: ['草原上散生樹木，乾季時草會枯黃', '高大、常綠、分很多層的密林', '以針葉樹為主的森林', '只有矮小植物的苔原']
+        hint: '在熱帶雨林外側、全年高溫、乾濕季分明，是哪一種氣候？它對應哪一種景觀帶？'
+        explain: '位在熱帶雨林的外側、全年高溫、乾濕季分明，是熱帶莽原氣候，對應的景觀是莽原：草原上散生樹木，乾季時草枯黃。高大、常綠、多層的密林是熱帶雨林，需要全年多雨，沒有乾季。針葉林出現在寒冷的高緯度，苔原更冷、靠近極地，都不符合全年高溫。'
+      en:
+        stem: 'A place lies just outside the tropical rainforest belt, is hot all year, and has clear dry and wet seasons. Which natural landscape is it most likely to have?'
+        options: ['Grassland with scattered trees, where the grass yellows in the dry season', 'Tall, evergreen, many-layered dense forest', 'Forest made up mainly of conifers', 'Tundra with only low plants']
+        hint: 'Outside the rainforest, hot all year with clear dry and wet seasons: which climate is that, and which landscape zone goes with it?'
+        explain: 'Just outside the rainforest, hot all year, with clear dry and wet seasons: that is the tropical savanna climate, whose landscape is savanna: grassland with scattered trees, where the grass yellows in the dry season. Tall, evergreen, many-layered forest is rainforest, which needs rain all year with no dry season. Coniferous forest grows at cold, high latitudes, and tundra is colder still, near the poles; neither fits a place hot all year.'
+    answer: 0
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [geo:Ba-V-5]
+    text:
+      zh-tw:
+        stem: '示意情境：某內陸河谷的農業區屬溫帶地中海型氣候，年降水量不算少，夏季卻常常缺灌溉用水。下列哪些可能是原因？（多選）'
+        options: ['降水集中在冬季，作物生長的夏季很少下雨', '夏季乾熱，蒸發旺盛，田裡和水庫的水散失得快', '冬季的雨水沒有足夠的水庫蓄存，很快就流走了', '夏季受赤道低壓帶籠罩，空氣輻合上升', '缺水只和年降水總量有關，與降水的季節分布無關']
+        hint: '缺不缺水要看三件事：降水的總量、降水的季節分布，以及水留不留得住。'
+        explain: '(1) 地中海型氣候夏乾冬雨，雨下在冬季，夏季作物需要水時卻很少下雨：這是季節分布。(2) 夏季乾熱、蒸發旺盛，水留不住。(3) 冬季的雨若沒有水庫留到夏季，很快就流走，也是水留不留得住的問題。(4) 錯：地中海型氣候的夏季受副熱帶高壓帶籠罩，空氣下沉而乾燥；赤道低壓帶的上升會帶來雨，不會造成缺水。(5) 錯：年降水量不算少，夏季仍然缺水，正說明季節分布也有關係。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Illustrative scenario: a farming area in an inland valley has a Mediterranean climate; its annual precipitation is not small, yet in summer it is often short of irrigation water. Which could be reasons? (multiple answers)'
+        options: ['The rain is concentrated in winter, and little falls in summer when the crops grow', 'Summer is hot and dry, so water in the fields and reservoirs evaporates quickly', 'There are not enough reservoirs to store the winter rain, so it soon runs away', 'In summer the equatorial low lies overhead and the air converges and rises', 'Water shortage depends only on the annual total, not on how rain is spread over the seasons']
+        hint: 'Whether a place is short of water depends on three things: total precipitation, how it is spread over the seasons, and whether the water can be kept.'
+        explain: '(1) A Mediterranean climate has a dry summer and a wet winter, so the rain falls in winter and little falls in summer when the crops need it: that is the seasonal spread. (2) A hot, dry summer evaporates water fast, so it is not kept. (3) Winter rain that no reservoir holds until summer soon runs away: again whether the water can be kept. (4) is wrong: a Mediterranean summer lies under the subtropical high, where sinking air keeps it dry; rising air in the equatorial low would bring rain, not a shortage. (5) is wrong: the annual total is not small, yet summer is still short of water, which shows that the seasonal spread matters too. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [geo:Ba-V-2]
+    text:
+      zh-tw:
+        stem: '請在紙上畫一座南北走向山脈的東西向剖面示意圖，左邊是西、右邊是東；夏季濕潤的季風從東方的海上吹來。（1）用一個箭頭畫出濕潤空氣在迎風坡的運動方向，並在雨最多的位置畫一朵雲；（2）用20字以內說明另一側的山坡為什麼比較乾燥。（非選擇題，4分）'
+        explain: '風從東方來，所以東坡（圖的右坡）是迎風坡。關鍵是空氣在迎風坡被抬升、冷卻成雲致雨，越過山頂後沿背風坡（西坡）下沉增溫。說明要寫出原因（下沉增溫、水氣已在迎風坡降下），不能只寫「因為是背風坡」。'
+      en:
+        stem: 'On paper, draw a schematic west–east cross-section of a north–south mountain range, with west on the left and east on the right; in summer the moist monsoon blows in from the sea to the east. (1) With one arrow, show how the moist air moves on the windward slope, and draw a cloud where the most rain falls. (2) In one short sentence (at most 20 Chinese characters in the Chinese version), explain why the other slope is drier. (Written item, 4 points.)'
+        explain: 'The wind comes from the east, so the east slope (the right of the drawing) is the windward one. The key is that the air is lifted on the windward slope and cools into cloud and rain, then sinks and warms down the leeward slope past the top. The explanation must give the reason (sinking and warming, moisture already fallen on the windward slope), not just "because it is the leeward slope".'
+    rubric:
+      criteria:
+        - id: arrow
+          points: 1
+          text:
+            zh-tw: '只畫一個箭頭，由右側（東側）山腳沿右坡（東坡，迎風坡）向上指。'
+            en: 'Draws exactly one arrow, pointing up the right (east, windward) slope from its foot.'
+        - id: cloud
+          points: 1
+          text:
+            zh-tw: '雲畫在右坡（東坡，迎風坡）上方，不是畫在左坡（西坡，背風坡）。'
+            en: 'Draws the cloud above the right (east, windward) slope, not above the left (west, leeward) slope.'
+        - id: reason
+          points: 2
+          text:
+            zh-tw: '寫出空氣沿背風坡下沉增溫（1分），以及水氣已在迎風坡降下（1分）；只寫「背風」得0分。'
+            en: 'States that the air sinks and warms down the leeward slope (1 point) and that its moisture has already fallen on the windward slope (1 point); writing only "leeward" scores 0.'
+    model:
+      zh-tw: '圖：右坡（東坡）畫一個由山腳沿坡向上的箭頭，右坡上方靠近山頂處畫一朵雲。說明：水氣已在迎風坡降下，空氣下沉增溫變乾。'
+      en: 'Drawing: one arrow from the foot up the right (east) slope, and a cloud above the right slope near the top. Explanation: the moisture has already fallen on the windward side, and the sinking air warms and dries.'
+
+  - id: q8@1
+    type: single
+    origin: original
+    codes: [geo:Ba-V-5]
+    text:
+      zh-tw:
+        stem: '示意情境：某農業區全年高溫；冬半年幾乎不下雨，夏半年雨量很多，常有連日豪雨。當地農業最需要防範的災害組合是下列哪一項？'
+        options: ['冬半年的旱災與夏半年的水災', '冬半年的寒害與夏半年的旱災', '全年的寒害', '冬半年的水災與夏半年的寒害']
+        hint: '把災害對到氣候的特徵：哪一段很乾？哪一段雨集中？氣溫有沒有低到會凍傷作物？'
+        explain: '冬半年幾乎不下雨，連續好幾個月很少雨，容易旱災；夏半年雨量集中又常有連日豪雨，容易水災。寒害要冬季氣溫很低，這裡全年高溫，所以含寒害的選項都不對。夏半年雨量很多，不會是旱災；冬半年幾乎不下雨，也不會是水災。'
+      en:
+        stem: 'Illustrative scenario: a farming area is hot all year; the winter half-year is almost rainless, and the summer half-year is very wet, with heavy rain for days at a time. Which pair of hazards does its farming most need to guard against?'
+        options: ['Drought in the winter half-year and flooding in the summer half-year', 'Cold damage in the winter half-year and drought in the summer half-year', 'Cold damage all year', 'Flooding in the winter half-year and cold damage in the summer half-year']
+        hint: 'Match the hazards to the features of the climate: which part of the year is very dry, when is the rain concentrated, and is it ever cold enough to freeze crops?'
+        explain: 'The winter half-year is almost rainless, several months in a row with little rain, so drought is likely; the summer half-year has concentrated rain with heavy rain for days, so flooding is likely. Cold damage needs very low winter temperatures, and this place is hot all year, so every option with cold damage is wrong. The very wet summer half-year will not have drought, and the almost rainless winter half-year will not have flooding.'
+    answer: 0

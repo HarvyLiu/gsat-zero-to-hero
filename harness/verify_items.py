@@ -38,6 +38,19 @@ FIXTURE_GLOB = "tests/fixtures/items/*.yaml"  # not recursive: tests/fixtures/it
 MINUS = "−"
 LOCALES = ("zh-tw", "en")
 CHECKED_SUBJECTS = ("math", "physics", "chemistry", "biology", "earth", "inquiry")  # subjects whose keys the harness must recompute (--strict)
+# 社會 (owner, 2026-11-28): most items are conceptual, so only numeric keys must be recomputed. A fill or
+# numeric item needs a check; a single or multi item with no check is a warning when its stem states two or
+# more numbers (map scale, rank-size, GDP...), because its key is then probably computed.
+SOCIAL_SUBJECTS = ("geography", "civics", "history", "social")
+SOCIAL_NUMERIC_TYPES = ("fill", "numeric")
+STEM_NUMBER_RE = re.compile(r"(?<![\d.])\d+(?:\.\d+)?(?![\d.]*\s*(?:年|學年|學測|題))")  # years and item numbers don't count
+
+
+def stem_numbers_count(item: dict) -> int:
+    """How many numbers the zh-tw stem states, not counting years (114年, 115學測) or item numbers (第3題)."""
+    stem = str(((item.get("text") or {}).get("zh-tw") or {}).get("stem", ""))
+    stem = re.sub(r"第\s*\d+\s*[題～~\-–]\s*\d*", "", stem)
+    return len(STEM_NUMBER_RE.findall(stem))
 
 # Patterns copied from src/data/schema.ts and src/lib/items.ts; keep them in sync.
 ITEM_ID_RE = re.compile(r"^[a-z0-9-]+(@\d+)?$")
@@ -492,6 +505,11 @@ def verify_file(path: Path, strict: bool = False) -> FileReport:
             if it["type"] != "mixed" and subject in CHECKED_SUBJECTS:
                 msg = f"{it['id']}: no verify check (the key is not machine-recomputed)"
                 (rep.problems if strict else rep.warnings).append(msg)
+            elif subject in SOCIAL_SUBJECTS and it["type"] in SOCIAL_NUMERIC_TYPES:
+                msg = f"{it['id']}: no verify check (a numeric 社會 key must be machine-recomputed)"
+                (rep.problems if strict else rep.warnings).append(msg)
+            elif subject in SOCIAL_SUBJECTS and it["type"] in ("single", "multi") and stem_numbers_count(it) >= 2:
+                rep.warnings.append(f"{it['id']}: no verify check, but the stem states {stem_numbers_count(it)} numbers: add a check if the key is computed")
             continue
         try:
             fn = resolve_check(spec)

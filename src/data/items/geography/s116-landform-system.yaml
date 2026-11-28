@@ -1,0 +1,199 @@
+# Practice items for geography/s116-landform-system (116 sprint: 地Bb-Ⅴ-1~4 landform processes, landform
+# systems of running water, glaciers, wind and waves, recognising landforms, landforms and human life; plus
+# 田野實察（一）read through field data, G6).
+# All original; invented data are labelled 示意數據 / illustrative data in the stem. Settings differ from the
+# worked examples: q5 and q6 read a road from the coast into the hills at four junctions (the Predict reads
+# river sites with gravel);
+# q4 places two villages on a fan (the chapter reads a section with a water table); q7 asks the reader to
+# draw fan contours (the chapter reads a drawn contour map).
+# q5 and q6 have computed keys, recomputed by harness/checks/m_geography_s116_landform_system.py (verify:).
+# The other keys are conceptual (which process, which landform): each explain gives the reason for the key and
+# why every other option fails, from the chapter's teaching.
+chapter: geography/s116-landform-system
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Bb-V-2]
+    text:
+      zh-tw:
+        stem: '一條河從高山流過平原，再流進海。同一條河，哪一段河床上的石頭通常最大？'
+        options: ['上游的山區河段', '中下游的平原河段', '河口附近', '各段差不多大']
+        hint: '要多快的水，才搬得動大石頭？山區和平原，哪裡的坡比較陡？'
+        explain: '山區坡陡、水流急，才搬得動大石頭，所以上游河床的石頭最大。越往下游坡度越緩、水流越慢，大石頭先停下，能被帶到平原的是較小的砂礫，到了河口流速幾乎為零，只剩細的砂和泥。所以平原河段和河口的石頭都比上游小；因為水流速度沿河改變，各段的石頭也不會差不多大。'
+      en:
+        stem: 'A river flows from high mountains across a plain into the sea. Along that one river, where are the stones on the riverbed usually largest?'
+        options: ['The upstream stretch in the mountains', 'The stretch on the plain in the middle and lower course', 'Near the river mouth', 'About the same everywhere']
+        hint: 'How fast must water flow to move big stones? Where is the slope steeper, in the mountains or on the plain?'
+        explain: 'In the mountains the slope is steep and the water fast enough to move big stones, so the stones upstream are largest. Further downstream the slope eases and the water slows, so the big stones stop first and only smaller gravel reaches the plain; at the mouth the water almost stops and only fine sand and mud remain. So the stones on the plain and at the mouth are both smaller than upstream; and because the speed of the water changes along the river, the stones are not about the same everywhere.'
+    answer: 0
+
+  - id: q-meander@1
+    type: single
+    origin: original
+    codes: [geo:Bb-V-2]
+    text:
+      zh-tw:
+        stem: '在曲流的一個彎道上，甲是彎道外側的河岸，乙是彎道內側的河岸。水流過彎道時，下列敘述何者正確？'
+        options: ['甲側侵蝕較強，乙側容易堆積', '乙側侵蝕較強，甲側容易堆積', '兩側的侵蝕一樣強', '兩側都只有堆積，沒有侵蝕']
+        hint: '水過彎時被甩向哪一側？那一側的水比較深、比較急，還是比較淺、比較慢？'
+        explain: '水過彎時被甩向外側，外側水深流急，河岸被掏空，所以甲側侵蝕較強；內側水淺流緩，砂礫停下來堆積成沙洲，所以乙側容易堆積。內側水流慢，侵蝕不會比外側強，兩側的水流快慢不同，侵蝕也就不會一樣強；外側的急流會侵蝕河岸，所以也不是兩側都只有堆積。'
+      en:
+        stem: 'On a meander bend, A is the bank on the outside of the bend and B the bank on the inside. As the water flows round the bend, which statement is correct?'
+        options: ['A is eroded more strongly; deposition happens easily at B', 'B is eroded more strongly; deposition happens easily at A', 'Both banks are eroded equally strongly', 'Both banks have only deposition, no erosion']
+        hint: 'Towards which side is the water flung on the bend? Is the water there deeper and faster, or shallower and slower?'
+        explain: 'On the bend the water is flung outwards, so on the outside it is deep and fast and undercuts the bank: A is eroded more strongly. On the inside it is shallow and slow, so sand and gravel stop and build a sandbar: deposition happens easily at B. The slow water on the inside cannot erode more than the outside; because the two sides flow at different speeds they are not eroded equally; and the fast water on the outside does erode, so it is not deposition only.'
+    answer: 0
+
+  - id: q1@1
+    type: multi
+    origin: original
+    codes: [geo:Bb-V-1]
+    text:
+      zh-tw:
+        stem: '下列哪些屬於外營力的作用？（多選）'
+        options: ['岩石因日夜溫差反覆脹縮而崩裂', '板塊擠壓使地層褶皺隆起', '河水把砂石從山區帶到平原', '火山噴發堆出火山錐', '海浪侵蝕突出的岬角']
+        hint: '外營力作用在地表，透過流水、冰河、風、波浪與風化；內營力來自地球內部。'
+        explain: '(1) 岩石在原地因溫差脹縮而崩裂，是風化作用，屬於外營力。(3) 河水搬運砂石，是流水的搬運，屬於外營力。(5) 海浪侵蝕岬角，是波浪的侵蝕，屬於外營力。(2) 錯：板塊擠壓來自地球內部，是內營力。(4) 錯：火山噴發也來自地球內部，是內營力。答案是 (1)(3)(5)。'
+      en:
+        stem: 'Which of these are exogenic processes? (multiple answers)'
+        options: ['Rock cracking as it expands and contracts between day and night', 'Plate squeezing folding and raising rock layers', 'A river carrying sand and stones from the mountains to the plain', 'A volcanic eruption building a volcanic cone', 'Waves eroding a jutting headland']
+        hint: 'Exogenic processes act at the surface, through running water, glaciers, wind, waves and weathering; endogenic processes come from inside the Earth.'
+        explain: '(1) Rock cracking where it is from heating and cooling is weathering, an exogenic process. (3) A river carrying sand and stones is transport by running water, exogenic. (5) Waves eroding a headland is wave erosion, exogenic. (2) is wrong: plate squeezing comes from inside the Earth, so it is endogenic. (4) is wrong: a volcanic eruption also comes from inside the Earth, so it is endogenic. The answer is (1)(3)(5).'
+    answer: [0, 2, 4]
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Bb-V-2, geo:Bb-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：一張照片中的谷地，橫剖面呈U形，谷底寬而平，谷壁陡直，谷底散布著從泥到巨石大小混雜的堆積物。形成這個谷地的營力最可能是什麼？'
+        options: ['風', '波浪', '冰河', '河流下切']
+        hint: '先看谷的剖面形狀，再看堆積物有沒有依大小篩選。'
+        explain: 'U形的剖面、寬平的谷底和陡直的谷壁，是冰河把谷底和谷壁刨寬、刨深的結果；大小混雜、沒有篩選的堆積物是冰磧，冰河像推土機一樣不分大小一起推來。河流下切形成的是谷底窄的V形谷，流水也會依大小篩選堆積物。風在乾燥地區堆出均勻的沙丘，不會刨出谷地。波浪作用在海岸，侵蝕岬角，不會形成內陸的谷地。'
+      en:
+        stem: 'Illustrative scenario: in a photo, a valley has a U-shaped cross-section with a wide, flat floor and steep sides, and its floor is scattered with deposits of mixed sizes, from mud to boulders. Which process most likely made this valley?'
+        options: ['Wind', 'Waves', 'A glacier', 'A river cutting down']
+        hint: 'First look at the shape of the valley in section, then at whether the deposit is sorted by size.'
+        explain: 'A U-shaped section with a wide, flat floor and steep sides is what a glacier makes by scraping a valley wider and deeper, and unsorted deposits of mixed sizes are moraine, pushed along regardless of size as if by a bulldozer. A river cutting down makes a V-shaped valley with a narrow floor, and running water sorts its deposits by size. Wind piles even sand into dunes in dry regions and does not scrape out valleys. Waves act on coasts, eroding headlands, and do not make inland valleys.'
+    answer: 2
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Bb-V-2, geo:Bb-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：某地區地表很少見到河流，卻有許多溶蝕出的窪地；地下有洞穴，洞頂垂掛著石柱。這種地形最可能是如何形成的？'
+        options: ['花崗岩受冰河刨蝕', '石灰岩受含二氧化碳的水溶蝕', '砂岩受風力磨蝕', '玄武岩由火山噴發堆積']
+        hint: '地表少河流、地下有洞穴，水去了哪裡？哪一種岩石會被弱酸性的水溶解？'
+        explain: '雨水溶入二氧化碳後呈弱酸性，會慢慢溶蝕主要成分是碳酸鈣的石灰岩，形成喀斯特地形：地下溶出洞穴與地下河，滴水中的碳酸鈣重新沉澱成鐘乳石，地表有溶蝕窪地，雨水很快滲入地下，所以河流很少。冰河刨蝕形成的是U形谷，不會溶出洞穴；風的磨蝕形成風稜石等，也不會造成地下洞穴；火山噴發堆積是內營力，形成的是火山地形，不是溶蝕地形。'
+      en:
+        stem: 'Illustrative scenario: an area has few surface rivers but many dissolved hollows; underground there are caves with stone columns hanging from their roofs. How was this landform most likely formed?'
+        options: ['Granite scraped by a glacier', 'Limestone dissolved by water carrying carbon dioxide', 'Sandstone ground by the wind', 'Basalt laid down by volcanic eruptions']
+        hint: 'Few rivers on the surface and caves below: where has the water gone? Which rock is dissolved by weakly acidic water?'
+        explain: 'Rainwater that has taken up carbon dioxide is weakly acidic and slowly dissolves limestone, which is mainly calcium carbonate, making karst landforms: caves and underground rivers below, stalactites where dripping water deposits calcium carbonate again, and dissolved hollows on the surface where rain soaks quickly underground, so there are few rivers. A glacier scrapes U-shaped valleys and does not dissolve caves; wind grinding makes ventifacts and no underground caves; and volcanic eruptions are endogenic and make volcanic landforms, not dissolved ones.'
+    answer: 1
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [geo:Bb-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：某沖積扇上有兩個村落，甲村在扇頂，乙村在扇端。下列敘述哪些合理？（多選）'
+        options: ['甲村附近的河道常會乾涸，因為河水滲入礫石層', '乙村附近較容易找到湧泉', '甲村附近的沉積物比乙村附近細', '乙村的地勢比甲村高', '在甲村打井，通常要比在乙村挖得深']
+        hint: '扇頂和扇端，哪裡的礫石粗、透水？地下水面在哪裡最接近地表？地勢由哪裡向哪裡降低？'
+        explain: '(1) 扇頂是透水的粗礫石，河水出谷口就滲到地下，河道常乾涸。(2) 地下水到了地勢低的扇端接近地表，冒出成為湧泉。(5) 扇頂的地下水面很深，打井要挖得比扇端深。(3) 錯：扇頂堆的是粗礫石，扇端較細，所以甲村附近比乙村粗。(4) 錯：地勢由扇頂向扇端降低，乙村比甲村低。答案是 (1)(2)(5)。'
+      en:
+        stem: 'Illustrative scenario: an alluvial fan has two villages, village A at the fan apex and village B at the fan toe. Which statements are reasonable? (multiple answers)'
+        options: ['The channel near A often runs dry, because the river water soaks into the gravel', 'Springs are easier to find near B', 'The deposits near A are finer than those near B', 'B stands higher than A', 'A well at A usually has to be dug deeper than one at B']
+        hint: 'Where is the gravel coarse and permeable, at the apex or the toe? Where is the water table closest to the surface? Which way does the ground fall?'
+        explain: '(1) The apex is permeable coarse gravel, so the river soaks underground on leaving the valley and the channel often runs dry. (2) At the low fan toe the groundwater comes close to the surface and emerges as springs. (5) The water table lies deep under the apex, so wells there must be deeper than at the toe. (3) is wrong: the apex is coarse gravel and the toe finer, so the deposits near A are coarser than near B. (4) is wrong: the ground falls from the apex to the toe, so B is lower than A. The answer is (1)(2)(5).'
+    answer: [0, 1, 4]
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:field-1]
+    verify: m_geography_s116_landform_system:lf_gentlest_stretch
+    text:
+      zh-tw:
+        stem: '示意數據：一組同學沿著一條從海岸通往山區的道路做田野實察，在四個路口記下離海岸的水平距離（表中的「距離」，公里）與海拔（公尺）如下表。哪一段道路的平均坡度最小？$$\begin{array}{c|c|c}\text{路口}&\text{距離}&\text{海拔}\\ \hline \text{甲}&0&10\\ \text{乙}&20&110\\ \text{丙}&24&190\\ \text{丁}&28&590\end{array}$$'
+        options: ['甲到乙', '乙到丙', '丙到丁', '三段一樣']
+        hint: '平均坡度＝高度差÷水平距離。三段的距離不一樣長，要先各自除。'
+        explain: '甲到乙：$(110-10)\div(20-0)=100\div20=5$（每公里升高的公尺數）；乙到丙：$(190-110)\div(24-20)=80\div4=20$；丙到丁：$(590-190)\div(28-24)=400\div4=100$。甲到乙最小，是平坦的海岸平原。乙到丙升高的80公尺雖然是三段中最少的，卻集中在4公里內，坡度是甲到乙的4倍；只比高度差、不除以距離，才會選它。丙到丁最陡。三段的坡度5、20、100各不相同，不是一樣。'
+      en:
+        stem: 'Illustrative data: on fieldwork, a group of students follow a road from the coast into the hills and record, at four junctions, the horizontal distance from the coast (Dist., km) and the height (m), as in the table. Along which stretch of road is the average gradient smallest? $$\begin{array}{c|c|c}\text{Jct.}&\text{Dist.}&\text{Height}\\ \hline \text{A}&0&10\\ \text{B}&20&110\\ \text{C}&24&190\\ \text{D}&28&590\end{array}$$'
+        options: ['A to B', 'B to C', 'C to D', 'All three are the same']
+        hint: 'Average gradient = height difference ÷ horizontal distance. The three stretches differ in length, so divide each one separately.'
+        explain: 'A to B: $(110-10)\div(20-0)=100\div20=5$ (metres of rise per kilometre); B to C: $(190-110)\div(24-20)=80\div4=20$; C to D: $(590-190)\div(28-24)=400\div4=100$. A to B is smallest: the flat coastal plain. B to C rises the least of the three, 80 metres, but within 4 kilometres, so it is 4 times as steep as A to B; only comparing the rises without dividing by distance picks it. C to D is steepest. The gradients 5, 20 and 100 all differ, so the three are not the same.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:field-1]
+    verify: m_geography_s116_landform_system:lf_gradient_ratio
+    text:
+      zh-tw:
+        stem: '（承第5題）示意數據：四個路口離海岸的水平距離（距離，公里）與海拔（公尺）如下表。丙到丁這一段的平均坡度，是甲到乙這一段的幾倍？$$\begin{array}{c|c|c}\text{路口}&\text{距離}&\text{海拔}\\ \hline \text{甲}&0&10\\ \text{乙}&20&110\\ \text{丙}&24&190\\ \text{丁}&28&590\end{array}$$'
+        options: ['4倍', '5倍', '20倍', '100倍']
+        hint: '先分別算出兩段每公里升高幾公尺，再相除。'
+        explain: '丙到丁：$400\div4=100$；甲到乙：$100\div20=5$。$100\div5=20$，是20倍。4倍是只比高度差（$400\div100$），沒有除以距離；5倍是比兩段的距離（$20\div4$），沒有用到高度；100倍是丙到丁本身的坡度，還沒有和甲到乙相比。'
+      en:
+        stem: '(Continuing item 5.) Illustrative data: the four junctions'' distances from the coast (Dist., km) and heights (m) are as in the table. How many times the average gradient from A to B is the average gradient from C to D? $$\begin{array}{c|c|c}\text{Jct.}&\text{Dist.}&\text{Height}\\ \hline \text{A}&0&10\\ \text{B}&20&110\\ \text{C}&24&190\\ \text{D}&28&590\end{array}$$'
+        options: ['4 times', '5 times', '20 times', '100 times']
+        hint: 'First work out how many metres each stretch rises per kilometre, then divide.'
+        explain: 'C to D: $400\div4=100$; A to B: $100\div20=5$. $100\div5=20$, so 20 times. 4 times compares only the rises ($400\div100$) without dividing by distance; 5 times compares the two distances ($20\div4$) and leaves out the heights; 100 times is C to D''s own gradient, not yet compared with A to B.'
+    answer: 2
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [geo:Bb-V-3]
+    text:
+      zh-tw:
+        stem: '在紙上畫一張沖積扇的等高線示意圖：畫出谷口的位置與至少三條等高線，標出等高線的高低順序，並用20字以內說明等高線為什麼這樣彎。（非選擇題，4分，畫完後對照評分標準自評）'
+        explain: '關鍵是弧線的中心和凸出的方向：沖積扇從谷口向外堆積，所以等高線以谷口為中心，越往外越低，弧線向下坡凸出。說明要寫出「由谷口向外堆積」這個成因，不能只描述形狀。'
+      en:
+        stem: 'On paper, draw a schematic contour map of an alluvial fan: mark the valley mouth and at least three contour lines, show which contours are higher and lower, and explain in no more than 20 Chinese characters (or one short sentence) why the contours curve this way. (Written item, 4 points: when you have drawn it, mark it yourself against the rubric.)'
+        explain: 'The key is the centre of the arcs and the way they bulge: an alluvial fan is built outwards from the valley mouth, so its contours are centred on the mouth, get lower outwards, and bulge downslope. The explanation must give the cause, deposition spreading out from the valley mouth, not just describe the shape.'
+    rubric:
+      criteria:
+        - id: arcs
+          points: 2
+          text:
+            zh-tw: '畫出至少三條以谷口為中心的同心弧線，弧線向下坡（遠離谷口）凸出。'
+            en: 'Draws at least three concentric arcs centred on the valley mouth, bulging downslope (away from the mouth).'
+        - id: order
+          points: 1
+          text:
+            zh-tw: '標出越靠近谷口越高（例如在弧線旁標上高、低，或由內到外遞減的數字）。'
+            en: 'Shows that the contours get higher towards the valley mouth (for example high and low labels, or values falling from inner to outer).'
+        - id: reason
+          points: 1
+          text:
+            zh-tw: '20字以內說明成因：河流出谷口後坡度變緩、由谷口向外呈扇形堆積（只描述形狀不給分）。'
+            en: 'Explains the cause briefly: the river slows where the slope eases at the valley mouth and deposits outwards in a fan (describing the shape only scores nothing).'
+    model:
+      zh-tw: '在山地邊緣的谷口畫一點，以它為中心畫三條同心弧線，弧線向遠離谷口的下坡方向凸出，由內到外標上高、中、低。說明：河出谷口坡度變緩，向外呈扇形堆積。'
+      en: 'Mark a point at the valley mouth on the edge of the mountains and draw three concentric arcs centred on it, bulging downslope away from the mouth, labelled high, middle and low from inner to outer. Explanation: leaving the valley the slope eases, so the river deposits outwards in a fan.'
+
+  - id: q8@1
+    type: single
+    origin: original
+    codes: [geo:Bb-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：一段海岸有向海突出的岬角甲，和向陸地凹入的海灣乙。甲、乙兩處最常見的地形，下列哪一組配對最合理？'
+        options: ['甲：沙灘；乙：海蝕平臺', '甲：海蝕崖；乙：沙灘', '甲：沙丘；乙：U形谷', '甲：三角洲；乙：海蝕崖']
+        hint: '波浪的能量集中在岬角還是海灣？能量集中的地方侵蝕，分散的地方堆積。'
+        explain: '波浪的能量集中在突出的岬角，岬角受強烈侵蝕，形成海蝕崖、海蝕平臺；海灣裡能量分散，沙容易堆積成沙灘。第一組把侵蝕和堆積的位置弄反了。沙丘是風在風力減弱處的堆積，U形谷是冰河的侵蝕，都不是波浪在岬角與海灣造成的。三角洲在河口，是河水流進海時的堆積；海灣裡能量分散，以堆積為主，不是海蝕崖。'
+      en:
+        stem: 'Illustrative scenario: a stretch of coast has a headland A jutting out to sea and a bay B curving into the land. Which pairing gives the landforms most typical of A and B?'
+        options: ['A: beach; B: wave-cut platform', 'A: sea cliff; B: beach', 'A: sand dune; B: U-shaped valley', 'A: delta; B: sea cliff']
+        hint: 'Is wave energy concentrated on the headland or in the bay? Where energy is concentrated there is erosion; where it is spread out there is deposition.'
+        explain: 'Wave energy is concentrated on the jutting headland, which is strongly eroded into sea cliffs and wave-cut platforms; in the bay the energy is spread out and sand settles as a beach. The first pairing swaps erosion and deposition. A dune is deposited by wind where it weakens and a U-shaped valley is glacial erosion, neither made by waves on headlands and bays. A delta forms at a river mouth where the river enters the sea; and in a bay the spread-out energy mainly deposits, so it is not a sea cliff.'
+    answer: 1

@@ -1,0 +1,270 @@
+---
+title: Geographic perspectives and research methods
+description: A review of how geography looks at an everyday issue (asking about location, people and environment, and links between places, with an eye on scale), then turning a question into a research question, choosing data sources and collection methods, charting the data, and following the inquiry steps to a strategy.
+goals:
+  - Name the three things geography usually asks about an issue, and say how a conclusion changes when the scale changes
+  - Turn an everyday question into a research question, and choose suitable data sources and collection methods
+  - Pick a chart to suit the question, and follow the inquiry steps to propose a strategy backed by data
+aha: The same phenomenon, looked at over a different area, can lead to a completely different conclusion; so at every step say first which scale you are looking at, and back the conclusion with data.
+minutes: 30
+status: reviewed
+lastVerified: 2026-11-28
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: This is the first chapter of the geography sprint. You have already practised inquiry in science: start from a phenomenon, ask a question, then plan how to collect data. Geography does the same, only the questions and the data are a little different.
+S: What does geography investigate?
+T: Let's start near your home. Last time you said that more and more drink shops keep opening near the station in Town A.
+S: Yes, a few steps out of the station and there are several.
+T: Good. That impression can become an inquiry. First a guess; a wrong one costs nothing: which of these questions is best as a research question?
+>> turn: q-turn
+S: I chose "Where have Town A's drink shops been in the last five years, and why are they clustered around the station?" The others either ask whether something is good, or are so wide that you can't collect the data, or aren't about places at all.
+T: Right. It asks where, and then why there: the two questions geography asks most. This chapter starts from it and walks through a geographic inquiry: how to look, how to ask, where to find data, how to chart it, and how to propose a strategy.
+```
+
+This is a 116 sprint review, for you if you studied required geography (<Zh>必修地理</Zh>) in school. Town A, its drink shops and all the numbers in this chapter are an illustrative scenario and illustrative data made up for practice, not a real survey; every figure is schematic and does not show real positions or distances.
+
+Why start with methods? In its notes on the 112 GSAT, the CEEC (<Zh>大考中心</Zh>) pointed out that some options used the curriculum's own terms, so reading skill alone could hardly earn a high score. This chapter's terms recur in every later chapter.
+
+## How geography looks at an issue
+
+The curriculum calls this item "geography's traditions and viewpoints" (<Zh>地理學的傳統與觀點</Zh>). This chapter does not list the traditions by name; it keeps the three questions they all ask:
+
+- **Where is it, and how is it spread out?** Where a phenomenon is found is its <Term t="geography.location">location</Term>; many locations taken together make a distribution.
+- **Why is it there?** How it relates to the natural environment and to people's activities.
+- **How is it linked to other places?** Where people, goods and information come from and go to.
+
+Get the first question right first: look at the distribution. Below is a schematic map of Town A; the red dots are drink shops.
+
+<Graph desc="Schematic map of Town A. A blue river winds from left to right across the top. A straight line across the middle, rising from bottom left to top right, is the railway; a blue dot in the centre is the station, with an amber circle drawn around it. A green residential area sits in the bottom left corner. Twelve red dots stand for drink shops: 8 inside the amber circle and 4 outside it, one of them in the residential area." x={[0, 10]} y={[0, 7]} height={280} axes={false}
+  segments={[{ from: [0, 5.5], to: [3, 5] , color: 'blue' }, { from: [3, 5], to: [6, 5.8], color: 'blue' }, { from: [6, 5.8], to: [10, 5.2], color: 'blue' }, { from: [0, 2], to: [10, 4.4] }]}
+  polygons={[{ points: [[0.3, 0.3], [3.5, 0.3], [3.5, 1.6], [0.3, 1.6]], color: 'green' }]}
+  circles={[{ center: [5, 3.2], r: 1.5, color: 'amber' }]}
+  points={[{ at: [5, 3.2], color: 'blue' }, { at: [4.3, 3.6], color: 'red' }, { at: [4.6, 2.6], color: 'red' }, { at: [5.4, 3.9], color: 'red' }, { at: [5.8, 3.0], color: 'red' }, { at: [5.2, 2.1], color: 'red' }, { at: [4.0, 2.9], color: 'red' }, { at: [5.6, 3.6], color: 'red' }, { at: [4.8, 4.2], color: 'red' }, { at: [2.8, 1.1], color: 'red' }, { at: [2.2, 4.2], color: 'red' }, { at: [8.5, 1.5], color: 'red' }, { at: [8.0, 6.3], color: 'red' }]}
+  labels={[{ at: [0.2, 5.8], text: 'river', color: 'blue' }, { at: [8.2, 3.3], text: 'railway' }, { at: [5.2, 2.35], text: 'station', color: 'blue' }, { at: [0.4, 0.45], text: 'housing', color: 'green' }, { at: [7.6, 0.3], text: 'schematic' }]} />
+
+Count: of the 12 drink shops, how many are inside the amber circle around the station? And how many are in the residential area?
+
+There are 8 inside the circle, $\frac{8}{12}=\frac{2}{3}$ of them; the residential area has only 1. That is a distribution: the shops are not spread evenly but clustered around the station. The next question is: why there?
+
+<StudentAsks q="Isn't location just the address?">
+
+Not only that. An address says only "where"; location also includes how that position relates to its surroundings, such as how far it is from the station and what lies next door. If the station moved away, the same address would have a different location. A "good location" means good relations to the surroundings, not a good house number.
+
+</StudentAsks>
+
+<Perspective title="Another viewpoint: the same dots seen through flows of people">
+
+The figure above looks at positions inside the town. Switch to the third question, links to other places: every day people come by train from outside the town, get off at the station and walk to school or work. Below is a schematic of this idea.
+
+<Graph desc="Schematic of flows of people. A blue dot in the centre is the station. Place B at the top left and Place C at the top right each have a blue arrow pointing along the railway to the station, standing for people arriving by train from outside the town. The residential area at the bottom left has a green arrow pointing to the station, standing for the town's own residents." x={[0, 10]} y={[0, 6]} height={240} axes={false}
+  points={[{ at: [5, 3], color: 'blue' }]}
+  vectors={[{ tail: [1.2, 4.8], tip: [4.6, 3.2], color: 'blue' }, { tail: [8.8, 4.8], tip: [5.4, 3.2], color: 'blue' }, { tail: [1.6, 1.0], tip: [4.6, 2.7], color: 'green' }]}
+  labels={[{ at: [0.4, 5.1], text: 'Place B', color: 'blue' }, { at: [8.0, 5.1], text: 'Place C', color: 'blue' }, { at: [0.4, 0.3], text: 'housing', color: 'green' }, { at: [5.2, 2.2], text: 'station', color: 'blue' }, { at: [6.9, 0.3], text: 'schematic' }]} />
+
+Compare two explanations: if the drink shops simply followed the town's residents, where should the red dots cluster? If they followed the crowds passing through the station every day, where would they cluster? Then look back at the first figure.
+
+Following the residents, the dots should mostly be in the residential area; following the crowds, around the station. The first figure fits the crowds better. **This is only a possible explanation**, still to be tested with data, for example evidence of how the customers got there. The first view looked only inside the town; this one sees the station as the link to places outside it, which gives the same dots a different reason.
+
+</Perspective>
+
+## Scale: change the area you look at, and the conclusion can change
+
+A report from Town A's office says: "Our town does not have many drink shops." Residents of the station district say: "There are so many drink shops here." Who is wrong? First look at illustrative data for the town's four districts:
+
+| District | Population (thousands) | Drink shops |
+|---|---|---|
+| Station | 10 | 16 |
+| East | 20 | 9 |
+| West | 20 | 9 |
+| North | 30 | 6 |
+
+<Predict id="geo-town-rate" prompt="Illustrative data: from the table above, how many drink shops does the whole town have per thousand people?" answer={0.5} unit="shops">
+
+The town has $16+9+9+6=40$ drink shops and $10+20+20+30=80$ thousand people, so per thousand people it has $40\div80=0.5$ shops. If you averaged the four district figures (1.6, 0.45, 0.45 and 0.2), you got 0.675, which is wrong: the districts have different populations, and the populous North district should count for more. Go back to the totals: total shops divided by total population.
+
+</Predict>
+
+<Graph desc="Illustrative data, bar chart. The vertical axis is drink shops per thousand people, with ticks at 0, 0.5, 1, 1.5 and 2. Four bars from left to right: Station 1.6, East 0.45, West 0.45, North 0.2. An amber horizontal dashed line at 0.5 is labelled town." x={[-1, 5.4]} y={[-0.45, 2.3]} height={260} axes={false} equal={false}
+  polygons={[{ points: [[0.45, 0], [1.25, 0], [1.25, 1.6], [0.45, 1.6]], color: 'red' }, { points: [[1.7, 0], [2.5, 0], [2.5, 0.45], [1.7, 0.45]], color: 'blue' }, { points: [[2.9, 0], [3.7, 0], [3.7, 0.45], [2.9, 0.45]], color: 'blue' }, { points: [[4.1, 0], [4.9, 0], [4.9, 0.2], [4.1, 0.2]], color: 'blue' }]}
+  segments={[{ from: [0, 0], to: [5.1, 0] }, { from: [0, 0], to: [0, 2.1] }, { from: [0, 0.5], to: [5.1, 0.5], color: 'amber', dashed: true }, { from: [-0.1, 1], to: [0, 1] }, { from: [-0.1, 1.5], to: [0, 1.5] }, { from: [-0.1, 2], to: [0, 2] }]}
+  labels={[{ at: [-0.5, -0.07], text: '0' }, { at: [-0.75, 0.43], text: '0.5' }, { at: [-0.5, 0.93], text: '1' }, { at: [-0.75, 1.43], text: '1.5' }, { at: [-0.5, 1.93], text: '2' }, { at: [0.1, 2.1], text: 'per 1000' }, { at: [4.55, 0.55], text: 'town', color: 'amber' }, { at: [0.05, -0.4], text: 'Station' }, { at: [1.68, -0.4], text: 'East' }, { at: [2.84, -0.4], text: 'West' }, { at: [3.98, -0.4], text: 'North' }]} />
+
+Read the chart: which bars rise above the town's dashed line? About how many times the line is the tallest bar?
+
+Only the Station district rises above the line, at $1.6\div0.5=3.2$ times the town figure. So both statements are right: across the whole town there are not many drink shops; within the station district there really are a lot. The spatial extent you take for an analysis is called the <Term t="geography.scale">scale</Term>. **The same phenomenon, looked at on a different scale, can lead to a different conclusion.**
+
+<StudentAsks q="So which scale is the right one?">
+
+None is always right; it depends on your question. To decide whether the town should allow more shops, the town scale fits; to find out why the pavement in front of the station is crowded, look at the station district, or even the one street in front of the station. State the scale in your conclusion ("for the town as a whole…; for the station district…") and it will not clash with others'.
+
+</StudentAsks>
+
+<Perspective title="Zoom in one more level: a single street">
+
+Above we compared four districts. Now zoom in to the inside of the station district and look at a single street. Below is a schematic of the station district: a station road runs out from the station, with two side lanes.
+
+<Graph desc="Schematic of the station district's streets. A blue dot on the left is the station. A solid line, the station road, runs straight to the right from the station. Above and below the station road, a shorter dashed side lane branches off. Seven red dots line the station road, and each side lane has 1 red dot." x={[0, 10]} y={[0, 6]} height={240} axes={false}
+  points={[{ at: [0.8, 3], color: 'blue' }, { at: [2, 3.4], color: 'red' }, { at: [2.9, 2.6], color: 'red' }, { at: [3.8, 3.4], color: 'red' }, { at: [4.7, 2.6], color: 'red' }, { at: [5.6, 3.4], color: 'red' }, { at: [6.5, 2.6], color: 'red' }, { at: [7.4, 3.4], color: 'red' }, { at: [4.6, 4.8], color: 'red' }, { at: [6.9, 1.2], color: 'red' }]}
+  segments={[{ from: [0.8, 3], to: [9.5, 3] }, { from: [4.2, 3], to: [4.2, 5.6], color: 'ink', dashed: true }, { from: [6.4, 3], to: [6.4, 0.4], color: 'ink', dashed: true }]}
+  labels={[{ at: [0.4, 2.1], text: 'station', color: 'blue' }, { at: [7.7, 3.2], text: 'stn road' }, { at: [4.4, 5.4], text: 'lane' }, { at: [6.6, 0.4], text: 'lane' }, { at: [0.2, 5.4], text: 'schematic' }]} />
+
+How many shops line the station road? How many are in the two lanes together? On this scale, is the distribution still "a cluster around the station"?
+
+The station road has 7 and the two lanes only 2 between them. On the district scale the shops look like a cluster around the station; on the street scale they form a line along the road people walk out of the station on. So "why there?" gets a finer answer: the shops open on the route people walk. Change the scale, and both the shape and the explanation change.
+
+</Perspective>
+
+## Turning a question into a research question
+
+The opening guess was about what makes a good research question. A good one names the **phenomenon** to study, limits the **place and time**, and can be answered with data, rather than only asking whether something is good or should happen. The schematic below draws this as three levels.
+
+<Graph desc="Schematic of three boxes stacked from top to bottom, each narrower than the one above. The widest, at the top, reads everyday question; the middle one reads limit place and time; the narrowest, at the bottom, reads answerable question. Two downward arrows join the three levels." x={[0, 10]} y={[0.4, 6.6]} height={240} axes={false} equal={false}
+  polygons={[{ points: [[0.5, 5], [9.5, 5], [9.5, 6.2], [0.5, 6.2]], color: 'blue' }, { points: [[1.5, 3], [8.5, 3], [8.5, 4.2], [1.5, 4.2]], color: 'blue' }, { points: [[2.5, 1], [7.5, 1], [7.5, 2.2], [2.5, 2.2]], color: 'green' }]}
+  vectors={[{ tail: [5, 4.95], tip: [5, 4.25], color: 'ink' }, { tail: [5, 2.95], tip: [5, 2.25], color: 'ink' }]}
+  labels={[{ at: [1, 5.35], text: 'everyday' }, { at: [2, 3.35], text: 'place, time' }, { at: [3, 1.35], text: 'answerable' }]} />
+
+Put these three sentences on the three levels: "There seem to be more and more drink shops." "Are Town A's drink shops clustered near the station?" "Over the last five years, what share of Town A's drink shops lay within five minutes' walk of the station?" Which level is each on?
+
+The first is an everyday question, with no place and no time; the second limits it to Town A and the station, but "near" is vague; the third states the place, the time and how to measure, so data can answer it: it is the bottom level.
+
+<Perspective title="Another way to write it: first as a testable hypothesis">
+
+A research question can also be turned into a statement that might be wrong, a hypothesis, which data then test. The idea about flows of people, for example, becomes: "Most customers of the drink shops in Town A's station district are people travelling in and out of the station by train."
+
+With a hypothesis you know at once what evidence to look for: if most customers came by train, the hypothesis is supported; if most are nearby residents who walked, it needs revising. Which method collects that evidence is for the next section. A research question asks "what, and why?"; a hypothesis offers an answer first and then tests it. Both lead you to the data.
+
+</Perspective>
+
+## Where data come from
+
+Data come in two broad kinds. One kind you collect yourself on site, such as observation records, questionnaires, interviews and photographs; the other has already been compiled by someone else, such as statistics, maps, aerial photographs, satellite images and documents. The geography test objectives in the GSAT's exam specification include reading many kinds of maps, aerial photographs and satellite images, as well as documents, experiments and fieldwork data ([exam specification](https://www.ceec.edu.tw/files/file_pool/1/0J305554304528923536/111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%B5%B7%E9%81%A9%E7%94%A8%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%80%83%E7%A7%91%E8%80%83%E8%A9%A6%E8%AA%AA%E6%98%8E%28%E5%AE%9A%E7%A8%BF%29-1101.pdf)). The schematic below sorts them into two columns.
+
+<Graph desc="Schematic sorting data sources into two columns. The left, blue box is labelled collect on site and lists observation, questionnaire, interview and photographs. The right, green box is labelled already compiled and lists statistics, maps, aerial photos, satellite images and documents." x={[0, 10]} y={[0, 7]} height={280} axes={false} equal={false}
+  polygons={[{ points: [[0.3, 0.3], [4.7, 0.3], [4.7, 5.8], [0.3, 5.8]], color: 'blue' }, { points: [[5.3, 0.3], [9.7, 0.3], [9.7, 5.8], [5.3, 5.8]], color: 'green' }]}
+  labels={[{ at: [0.4, 6.1], text: 'on site', color: 'blue' }, { at: [5.4, 6.1], text: 'compiled', color: 'green' }, { at: [0.6, 4.7], text: 'observation' }, { at: [0.6, 3.6], text: 'survey' }, { at: [0.6, 2.5], text: 'interview' }, { at: [0.6, 1.4], text: 'photos' }, { at: [5.6, 4.7], text: 'statistics' }, { at: [5.6, 3.8], text: 'maps' }, { at: [5.6, 2.9], text: 'aerial' }, { at: [5.6, 2.0], text: 'satellite' }, { at: [5.6, 1.1], text: 'documents' }]} />
+
+Read the figure: which column should a telephone directory, listing the names and addresses of shops, go in?
+
+Someone else compiled it, so it goes in the right column. Item 20 of the 111 GSAT is an example: a group uses telephone directories to inquire into an urban issue, and the item tests extracting information and using directory data to investigate urban development ([111 item notes](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0M096363415298462880&sid=0M101421965639896893)). Decide what you want to answer first, then choose the data.
+
+```dialogue
+T: Back to the hypothesis about flows of people. To find out where the customers of the drink shops in the station district come from, and how they get there, which kind of data would you choose?
+>> turn: q-mid
+S: I'd do a questionnaire outside the drink shops. Population statistics only tell me how many people live in each district, not where the people buying drinks come from.
+T: Right. Only the customers themselves know where they came from, and nobody has compiled those data yet, so you have to collect them yourself on site.
+```
+
+<StudentAsks q="Can I use any data I find online straight away?">
+
+First ask three things: who made it, when, and how. For government data these are easier to check. For example, on the government open data platform (<Zh>政府資料開放平臺</Zh>), the Central Weather Administration's hourly data from all stations come under the government open data licence, version 1 (<Zh>政府資料開放授權條款－第1版</Zh>): you may use them free of charge, modify them and use them commercially, but you must credit the agency, the year, the dataset's name and version, and the licence. Data of unknown origin and date are not fit to be evidence, however good the numbers look.
+
+</StudentAsks>
+
+<Perspective title="Let two kinds of data check each other">
+
+One kind of data alone cannot show its own errors. An illustrative scenario: an online business listing shows 18 drink shops in the station district; you walk the streets and count them one by one, and find only 16.
+
+Where did the other 2 go? Most likely the listing is out of date: some shops have closed but are still listed. So on-site data check whether a compiled listing is stale, and the listing reminds you of shops you may have missed in the lanes. When the two agree, the conclusion is solid; when they don't, the difference is itself a clue, for example that shops here open and close quickly.
+
+</Perspective>
+
+## Organising data and choosing the right chart
+
+Once the data are in, first put them in a table: one quantity per column with its unit, one record per row. Then choose a chart for your question:
+
+- **How does it change over time?** A line graph.
+- **Which is larger?** A bar chart, like the comparison of the four districts above.
+- **What share of the whole is each part?** A pie chart.
+- **Where is it?** A map, like the red-dot map of Town A.
+
+The bar charts, line graphs, pie charts and averages from primary and junior-high maths are used here as they are; for more on statistics, see the maths chapter "[Data analysis](/en/math/s116-data-analysis/)". Below are illustrative data for the number of drink shops in the whole of Town A:
+
+| Year | Drink shops |
+|---|---|
+| Year 1 | 10 |
+| Year 2 | 14 |
+| Year 3 | 20 |
+| Year 4 | 29 |
+| Year 5 | 40 |
+
+<Graph desc="Illustrative data, line graph. The horizontal axis is year 1 to year 5; the vertical axis is the number of drink shops in the town, with ticks every 5 shops. Five red dots, at 10 shops in year 1, 14 in year 2, 20 in year 3, 29 in year 4 and 40 in year 5, are joined by line segments that get steeper to the right." x={[-0.99, 5.99]} y={[0, 44]} height={260}
+  segments={[{ from: [1, 10], to: [2, 14], color: 'red' }, { from: [2, 14], to: [3, 20], color: 'red' }, { from: [3, 20], to: [4, 29], color: 'red' }, { from: [4, 29], to: [5, 40], color: 'red' }]}
+  points={[{ at: [1, 10], color: 'red' }, { at: [2, 14], color: 'red' }, { at: [3, 20], color: 'red' }, { at: [4, 29], color: 'red' }, { at: [5, 40], color: 'red' }]}
+  labels={[{ at: [-1.4, 41], text: 'shops' }, { at: [5.45, 1.2], text: 'year' }]} />
+
+Read the graph: do the segments get steeper or flatter to the right? What does that say about how many shops are added each year?
+
+They get steeper to the right: more shops are added each year than the year before. The graph shows this at a glance; the table needs subtracting cell by cell.
+
+<TryIt>
+
+Which kind of chart suits each of these four questions? (1) What share of the drink shops' customers in Town A come by train, on foot or by bike or scooter; (2) which of Town A's four districts has more drink shops; (3) which streets Town A's drink shops are on; (4) how the number of people entering the station each day changes over a year.
+
+</TryIt>
+
+Suggested answers: (1) shares of a whole: a pie chart; (2) which is larger: a bar chart; (3) where: a map; (4) change over time: a line graph. In its notes on the 115 GSAT, the CEEC also advised turning information into charts and maps and asking questions of a map ([115 item notes](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0Q105359543716106563&sid=0Q105616965176736879)); item 62 of the 112 GSAT asked students to draw a map and design its legend.
+
+<Perspective title="The same data, redrawn as yearly additions">
+
+The line graph shows the total in each year. Organise the same illustrative data another way: subtract each year from the next to get the number of shops added each year. From year 2 on they are $14-10=4$, $20-14=6$, $29-20=9$ and $40-29=11$.
+
+<Graph desc="Illustrative data, bar chart. The horizontal axis is year 2 to year 5; the vertical axis is the number of drink shops added since the year before. Four blue bars, at 4, 6, 9 and 11, each taller than the last." x={[-0.99, 5.99]} y={[0, 13.5]} height={240}
+  polygons={[{ points: [[1.7, 0], [2.3, 0], [2.3, 4], [1.7, 4]], color: 'blue' }, { points: [[2.7, 0], [3.3, 0], [3.3, 6], [2.7, 6]], color: 'blue' }, { points: [[3.7, 0], [4.3, 0], [4.3, 9], [3.7, 9]], color: 'blue' }, { points: [[4.7, 0], [5.3, 0], [5.3, 11], [4.7, 11]], color: 'blue' }]}
+  labels={[{ at: [-1.4, 12.75], text: 'shops' }, { at: [5.45, 0.4], text: 'year' }]} />
+
+Read the chart: is the number of shops added each year the same, rising or falling?
+
+Each bar is taller than the last: more shops are added every year. In the line graph you read the speed-up from the slope; here it is simply "the bars get taller". The same data, organised another way, answer a different question: the total answers "how many now?", the additions answer "how fast is it changing?"
+
+</Perspective>
+
+## Inquiry: from data to a strategy
+
+Put what this chapter has done in order, and you have the steps of a geographic inquiry. In the curriculum, every geography item ends with an inquiry entry (<Zh>問題探究</Zh>), so these steps come back in every later chapter.
+
+<Graph desc="Schematic of five boxes from top to bottom, reading find a problem, form a research question, collect data, organise and analyse, and conclusion and strategy, with downward arrows between them. On the right, a dashed line runs from the bottom box back up to the second box, showing that you can go back and revise." x={[0, 10]} y={[0, 10.6]} height={300} axes={false} equal={false}
+  polygons={[{ points: [[1, 9.2], [7, 9.2], [7, 10.2], [1, 10.2]], color: 'blue' }, { points: [[1, 7.2], [7, 7.2], [7, 8.2], [1, 8.2]], color: 'blue' }, { points: [[1, 5.2], [7, 5.2], [7, 6.2], [1, 6.2]], color: 'blue' }, { points: [[1, 3.2], [7, 3.2], [7, 4.2], [1, 4.2]], color: 'blue' }, { points: [[1, 1.2], [7, 1.2], [7, 2.2], [1, 2.2]], color: 'green' }]}
+  vectors={[{ tail: [4, 9.15], tip: [4, 8.25], color: 'ink' }, { tail: [4, 7.15], tip: [4, 6.25], color: 'ink' }, { tail: [4, 5.15], tip: [4, 4.25], color: 'ink' }, { tail: [4, 3.15], tip: [4, 2.25], color: 'ink' }, { tail: [8.6, 7.7], tip: [7.1, 7.7], color: 'amber' }]}
+  segments={[{ from: [7, 1.7], to: [8.6, 1.7], color: 'amber', dashed: true }, { from: [8.6, 1.7], to: [8.6, 7.7], color: 'amber', dashed: true }]}
+  labels={[{ at: [1.3, 9.45], text: 'find problem' }, { at: [1.3, 7.45], text: 'ask question' }, { at: [1.3, 5.45], text: 'collect data' }, { at: [1.3, 3.45], text: 'analyse' }, { at: [1.3, 1.45], text: 'strategy' }, { at: [7.2, 0.3], text: 'schematic' }]} />
+
+Place what this chapter did in the five boxes: which step is the questionnaire outside the drink shops? Which step is working out that the station district has 3.2 times the town figure?
+
+The questionnaire is collecting data; working out 3.2 times is organising and analysing. One step is left: a strategy. An illustrative scenario: townspeople complain that every morning the pavement in front of the station is packed with queues and delivery scooters. A good strategy **grows out of the analysis and works on the same scale as the problem**. The crowding is concentrated on the station road, not across the town, so a sensible strategy marks out queuing and scooter waiting areas on that road. Limiting shop openings town-wide would use the wrong scale: the town as a whole does not have many shops.
+
+<StudentAsks q="Does an inquiry always have to follow these five steps in order?">
+
+No. That is what the dashed line on the right of the figure says: if halfway through the analysis you find the research question was unclear or the data are not enough, go back, revise, and go round again. The science chapter "[Finding problems and planning research](/en/inquiry/s116-inq-question-plan/)" also says that inquiry can go in cycles.
+
+</StudentAsks>
+
+<Perspective title="Work back from the strategy: what evidence does each one need?">
+
+Above we worked down from the data. You can also go the other way: list candidate strategies first, then ask "What evidence would support it, and do I have it?"
+
+| Candidate strategy | Evidence needed | In this chapter? |
+|---|---|---|
+| Queuing and waiting areas on the station road | Crowding concentrated on the station road | Yes: the street-scale distribution |
+| Limit new drink shops across the town | Too many shops in the town | No: the town has only 0.5 per thousand people |
+| Open more drink shops in the residential area | Residents cannot buy drinks | No: this chapter did not survey residents |
+
+Only the first strategy has evidence behind it. The second goes against the evidence, and the third lacks it, so you would go back to collecting data first. Working back shows at a glance which strategy stands up and which still needs data.
+
+</Perspective>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8']} />
+
+```dialogue
+S: Let me sum up. Geography looks at an issue by asking first where it is and how it is spread out, then why it is there, and how it links to other places.
+T: And scale?
+S: The extent you take for the analysis. Town-wide there aren't many drink shops; in the station district there are 3.2 times the town figure; zoom in to the street and the shops form a line. So a conclusion should state its scale first, and to get the town-wide rate you use the totals, not the plain average of the district rates.
+T: And the inquiry steps?
+S: Find a problem, form a research question, collect data, organise and analyse, then draw a conclusion and propose a strategy, and you can go back and revise. A research question names the phenomenon, the place and the time; data can be collected on site or taken from compiled sources, and the two check each other; the chart depends on the question; and a strategy needs evidence and has to work on the same scale as the problem.
+T: Very good. Every figure here was schematic and left a lot out. In the next chapter, "Maps: elements, projections, map types and contours", we look at how real maps select and simplify, what elements they have, and how to read contours.
+```

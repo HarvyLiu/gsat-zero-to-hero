@@ -115,6 +115,31 @@ def test_schema_cross_field_rules_match_the_ts_loader():
     assert vi.item_problems(_single(type="numeric", accept="fraction", answer="−3/4", text=numeric_text), 0) == []
 
 
+def test_social_items_need_checks_only_when_numeric(tmp_path):
+    """社會 (owner, 2026-11-28): fill/numeric keys must be recomputed; conceptual choice items need no check;
+    an unchecked choice item whose stem states 2+ numbers is a warning, never a failure."""
+    numeric_text = {"zh-tw": {"stem": "比例尺1:25000的圖上4公分是多少公尺？", "explain": "e"}, "en": {"stem": "s", "explain": "e"}}
+    num_stem = _single()["text"]
+    num_stem["zh-tw"]["stem"] = "甲城人口120萬、乙城人口30萬，依等級大小法則，乙城的等級為何？"
+    year_stem = _single()["text"]
+    year_stem["zh-tw"]["stem"] = "114年學測第52題考了等高線；下列何者正確？"
+    items = [
+        _single(id="concept@1"),
+        _single(id="numeric@1", type="numeric", accept="int", answer=1000, text=numeric_text),
+        _single(id="computed@1", text=num_stem),
+        _single(id="years@1", text=year_stem),
+    ]
+    bank = tmp_path / "geo.yaml"
+    import yaml as _yaml
+    bank.write_text(_yaml.safe_dump({"chapter": "geography/x", "items": items}, allow_unicode=True), encoding="utf-8")
+    strict = vi.verify_file(bank, strict=True)
+    assert [p.split(":")[0] for p in strict.problems] == ["numeric@1"], strict.problems
+    assert [w.split(":")[0] for w in strict.warnings] == ["computed@1"], strict.warnings
+    lax = vi.verify_file(bank)
+    assert lax.problems == [] and {w.split(":")[0] for w in lax.warnings} == {"numeric@1", "computed@1"}
+    assert vi.stem_numbers_count(_single(text=year_stem)) == 0
+
+
 def test_bank_rules():
     good = {"chapter": "math/x", "items": [_single()]}
     assert vi.bank_problems(good, "/tests/x.yaml") == []

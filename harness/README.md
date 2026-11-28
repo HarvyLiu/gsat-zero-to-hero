@@ -39,6 +39,12 @@ The venv has `sympy`, `pyyaml` and `pytest` (harness/.venv is git-ignored).
 Truth values may be Python bools or decided SymPy booleans. An undecided one (`None`, an unevaluated
 relational) is an error rather than a silent False. Floats are refused: return exact numbers.
 
+For 社會 banks (geography, civics, history, social; owner, 2026-11-28) only numeric keys must be recomputed:
+`--strict` fails a `fill` or `numeric` item without a check, and a `single`/`multi` item without a check gets a
+warning (never a failure) when its zh-tw stem states two or more numbers other than years and item numbers,
+because its key is then probably computed (map scale, rank-size, GDP). Conceptual 社會 items are recomputed by the
+facts reviewer, not by code; add a check to any item whose key is computed.
+
 Without `--strict`, a math, physics, chemistry or biology item that has no check is a warning. G3 of the accuracy
 pipeline (docs/design/04-accuracy-pipeline.md) expects every such key to be machine-checked, so CI should
 run with `--strict` once real banks exist.

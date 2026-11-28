@@ -1,0 +1,289 @@
+---
+title: "Maps: elements, projections, map types and contours"
+description: A review of how maps select and simplify; scale, direction and legend; how projections distort and which one suits a purpose; general and thematic maps; and reading contours, terrain profiles and hillshade.
+goals:
+  - Explain how a map selects and simplifies, and read it with scale, direction and legend
+  - Judge a projection's distortion and pick one that suits the purpose
+  - Tell general from thematic maps, and read contours, terrain profiles and hillshade
+aha: Every map is a trade-off made for a purpose. It decides what to draw, how large a scale to use, and which distortion to accept. Before reading a map's symbols, ask what it was made for and what it gave up.
+minutes: 30
+status: reviewed
+lastVerified: 2026-11-28
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter, "Geographic perspectives and research methods", said that an inquiry collects and organises data to answer "where, and why there?" Organised spatial data usually end up on a map.
+S: We did maps in junior high: scale, legend, north arrow.
+T: Then a guess; a wrong one costs nothing. Two sheets of the same size each carry a map: map A at 1:25000, map B at 1:50000. Which shows a larger real area? Which shows more detail?
+>> turn: q-turn
+S: On map B each centimetre stands for twice the distance, so the sheet covers twice the length and twice the width: four times the area. But the same street is only half as long on B, so details have to go.
+T: Right. You can't have both, so every map selects and simplifies. Then we look at the distortion of flattening the Earth, the kinds of maps, and contours and hillshade, which recent GSAT papers have used again and again.
+```
+
+This is a 116 sprint review: it assumes you studied required geography (<Zh>必修地理</Zh>) in school and remember latitude and longitude from junior high. Every map in this chapter is schematic: it shows only coastlines, rivers, relief and regions, and its shapes and positions are rough. Numbers marked "illustrative data" were made up to explain an idea; they are not real data.
+
+## What a map is: selecting and simplifying
+
+A map **shrinks** part of the Earth's surface, **selects** what matters for its purpose, **simplifies** shapes, and draws them with **symbols**. A hiking map needs relief and trails; a bus-route map can drop the mountains.
+
+Whatever the map, find three elements first:
+
+- <Term t="geography.map-scale">Map scale</Term>: map distance over real distance. 1:50000 means 1 centimetre on the map stands for 50000 centimetres, that is 500 metres. A smaller denominator makes the same distance longer on the map: a **large scale**, a small area in detail. A larger denominator is a **small scale**: a large area, more simply drawn.
+- **Direction**: usually shown by a north arrow.
+- **Legend**: explains what each symbol stands for.
+
+Below is a schematic map: a stretch of coast, a river and two settlements.
+
+<Graph desc="Schematic map of a stretch of coast. Green is land, with the sea on the right. A blue river flows from north-west to south-east into the sea. There are two settlement points on land, A and B; B is up and to the right of A. At bottom left is a bar scale marked 0, 1 and 2 km; at top right an arrow marked N points to the top of the map. At top left the legend: a point is a settlement, a blue line is a river." x={[-0.5, 10]} y={[-0.8, 7]} height={280} axes={false}
+  polygons={[{ points: [[-0.3, -0.6], [7.5, -0.6], [7.2, 0.8], [8, 1.8], [7.4, 3], [8.2, 4.2], [7.6, 5.4], [8.3, 6.8], [-0.3, 6.8]], color: 'green' }]}
+  segments={[{ from: [2.2, 6.6], to: [2.8, 5.2], color: 'blue' }, { from: [2.8, 5.2], to: [3.2, 3.8], color: 'blue' }, { from: [3.2, 3.8], to: [5, 3.1], color: 'blue' }, { from: [5, 3.1], to: [6.5, 2.6], color: 'blue' }, { from: [6.5, 2.6], to: [7.7, 2.4], color: 'blue' }, { from: [0.2, 0.2], to: [2.2, 0.2] }, { from: [0.2, 0.05], to: [0.2, 0.35] }, { from: [1.2, 0.05], to: [1.2, 0.35] }, { from: [2.2, 0.05], to: [2.2, 0.35] }, { from: [0.1, 5.4], to: [0.7, 5.4], color: 'blue' }]}
+  vectors={[{ tail: [9.2, 5.2], tip: [9.2, 6.3], color: 'ink' }]}
+  points={[{ at: [2, 1.5], color: 'ink' }, { at: [6, 4.5], color: 'ink' }, { at: [0.4, 6.2], color: 'ink' }]}
+  labels={[{ at: [2.15, 1.6], text: 'A' }, { at: [6.15, 4.6], text: 'B' }, { at: [0.7, 5.95], text: 'town' }, { at: [0.9, 5.15], text: 'river', color: 'blue' }, { at: [0.05, -0.5], text: '0' }, { at: [1.05, -0.5], text: '1' }, { at: [2.05, -0.5], text: '2 km' }, { at: [9.4, 6.1], text: 'N' }, { at: [8.6, 0.4], text: 'sea', color: 'blue' }]} />
+
+Read the map: using the bar scale at bottom left, estimate the straight-line distance from A to B in kilometres. In which direction is B from A?
+
+A to B is about two and a half bars (2 km each), so about 5 km. The north arrow points up, so B is north-east of A. Now notice what the map **leaves out**: roads, fields and relief, and the real coastline is far more wiggly than these few straight pieces. That is selecting and simplifying.
+
+<StudentAsks q="If a map has no north arrow, how do I tell direction?">
+
+Look for the <Term t="geography.graticule">graticule</Term> first. A <Term t="geography.meridian">meridian</Term> joins the North and South Poles, and every point on one meridian has the same <Term t="math.longitude">longitude</Term>, so along a meridian is north–south. Parallels run parallel to the equator, so along a parallel is east–west. On many world maps the meridians are curved, and then the top of the map is not necessarily north: read direction along the meridians. Only when there is neither a north arrow nor a graticule do you take the top as north, by convention.
+
+</StudentAsks>
+
+<Perspective title="One scale, three ways to write it: which survives an enlarged photocopy?">
+
+A scale can be written as a ratio, "1:50000"; in words, "1 centimetre stands for 500 metres"; or as a bar, like the one on the map above.
+
+Photocopy a 1:50000 map at twice the size. Every map distance doubles; real distances don't. A 1 centimetre line is now 2 centimetres and still stands for 50000 centimetres, so the true scale is
+
+$$
+\frac{2}{50000}=\frac{1}{25000}
+$$
+
+But the paper still says "1:50000", so the ratio and the words are now wrong. The bar was enlarged too and still stands for the same real distance, so it is still right. For a map that may be resized or pasted elsewhere, a bar scale is the safest.
+
+</Perspective>
+
+## Projections: flattening a sphere always distorts
+
+Redrawing the globe's graticule on a flat surface is a <Term t="geography.map-projection">map projection</Term>. It is like pressing orange peel flat: it won't go without tearing or stretching. Where the analogy breaks: a projection never tears; it stretches or squashes some places. So every projection distorts some of area, shape, distance or direction. The curriculum wants not projection names but **how each one distorts and what it suits**.
+
+Below is a schematic: a globe seen from the side, and a map that draws meridians as parallel straight lines.
+
+<Graph desc="Schematic. On the left, a globe seen from the side: a circular outline, with meridians as arcs from the North Pole to the South Pole that close in towards the poles; the horizontal line in the middle is the equator, and a red horizontal line higher up is the parallel at 60 degrees north. On the right, a map whose meridians are parallel straight lines: equally spaced vertical lines, with the equator and the red 60 degrees north parallel both horizontal." x={[-7.5, 10.6]} y={[-4.4, 3.8]} height={220} axes={false}
+  circles={[{ center: [-4, 0], r: 3, color: 'ink' }]}
+  curves={[{ x: '-4+1.5*cos(t)', y: '3*sin(t)', t: [-1.5708, 1.5708], color: 'blue' }, { x: '-4-1.5*cos(t)', y: '3*sin(t)', t: [-1.5708, 1.5708], color: 'blue' }, { x: '-4+2.598*cos(t)', y: '3*sin(t)', t: [-1.5708, 1.5708], color: 'blue' }, { x: '-4-2.598*cos(t)', y: '3*sin(t)', t: [-1.5708, 1.5708], color: 'blue' }]}
+  segments={[{ from: [-4, -3], to: [-4, 3], color: 'blue' }, { from: [-7, 0], to: [-1, 0] }, { from: [-5.5, 2.598], to: [-2.5, 2.598], color: 'red' }, { from: [1.5, -3], to: [1.5, 3], color: 'blue' }, { from: [3, -3], to: [3, 3], color: 'blue' }, { from: [4.5, -3], to: [4.5, 3], color: 'blue' }, { from: [6, -3], to: [6, 3], color: 'blue' }, { from: [7.5, -3], to: [7.5, 3], color: 'blue' }, { from: [1.5, 0], to: [7.5, 0] }, { from: [1.5, 2.4], to: [7.5, 2.4], color: 'red' }]}
+  labels={[{ at: [-2.3, 2.65], text: '60°N', color: 'red' }, { at: [7.6, 2.45], text: '60°N', color: 'red' }, { at: [7.6, 0.05], text: 'equator' }, { at: [-5.3, -4.3], text: 'globe' }, { at: [3.3, -4.3], text: 'flat map' }]} />
+
+Compare: how long is the red 60°N parallel next to the equator on the globe on the left? And on the map on the right?
+
+On the globe it is only half as long as the equator. The math chapter ["Space concepts"](/en/math/s116-space-concepts/) (<Zh>數B</Zh>) worked this out: the parallel at <Term t="math.latitude">latitude</Term> $\theta$ has radius $R\cos\theta$, and $\cos60^\circ=\frac12$. On the map on the right it is as long as the equator: the map stretches east–west distances near 60°N to twice their length.
+
+<Predict id="area-at-60" prompt="This map also keeps local shapes true (angles correct). A small patch of land near 60°N appears on the map with how many times the area it should have at the equator's scale?" answer={4} unit="times">
+
+To keep shapes, wherever east–west distances are stretched to twice their length, north–south distances must be stretched to twice their length too; otherwise a small circle would be pulled into an ellipse. Length and width are both doubled, so the area is $2\times2=4$ times as large. On this kind of map, land at high latitudes looks far larger than it is, so it can't be used to compare areas. Its strength is that angles are true: a straight line between two points on the map is a route that crosses every meridian at the same angle, so you can follow it by holding one fixed direction. That makes it suitable for navigation at sea.
+
+</Predict>
+
+<StudentAsks q="Is there a map with no distortion at all?">
+
+Only a globe. But the smaller the area, the closer that piece of sphere is to flat, and the smaller the distortion: on a large-scale map of a township, projection distortion is small enough to ignore. The trade-offs show most when you map the whole world or a very large region.
+
+</StudentAsks>
+
+<Perspective title="Choosing a projection backwards, from its purpose">
+
+Work backwards: ask what the map is for, then decide which property to keep and which distortion to accept.
+
+| Purpose | Property to keep true | Distortion to accept |
+|---|---|---|
+| Comparing areas or distributions of regions | Area | Shape, especially near the edges |
+| Sailing on a fixed direction | Angles (local shape) | Area and distance enlarged at high latitudes |
+| Seeing direction and distance from one place | Direction and distance from the centre | Shape and area distorted more the farther from the centre |
+
+Say you map "cropland area in the world's regions" so readers can compare where there is more. If area is distorted, high-latitude cropland is exaggerated and the conclusion is wrong; so keep area true and accept distorted shapes. For navigation, the choice would be completely different.
+
+</Perspective>
+
+<Perspective later title="A straight line on the map is not always the shortest route" needs="meridians, parallels and great circles on a sphere (math: Space concepts, Math B)" href="/en/math/s116-space-concepts/">
+
+"Space concepts" worked out that for two points at 45°N with longitudes 180° apart, the arc along the parallel is about $2.22R$, while the route over the North Pole is only $\frac{\pi}{2}R\approx1.57R$. On the map above, the 45°N parallel is a straight line and looks most direct, yet it is longer; the route over the pole is pushed to the top edge and looks like a detour.
+
+On a map centred on the North Pole that keeps direction and distance from the centre true, every meridian runs straight out from the centre, the two points sit at the ends of one diameter, and the route over the pole is the straight line joining them. So to see shortest routes from one place, centre the projection on it.
+
+</Perspective>
+
+## General maps and thematic maps
+
+A **general map** (<Zh>普通地圖</Zh>) shows many kinds of features at once, such as relief, rivers, settlements and roads, for general reference; the <Term t="geography.topographic-map">topographic map</Term> is a common one. A **thematic map** (<Zh>主題地圖</Zh>) brings out one theme, such as population, rainfall or output, over a base map that only helps you find places.
+
+Thematic maps often show quantity by symbol size, such as circles sized by each settlement's population: a graduated-symbol map (<Zh>等級符號圖</Zh>). Item 62 of the 112 GSAT asked candidates to draw a map and design its legend ([112 GSAT item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0N101514301867326634&sid=0N107309739293981261)). Below is a schematic (illustrative data) with three classes: under 10 thousand people; 10 thousand or more but under 50 thousand; 50 thousand or more.
+
+<Graph desc="Schematic, illustrative data: a graduated-symbol map of a stretch of coast. Green is land, with the sea on the right, and a blue river flows from north-west to south-east into the sea. Each of four settlements A, B, C and D has a circle: A at the river mouth has a large circle; C on the riverbank and D on the coast both have medium circles; B, inland upstream, has a small circle. The legend below: small circle under 10 thousand people, medium circle 10 thousand or more but under 50 thousand, large circle 50 thousand or more." x={[-0.3, 9.6]} y={[-1.9, 6.6]} height={300} axes={false}
+  polygons={[{ points: [[0, 0], [7.2, 0], [7.6, 1.2], [7.2, 2.4], [7.8, 3.6], [7.3, 4.8], [7.9, 6.3], [0, 6.3]], color: 'green' }]}
+  segments={[{ from: [1.8, 6.1], to: [2.6, 4.6], color: 'blue' }, { from: [2.6, 4.6], to: [4.5, 3.2], color: 'blue' }, { from: [4.5, 3.2], to: [6, 2.6], color: 'blue' }, { from: [6, 2.6], to: [7.23, 2.3], color: 'blue' }]}
+  circles={[{ center: [6.5, 2.1], r: 0.7, color: 'red' }, { center: [4.3, 3.7], r: 0.45, color: 'red' }, { center: [6.6, 5.2], r: 0.45, color: 'red' }, { center: [1.4, 4.0], r: 0.25, color: 'red' }, { center: [0.6, -1.2], r: 0.25, color: 'red' }, { center: [3.6, -1.2], r: 0.45, color: 'red' }, { center: [7.0, -1.2], r: 0.7, color: 'red' }]}
+  labels={[{ at: [6.3, 2.85], text: 'A' }, { at: [1.25, 4.3], text: 'B' }, { at: [4.1, 4.2], text: 'C' }, { at: [6.4, 5.7], text: 'D' }, { at: [1.0, -1.45], text: '<10k' }, { at: [4.15, -1.45], text: '10k–50k' }, { at: [7.8, -1.45], text: '50k+' }, { at: [8.2, 0.4], text: 'sea', color: 'blue' }]} />
+
+Read the map: which settlement has the largest population? Where do the larger settlements lie? Can you tell from the map whether C or D has more people?
+
+A, the large circle, has the most people (50 thousand or more). The larger settlements A, C and D all lie by the river or the sea; B, inland upstream, is smallest. C and D share the medium class, so the map can't tell which is larger: sorting quantities into classes is a simplification too.
+
+<TryIt>
+
+Sort these maps into general and thematic maps: (1) a map of the share of older people in each county; (2) a township map for general reference, showing relief, rivers, roads and settlements; (3) a map of typhoon tracks; (4) a regional overview map in an atlas, showing relief, rivers, towns and railways.
+
+</TryIt>
+
+Suggested answer: (2) and (4) show many kinds of features for general reference, so they are general maps; (1) and (3) each bring out one theme (the share of older people, typhoon tracks), so they are thematic maps.
+
+<Perspective title="The same data: what a table shows and what a map shows">
+
+Here are the populations of the four settlements above as a table (illustrative data):
+
+| Settlement | Population (people) | Location |
+|---|---|---|
+| A | 82000 | river mouth |
+| B | 6000 | inland, upstream |
+| C | 31000 | riverbank |
+| D | 24000 | coast |
+
+The table ranks them exactly, A > C > D > B, and shows that C has 7000 more people than D, which the map can't. But it hides at a glance that the large settlements are all by the water. The map is the opposite: the pattern is obvious, the exact numbers lost in the classes. So use both: numbers from the table, spatial pattern from the map.
+
+</Perspective>
+
+## Contours: drawing height as lines
+
+A <Term t="geography.contour-line">contour line</Term> joins points of the same elevation. The difference in height between two neighbouring contours is the contour interval (<Zh>等高距</Zh>), and it is fixed on any one map. Two rules first: on one map, the closer the contours, the steeper the slope, and the wider apart, the gentler; and a closed loop whose values rise inwards is a hilltop.
+
+Below is a schematic contour map of a hill, with a dashed line A–B running west to east across the top.
+
+<Graph desc="Schematic contour map of a hill, north at the top. Four closed contours are, from outside in, 100, 200, 300 and 400 metres, each labelled on its west side. The summit point is inside the 400 metre loop. A dashed line A–B runs from west to east across the summit. On the west side the contours are widely spaced; on the east side they are crowded together." x={[-0.5, 8.8]} y={[-3, 3]} height={240} axes={false}
+  curves={[{ x: '3.9+2.9*cos(t)', y: '2.6*sin(t)', t: [0, 6.2832], color: 'amber' }, { x: '4.45+1.95*cos(t)', y: '1.9*sin(t)', t: [0, 6.2832], color: 'amber' }, { x: '4.85+1.15*cos(t)', y: '1.3*sin(t)', t: [0, 6.2832], color: 'amber' }, { x: '5.1+0.5*cos(t)', y: '0.7*sin(t)', t: [0, 6.2832], color: 'amber' }]}
+  segments={[{ from: [0, 0], to: [8, 0], dashed: true }]}
+  points={[{ at: [5.1, 0], color: 'ink' }]}
+  labels={[{ at: [-0.4, 0.08], text: 'A' }, { at: [8.1, 0.08], text: 'B' }, { at: [1.08, 0.12], text: '100' }, { at: [2.58, -0.62], text: '200' }, { at: [3.78, 0.12], text: '300' }, { at: [4.62, -0.68], text: '400' }]} />
+
+Read the map: what is the contour interval in metres? Along A–B, which side of the summit is steeper, west or east?
+
+The interval is 100 metres. On the east side the four contours are packed into a short distance: dropping the same 300 metres takes far less horizontal distance in the east, so the east side is steeper.
+
+How steep a slope is can be worked out: first use the scale to turn the map distance into a real horizontal distance, then divide the difference in height by it.
+
+<Predict id="trail-gradient" prompt="Illustrative data: on a 1:25000 topographic map, a trail climbs from the 400 metre contour to the 600 metre contour, over a horizontal map distance of 2 centimetres. On average, how many metres does the trail rise for every 100 metres it goes horizontally?" answer={40} unit="metres">
+
+$$
+\begin{aligned}
+\text{horizontal distance}&=2\times25000=50000\text{ cm}=500\text{ m}\\
+\text{height difference}&=600-400=200\text{ m}\\
+\text{average gradient}&=\frac{200}{500}=0.4
+\end{aligned}
+$$
+
+For every 100 metres horizontally it rises $100\times0.4=40$ metres. Change the map's centimetres into real metres first; don't divide by the 2 centimetres on the map.
+
+</Predict>
+
+Contours are not only loops. The three contours below all bend into V shapes (schematic).
+
+<Graph desc="Schematic: three contours labelled 100, 200 and 300 metres from bottom to top, higher towards the top. Each runs roughly across the figure and bends into a V in the middle, and every V points up, towards the higher side." x={[0, 10]} y={[0, 6]} height={220} axes={false}
+  segments={[{ from: [0.3, 0.6], to: [4.2, 1.0], color: 'amber' }, { from: [4.2, 1.0], to: [5, 2.2], color: 'amber' }, { from: [5, 2.2], to: [5.8, 1.0], color: 'amber' }, { from: [5.8, 1.0], to: [9.7, 0.6], color: 'amber' }, { from: [0.3, 2.2], to: [4.2, 2.6], color: 'amber' }, { from: [4.2, 2.6], to: [5, 3.8], color: 'amber' }, { from: [5, 3.8], to: [5.8, 2.6], color: 'amber' }, { from: [5.8, 2.6], to: [9.7, 2.2], color: 'amber' }, { from: [0.3, 3.8], to: [4.2, 4.2], color: 'amber' }, { from: [4.2, 4.2], to: [5, 5.4], color: 'amber' }, { from: [5, 5.4], to: [5.8, 4.2], color: 'amber' }, { from: [5.8, 4.2], to: [9.7, 3.8], color: 'amber' }]}
+  labels={[{ at: [0.4, 0.75], text: '100' }, { at: [0.4, 2.35], text: '200' }, { at: [0.4, 3.95], text: '300' }]} />
+
+```dialogue
+T: All three contours above bend into a V whose point faces the higher side. Is this a valley or a ridge?
+>> turn: q-valley
+S: A valley? The valley floor is lower than the ground on either side.
+T: Yes, a valley. The river runs along the line through the points of the Vs, downhill. The other way round, a V pointing downhill is a ridge, the line along the crest. Why does the V point uphill? Walk along one contour and you will see.
+```
+
+<Perspective title="Walking along a contour: why the V points upstream">
+
+Think of a contour as a path that never goes up or down. Walk the 200 metre contour. At a valley, the floor ahead is below 200 metres; to keep your height you must walk upstream along the valley side until the floor rises to 200 metres, cross the river there, and walk back out on the other side. Your path is a V pointing upstream, to higher ground.
+
+A ridge is the reverse: the ground ahead is above 200 metres, so you must walk downhill along the ridge until its crest has fallen to 200 metres, cross it there, and walk back on the other side: the V points to lower ground. Worked out from how you would walk, there is nothing to memorise.
+
+</Perspective>
+
+<Perspective title="From contours to a terrain profile">
+
+A contour map is a view from above. Slice the land along a line and look from the side, and you get a terrain profile (<Zh>地形剖面</Zh>): measure how far from A the line A–B crosses each contour, plot those points at their elevations, and join them. Below is the profile of the hill above, taking A to B as 2000 metres (illustrative data). The contours only put the summit between 400 and 500 metres, so its 450 metres is schematic.
+
+<Graph desc="Illustrative data: terrain profile along line A–B. The horizontal axis is the horizontal distance from A in metres, 0 to 2000; the vertical axis is elevation in metres, 0 to 500. A red line starts at 250 metres from A at an elevation of 100 metres and climbs gently eastwards, reaching 200 metres at 625, 300 metres at 925 and 400 metres at 1150, and the summit of about 450 metres at about 1275. It then drops sharply: 400 metres at 1400, 300 at 1500, 200 at 1600, and back to 100 metres at 1700." x={[-300, 2200]} y={[-130, 580]} height={280} axes={false}
+  segments={[{ from: [0, 0], to: [2000, 0] }, { from: [0, 0], to: [0, 500] }, { from: [500, 0], to: [500, -12] }, { from: [1000, 0], to: [1000, -12] }, { from: [1500, 0], to: [1500, -12] }, { from: [2000, 0], to: [2000, -12] }, { from: [-25, 100], to: [0, 100] }, { from: [-25, 200], to: [0, 200] }, { from: [-25, 300], to: [0, 300] }, { from: [-25, 400], to: [0, 400] }, { from: [-25, 500], to: [0, 500] }, { from: [250, 100], to: [625, 200], color: 'red' }, { from: [625, 200], to: [925, 300], color: 'red' }, { from: [925, 300], to: [1150, 400], color: 'red' }, { from: [1150, 400], to: [1275, 450], color: 'red' }, { from: [1275, 450], to: [1400, 400], color: 'red' }, { from: [1400, 400], to: [1500, 300], color: 'red' }, { from: [1500, 300], to: [1600, 200], color: 'red' }, { from: [1600, 200], to: [1700, 100], color: 'red' }]}
+  points={[{ at: [250, 100], color: 'red' }, { at: [625, 200], color: 'red' }, { at: [925, 300], color: 'red' }, { at: [1150, 400], color: 'red' }, { at: [1400, 400], color: 'red' }, { at: [1500, 300], color: 'red' }, { at: [1600, 200], color: 'red' }, { at: [1700, 100], color: 'red' }]}
+  labels={[{ at: [-75, -50], text: '0' }, { at: [392, -50], text: '500' }, { at: [856, -50], text: '1000' }, { at: [1356, -50], text: '1500' }, { at: [1856, -50], text: '2000' }, { at: [-285, 82], text: '100' }, { at: [-285, 182], text: '200' }, { at: [-285, 282], text: '300' }, { at: [-285, 382], text: '400' }, { at: [-285, 482], text: '500' }, { at: [-285, 535], text: 'elevation (m)' }, { at: [1300, -110], text: 'distance (m)' }]} />
+
+Read the profile: west of the summit, how far do you go horizontally to climb from 100 to 400 metres? East of it, to drop from 400 back to 100 metres?
+
+West: $1150-250=900$ metres. East: only $1700-1400=300$ metres. The same 300 metres of height takes a third of the distance in the east, so the east is much steeper: the same fact as "closer contours in the east", seen from above by spacing and from the side by slope.
+
+</Perspective>
+
+<StudentAsks q="Can two contours cross, or merge into one?">
+
+On an ordinary topographic map they don't cross: a place has only one elevation, and if two contours of different heights crossed, the crossing point would have two. On a near-vertical cliff, though, several contours crowd together and can look like a single line. Item 52 of the 114 GSAT used a contour map of the cliffs near Yushan (<Zh>玉山金門峒斷崖</Zh>) to test contour reading, with a score rate of 44% ([114 GSAT item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0P099488587163884959&sid=0P118337032135785307)).
+
+</StudentAsks>
+
+## Hillshade: seeing relief in light and shadow
+
+A hillshade map (<Zh>暈渲圖</Zh>) assumes light from one direction: slopes facing it are lighter, slopes facing away darker. It shows no numbers, yet the run of ridges and valleys is clear at a glance. Below is a schematic hillshade seen from above.
+
+<Graph desc="Schematic: a hillshade of a stretch of mountains seen from above, north at the top. From west to east there are four north–south strips of slope: the first and third are pale amber, lighter; the second and fourth are deep blue, darker. The legend below: pale amber is lighter, deep blue is darker. At top right an arrow is marked N." x={[-0.3, 9]} y={[-1.4, 5.4]} height={260} axes={false}
+  polygons={[{ points: [[0, 0], [2, 0], [2.4, 2.5], [2.1, 5], [0, 5]], color: '#f6e3b8' }, { points: [[0, 0], [2, 0], [2.4, 2.5], [2.1, 5], [0, 5]], color: '#f6e3b8' }, { points: [[0, 0], [2, 0], [2.4, 2.5], [2.1, 5], [0, 5]], color: '#f6e3b8' }, { points: [[0, 0], [2, 0], [2.4, 2.5], [2.1, 5], [0, 5]], color: '#f6e3b8' }, { points: [[0, 0], [2, 0], [2.4, 2.5], [2.1, 5], [0, 5]], color: '#f6e3b8' }, { points: [[0, 0], [2, 0], [2.4, 2.5], [2.1, 5], [0, 5]], color: '#f6e3b8' }, { points: [[2, 0], [3.3, 0], [3.6, 2.5], [3.3, 5], [2.1, 5], [2.4, 2.5]], color: '#3b3f8f' }, { points: [[2, 0], [3.3, 0], [3.6, 2.5], [3.3, 5], [2.1, 5], [2.4, 2.5]], color: '#3b3f8f' }, { points: [[2, 0], [3.3, 0], [3.6, 2.5], [3.3, 5], [2.1, 5], [2.4, 2.5]], color: '#3b3f8f' }, { points: [[2, 0], [3.3, 0], [3.6, 2.5], [3.3, 5], [2.1, 5], [2.4, 2.5]], color: '#3b3f8f' }, { points: [[2, 0], [3.3, 0], [3.6, 2.5], [3.3, 5], [2.1, 5], [2.4, 2.5]], color: '#3b3f8f' }, { points: [[2, 0], [3.3, 0], [3.6, 2.5], [3.3, 5], [2.1, 5], [2.4, 2.5]], color: '#3b3f8f' }, { points: [[3.3, 0], [5.6, 0], [6, 2.5], [5.7, 5], [3.3, 5], [3.6, 2.5]], color: '#f6e3b8' }, { points: [[3.3, 0], [5.6, 0], [6, 2.5], [5.7, 5], [3.3, 5], [3.6, 2.5]], color: '#f6e3b8' }, { points: [[3.3, 0], [5.6, 0], [6, 2.5], [5.7, 5], [3.3, 5], [3.6, 2.5]], color: '#f6e3b8' }, { points: [[3.3, 0], [5.6, 0], [6, 2.5], [5.7, 5], [3.3, 5], [3.6, 2.5]], color: '#f6e3b8' }, { points: [[3.3, 0], [5.6, 0], [6, 2.5], [5.7, 5], [3.3, 5], [3.6, 2.5]], color: '#f6e3b8' }, { points: [[3.3, 0], [5.6, 0], [6, 2.5], [5.7, 5], [3.3, 5], [3.6, 2.5]], color: '#f6e3b8' }, { points: [[5.6, 0], [7, 0], [7, 5], [5.7, 5], [6, 2.5]], color: '#3b3f8f' }, { points: [[5.6, 0], [7, 0], [7, 5], [5.7, 5], [6, 2.5]], color: '#3b3f8f' }, { points: [[5.6, 0], [7, 0], [7, 5], [5.7, 5], [6, 2.5]], color: '#3b3f8f' }, { points: [[5.6, 0], [7, 0], [7, 5], [5.7, 5], [6, 2.5]], color: '#3b3f8f' }, { points: [[5.6, 0], [7, 0], [7, 5], [5.7, 5], [6, 2.5]], color: '#3b3f8f' }, { points: [[5.6, 0], [7, 0], [7, 5], [5.7, 5], [6, 2.5]], color: '#3b3f8f' }, { points: [[0.3, -1.1], [0.9, -1.1], [0.9, -0.5], [0.3, -0.5]], color: '#f6e3b8' }, { points: [[0.3, -1.1], [0.9, -1.1], [0.9, -0.5], [0.3, -0.5]], color: '#f6e3b8' }, { points: [[0.3, -1.1], [0.9, -1.1], [0.9, -0.5], [0.3, -0.5]], color: '#f6e3b8' }, { points: [[0.3, -1.1], [0.9, -1.1], [0.9, -0.5], [0.3, -0.5]], color: '#f6e3b8' }, { points: [[0.3, -1.1], [0.9, -1.1], [0.9, -0.5], [0.3, -0.5]], color: '#f6e3b8' }, { points: [[0.3, -1.1], [0.9, -1.1], [0.9, -0.5], [0.3, -0.5]], color: '#f6e3b8' }, { points: [[3.3, -1.1], [3.9, -1.1], [3.9, -0.5], [3.3, -0.5]], color: '#3b3f8f' }, { points: [[3.3, -1.1], [3.9, -1.1], [3.9, -0.5], [3.3, -0.5]], color: '#3b3f8f' }, { points: [[3.3, -1.1], [3.9, -1.1], [3.9, -0.5], [3.3, -0.5]], color: '#3b3f8f' }, { points: [[3.3, -1.1], [3.9, -1.1], [3.9, -0.5], [3.3, -0.5]], color: '#3b3f8f' }, { points: [[3.3, -1.1], [3.9, -1.1], [3.9, -0.5], [3.3, -0.5]], color: '#3b3f8f' }, { points: [[3.3, -1.1], [3.9, -1.1], [3.9, -0.5], [3.3, -0.5]], color: '#3b3f8f' }]}
+  segments={[{ from: [0, 0], to: [7, 0] }, { from: [7, 0], to: [7, 5] }, { from: [7, 5], to: [0, 5] }, { from: [0, 5], to: [0, 0] }, { from: [0.3, -1.1], to: [0.9, -1.1] }, { from: [0.9, -1.1], to: [0.9, -0.5] }, { from: [0.9, -0.5], to: [0.3, -0.5] }, { from: [0.3, -0.5], to: [0.3, -1.1] }]}
+  vectors={[{ tail: [8.2, 3.6], tip: [8.2, 4.8], color: 'ink' }]}
+  labels={[{ at: [1.05, -1.05], text: 'lighter' }, { at: [4.05, -1.05], text: 'darker' }, { at: [8.4, 4.6], text: 'N' }, { at: [0.15, 4.4], text: '1' }, { at: [2.45, 4.4], text: '2' }, { at: [3.85, 4.4], text: '3' }, { at: [6.1, 4.4], text: '4' }]} />
+
+Read the map: does the light come roughly from the east or from the west? Along which strip boundaries do the two ridges run? Where is the valley?
+
+Lit slopes face the light. In each pair the west slope is light and the east slope dark, so the light comes from the west. Walking east, you climb a west-facing slope, then descend an east-facing one; the top in between is a ridge, at boundaries 1–2 and 3–4. At 2–3 an east-facing slope meets a west-facing one: where two slopes face each other is the valley floor. In this schematic the light comes from the west; on real hillshade maps a common setting is light from the north-west.
+
+<Perspective title="Hillshade for shape, contours for height">
+
+Hillshade shows which way ridges and valleys run, but not their elevation: it can't say which ridge above is higher. Contours give every point's height and each slope's steepness, but take time to turn into a 3D picture in your head. So the two are often read together; item 54 of the 115 GSAT asked candidates to read a hillshade and contours and write down information from the map ([115 GSAT item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0Q105359543716106563&sid=0Q105616965176736879)).
+
+An order: find ridges and valleys on the hillshade; use contour values for high and low; use contour spacing for steepness. For example, if contours added to the map above showed a closed 800 metre contour on the eastern ridge and the western ridge reaching only 600 metres (illustrative data), the eastern ridge is higher, which the hillshade alone can't show.
+
+</Perspective>
+
+<Perspective later title="How a computer draws hillshade" needs="digital terrain and GIS (next chapter: Geographic information and GIS)" href="/en/geography/s116-geographic-information/">
+
+Divide the land into many small square cells and record one elevation for each, and you have a digital terrain model (<Zh>數值地形模型</Zh>). From the differences in elevation between neighbouring cells, a computer works out how steep each cell's slope is and which way it faces, then decides how light or dark it is from the assumed direction of the light, and so draws a hillshade. Item 20 of the 115 GSAT used a digital terrain model. The next chapter looks at how a geographic information system stores and analyses data like these.
+
+</Perspective>
+
+<StudentAsks q="In a map-drawing item, surely a symbol of about the right size, about the right place, earns the marks?">
+
+Not necessarily. Item 53 of the 114 GSAT asked candidates to draw a legend symbol on a contour map. The scoring guide required the symbol's shape and size to match the legend, and the symbol had to sit inside the 3920 m contour ring; a wrong size or position lost marks. Draw exactly as the legend shows: shape, size and position are all part of the answer.
+
+</StudentAsks>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7']} />
+
+The last item asks you to draw. Trace the schematic below onto paper, answer on it, then check yourself against the scoring criteria.
+
+<Graph desc="Schematic: settlements around a lake. Green is land and the blue shape in the middle is the lake. Settlement A on the east shore already has a large circle; settlement B north-west of the lake and settlement C south of it have only a point each. The legend below shows, from left to right, a small, a medium and a large circle." x={[-0.3, 9.6]} y={[-1.9, 6.4]} height={300} axes={false}
+  polygons={[{ points: [[0, 0], [9, 0], [9, 6], [0, 6]], color: 'green' }, { points: [[3, 2], [5.5, 1.6], [6.5, 2.8], [5.8, 4.2], [3.6, 4.3], [2.7, 3.2]], color: 'blue' }]}
+  circles={[{ center: [7.4, 2.8], r: 0.7, color: 'red' }, { center: [0.6, -1.2], r: 0.25, color: 'red' }, { center: [3.6, -1.2], r: 0.45, color: 'red' }, { center: [7.0, -1.2], r: 0.7, color: 'red' }]}
+  points={[{ at: [7.4, 2.8], color: 'ink' }, { at: [2.0, 4.9], color: 'ink' }, { at: [4.6, 0.8], color: 'ink' }]}
+  labels={[{ at: [7.2, 3.55], text: 'A' }, { at: [2.15, 5.0], text: 'B' }, { at: [4.75, 0.9], text: 'C' }, { at: [1.0, -1.45], text: 'small' }, { at: [4.15, -1.45], text: 'medium' }, { at: [7.8, -1.45], text: 'large' }]} />
+
+<Quiz items={['q8']} />
+
+```dialogue
+S: Let me sum up. A map is the surface shrunk, selected, simplified and drawn with symbols; read its scale, direction and legend first. The smaller the scale's denominator, the smaller the area and the more detail.
+T: And projections?
+S: Flattening a sphere always distorts. To compare areas, keep area true; for sailing, keep angles; to see direction and distance from one place, centre the map on it. What matters is the purpose, not the name.
+T: And map types and reading relief?
+S: A general map shows many kinds of features at once; a thematic map brings out one theme, like a graduated-symbol map. Closer contours mean steeper slopes; a V pointing uphill is a valley and one pointing downhill is a ridge; a profile shows the slope from the side; hillshade gives shape and contours give height.
+T: Good. Every map in this chapter was drawn on paper. Next chapter, "Geographic information and GIS", we look at how computers store and analyse spatial data like these.
+```

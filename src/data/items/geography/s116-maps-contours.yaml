@@ -1,0 +1,201 @@
+# Practice items for geography/s116-maps-contours (116 sprint: 地Ac-Ⅴ-1~3: map elements and scale,
+# projection distortion and suitable use, general and thematic maps, contours, profiles and hillshade).
+# All original; invented numbers are labelled 示意 / illustrative in the stem. Settings differ from the
+# worked examples: q2 is an airline map centred on one city (the Perspective uses a cropland-area map),
+# q1 halves a 1:20000 map (the Perspective doubles a 1:50000 one), q3 gives a 2/3 parallel and two islands
+# (the Predict stretches a patch at 60°N), q6 is a stone stairway to a lookout at 1:10000 (the Predict is a
+# trail at 1:25000), q8 is a lakeside map with other classes than the coastal graduated-symbol figure.
+# Computed keys (q-turn, q1, q3, q5, q6, q8) are recomputed by harness/checks/m_geography_s116_maps_contours.py;
+# conceptual keys (q-valley, q2, q4, q7) have an explain that refutes every other option.
+chapter: geography/s116-maps-contours
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Ac-V-1]
+    verify: m_geography_s116_maps_contours:mc_turn_scale_range
+    text:
+      zh-tw:
+        stem: '兩張一樣大的紙各印一張地圖：甲圖的比例尺是1:25000，乙圖是1:50000。下列敘述何者正確？'
+        options: ['乙圖畫出的實際範圍較大，甲圖的內容較詳細', '甲圖畫出的實際範圍較大，乙圖的內容較詳細', '兩張圖畫出的範圍一樣大，只是乙圖較詳細', '乙圖畫出的實際範圍較大，內容也較詳細']
+        hint: '每1公分代表的實際距離，哪一張比較長？同樣大的紙，長和寬各涵蓋多少實際距離？'
+        explain: '乙圖每1公分代表50000公分（500公尺），是甲圖（250公尺）的2倍。同樣大的紙，乙圖涵蓋的實際長和寬都是甲圖的2倍，範圍是 $2\times2=4$ 倍。反過來，同一段實際距離在甲圖上是乙圖的2倍長，能畫進更多細節，所以甲圖較詳細。(2) 把範圍和詳細程度弄反了。(3) 比例尺不同，同樣大的紙涵蓋的範圍不可能一樣。(4) 範圍大，同一段距離在圖上就短，只好簡化，範圍和細節不能兼得。'
+      en:
+        stem: 'Two sheets of paper of the same size each carry a map: map A at a scale of 1:25000, and map B at 1:50000. Which statement is correct?'
+        options: ['Map B shows a larger real area, and map A shows more detail', 'Map A shows a larger real area, and map B shows more detail', 'Both maps show the same area, but map B shows more detail', 'Map B shows a larger real area and also more detail']
+        hint: 'On which map does 1 centimetre stand for the longer real distance? On sheets of the same size, how much real distance does the length and the width each cover?'
+        explain: 'On map B 1 centimetre stands for 50000 centimetres (500 metres), twice map A''s 250 metres. On a sheet of the same size, map B covers twice the real length and twice the width, so $2\times2=4$ times the area. Conversely, the same real distance is twice as long on map A, with room for more detail, so map A is more detailed. (2) swaps area and detail. (3) is wrong: with different scales, sheets of the same size cannot cover the same area. (4) is wrong: a larger area makes every distance shorter on the map, so it must be simplified; you cannot have both.'
+    answer: 0
+
+  - id: q-valley@1
+    type: single
+    origin: original
+    codes: [geo:Ac-V-3]
+    text:
+      zh-tw:
+        stem: '地形圖上有一組等高線，每一條都彎成V字形，V字的尖端都指向海拔較高的一側。這裡最可能是什麼地形？'
+        options: ['山谷，河流沿著V字尖端連成的線往低處流', '山脊，V字尖端連成的線就是稜線', '山頂，因為等高線在尖端圍成尖角', '陡崖，因為等高線在尖端轉折得很急']
+        hint: '沿著一條等高線走，一直保持同一個高度。走到谷底比兩旁低的地方時，要往哪個方向繞，才找得到同樣的高度？'
+        explain: '谷底比兩旁低：沿著一條等高線保持同一高度走進山谷，必須往上游、往高處走一段才跨得過谷底，所以等高線向高處彎成V字，尖端指向高處；河流就在尖端連成的線上往低處流。(2) 錯：山脊比兩旁高，等高線向低處彎，尖端指向低處。(3) 錯：山頂是一圈封閉、數值往內增加的等高線，不是開口的V字。(4) 錯：陡崖是好幾條等高線擠在一起，看的是疏密，不是彎曲的方向。'
+      en:
+        stem: 'On a topographic map, a set of contours each bend into a V shape, and every V points towards the higher side. What landform is this most likely to be?'
+        options: ['A valley; a river flows downhill along the line through the points of the Vs', 'A ridge; the line through the points of the Vs is the crest', 'A summit, because the contours form a sharp corner at the point', 'A cliff, because the contours turn sharply at the point']
+        hint: 'Walk along one contour, always at the same height. Where the ground is lower than on either side, which way must you go round to find the same height again?'
+        explain: 'A valley floor is lower than the ground on either side: following a contour into the valley at the same height, you must go upstream, uphill, before you can cross the floor, so the contour bends towards higher ground in a V that points uphill; the river runs downhill along the line through the points. (2) is wrong: a ridge is higher than either side, so the contours bend towards lower ground and point downhill. (3) is wrong: a summit is a closed loop whose values rise inwards, not an open V. (4) is wrong: a cliff is several contours crowded together, a matter of spacing, not of which way the lines bend.'
+    answer: 0
+
+  - id: q1@1
+    type: multi
+    origin: original
+    codes: [geo:Ac-V-1]
+    verify: m_geography_s116_maps_contours:mc_elements
+    text:
+      zh-tw:
+        stem: '關於地圖的要素，下列敘述哪些正確？（多選）'
+        options: ['圖例說明地圖上每一種符號代表什麼', '有經緯網格的地圖，沿著經線的方向就是南北方向', '比例尺1:10000的地圖，比1:100000的地圖是較小的比例尺', '把印有線段比例尺的地圖縮小成一半影印，線段比例尺仍可直接使用', '把比例尺1:20000的地圖縮小成一半影印，新圖的比例尺仍是1:20000']
+        hint: '比例尺的大小看分母：分母越小，比例尺越大。地圖縮小影印時，哪一種比例尺會跟著一起縮小？'
+        explain: '(1) 圖例說明符號的意義。(2) 經線連接南北兩極，沿著經線就是南北方向。(4) 線段比例尺跟著地圖一起縮小，它代表的實際距離不變，仍可直接使用。(3) 錯：分母較小的1:10000是較大的比例尺。(5) 錯：縮小後圖上距離變成一半、實際距離不變，圖上1公分代表的實際距離變成2倍，比例尺變成1:40000。答案是 (1)(2)(4)。'
+      en:
+        stem: 'Which of these statements about map elements are correct? (multiple answers)'
+        options: ['The legend explains what each symbol on the map stands for', 'On a map with a graticule, along a meridian is north–south', 'A map at 1:10000 has a smaller scale than a map at 1:100000', 'If a map with a bar scale is photocopied reduced to half size, the bar scale can still be used as it is', 'If a 1:20000 map is photocopied reduced to half size, the new map''s scale is still 1:20000']
+        hint: 'Judge a scale by its denominator: the smaller the denominator, the larger the scale. When a map is photocopied smaller, which kind of scale shrinks with it?'
+        explain: '(1) The legend explains what the symbols mean. (2) A meridian joins the two poles, so along it is north–south. (4) A bar scale shrinks with the map and still stands for the same real distance, so it can still be used. (3) is wrong: 1:10000, with the smaller denominator, is the larger scale. (5) is wrong: after reducing, map distances are halved while real distances are not, so 1 centimetre now stands for twice the real distance and the scale becomes 1:40000. The answer is (1)(2)(4).'
+    answer: [0, 1, 3]
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Ac-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：一家航空公司想做一張地圖，讓旅客一眼看出從公司所在的城市出發，飛往世界各地的方向和遠近。最合宜的做法是哪一種？'
+        options: ['選擇以該城市為中心、從中心出發的方向與距離都正確的投影', '選擇保持面積正確的投影，因為各區域的大小必須準確', '選擇經線畫成平行直線、保持角度的投影，因為它的面積和距離都最準確', '哪一種投影都可以，因為每一種投影的變形都一樣']
+        hint: '先問用途：旅客要看的是什麼？再想哪一種性質必須保持正確。'
+        explain: '旅客要看「從這個城市出發」的方向與遠近，所以要讓從中心出發的方向和距離正確，並把這個城市放在圖的中心；離中心越遠，形狀和面積會失真，但不影響這個用途。(2) 面積正確適合比較各區域的大小或分布，不保證從某一點出發的方向和距離正確。(3) 經線平行、保持角度的投影會把高緯度的面積和距離放大，並不準確。(4) 每一種投影保持的性質不同，變形也不同，所以要依用途選擇。'
+      en:
+        stem: 'Illustrative scenario: an airline wants a map that lets passengers see at a glance the direction and distance of places around the world from the city where the airline is based. Which choice suits this best?'
+        options: ['A projection centred on that city that keeps direction and distance from the centre true', 'A projection that keeps area true, because the size of each region must be exact', 'A projection with parallel straight meridians that keeps angles true, because its areas and distances are the most accurate', 'Any projection will do, because every projection distorts in the same way']
+        hint: 'Ask about the purpose first: what do passengers want to see? Then decide which property must stay true.'
+        explain: 'Passengers want direction and distance from this city, so direction and distance from the centre must be true, with the city at the centre; shape and area are distorted farther from the centre, but that does not matter for this purpose. (2) Keeping area true suits comparing the size or distribution of regions; it does not make direction and distance from one point true. (3) A projection with parallel meridians that keeps angles enlarges areas and distances at high latitudes, so it is not accurate for them. (4) Each projection keeps different properties and distorts differently, which is why you choose by purpose.'
+    answer: 0
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Ac-V-1]
+    verify: m_geography_s116_maps_contours:mc_projection_area
+    text:
+      zh-tw:
+        stem: '示意：一張經線畫成平行直線、並保持局部形狀的世界地圖上，某一條緯線畫得和赤道一樣長；但在地球儀上，這條緯線的長度只有赤道的 $\frac{2}{3}$。圖上，這條緯線附近的甲島和赤道附近的乙島看起來一樣大。甲島的實際面積約是乙島的多少？'
+        options: ['$\frac{4}{9}$', '$\frac{2}{3}$', '$\frac{3}{2}$', '$\frac{9}{4}$']
+        hint: '這條緯線在圖上被拉長了幾倍？保持形狀時，南北方向要怎樣？面積又被放大了幾倍？'
+        explain: '這條緯線在圖上和赤道一樣長，實際只有赤道的 $\frac{2}{3}$，所以東西方向被拉長成 $\frac{3}{2}$ 倍；為了保持形狀，南北方向也拉長 $\frac{3}{2}$ 倍，面積被放大 $\frac{3}{2}\times\frac{3}{2}=\frac{9}{4}$ 倍。兩島在圖上一樣大，甲島的實際面積只有乙島的 $\frac{4}{9}$。$\frac{2}{3}$ 只考慮了東西一個方向；$\frac{3}{2}$ 和 $\frac{9}{4}$ 是放大的倍數，把甲島當成了較大的一個，方向弄反了。'
+      en:
+        stem: 'Illustrative: on a world map with parallel straight meridians that keeps local shapes true, one parallel is drawn as long as the equator, but on the globe that parallel is only $\frac{2}{3}$ as long as the equator. On the map, island A near this parallel and island B near the equator look the same size. About what fraction of B''s real area is A''s?'
+        options: ['$\frac{4}{9}$', '$\frac{2}{3}$', '$\frac{3}{2}$', '$\frac{9}{4}$']
+        hint: 'How many times is this parallel stretched on the map? To keep shapes, what happens north–south? So how many times is area enlarged?'
+        explain: 'The parallel is as long as the equator on the map but really only $\frac{2}{3}$ as long, so east–west distances are stretched $\frac{3}{2}$ times; to keep shapes, north–south distances are stretched $\frac{3}{2}$ times too, and area is enlarged $\frac{3}{2}\times\frac{3}{2}=\frac{9}{4}$ times. The islands look the same size, so A''s real area is only $\frac{4}{9}$ of B''s. $\frac{2}{3}$ counts only the east–west stretch; $\frac{3}{2}$ and $\frac{9}{4}$ are enlargement factors that make A the larger island, the wrong way round.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Ac-V-2]
+    text:
+      zh-tw:
+        stem: '下列哪一張地圖屬於主題地圖？'
+        options: ['一張只用大小不同的圓表示各地稻米產量的分布圖，其他只畫海岸線和河流作為底圖', '一張畫出等高線、河流、聚落與道路的地形圖', '一張同時畫出海岸、山脈、河流、城鎮和道路，供一般查詢用的區域圖', '一張比例尺較小、涵蓋整個大區域，畫出地形、河川和城鎮的參考圖']
+        hint: '普通地圖同時畫出許多種事物；主題地圖突顯一個主題。比例尺大小決定的是範圍和詳細程度，不是地圖的種類。'
+        explain: '稻米產量分布圖只突顯「產量」這一個主題，海岸和河流只是幫助定位的底圖，所以是主題地圖。(2) 地形圖同時畫出地形、河流、聚落和道路，是常見的普通地圖。(3) 同時畫出許多種事物、供一般查詢，是普通地圖。(4) 比例尺較小只表示範圍大、內容簡略；它仍同時畫出地形、河川和城鎮供參考，是普通地圖。'
+      en:
+        stem: 'Which of these maps is a thematic map?'
+        options: ['A map showing rice output in each place only by circles of different sizes, with just the coastline and rivers as a base map', 'A topographic map showing contours, rivers, settlements and roads', 'A regional map showing coasts, mountains, rivers, towns and roads together, for general reference', 'A small-scale reference map covering a whole large region, showing relief, rivers and towns']
+        hint: 'A general map shows many kinds of features at once; a thematic map brings out one theme. The scale decides the area and the detail, not the type of map.'
+        explain: 'The rice-output map brings out one theme, output, and the coast and rivers are only a base map for finding places, so it is a thematic map. (2) A topographic map shows relief, rivers, settlements and roads together: a common general map. (3) Showing many kinds of features for general reference makes it a general map. (4) A small scale only means a large area drawn simply; it still shows relief, rivers and towns together for reference, so it is a general map.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Ac-V-3]
+    verify: m_geography_s116_maps_contours:mc_peak
+    text:
+      zh-tw:
+        stem: '示意：一張等高距為50公尺的地形圖上，某座山的山頂被一圈標示350公尺的封閉等高線圍住，圈內沒有其他等高線。山頂的海拔最可能是多少？'
+        options: ['340公尺', '372公尺', '400公尺', '425公尺']
+        hint: '山頂在350公尺那圈的裡面，所以比350公尺高。如果它達到下一條等高線的高度，圈內會出現什麼？'
+        explain: '山頂被350公尺的封閉等高線圍住，往內升高，所以比350公尺高。等高距50公尺，下一條等高線是400公尺；圈內沒有其他等高線，表示山頂沒有達到400公尺。所以山頂在350到400公尺之間，372公尺符合。340公尺比圍住它的等高線還低；400公尺和425公尺都達到了400公尺，圈內就該有一條400公尺的等高線。'
+      en:
+        stem: 'Illustrative: on a topographic map with a contour interval of 50 metres, a summit is enclosed by a closed contour marked 350 metres, with no other contour inside it. What is the summit''s elevation most likely to be?'
+        options: ['340 metres', '372 metres', '400 metres', '425 metres']
+        hint: 'The summit is inside the 350 metre loop, so it is higher than 350 metres. If it reached the height of the next contour, what would appear inside the loop?'
+        explain: 'The summit is inside the closed 350 metre contour and the land rises inwards, so it is above 350 metres. With a 50 metre interval the next contour is 400 metres, and since there is no other contour inside the loop, the summit does not reach 400 metres. So it is between 350 and 400 metres, and 372 metres fits. 340 metres is lower than the contour around it; 400 and 425 metres both reach 400 metres, so a 400 metre contour would have to appear inside the loop.'
+    answer: 1
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:Ac-V-3]
+    verify: m_geography_s116_maps_contours:mc_gradient
+    text:
+      zh-tw:
+        stem: '示意：比例尺1:10000的地形圖上，一條通往山頂觀景臺的石階步道，從120公尺等高線上的甲點，通到270公尺等高線上的乙點，圖上的水平距離是3公分。由甲到乙，平均每水平前進100公尺升高約幾公尺？'
+        options: ['5公尺', '15公尺', '50公尺', '150公尺']
+        hint: '先用比例尺把3公分換成實際的水平距離（公尺），再用高度差除以它。'
+        explain: '水平距離：$3\times10000=30000$ 公分，即300公尺。高度差：$270-120=150$ 公尺。平均坡度 $\frac{150}{300}=0.5$，每水平前進100公尺升高 $100\times0.5=50$ 公尺。5公尺是把水平距離錯算成3000公尺；15公尺是錯算成1000公尺；150公尺是總共升高的量，沒有除以水平距離。'
+      en:
+        stem: 'Illustrative: on a 1:10000 topographic map, a stone stairway up to a hilltop lookout runs from point A on the 120 metre contour to point B on the 270 metre contour, over a horizontal map distance of 3 centimetres. From A to B, about how many metres does it rise, on average, for every 100 metres horizontally?'
+        options: ['5 metres', '15 metres', '50 metres', '150 metres']
+        hint: 'First use the scale to turn the 3 centimetres into a real horizontal distance in metres, then divide the height difference by it.'
+        explain: 'Horizontal distance: $3\times10000=30000$ centimetres, that is 300 metres. Height difference: $270-120=150$ metres. The average gradient is $\frac{150}{300}=0.5$, so it rises $100\times0.5=50$ metres for every 100 metres horizontally. 5 metres takes the horizontal distance as 3000 metres; 15 metres takes it as 1000 metres; 150 metres is the total rise, not divided by the horizontal distance.'
+    answer: 2
+
+  - id: q7@1
+    type: multi
+    origin: original
+    codes: [geo:Ac-V-2, geo:Ac-V-3]
+    text:
+      zh-tw:
+        stem: '關於等高線圖與暈渲圖的判讀，下列敘述哪些正確？（多選）'
+        options: ['等高線彎成V字、尖端指向低處的地方，是山脊', '同一張地形圖上，等高線越密的地方，坡度越緩', '暈渲圖不標數字，無法直接讀出某一點的海拔', '假設光從北方照來，面向南方的山坡在暈渲圖上較暗', '同一張地形圖上，相鄰兩條等高線的高度差會隨地點改變']
+        hint: '想一想沿著等高線走的人怎麼繞過山脊；再想暈渲圖的亮暗表示的是什麼。'
+        explain: '(1) 山脊比兩旁高，沿等高線保持高度，要沿著脊往低處走到脊降到同一高度的地方才跨過去，尖端指向低處。(3) 暈渲圖只用亮暗表示山坡的面向，沒有高度數值，要靠等高線等資料才能讀出海拔。(4) 面向南方的坡背對北方來的光，所以較暗。(2) 錯：越密代表同樣的高度差擠在較短的水平距離內，坡越陡。(5) 錯：同一張圖的等高距固定，相鄰兩條等高線的高度差處處相同。答案是 (1)(3)(4)。'
+      en:
+        stem: 'Which of these statements about reading contour maps and hillshade are correct? (multiple answers)'
+        options: ['Where contours bend into a V pointing downhill, there is a ridge', 'On one topographic map, the closer the contours, the gentler the slope', 'A hillshade shows no numbers, so you cannot read a point''s elevation from it directly', 'If the light comes from the north, south-facing slopes are darker on a hillshade', 'On one topographic map, the height difference between neighbouring contours changes from place to place']
+        hint: 'Think how someone walking along a contour gets round a ridge; then think what light and dark on a hillshade stand for.'
+        explain: '(1) A ridge is higher than either side, so keeping your height along a contour means walking downhill along the ridge until its crest falls to your height, and crossing there: the V points downhill. (3) A hillshade shows only which way slopes face, by light and dark; it has no heights, so you need contours or other data to read elevation. (4) South-facing slopes face away from light coming from the north, so they are darker. (2) is wrong: closer contours pack the same height difference into a shorter horizontal distance, so the slope is steeper. (5) is wrong: the contour interval is fixed on one map, so neighbouring contours always differ by the same height. The answer is (1)(3)(4).'
+    answer: [0, 2, 3]
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Ac-V-2, geo:Ac-V-3]
+    verify: m_geography_s116_maps_contours:mc_symbols
+    text:
+      zh-tw:
+        stem: '示意圖、示意數據：上圖是一個湖泊周圍聚落的等級符號圖。圖例的小圓代表人口未滿5000人，中圓代表5000人以上、未滿20000人，大圓代表20000人以上；甲聚落的符號已經畫好。乙聚落有12000人，丙聚落有3500人。請把上圖描在紙上，在乙、丙兩點畫出正確的符號。（非選擇題，3分）'
+        explain: '先用圖例把人口分級：12000人在「5000人以上、未滿20000人」，畫中圓；3500人「未滿5000人」，畫小圓。符號的形狀、大小要和圖例一致，圓心畫在聚落的點上：地圖畫圖題的形狀、大小和位置都是答案的一部分。'
+      en:
+        stem: 'Schematic, illustrative data: the map above is a graduated-symbol map of settlements around a lake. In the legend a small circle stands for under 5000 people, a medium circle for 5000 or more but under 20000, and a large circle for 20000 or more; settlement A already has its symbol. Settlement B has 12000 people and settlement C has 3500. Trace the map onto paper and draw the correct symbols at points B and C. (Written item, 3 points.)'
+        explain: 'First use the legend to classify each population: 12000 people is "5000 or more but under 20000", so a medium circle; 3500 is "under 5000", so a small circle. The symbol must match the legend''s shape and size, centred on the settlement''s point: in a map-drawing item, shape, size and position are all part of the answer.'
+    rubric:
+      criteria:
+        - id: class-b
+          points: 1
+          text:
+            zh-tw: '乙點畫的是中圓（12000人屬於「5000人以上、未滿20000人」）。'
+            en: 'Draws a medium circle at B (12000 people is "5000 or more but under 20000").'
+        - id: class-c
+          points: 1
+          text:
+            zh-tw: '丙點畫的是小圓（3500人屬於「未滿5000人」）。'
+            en: 'Draws a small circle at C (3500 people is "under 5000").'
+        - id: match
+          points: 1
+          text:
+            zh-tw: '兩個符號的形狀、大小都和圖例的圓一致，圓心落在乙、丙的點上，不是畫在附近。'
+            en: 'Both symbols match the legend circles in shape and size, centred on points B and C rather than just near them.'
+    model:
+      zh-tw: '乙：12000人屬於「5000人以上、未滿20000人」，在乙點畫一個和圖例中圓一樣大的圓，圓心在乙點上。丙：3500人屬於「未滿5000人」，在丙點畫一個和圖例小圓一樣大的圓，圓心在丙點上。'
+      en: 'B: 12000 people is "5000 or more but under 20000", so draw a circle the size of the legend''s medium circle, centred on point B. C: 3500 people is "under 5000", so draw a circle the size of the legend''s small circle, centred on point C.'
