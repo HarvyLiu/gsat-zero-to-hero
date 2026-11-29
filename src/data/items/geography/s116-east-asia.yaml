@@ -1,0 +1,204 @@
+# Practice items for geography/s116-east-asia (116 sprint: 地Cb-Ⅴ-1~4 and 田野實察（二）: the setting and
+# cultural landscape of the East Asian cultural sphere, economic rise and transition, population and
+# environmental problems, competition and cooperation, and a home-area field study).
+# All original; invented numbers are labelled 示意 / illustrative in the stem. Settings differ from the
+# worked examples: q2 is an old town on the Korean Peninsula (the opening turn is an old street in Taiwan), q3 is an
+# employment-structure table (the chapter's figure is a coloured relay diagram), q6 uses shipbuilding and
+# steel (the figure uses chips, the TryIt cars and engineers), q7 is an old-street inquiry (the chapter uses
+# place names), q8 compares the child shares of two villages in the same year and asks for a pull factor (the
+# Dingkeng Predict follows one village's older-people share over ten years).
+# Computed keys (q3, q8) are recomputed by harness/checks/m_geography_s116_east_asia.py; conceptual keys
+# (q-turn, q-dust, q1, q2, q4, q5, q6, q7) have an explain that refutes every other option.
+chapter: geography/s116-east-asia
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Cb-V-1]
+    text:
+      zh-tw:
+        stem: '你在臺灣一條老街上散步，記下四個景象。哪一項最不能拿來說明東亞文化圈的擴散？'
+        options: ['廟門上用漢字寫的匾額', '供奉佛像的佛寺', '小吃店裡用筷子吃米飯', '街角的國際速食連鎖店']
+        hint: '東亞文化圈共享的是哪些長期在區域內傳播的特色？哪一項是近代才從區域外傳進來的？'
+        explain: '東亞文化圈長期共享漢字、儒家思想、經由中國傳入的佛教，以及種稻、吃米飯、用筷子的生活。(1) 漢字匾額來自漢字的傳播；(2) 佛寺來自經由中國傳入、使用漢字佛經的佛教；(3) 筷子和米飯是共同的飲食生活：三者都是文化圈擴散留下的文化景觀。(4) 國際速食連鎖店是近代才由東亞以外傳進來的，不是區域內長期傳播的結果，所以最不能拿來說明。'
+      en:
+        stem: 'Walking down an old street in Taiwan, you note four sights. Which one is the least able to show the spread of the East Asian cultural sphere?'
+        options: ['A temple gate board written in Chinese characters', 'A Buddhist temple', 'A food stall where people eat rice with chopsticks', 'An international fast-food chain on the corner']
+        hint: 'Which traits has the East Asian cultural sphere shared and spread within the region for a long time? Which sight came from outside the region only recently?'
+        explain: 'The East Asian cultural sphere has long shared Chinese characters, Confucian thought, Buddhism as it came through China, and a life of growing and eating rice with chopsticks. (1) The board comes from the spread of Chinese characters; (2) the temple comes from Buddhism as it arrived through China with scriptures in Chinese characters; (3) chopsticks and rice are the shared way of eating: all three are cultural landscapes left by the spread of the sphere. (4) The international fast-food chain came from outside East Asia only recently and was not spread within the region over a long time, so it shows the spread least.'
+    answer: 3
+
+  - id: q-dust@1
+    type: single
+    origin: original
+    codes: [geo:Cb-V-3]
+    text:
+      zh-tw:
+        stem: '亞洲內陸的沙漠位在大陸的西北部。冬、春季揚起的沙塵，主要會隨什麼風、吹向哪裡？'
+        options: ['隨冬季季風由內陸吹向海洋，往東南吹到朝鮮半島、日本列島與臺灣', '隨夏季季風由海洋吹向內陸，往西北吹回亞洲內陸', '隨冬季季風由海洋吹向內陸，往西北吹到沙漠更深處', '沙塵顆粒太重，只落在沙漠附近，不會影響其他地方']
+        hint: '冬季時，大陸和海洋哪一邊比較冷、形成高壓？風由高壓吹向哪裡？'
+        explain: '冬季大陸冷，形成高壓，季風由陸地吹向海洋。沙漠在西北，所以沙塵往東南吹，越過大陸東部和海洋，到朝鮮半島、日本列島與臺灣。(2) 錯：夏季季風才由海洋吹向陸地，而且題目問的是冬、春季。(3) 錯：冬季季風的方向是由陸地吹向海洋，不是由海洋吹向內陸。(4) 錯：沙塵會隨風傳送到很遠的地方，所以才需要跨國合作。'
+      en:
+        stem: 'The deserts of inland Asia lie in the north-west of the continent. Dust raised in winter and spring is carried mainly by which wind, and towards where?'
+        options: ['By the winter monsoon from the interior to the sea, south-east to the Korean Peninsula, the Japanese islands and Taiwan', 'By the summer monsoon from the sea to the interior, north-west back into inland Asia', 'By the winter monsoon from the sea to the interior, north-west deeper into the desert', 'Dust grains are too heavy and fall near the desert, affecting nowhere else']
+        hint: 'In winter, is the continent or the sea colder and under high pressure? Which way does the wind blow from high pressure?'
+        explain: 'In winter the continent is cold and builds high pressure, so the monsoon blows from land to sea. The desert is in the north-west, so the dust goes south-east, across the east of the continent and the sea, to the Korean Peninsula, the Japanese islands and Taiwan. (2) is wrong: the summer monsoon is the one that blows from sea to land, and the question is about winter and spring. (3) is wrong: the winter monsoon blows from land to sea, not from sea to the interior. (4) is wrong: dust travels far on the wind, which is why cross-border cooperation is needed.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Cb-V-1]
+    text:
+      zh-tw:
+        stem: '東亞文化圈的共同特色，大多分布在東亞，較少越出這個範圍。下列哪一項最能說明它形成的環境背景？'
+        options: ['西有高原與沙漠、東臨廣大的海洋，對外往來困難，區域內部往來較方便', '全區都是熱帶雨林氣候，所以各地自然發展出相同的文化', '區域內部有高山阻隔，各地彼此隔絕，所以各自發展出相同的文化', '東亞位在世界交通的中心，四面八方的文化都在這裡融合']
+        hint: '文化要傳得開，需要往來方便；要留在一個範圍裡，邊緣需要什麼？'
+        explain: '大陸西南有高原、西北有沙漠，東邊是廣大的太平洋，往外交通困難；區域內部可以走陸路，到日本列島也只要渡過不寬的海。所以文化從核心向四周擴散，共同特色多半留在這個範圍裡。(2) 錯：東亞的季風氣候夏雨冬乾，並不是熱帶雨林氣候；而且環境只說明文化可能在哪裡生根，相同的文化還要靠往來傳播。(3) 錯：彼此隔絕的地方無法互相傳播，不會共享同一套文化。(4) 錯：東亞的外圍被高原、沙漠和大洋包圍，文化主要在區域內傳播，不是各方文化的交會處。'
+      en:
+        stem: 'Most of the shared traits of the East Asian cultural sphere are found in East Asia and seldom beyond it. Which statement best explains the environmental setting in which it formed?'
+        options: ['Plateau and desert to the west and a wide ocean to the east make outside contact hard and contact within the region easier', 'The whole region has a tropical rainforest climate, so every place naturally developed the same culture', 'High mountains inside the region cut places off from each other, so each developed the same culture', 'East Asia is the hub of world transport, where cultures from every direction mix']
+        hint: 'For a culture to spread, contact must be easy; for it to stay within an area, what must its edges be like?'
+        explain: 'The continent has a plateau to the south-west, a desert to the north-west and the wide Pacific to the east, so travel out of the region is hard; within it you can go over land, and the Japanese islands need only a narrow sea crossing. So culture spread out from the core, and most shared traits stayed in this area. (2) is wrong: East Asia''s monsoon climate has wet summers and dry winters, not a tropical rainforest climate; and the environment only says where a culture could take root, while sharing it needs contact. (3) is wrong: places cut off from each other cannot pass culture on, so they would not share one culture. (4) is wrong: East Asia is ringed by plateau, desert and ocean, and its culture spread mainly within the region; it is not a meeting point of cultures from every direction.'
+    answer: 0
+
+  - id: q2@1
+    type: multi
+    origin: original
+    codes: [geo:Cb-V-1]
+    text:
+      zh-tw:
+        stem: '某生到朝鮮半島的一座古城觀察文化景觀。下列哪些景觀最能作為東亞文化圈擴散的證據？（多選）'
+        options: ['刻著漢字的古碑', '供奉孔子的廟宇', '收藏漢字佛經的佛寺', '近年新開的國際連鎖咖啡店', '有圓頂與宣禮塔的清真寺']
+        hint: '東亞文化圈共享哪幾項文化？哪些景觀是由區域外、經由別的路線傳進來的？'
+        explain: '(1) 漢字、(2) 儒家思想（孔子）、(3) 以漢字佛經傳播的佛教，都是東亞文化圈長期共享的特色，留在地表就成了文化景觀。(4) 錯：國際連鎖咖啡店是近代才由區域外傳進來的。(5) 錯：清真寺屬於伊斯蘭教，不是東亞文化圈由核心擴散出去的特色。答案是 (1)(2)(3)。'
+      en:
+        stem: 'A student observes cultural landscapes in an old town on the Korean Peninsula. Which of these best serve as evidence of the spread of the East Asian cultural sphere? (multiple answers)'
+        options: ['An old stone tablet carved in Chinese characters', 'A temple honouring Confucius', 'A Buddhist temple keeping scriptures in Chinese characters', 'An international coffee chain that opened recently', 'A mosque with a dome and minaret']
+        hint: 'Which traits does the East Asian cultural sphere share? Which landscapes came from outside the region, by other routes?'
+        explain: '(1) Chinese characters, (2) Confucian thought, and (3) Buddhism spread through scriptures in Chinese characters are all traits the sphere has long shared; left on the land, they are cultural landscapes. (4) is wrong: the international coffee chain came from outside the region only recently. (5) is wrong: a mosque belongs to Islam, which is not a trait spread out from the core of the East Asian cultural sphere. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Cb-V-2]
+    verify: m_geography_s116_east_asia:ea_structure
+    text:
+      zh-tw:
+        stem: '示意數據：下表是東亞甲、乙、丙三個經濟體同一年的就業人口結構（%），I、II、III分別是第一、二、三級產業。依本章所學，哪一個經濟體最可能最早起飛、轉型最久？$$\begin{array}{c|c|c|c}&\text{I}&\text{II}&\text{III}\\ \hline \text{甲}&28&37&35\\ \text{乙}&3&25&72\\ \text{丙}&10&33&57\end{array}$$'
+        options: ['甲', '乙', '丙', '三者同時起飛，無法比較']
+        hint: '起飛越早，就業人口越早離開哪一級產業？哪一級產業的比例會越高？'
+        explain: '起飛越早，就業人口越早離開第一級產業，第三級產業的比例也越高。乙的第一級只有3%，三者最低；第三級72%，三者最高，所以乙最早起飛、轉型最久。(1) 甲的第一級還有28%、第三級只有35%，是三者中最晚起飛的。(3) 丙介於兩者之間。(4) 錯：三者的結構差異很大，正好看得出起飛的先後。'
+      en:
+        stem: 'Illustrative data: the table gives the employment structure (%) of three East Asian economies A, B and C in the same year; I, II and III are primary, secondary and tertiary industry. From this chapter, which economy most likely took off first and has been changing longest?$$\begin{array}{c|c|c|c}&\text{I}&\text{II}&\text{III}\\ \hline \text{A}&28&37&35\\ \text{B}&3&25&72\\ \text{C}&10&33&57\end{array}$$'
+        options: ['A', 'B', 'C', 'All three took off together; they cannot be compared']
+        hint: 'The earlier the take-off, the earlier workers leave which industry? Which share is then larger?'
+        explain: 'The earlier an economy took off, the earlier its workers left primary industry, and the larger its tertiary share. B has only 3% in primary industry, the lowest of the three, and 72% in tertiary, the highest, so B took off first and has been changing longest. (1) A still has 28% in primary and only 35% in tertiary: it took off last. (3) C lies in between. (4) is wrong: the three structures differ widely, which is exactly what shows the order of take-off.'
+    answer: 1
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Cb-V-2]
+    text:
+      zh-tw:
+        stem: '東亞某經濟體的工資和地價上漲後，勞力密集的工廠紛紛移往工資較低的地區，原地卻沒有新的、附加價值較高的產業補上，就業機會減少。這種現象最適合用下列哪一個概念說明？'
+        options: ['產業空洞化', '聚集經濟', '規模經濟', '人口轉型']
+        hint: '工廠移走以後，原地有沒有新的產業補上？'
+        explain: '工廠外移，又沒有新的、附加價值更高的產業補上，原地的就業機會減少、生產能力流失，就是產業空洞化。(2) 錯：聚集經濟是相關的廠商聚在一起，共享勞力、技術與服務而降低成本，說的是聚集，不是外移。(3) 錯：規模經濟是產量越大、單位成本越低，和工廠外移後原地沒有補上無關。(4) 錯：人口轉型說的是出生率與死亡率的變化，不是產業的移動。'
+      en:
+        stem: 'In an East Asian economy, after wages and land prices rose, labour-intensive factories moved one after another to places with lower wages, and no new industry with higher value added filled the gap, so jobs were lost. Which concept best describes this?'
+        options: ['Industrial hollowing-out', 'Agglomeration economy', 'Economies of scale', 'Demographic transition']
+        hint: 'After the factories left, did new industry fill the gap?'
+        explain: 'When factories move out and no new, higher-value industry fills the gap, jobs and productive capacity are lost: this is industrial hollowing-out. (2) is wrong: an agglomeration economy is related firms clustering to share labour, technology and services and so cut costs; it is about clustering, not moving out. (3) is wrong: economies of scale mean lower unit costs at larger output, which has nothing to do with a gap left after factories move. (4) is wrong: the demographic transition is about birth and death rates, not about industry moving.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Cb-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：東亞某經濟體很早就工業化起飛，近年幼年人口的比例持續下降，老年人口的比例持續上升。下列哪一項最可能是它正面臨的問題？'
+        options: ['勞力短缺，醫療、長期照顧與退休金的負擔加重', '幼年人口太多，學校嚴重不足', '依賴人口減少，青壯年的扶養負擔變輕', '出生率和死亡率都很高，人口轉型才剛開始']
+        hint: '老年人口增加、幼年人口減少，青壯年人口和依賴人口會怎樣變化？'
+        explain: '幼年人口減少，將來進入工作年齡的人變少；老年人口增加，要照顧的人變多。工作的人少、依賴人口多，就會勞力短缺，醫療、長期照顧和退休金的負擔加重。(2) 錯：幼年人口的比例在下降，問題是孩子太少，不是太多。(3) 錯：老年人口增加使依賴人口變多，扶養負擔加重。(4) 錯：很早起飛的經濟體已走到人口轉型的後段，出生率和死亡率都低。'
+      en:
+        stem: 'Illustrative case: an East Asian economy industrialised and took off early, and in recent years the share of children keeps falling while the share of older people keeps rising. Which problem is it most likely facing?'
+        options: ['Labour shortages, and heavier costs of health care, long-term care and pensions', 'Too many children and a severe shortage of schools', 'Fewer dependants, so a lighter burden on people of working age', 'High birth and death rates, with the demographic transition only just beginning']
+        hint: 'With more older people and fewer children, how do the working-age population and the dependent population change?'
+        explain: 'Fewer children means fewer people reaching working age; more older people means more people to care for. With fewer workers and more dependants, labour runs short and the costs of health care, long-term care and pensions grow. (2) is wrong: the share of children is falling, so the problem is too few children, not too many. (3) is wrong: more older people means more dependants and a heavier burden. (4) is wrong: an economy that took off early has reached the late stage of the transition, with low birth and death rates.'
+    answer: 0
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [geo:Cb-V-4]
+    text:
+      zh-tw:
+        stem: '關於東亞國家間的競爭與合作，下列敘述哪些正確？（多選）'
+        options: ['兩國都發展造船業，爭取同一批海外訂單，彼此是競爭關係', '甲國的鋼鐵是乙國造船的原料，兩國在這一段互相依賴', '跨國的沙塵問題，只要受影響的國家管好境內的工廠就能解決', '同一對國家，在不同的事情上可以同時競爭又合作', '分析國家間的關係，應先判斷哪一方對，再找地理因素支持']
+        hint: '在生產鏈的同一段，還是上下游？跨國的問題，一國能單獨解決嗎？'
+        explain: '(1) 在同一段、爭取同樣的市場，是競爭。(2) 鋼鐵是造船的上游，兩國是上下游，互相依賴，是合作。(4) 同一對國家可以在一項產業上競爭，在另一段生產鏈上合作。(3) 錯：沙塵隨風跨國傳送，管好本地的工廠只處理本地的汙染源，外來的部分要靠上風處與下風處共同監測與減量。(5) 錯：問題探究要用位置、資源、航線與市場等地理因素分析，而不是先替某一方下結論。答案是 (1)(2)(4)。'
+      en:
+        stem: 'Which statements about competition and cooperation between East Asian states are correct? (multiple answers)'
+        options: ['Two states both build ships and seek the same overseas orders, so they compete', 'State A''s steel is a raw material for state B''s shipbuilding, so at this stage they depend on each other', 'Cross-border dust can be solved by the affected state alone controlling its own factories', 'The same pair of states can compete and cooperate at the same time, on different matters', 'To analyse relations between states, first decide which side is right, then find geographic factors to support it']
+        hint: 'Same stage of the chain, or upstream and downstream? Can one state solve a cross-border problem alone?'
+        explain: '(1) Same stage, same market: competition. (2) Steel is upstream of shipbuilding, so the two depend on each other: cooperation. (4) The same pair can compete in one industry and cooperate at another stage of a chain. (3) is wrong: dust crosses borders on the wind; controlling local factories deals only with local sources, and the part carried in needs joint monitoring and cuts by places upwind and downwind. (5) is wrong: an inquiry analyses geographic factors such as position, resources, routes and markets, rather than first reaching a verdict for one side. The answer is (1)(2)(4).'
+    answer: [0, 1, 3]
+
+  - id: q7@1
+    type: multi
+    origin: original
+    codes: [geo:field-2]
+    text:
+      zh-tw:
+        stem: '某小組要在家鄉做田野實察，探究「老街的店家為什麼越來越少」。下列哪些做法適合？（多選）'
+        options: ['訪談老街的店家與居民', '比較不同年代的地圖或照片，看店家的分布怎麼改變', '查詢戶政機關公布的村里人口統計，看人口有沒有減少', '只引用一則別的縣市老街的新聞，就寫出結論', '先寫好結論，再只挑選支持結論的資料']
+        hint: '田野實察的步驟是什麼？哪些資料來自家鄉本身，而且能檢驗解釋？'
+        explain: '(1) 訪談可以到現場確認原因；(2) 不同年代的地圖或照片記錄了過去，能和現在比較；(3) 村里人口統計記錄人口的變化，人口減少可能是店家減少的原因之一：三者都適合。(4) 錯：別的縣市的一則新聞不是家鄉的資料，也只有一個來源，不能代替實地觀察。(5) 錯：田野實察是由問題出發蒐集資料、分析後才提出結論，先寫結論再挑資料，就無法檢驗解釋。答案是 (1)(2)(3)。'
+      en:
+        stem: 'A group is doing a field study in its home area on the question "why are there fewer and fewer shops on the old street?" Which of these steps are suitable? (multiple answers)'
+        options: ['Interviewing the shopkeepers and residents of the old street', 'Comparing maps or photos from different years to see how the shops have changed', 'Looking up the village population statistics from the household registration office to see whether the population has fallen', 'Citing one news story about an old street in another county and writing the conclusion from it', 'Writing the conclusion first, then choosing only the data that support it']
+        hint: 'What are the steps of a field study? Which data come from the home area itself and can test an explanation?'
+        explain: '(1) Interviews confirm causes on site; (2) maps or photos from different years record the past and can be compared with today; (3) village population statistics record population change, and a falling population may be one cause of fewer shops: all three are suitable. (4) is wrong: one news story from another county is not data about the home area and is a single source; it cannot replace observation on site. (5) is wrong: a field study starts from a question, collects and analyses data, and only then concludes; choosing data to fit a ready-made conclusion cannot test the explanation. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:field-2, geo:Cb-V-3]
+    verify: m_geography_s116_east_asia:ea_village_written
+    text:
+      zh-tw:
+        stem: '示意數據：今年同一個鄉鎮裡，靠近新設工業區的「新庄里」有3200人，其中0到14歲640人；山邊的「石坑里」有900人，其中0到14歲72人。(1) 寫出算式，分別算出兩里幼年人口（0到14歲）占總人口的比例，以及新庄里比石坑里高了幾個百分點。(2) 用人口遷移的拉力，提出新庄里幼年人口比例較高的一個可能原因（30字以內）。（非選擇題，4分）'
+        explain: '新庄里 $\frac{640}{3200}=20\%$，石坑里 $\frac{72}{900}=8\%$，相差 $20-8=12$ 個百分點；比例的差要寫成百分點，不是12%。幼年人口多，表示有許多帶著孩子的年輕家庭：原因要寫出拉力，例如工業區的工作機會，並連到青壯年家庭移入。'
+      en:
+        stem: 'Illustrative data: this year, in one township, the village of Xinzhuang next to a new industrial park has 3200 people, 640 of them aged 0 to 14; the village of Shikeng at the foot of the hills has 900 people, 72 of them aged 0 to 14. (1) Showing your working, find the share of children (aged 0 to 14) in each village''s population, and by how many percentage points Xinzhuang''s is higher. (2) Using a pull factor of migration, give one possible reason why Xinzhuang''s child share is higher (at most 30 Chinese characters, or one short English sentence). (Written item, 4 points.)'
+        explain: 'Xinzhuang $\frac{640}{3200}=20\%$, Shikeng $\frac{72}{900}=8\%$, a gap of $20-8=12$ percentage points; a difference of shares is written in percentage points, not as 12%. Many children mean many young families: the reason must name a pull factor, such as jobs in the industrial park, and link it to young families moving in.'
+    rubric:
+      criteria:
+        - id: share-a
+          points: 1
+          text:
+            zh-tw: '寫出新庄里的算式與比例：$\frac{640}{3200}=20\%$。'
+            en: 'Shows the working and the share for Xinzhuang: $\frac{640}{3200}=20\%$.'
+        - id: share-b
+          points: 1
+          text:
+            zh-tw: '寫出石坑里的算式與比例：$\frac{72}{900}=8\%$。'
+            en: 'Shows the working and the share for Shikeng: $\frac{72}{900}=8\%$.'
+        - id: gap
+          points: 1
+          text:
+            zh-tw: '寫出新庄里高12個百分點（寫成「高12%」不給分）。'
+            en: 'States that Xinzhuang''s share is 12 percentage points higher (writing "12% higher" scores no point).'
+        - id: reason
+          points: 1
+          text:
+            zh-tw: '原因寫出拉力，並連到青壯年家庭移入，例如：工業區的工作機會吸引年輕家庭遷入。只寫「那裡孩子比較多」不給分。'
+            en: 'The reason names a pull factor and links it to young families moving in, for example: jobs in the industrial park draw young families. Only writing "there are more children there" scores no point.'
+    model:
+      zh-tw: '(1) 新庄里 $\frac{640}{3200}=20\%$，石坑里 $\frac{72}{900}=8\%$，新庄里高 $20-8=12$ 個百分點。(2) 工業區的工作機會是拉力，吸引年輕家庭遷入。'
+      en: '(1) Xinzhuang $\frac{640}{3200}=20\%$, Shikeng $\frac{72}{900}=8\%$, so Xinzhuang''s share is $20-8=12$ percentage points higher. (2) Jobs in the industrial park pull young families into the village.'

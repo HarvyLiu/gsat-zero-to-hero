@@ -1,0 +1,214 @@
+# Practice items for geography/s116-australia-new-zealand (116 sprint: 地Cd-Ⅴ-1~4: position and environment,
+# indigenous peoples and immigrant societies, industry and the role as a hub, native species and sustainability).
+# All original; invented numbers are labelled 示意 / illustrative in the stem. Settings differ from the worked
+# examples: q1 is a climograph table for a station (the chapter reads a climate map), q7 is a map-scale voyage
+# between two ports A and B (no voyage is worked in the chapter), q8 is the east coast of a fictional continent
+# at 15°N under the north-east trades, with a land-use part (the turn q-alps is the South Island under the
+# westerlies; the chapter works no windward case under the trades).
+# Computed keys (q1, q7) are recomputed by harness/checks/m_geography_s116_australia_new_zealand.py;
+# conceptual keys (q-turn, q-alps, q-invasive, q2–q6) have an explain that refutes every other option.
+chapter: geography/s116-australia-new-zealand
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Cd-V-1]
+    text:
+      zh-tw:
+        stem: '澳洲的人口和大城市主要分布在哪裡？'
+        options: ['東南部與西南部的沿海', '廣大的內陸', '北部的熱帶沿海', '全國各地平均分布']
+        hint: '想一想澳洲的內陸和北部各是什麼樣的氣候，哪裡的雨水較可靠、氣候較溫和。'
+        explain: '澳洲內陸大片是乾燥氣候，北部是夏雨冬乾的熱帶莽原氣候，東南部與西南部沿海氣候較溫和、雨水較可靠，人口和城市就集中在這兩段沿海。(2) 錯：內陸受副熱帶高壓控制，又在大分水嶺的背風側，乾燥少雨，人口稀少。(3) 錯：北部雖然夏季多雨，卻有很長的乾季，不是人口最集中的地方。(4) 錯：乾燥的內陸人口稀少，分布非常不平均。'
+      en:
+        stem: 'Where do most of Australia''s people and big cities live?'
+        options: ['On the south-east and south-west coasts', 'In the vast interior', 'On the tropical north coast', 'Spread evenly across the country']
+        hint: 'Think about the climate of the interior and of the north, and where the rain is more reliable and the climate milder.'
+        explain: 'Most of the interior has an arid climate and the north a tropical savanna climate with summer rain and a dry winter; the south-east and south-west coasts are milder with more reliable rain, so people and cities cluster there. (2) is wrong: the interior lies under the subtropical high and on the leeward side of the Great Dividing Range, so it is dry and thinly populated. (3) is wrong: the north has summer rain but a long dry season, and is not where people cluster. (4) is wrong: the dry interior has few people, so the distribution is very uneven.'
+    answer: 0
+
+  - id: q-alps@1
+    type: single
+    origin: original
+    codes: [geo:Cd-V-1]
+    text:
+      zh-tw:
+        stem: '紐西蘭南島位在中緯度，全年吹盛行西風，島上有南北延伸的南阿爾卑斯山。山地西側的甲和東側的乙，哪一邊雨比較多？'
+        options: ['甲側，西風在這裡被山地抬升，是迎風坡', '乙側，空氣越過山地後下沉，帶來較多的雨', '兩側一樣多，因為吹的是同一種風', '乙側，因為東側靠近赤道低壓帶']
+        hint: '風從哪一側吹來？空氣在哪一側被迫上升？'
+        explain: '西風由西向東吹，在甲側被山地抬升冷卻，形成地形雨，甲側是迎風坡，雨多。(2) 錯：空氣在乙側下沉增溫，水氣也大多已經降下，乙側是背風坡，比較乾燥。(3) 錯：同一種風在迎風坡上升、在背風坡下沉，兩側的雨量差很多。(4) 錯：南島在中緯度的西風帶，東西兩側的緯度相同，乾濕差異來自地形，不是赤道低壓帶。'
+      en:
+        stem: 'New Zealand''s South Island lies in the mid-latitudes, where the prevailing westerlies blow all year, and has the north–south Southern Alps. Which gets more rain, side A west of the mountains or side B east of them?'
+        options: ['Side A, where the westerlies are lifted by the mountains: the windward slope', 'Side B, where the air sinks after crossing the mountains and brings more rain', 'Both the same, since the same wind blows over both', 'Side B, because the east side is nearer the equatorial low']
+        hint: 'Which side does the wind come from? On which side is the air forced to rise?'
+        explain: 'The westerlies blow from west to east and are lifted and cooled by the mountains on side A, giving orographic rain: side A is the windward slope and gets more rain. (2) is wrong: the air sinks and warms on side B, with most of its moisture already fallen, so the leeward side B is drier. (3) is wrong: the same wind rises on the windward slope and sinks on the leeward slope, so rainfall differs greatly. (4) is wrong: the South Island is in the mid-latitude westerlies and both sides share one latitude; the wet–dry contrast comes from the relief, not the equatorial low.'
+    answer: 0
+
+  - id: q-invasive@1
+    type: single
+    origin: original
+    codes: [geo:Cd-V-4]
+    text:
+      zh-tw:
+        stem: '歐洲移民把兔子帶進澳洲以後，兔子的數量增加得非常快。最主要的原因是什麼？'
+        options: ['澳洲原本沒有兔子，缺少專門捕食牠的天敵，食物又充足', '澳洲的氣候比兔子的原產地寒冷，兔子更耐寒', '兔子是澳洲的特有種，本來就大量分布', '原生動物會讓出草地給兔子']
+        hint: '在原產地，是什麼把一個物種的數量壓住？到了一個從來沒有牠的地方，這些限制還在嗎？'
+        explain: '在原產地，天敵、疾病和競爭者會壓住兔子的數量；澳洲原本沒有兔子，也沒有專門捕食牠的天敵，草又多，這些限制都不在了，數量就快速增加。(2) 錯：數量暴增是因為少了天敵等限制，不是因為更冷。(3) 錯：兔子是歐洲移民帶進來的外來種，不是特有種。(4) 錯：兔子和原生動物搶食物，原生動物不會讓出草地。'
+      en:
+        stem: 'After European settlers brought rabbits to Australia, their numbers grew very fast. What was the main reason?'
+        options: ['Australia had no rabbits before, so it lacked predators specialised in them, and food was plentiful', 'Australia is colder than the rabbit''s homeland, and rabbits cope better with cold', 'Rabbits are endemic to Australia and were already widespread', 'Native animals left the pasture to the rabbits']
+        hint: 'In its homeland, what holds a species'' numbers down? In a place that never had it, are those limits still there?'
+        explain: 'In its homeland, predators, disease and competitors hold the rabbit''s numbers down; Australia had no rabbits and no predators specialised in them, and plenty of grass, so those limits were gone and numbers grew fast. (2) is wrong: the boom came from missing limits such as predators, not from cold. (3) is wrong: rabbits were introduced by European settlers; they are not endemic. (4) is wrong: rabbits competed with native animals for food; the natives did not give way.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Cd-V-1]
+    verify: m_geography_s116_australia_new_zealand:anz_climograph
+    text:
+      zh-tw:
+        stem: '示意數據：下表是某測站四個月份的月均溫（℃）與月降水量（毫米）。$$\begin{array}{c|c|c}\text{月份}&\text{月均溫}&\text{降水量}\\ \hline 1&24&10\\ 4&19&45\\ 7&13&170\\ 10&17&55\end{array}$$下列敘述何者正確？'
+        options: ['最冷月在7月，位在南半球；雨集中在冬季，屬溫帶地中海型氣候', '最熱月在7月，位在北半球', '表列月份中，最熱月與最冷月的月均溫相差 $7\ {}^{\circ}\mathrm{C}$', '雨集中在夏季，屬熱帶莽原氣候']
+        hint: '先找最熱月和最冷月在哪個月，判斷南北半球；再看雨下在那個半球的哪個季節。'
+        explain: '表列月份中1月最熱（24℃），7月最冷（13℃），最冷月在7月，所以位在南半球。南半球的冬季在7月前後，7月雨最多、1月最少，雨集中在冬季：夏乾冬雨、冬季溫和，是溫帶地中海型氣候。(2) 錯：7月是最冷月，不是最熱月；最冷月在7月表示是南半球。(3) 錯：$24-13=11$，相差 $11\ {}^{\circ}\mathrm{C}$，不是 $7\ {}^{\circ}\mathrm{C}$。(4) 錯：南半球的夏季在1月前後，1月幾乎不下雨，雨集中在冬季；而且7月只有13℃，不是全年高溫的熱帶氣候。'
+      en:
+        stem: 'Illustrative data: the table gives a station''s mean monthly temperature T (℃) and monthly rainfall R (mm) for four months M. $$\begin{array}{c|c|c}\text{M}&\text{T}&\text{R}\\ \hline 1&24&10\\ 4&19&45\\ 7&13&170\\ 10&17&55\end{array}$$Which statement is correct?'
+        options: ['The coldest month is July, so it is in the southern hemisphere; rain falls mainly in winter: Mediterranean climate', 'The warmest month is July, so it is in the northern hemisphere', 'Among the months listed, the warmest and coldest differ by $7\ {}^{\circ}\mathrm{C}$', 'Rain falls mainly in summer: tropical savanna climate']
+        hint: 'First find the warmest and coldest months to decide the hemisphere; then see in which of that hemisphere''s seasons the rain falls.'
+        explain: 'Among the months listed, January is warmest (24℃) and July coldest (13℃); the coldest month in July means the southern hemisphere. Southern winter is around July, and July is the wettest month while January is the driest, so rain falls mainly in winter: dry summers, wet mild winters, a Mediterranean climate. (2) is wrong: July is the coldest month, not the warmest, which puts the station in the southern hemisphere. (3) is wrong: $24-13=11$, a difference of $11\ {}^{\circ}\mathrm{C}$, not $7\ {}^{\circ}\mathrm{C}$. (4) is wrong: southern summer is around January, when almost no rain falls, so the rain is a winter rain; and July is only 13℃, so it is not a tropical climate hot all year.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Cd-V-1]
+    text:
+      zh-tw:
+        stem: '關於澳洲與紐西蘭的地形與地震，下列敘述何者正確？'
+        options: ['紐西蘭位在板塊的交界帶，地震頻繁，北島有火山', '澳洲大陸位在板塊的交界帶，所以東部的大分水嶺火山活動頻繁', '紐西蘭的地表經過長期風化侵蝕，大部分地勢低矮平緩', '兩地都遠離板塊交界，所以都很少地震']
+        hint: '地震和火山多集中在什麼地方？兩地哪一個在那裡？'
+        explain: '地震和火山多集中在板塊交界處。紐西蘭位在板塊的交界帶上，地震頻繁，北島有火山與溫泉。(2) 錯：澳洲大陸位在板塊的內部，地震與火山都少。(3) 錯：地勢低矮平緩、長期風化侵蝕的是澳洲大陸；紐西蘭的山地高峻。(4) 錯：紐西蘭就在板塊交界帶上，地震頻繁。'
+      en:
+        stem: 'Which statement about the landforms and earthquakes of Australia and New Zealand is correct?'
+        options: ['New Zealand lies on a zone where plates meet, with frequent earthquakes and volcanoes on the North Island', 'The Australian continent lies where plates meet, so the Great Dividing Range has frequent volcanic activity', 'New Zealand''s surface has been worn down by long weathering and erosion, so most of it is low and gentle', 'Both lie far from any plate boundary, so both have few earthquakes']
+        hint: 'Where do earthquakes and volcanoes cluster? Which of the two lies there?'
+        explain: 'Earthquakes and volcanoes cluster where plates meet. New Zealand lies on such a zone, with frequent earthquakes, and the North Island has volcanoes and hot springs. (2) is wrong: the Australian continent lies inside a plate and has few earthquakes and volcanoes. (3) is wrong: it is the Australian continent that is low and gentle after long weathering and erosion; New Zealand''s mountains are high and steep. (4) is wrong: New Zealand lies right on a zone where plates meet and has frequent earthquakes.'
+    answer: 0
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [geo:Cd-V-2]
+    text:
+      zh-tw:
+        stem: '關於澳洲與紐西蘭的原住民族與移民社會，下列敘述哪些正確？（多選）'
+        options: ['毛利人的祖先在歐洲人之前，就從太平洋的其他島嶼航海到紐西蘭定居', '懷唐伊條約的英文本與毛利文本對主權與土地的說法不同，種下了土地爭議', '紐西蘭以調查土地索賠，再以道歉、賠償或歸還土地的方式和解', '毛利語至今仍不是紐西蘭的官方語言', '澳洲至今仍實施白澳政策，限制非歐洲人移入']
+        hint: '回想紐西蘭衝突、和解、合作三個階段的例子，以及澳洲移民政策前後的改變。'
+        explain: '(1) 毛利人的祖先從太平洋的其他島嶼航海而來，在歐洲人之前很久就在紐西蘭定居。(2) 兩種文本對主權與土地的說法不同，土地爭議後來演變成戰爭。(3) 和解的作法包括調查毛利人依條約提出的土地索賠，再以道歉、賠償或歸還土地處理。(4) 錯：毛利語已經成為官方語言之一，這是和解的一部分。(5) 錯：白澳政策後來已經廢除，澳洲改採多元文化政策，亞洲移民逐漸增加。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Which of these statements about indigenous peoples and immigrant societies in Australia and New Zealand are correct? (multiple answers)'
+        options: ['The Māori''s ancestors sailed from other Pacific islands and settled New Zealand before the Europeans', 'The English and Māori texts of the Treaty of Waitangi said different things about sovereignty and land, sowing land disputes', 'New Zealand reconciles by investigating land claims and settling them with apologies, compensation or the return of land', 'Māori is still not an official language of New Zealand', 'Australia still keeps the White Australia policy, restricting non-European immigration']
+        hint: 'Recall the examples of New Zealand''s three stages, conflict, reconciliation and cooperation, and how Australia''s immigration policy changed.'
+        explain: '(1) The Māori''s ancestors sailed from other Pacific islands and settled New Zealand long before the Europeans. (2) The two texts said different things about sovereignty and land, and the land disputes later turned into war. (3) Reconciliation includes investigating Māori land claims under the treaty and settling them with apologies, compensation or the return of land. (4) is wrong: Māori has become one of the official languages, as part of reconciliation. (5) is wrong: the White Australia policy was abolished; Australia adopted multicultural policies and immigration from Asia grew. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Cd-V-3]
+    text:
+      zh-tw:
+        stem: '澳洲的礦產大量出口到東亞。下列哪一項最能說明這個流向？'
+        options: ['東亞經濟快速成長，需要大量的礦產與能源，而且經海運比歐洲近得多', '澳洲人口多、國內市場大，礦產用不完才出口', '澳洲與東亞之間有陸路相連，運費最低', '英國至今仍是澳洲最主要的市場，礦產先運到英國再轉往東亞']
+        hint: '從市場看：誰需要這些礦產？從距離看：哪個市場比較近，要用什麼方式運？'
+        explain: '東亞與東南亞的經濟快速成長，需要大量的礦產、能源與糧食，又比歐洲近得多，澳洲的主要貿易對象因此轉向亞太地區，礦產經海運往北運到東亞。(2) 錯：澳洲人口不多、國內市場小，正因如此產品才必須出口。(3) 錯：澳洲四周都是海，出口只能靠海運。(4) 錯：英國加入歐洲的經濟整合後，澳洲的主要市場已經轉向亞太地區。'
+      en:
+        stem: 'Australia exports large amounts of minerals to East Asia. Which best explains this flow?'
+        options: ['East Asia''s fast-growing economies need large amounts of minerals and energy, and are far nearer by sea than Europe', 'Australia has many people and a large home market, and exports only the minerals it cannot use', 'A land route links Australia and East Asia, making transport cheapest', 'Britain is still Australia''s main market, and minerals go to Britain first and then on to East Asia']
+        hint: 'Through markets: who needs these minerals? Through distance: which market is nearer, and how must goods travel?'
+        explain: 'The fast-growing economies of East and Southeast Asia need large amounts of minerals, energy and food and are far nearer than Europe, so Australia''s main partners shifted to the Asia-Pacific and minerals go north to East Asia by sea. (2) is wrong: Australia has few people and a small home market, which is exactly why products must be exported. (3) is wrong: Australia is surrounded by sea, so exports can only go by sea. (4) is wrong: after Britain joined European economic integration, Australia''s main markets shifted to the Asia-Pacific.'
+    answer: 0
+
+  - id: q5@1
+    type: multi
+    origin: original
+    codes: [geo:Cd-V-3]
+    text:
+      zh-tw:
+        stem: '下列哪些敘述可以說明澳洲「從孤立到樞紐」？（多選）'
+        options: ['鄰近的東亞與東南亞成為重要的市場，以及移民、留學生的來源', '澳洲的經緯度改變了，使它更靠近亞洲', '主要的貿易對象從遠在歐洲的英國轉向亞太地區', '位在印度洋與太平洋之間，一邊連接亞洲，一邊連接南太平洋', '內陸乾燥，使人口平均分布在全國各地']
+        hint: '「孤立」和「樞紐」都是相對位置：相對於誰？哪些敘述講的是和其他地方的關係改變了？'
+        explain: '(1)(3) 往來的對象從遙遠的英國轉向鄰近的亞洲，相對位置從孤立變成樞紐。(4) 位在兩大洋之間，連接亞洲與南太平洋，是樞紐角色的基礎。(2) 錯：絕對位置（經緯度）沒有改變，改變的是相對位置。(5) 錯：內陸乾燥使人口集中在東南與西南沿海，分布很不平均，而且這和孤立或樞紐無關。答案是 (1)(3)(4)。'
+      en:
+        stem: 'Which of these statements explain how Australia went "from isolation to hub"? (multiple answers)'
+        options: ['Nearby East and Southeast Asia became key markets and sources of immigrants and students', 'Australia''s latitude and longitude changed, bringing it nearer Asia', 'Its main trading partner shifted from distant Britain to the Asia-Pacific', 'It lies between the Indian and Pacific Oceans, linking Asia on one side and the South Pacific on the other', 'Its dry interior spreads people evenly across the country']
+        hint: '"Isolated" and "hub" are both relative positions: relative to whom? Which statements describe a change in relations with other places?'
+        explain: '(1)(3) The main partners shifted from distant Britain to nearby Asia, so the relative position changed from isolation to hub. (4) Lying between two oceans, linking Asia and the South Pacific, underpins its role as a hub. (2) is wrong: the absolute position (latitude and longitude) has not changed; the relative position has. (5) is wrong: the dry interior makes people cluster on the south-east and south-west coasts, very unevenly, and this has nothing to do with isolation or hub. The answer is (1)(3)(4).'
+    answer: [0, 2, 3]
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [geo:Cd-V-4]
+    text:
+      zh-tw:
+        stem: '關於澳洲與紐西蘭的原生物種與環境永續，下列敘述哪些正確？（多選）'
+        options: ['長期與其他大陸隔離，演化出許多特有種', '外來種到了沒有天敵的環境，可能快速擴散，排擠原生物種', '嚴格的邊境檢疫，可以防止新的外來種進入', '所有外來物種都應該清除，包括綿羊、牛與小麥', '外來種一旦開始防治，數量很快就會回到零']
+        hint: '想一想隔離、天敵與外來種擴散的關係，以及示意圖中開始防治以後的數量變化。'
+        explain: '(1) 長期隔離讓澳洲與紐西蘭有許多特有種，例如有袋類和不會飛的鳥類。(2) 沒有天敵等限制，外來種可能失控擴散，排擠或捕食原生物種。(3) 預防是第一步，嚴格的邊境檢疫能擋住新的外來種。(4) 錯：綿羊、牛和小麥也是外來的，卻是重要的產業；要處理的是失控擴散、傷害原生物種的外來種。(5) 錯：外來種一旦擴散開來就很難完全清除，防治後數量下降，卻不一定回到零。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Which of these statements about native species and sustainability in Australia and New Zealand are correct? (multiple answers)'
+        options: ['Long isolation from other continents let many endemic species evolve', 'An introduced species in a place without predators may spread fast and crowd out native species', 'Strict border biosecurity can keep new introduced species out', 'All introduced species should be removed, including sheep, cattle and wheat', 'Once control of an introduced species starts, its numbers soon return to zero']
+        hint: 'Think about how isolation, predators and the spread of introduced species are linked, and how the numbers changed after control started in the illustrative graph.'
+        explain: '(1) Long isolation gave Australia and New Zealand many endemic species, such as marsupials and flightless birds. (2) Without limits such as predators, an introduced species may spread out of control and crowd out or eat native species. (3) Prevention comes first: strict border biosecurity keeps new species out. (4) is wrong: sheep, cattle and wheat were introduced too and are major industries; what must be dealt with are species that spread out of control and harm native ones. (5) is wrong: once an introduced species has spread it is very hard to remove completely; control lowers its numbers but not necessarily to zero. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [geo:Cd-V-3]
+    verify: m_geography_s116_australia_new_zealand:anz_voyage
+    text:
+      zh-tw:
+        stem: '示意數據：一張比例尺1:30000000的地圖上，礦產出口港甲到進口港乙的海上航線長9公分。一艘貨輪平均每天航行600公里，從甲港到乙港約需幾天？'
+        options: ['4.5天', '45天', '0.45天', '2.7天']
+        hint: '先用比例尺把圖上的公分換成實際的公里，再除以每天航行的距離。'
+        explain: '實際距離是 $9\times30000000=270000000$ 公分，也就是2700公里；$2700\div600=4.5$，約需4.5天。(2) 錯：把公分換成公里時少除了10，距離變成27000公里。(3) 錯：把公分換成公里時多除了10，距離變成270公里。(4) 錯：2.7是以千公里為單位的距離（2700公里），還沒有除以每天的航程。'
+      en:
+        stem: 'Illustrative data: on a map at a scale of 1:30000000, the sea route from mineral export port A to import port B is 9 cm long. A freighter averages 600 km a day. About how many days does the voyage from A to B take?'
+        options: ['4.5 days', '45 days', '0.45 days', '2.7 days']
+        hint: 'First use the scale to turn map centimetres into real kilometres, then divide by the distance sailed per day.'
+        explain: 'The real distance is $9\times30000000=270000000$ cm, which is 2700 km; $2700\div600=4.5$, so about 4.5 days. (2) is wrong: it divides by 10 too few times when converting centimetres to kilometres, giving 27000 km. (3) is wrong: it divides by 10 once too often, giving 270 km. (4) is wrong: 2.7 is the distance in thousands of kilometres (2700 km), not yet divided by the daily run.'
+    answer: 0
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Cd-V-1]
+    text:
+      zh-tw:
+        stem: '示意圖：上圖是北半球戊大陸的東岸，北緯15°的緯線穿過這裡，靠近海岸有一條南北走向的山脈；丙在山脈東側的沿海，丁在山脈西側的內陸。請把上圖描在紙上作答：(1) 在海上畫一個箭頭，表示這一帶近地面的盛行風；(2) 在丙、丁中圈出年雨量較多的一地；(3) 丁一帶較適合集約農牧還是粗放牧業？用20字以內寫出理由。（非選擇題，4分）'
+        explain: '北緯15°在0°到30°之間，吹信風；北半球的信風是東北信風，從海上由東北吹向西南。信風在山脈東側被抬升，丙在迎風坡，形成地形雨，雨較多；丁在山脈西側的背風側，空氣下沉，較乾燥。本章澳洲的雨量與土地利用示意圖顯示，雨越少，土地利用就從集約農牧換成粗放牧業，所以雨少的丁一帶較適合粗放牧業。'
+      en:
+        stem: 'Schematic: the figure above is the east coast of continent E in the northern hemisphere, crossed by the parallel of 15°N, with a north–south mountain range near the coast; C is on the coast east of the range and D inland west of it. Trace the figure onto paper and answer on it: (1) draw an arrow over the sea for the prevailing surface wind here; (2) circle whichever of C and D gets more rain a year; (3) is the area around D better suited to intensive farming or extensive grazing? Give the reason in at most 20 Chinese characters, or one short English sentence. (Written item, 4 points.)'
+        explain: '15°N lies between 0° and 30°, in the trade winds; in the northern hemisphere these are the north-east trades, blowing from the sea from north-east to south-west. They are lifted on the east side of the range, where C lies: C is on the windward slope and gets orographic rain, so more rain; D, on the leeward west side, has sinking air and is drier. The chapter''s schematic of rainfall and land use in Australia shows that as rain falls off, land use changes from intensive farming to extensive grazing, so the drier area around D is better suited to extensive grazing.'
+    rubric:
+      criteria:
+        - id: arrow
+          points: 1
+          text:
+            zh-tw: '箭頭畫在海上，由東北（或東方）指向西南（或西方），朝向陸地與山脈。'
+            en: 'The arrow is over the sea and points from the north-east (or east) towards the south-west (or west), onto the land and the range.'
+        - id: circle
+          points: 1
+          text:
+            zh-tw: '圈出的是丙，不是丁。'
+            en: 'C is circled, not D.'
+        - id: land-use
+          points: 2
+          text:
+            zh-tw: '答粗放牧業，理由寫出丁在背風側（或空氣越山下沉）而雨少；只寫「粗放牧業」沒有理由，或只寫「離海遠」，只得1分。'
+            en: 'Answers extensive grazing, with the reason that D is on the leeward side (or the air sinks after crossing the range) and gets little rain; "extensive grazing" with no reason, or only "far from the sea", scores 1 point.'
+    model:
+      zh-tw: '(1) 海上畫一個由東北指向西南的箭頭。(2) 圈丙。(3) 粗放牧業：丁在背風側，空氣下沉，雨少。'
+      en: '(1) An arrow over the sea pointing from north-east to south-west. (2) Circle C. (3) Extensive grazing: D is on the leeward side, where the air sinks and little rain falls.'

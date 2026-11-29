@@ -1,0 +1,216 @@
+# Practice items for geography/s116-southeast-south-asia (116 sprint: 地Cc-Ⅴ-1~4: the setting of East–West
+# contact, many-layered cultural landscapes, economic development and change, ASEAN and South Asia's emerging
+# economies). All original; invented numbers are labelled 示意 / illustrative in the stem. Settings differ from
+# the worked examples: q1 is a stopover island off the Indian Peninsula (the chapter uses the Strait of
+# Malacca), q3 is a South Asian station with a pre-monsoon heat peak (the chapter's stations A and B are a
+# rainforest island and a mainland monsoon station), q4 is a street of guild halls, shop signs and a clock
+# tower (the TryIt is a mosque, a monastery, a Mazu temple, a church and a stilt house), q6 compares three
+# countries in one year (the figure follows country A over six years), q-range asks for the size of a
+# rainforest station's annual range before the reveal gives its data, q8 is a
+# written item on outsourced IT services (the chapter's diagram only names the flows).
+# Computed keys (q3, q6) are recomputed by harness/checks/m_geography_s116_southeast_south_asia.py;
+# conceptual keys (q-turn, q-range, q-layer, q1, q2, q4, q5, q7) have an explain that refutes every other option.
+chapter: geography/s116-southeast-south-asia
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Cc-V-1]
+    text:
+      zh-tw:
+        stem: '古代的帆船靠風航行。一艘帆船要從印度洋穿過麻六甲海峽進入南海，再往中國，最適合趁哪一個季節、哪一種風出發？'
+        options: ['夏季，乘從西南方吹來的季風', '冬季，乘從東北方吹來的季風', '夏季，乘從東北方吹來的季風', '季風對帆船沒有影響，任何季節都一樣']
+        hint: '夏季陸地和海洋哪一邊比較熱？近地面的風從哪一邊吹向哪一邊？在南亞與東南亞，這是從哪個方向吹來的風？'
+        explain: '夏季亞洲大陸受熱，風從海洋吹向陸地，在南亞與東南亞是從西南方吹來的季風，把船往東、往東北推，正好從印度洋經麻六甲海峽進入南海、再往中國。(2) 冬季的東北季風把船往西南推，是回程用的風。(3) 夏季的風從海洋吹向陸地，在這一帶來自西南方，不是東北方。(4) 帆船靠風航行，風向隨季節轉向，出發的季節決定能不能順風。'
+      en:
+        stem: 'Old sailing ships ran on the wind. A sailing ship is to go from the Indian Ocean through the Strait of Malacca into the South China Sea and on to China. In which season, and with which wind, should it set out?'
+        options: ['In summer, with the monsoon from the south-west', 'In winter, with the monsoon from the north-east', 'In summer, with the monsoon from the north-east', 'The monsoon makes no difference to a sailing ship; any season will do']
+        hint: 'In summer, which is warmer, the land or the sea? Which way does the surface wind blow? In South and Southeast Asia, from which direction is that?'
+        explain: 'In summer the Asian continent heats up and the wind blows from the sea to the land; in South and Southeast Asia that is the monsoon from the south-west, which pushes ships east and north-east, from the Indian Ocean through the Strait of Malacca into the South China Sea and on to China. (2) is wrong: the winter north-east monsoon pushes ships south-west; it is the wind for the voyage back. (3) is wrong: the summer wind blows from the sea to the land, here from the south-west, not the north-east. (4) is wrong: sailing ships run on the wind, the wind reverses with the seasons, and the season of departure decides whether the wind is behind you.'
+    answer: 0
+
+  - id: q-range@1
+    type: single
+    origin: original
+    codes: [geo:Cc-V-1]
+    text:
+      zh-tw:
+        stem: '甲站在赤道附近的島嶼上，屬於熱帶雨林氣候。它最熱月和最冷月的月均溫，大約相差多少？'
+        options: ['很小，只有1、2℃', '約10℃', '約20℃', '約30℃']
+        hint: '赤道附近的太陽，一年之中高度變化大不大？四周的海對氣溫有什麼作用？'
+        explain: '赤道附近的太陽全年都很高，各月得到的熱量相近，四周的海又調節氣溫，所以各月的月均溫很接近，年較差很小。(2)(3)(4) 錯：月均溫要差到10℃以上，需要太陽高度隨季節有很大的變化，冬季明顯變冷；這發生在離赤道較遠的地方，不在全年太陽都很高的赤道附近。'
+      en:
+        stem: 'Station A is on an island near the equator and has a tropical rainforest climate. Roughly how far apart are the mean temperatures of its warmest and coldest months?'
+        options: ['Very little, only 1 or 2℃', 'About 10℃', 'About 20℃', 'About 30℃']
+        hint: 'Near the equator, does the height of the Sun change much through the year? What does the surrounding sea do to temperature?'
+        explain: 'Near the equator the Sun is high all year, so every month receives similar heat, and the surrounding sea evens out temperature: the monthly means are close together and the annual range is small. (2), (3) and (4) are wrong: for monthly means 10℃ or more apart, the Sun''s height must change greatly with the seasons and winter must turn clearly colder; that happens farther from the equator, not near it, where the Sun is high all year.'
+    answer: 0
+
+  - id: q-layer@1
+    type: single
+    origin: original
+    codes: [geo:Cc-V-2]
+    text:
+      zh-tw:
+        stem: '馬來半島和南洋群島的許多大島，多數居民信伊斯蘭教；離它們不遠的菲律賓群島，多數居民卻信天主教。最主要的原因是什麼？'
+        options: ['菲律賓群島曾長期受西班牙統治，傳教士把天主教傳入', '菲律賓群島的氣候比較寒冷，不適合伊斯蘭教的生活方式', '菲律賓群島緊鄰麻六甲海峽，最早接觸阿拉伯商人', '菲律賓群島和中南半島陸地相連，天主教從陸路傳入']
+        hint: '宗教是跟著人來的。誰、在什麼時候、沿著什麼路線來到菲律賓群島？'
+        explain: '宗教的分布要看誰、在什麼時候、沿著什麼路線來。西班牙人從太平洋那一側來到菲律賓群島，長期統治，傳教士傳入天主教；伊斯蘭教雖然也傳到南部的島嶼，多數地區後來信了天主教。(2) 錯：菲律賓群島和南洋群島同樣是熱帶，宗教也不是由氣候決定的。(3) 錯：麻六甲海峽在馬來半島和蘇門答臘島之間，離菲律賓群島很遠；而且最早接觸阿拉伯商人的地方，正是多信伊斯蘭教的地區。(4) 錯：菲律賓群島是島嶼，和中南半島之間隔著南海。'
+      en:
+        stem: 'Most people on the Malay Peninsula and on many large islands of maritime Southeast Asia are Muslim, yet in the Philippines, not far away, most people are Catholic. What is the main reason?'
+        options: ['The Philippines were ruled by Spain for a long time, and missionaries brought Catholicism', 'The Philippines have a colder climate, unsuited to a Muslim way of life', 'The Philippines lie right next to the Strait of Malacca and met Arab merchants first', 'The Philippines are joined by land to the Indochinese Peninsula, and Catholicism came overland']
+        hint: 'Religions travel with people. Who came to the Philippines, when, and by what route?'
+        explain: 'A religion''s distribution depends on who came, when and by what route. The Spanish came to the Philippines from the Pacific side and ruled for a long time, and missionaries brought Catholicism; Islam did reach the southern islands, but most areas later became Catholic. (2) is wrong: the Philippines are as tropical as the other islands, and climate does not decide religion. (3) is wrong: the Strait of Malacca, between the Malay Peninsula and Sumatra, is far from the Philippines, and the places that met Arab merchants first are exactly the mostly Muslim ones. (4) is wrong: the Philippines are islands, separated from the Indochinese Peninsula by the South China Sea.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Cc-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：古代在印度洋上往來的帆船，常在印度半島南端外海的斯里蘭卡島停靠，這座島因此成為東西貿易的中繼站。下列哪一項最能說明原因？'
+        options: ['它位在東西航線的中途，船可以在這裡補給、等待季風轉向', '它是附近唯一有河流入海的島嶼，船只能在河口停泊', '這裡全年吹西南季風，船整年都能順風往東', '這裡位在海峽中，所有船都必須從島上的陸路轉運貨物']
+        hint: '帆船靠季風航行，季風一年轉向兩次。一趟長途航行如果中途要等風，會在哪裡等？'
+        explain: '斯里蘭卡島位在印度洋東西航線的中途。帆船靠季風航行，一年之中風向會轉換，船常要在途中補給、等風轉向，所以中途的港口成為中繼站，就像麻六甲海峽兩岸的港口。(2) 錯：停靠的原因是位置在航線中途，不是只有河口能停船。(3) 錯：季風隨季節轉向，夏季吹西南季風、冬季吹東北季風，不會全年同一個方向。(4) 錯：斯里蘭卡是印度洋中的島嶼，船從島的外海繞過，不必經陸路轉運。'
+      en:
+        stem: 'Illustrative scene: sailing ships crossing the Indian Ocean in the past often put in at the island of Sri Lanka, off the southern tip of the Indian Peninsula, which became a relay station for East–West trade. Which best explains why?'
+        options: ['It lies halfway along the East–West route, where ships could restock and wait for the monsoon to turn', 'It is the only island nearby with a river mouth, and ships could moor only at river mouths', 'The south-west monsoon blows there all year, so ships could sail east with the wind at any time', 'It lies inside a strait, so every ship had to move its goods overland across the island']
+        hint: 'Sailing ships ran on the monsoon, which turns twice a year. If a long voyage had to wait for the wind on the way, where would it wait?'
+        explain: 'Sri Lanka lies halfway along the Indian Ocean''s East–West route. Sailing ships ran on the monsoon, which changes direction during the year, so they often had to restock and wait for the wind to turn on the way; ports halfway along became relay stations, like the ports on both shores of the Strait of Malacca. (2) is wrong: ships stopped because of the island''s position on the route, not because only river mouths could take them. (3) is wrong: the monsoon reverses with the seasons, south-west in summer and north-east in winter, never one way all year. (4) is wrong: Sri Lanka is an island in the Indian Ocean; ships sail round it and need no overland transfer.'
+    answer: 0
+
+  - id: q2@1
+    type: multi
+    origin: original
+    codes: [geo:Cc-V-1]
+    text:
+      zh-tw:
+        stem: '關於東南亞與南亞的自然環境，下列敘述哪些正確？（多選）'
+        options: ['中南半島的山脈和河流大致呈南北走向', '赤道附近的島嶼多屬熱帶雨林氣候，全年高溫多雨', '南亞北側有高大的山脈和高原，把它和亞洲內陸隔開', '中南半島的冬季吹西南季風，是一年之中最多雨的季節', '麻六甲海峽連接太平洋和北冰洋，是南北向的航道']
+        hint: '想一想中南半島的地形示意圖、甲乙兩站的雨量圖，以及冬季的風從哪裡吹向哪裡。'
+        explain: '(1) 中南半島的山脈和河流大致南北走向，河谷像南北向的走廊。(2) 赤道附近全年受赤道低壓帶影響，空氣上升，全年高溫多雨，是熱帶雨林氣候。(3) 喜馬拉雅山等高大的山脈和高原，把南亞和亞洲內陸隔開。(4) 錯：冬季風從大陸吹向海洋，在這一帶是東北季風，乾而少雨，是乾季；多雨的是夏季的西南季風。(5) 錯：麻六甲海峽在馬來半島和蘇門答臘島之間，連接印度洋和南海。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Which of these statements about the natural environment of Southeast and South Asia are correct? (multiple answers)'
+        options: ['The mountains and rivers of the Indochinese Peninsula run roughly north–south', 'Islands near the equator mostly have a tropical rainforest climate, hot and wet all year', 'High mountains and plateaus north of South Asia separate it from the Asian interior', 'The Indochinese Peninsula has a south-west monsoon in winter, its wettest season', 'The Strait of Malacca joins the Pacific and the Arctic Ocean, a north–south route']
+        hint: 'Think of the relief map of the Indochinese Peninsula, the rainfall graph of stations A and B, and which way the winter wind blows.'
+        explain: '(1) The ranges and rivers of the Indochinese Peninsula run roughly north–south, and the valleys act as north–south corridors. (2) Near the equator the equatorial low brings rising air all year, so it is hot and wet all year: a tropical rainforest climate. (3) High mountains and plateaus such as the Himalayas separate South Asia from the Asian interior. (4) is wrong: in winter the wind blows from the continent to the sea, here the north-east monsoon, dry: the dry season; the rain comes with the summer south-west monsoon. (5) is wrong: the Strait of Malacca lies between the Malay Peninsula and Sumatra and joins the Indian Ocean to the South China Sea. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Cc-V-1]
+    verify: m_geography_s116_southeast_south_asia:sesa_station
+    text:
+      zh-tw:
+        stem: '示意數據：南亞某測站各月的月均溫（℃）與雨量（毫米）如下表。下列敘述何者正確？
+          $$\begin{array}{c|c|c}\text{月}&\text{均溫}&\text{雨量}\\ \hline 1&20&10\\ 2&22&15\\ 3&27&10\\ 4&31&20\\ 5&33&60\\ 6&31&300\\ 7&29&400\\ 8&28&350\\ 9&28&250\\ 10&27&80\\ 11&24&10\\ 12&21&5\end{array}$$'
+        options: ['年雨量超過2000毫米', '氣溫年較差小於3℃', '5月到10月的雨量占全年雨量的90%以上', '最熱月就是雨量最多的月份']
+        hint: '年雨量是12個月相加；年較差是最熱月減最冷月；雨季的比例是雨季的雨量除以年雨量。'
+        explain: '年雨量是 $10+15+10+20+60+300+400+350+250+80+10+5=1510$ 毫米。5月到10月是 $60+300+400+350+250+80=1440$ 毫米，占 $\frac{1440}{1510}\approx95\%$，超過90%：雨幾乎都集中在夏季季風吹來的雨季。(1) 錯：1510毫米沒有超過2000毫米。(2) 錯：最熱月5月33℃、最冷月1月20℃，年較差 $33-20=13$℃。(4) 錯：最熱月是5月，雨量最多的是7月。'
+      en:
+        stem: 'Illustrative data: the table gives the monthly mean temperature (℃) and rainfall (mm) at a station in South Asia. Which statement is correct?
+          $$\begin{array}{c|c|c}\text{Month}&\text{Temp}&\text{Rain}\\ \hline 1&20&10\\ 2&22&15\\ 3&27&10\\ 4&31&20\\ 5&33&60\\ 6&31&300\\ 7&29&400\\ 8&28&350\\ 9&28&250\\ 10&27&80\\ 11&24&10\\ 12&21&5\end{array}$$'
+        options: ['Annual rainfall is more than 2000 mm', 'The annual temperature range is less than 3℃', 'Months 5 to 10 (May to October) bring 90% or more of the year''s rain', 'The warmest month is also the wettest']
+        hint: 'Annual rainfall is the sum of the 12 months; the annual range is the warmest month minus the coldest; the wet season''s share is its rainfall divided by the annual total.'
+        explain: 'Annual rainfall is $10+15+10+20+60+300+400+350+250+80+10+5=1510$ mm. May to October brings $60+300+400+350+250+80=1440$ mm, or $\frac{1440}{1510}\approx95\%$, more than 90%: almost all the rain falls in the wet season brought by the summer monsoon. (1) is wrong: 1510 mm is not more than 2000 mm. (2) is wrong: the warmest month, May, is 33℃ and the coldest, January, 20℃, a range of $33-20=13$℃. (4) is wrong: the warmest month is May, the wettest July.'
+    answer: 2
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Cc-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：東南亞某港市的老街上，有掛著中文招牌的商店和華人會館、殖民時期留下的鐘樓，街名多用英文，街角的小吃攤同時賣咖哩和米粉。由這些文化景觀，最合理的推論是什麼？'
+        options: ['這座港市長期有各地的商人與移民往來，不同時期傳入的文化層層疊加', '這些景觀都是同一個時期、由同一群人建造的', '文化景觀只反映自然環境，和人群的移動無關', '這座城市原本沒有居民，這些景觀都是近年為了觀光才設置的']
+        hint: '先替每一種景觀找出它屬於哪一層，再想想：為什麼這麼多層會出現在同一條港市的街上？'
+        explain: '中文招牌和會館來自華人移民，鐘樓和英文街名來自殖民時期，咖哩來自南亞的飲食。港口是各地的人上岸的地方，商人、移民和殖民者先後到來，各自留下痕跡，所以同一條街上看得到好幾層文化疊在一起。(2) 錯：這些景觀分屬不同的人群和時期，不是同一群人在同一個時期建造的。(3) 錯：文化景觀是人類活動留下的痕跡，正好記錄了人群的移動。(4) 錯：殖民時期的鐘樓和會館都說明這裡早有長期的居民與往來，不是近年才設置的。'
+      en:
+        stem: 'Illustrative scene: an old street in a Southeast Asian port has shops with Chinese signs and Chinese guild halls, a clock tower from the colonial era, street names mostly in English, and a corner food stall selling both curry and rice noodles. What is the most reasonable inference from this cultural landscape?'
+        options: ['Merchants and migrants from many places have long passed through this port, and cultures arriving at different times have piled up in layers', 'Everything was built in one period by one group of people', 'A cultural landscape reflects only the natural environment, not the movement of people', 'The city had no inhabitants until recently, and everything was put up for tourists']
+        hint: 'First place each item in its layer, then ask why so many layers turn up on one port-city street.'
+        explain: 'The Chinese signs and guild halls come from Chinese migrants, the clock tower and English street names from the colonial era, and curry from South Asian cooking. A port is where people from everywhere come ashore: merchants, migrants and colonisers arrived one after another and each left traces, so several layers of culture show on one street. (2) is wrong: the items belong to different groups and periods, not one group in one period. (3) is wrong: a cultural landscape is the trace of human activity, and here it records exactly the movement of people. (4) is wrong: a colonial-era clock tower and guild halls show long-standing residents and contact, not recent tourist sets.'
+    answer: 0
+
+  - id: q5@1
+    type: multi
+    origin: original
+    codes: [geo:Cc-V-2]
+    text:
+      zh-tw:
+        stem: '關於東南亞與南亞的宗教與文化，下列敘述哪些正確？（多選）'
+        options: ['中南半島的內陸，多數居民信上座部佛教', '伊斯蘭教主要由歐洲殖民者傳入馬來半島和南洋群島', '印度半島多數居民信印度教', '斯里蘭卡多數居民信伊斯蘭教', '佛教發源於中南半島，再傳到南亞']
+        hint: '每一種宗教是從哪裡、跟著誰傳來的？宗教分布示意圖上，斯里蘭卡標的是什麼？'
+        explain: '(1) 中南半島的內陸多信上座部佛教，佛寺和穿橘黃色袈裟的僧侶是常見的景觀。(3) 印度半島多數居民信印度教。(2) 錯：伊斯蘭教是阿拉伯和南亞的穆斯林商人沿海上航線傳入的；歐洲殖民者傳入的是基督宗教，例如菲律賓群島的天主教。(4) 錯：斯里蘭卡多數居民信佛教。(5) 錯：佛教發源於南亞，再傳到中南半島和中國，方向相反。答案是 (1)(3)。'
+      en:
+        stem: 'Which of these statements about religion and culture in Southeast and South Asia are correct? (multiple answers)'
+        options: ['In the interior of the Indochinese Peninsula most people are Theravada Buddhists', 'Islam was brought to the Malay Peninsula and the islands mainly by European colonisers', 'Most people on the Indian Peninsula are Hindu', 'Most people in Sri Lanka are Muslim', 'Buddhism began on the Indochinese Peninsula and then spread to South Asia']
+        hint: 'Where did each religion come from, and with whom? What does the religion map mark on Sri Lanka?'
+        explain: '(1) Most people in the interior of the Indochinese Peninsula are Theravada Buddhists, and temples and monks in saffron robes are a common sight. (3) Most people on the Indian Peninsula are Hindu. (2) is wrong: Muslim merchants from Arabia and South Asia brought Islam along the sea routes; European colonisers brought Christianity, such as Catholicism in the Philippines. (4) is wrong: most people in Sri Lanka are Buddhist. (5) is wrong: Buddhism began in South Asia and spread to the Indochinese Peninsula and China, the other way round. The answer is (1)(3).'
+    answer: [0, 2]
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:Cc-V-3]
+    verify: m_geography_s116_southeast_south_asia:sesa_exports
+    text:
+      zh-tw:
+        stem: '示意數據：丙、丁、戊三國同一年的出口結構如下表，數字是占出口總值的百分比。依本章所學，出口結構看得出轉型走到哪裡。下列敘述何者正確？
+          $$\begin{array}{c|c|c|c}&\text{農產品}&\text{礦產}&\text{製品}\\ \hline \text{丙}&60&25&15\\ \text{丁}&20&50&30\\ \text{戊}&10&5&85\end{array}$$'
+        options: ['丁國原料（農產品加礦產）的比例比丙國高', '依製品的比例，轉型走得由遠到近是戊、丁、丙', '丁國最主要的出口是製品', '戊國製品的比例是丁國的3倍']
+        hint: '原料是農產品加礦產；「最主要」看同一列哪一格最大；「幾倍」用除法檢查。'
+        explain: '出口中製品的比例越高，從原料出口轉向製品出口就走得越遠：戊85%、丁30%、丙15%，所以由遠到近是戊、丁、丙。(1) 錯：丁國原料是 $20+50=70$，丙國是 $60+25=85$，丁國較低。(3) 錯：丁國最大的一格是礦產（50%），製品只有30%。(4) 錯：丁國製品的3倍是 $30\times3=90$，戊國是85，不是3倍。'
+      en:
+        stem: 'Illustrative data: the table shows the make-up of the exports of countries C, D and E in the same year, as percentages of total export value (F = farm products, M = minerals, G = manufactured goods). As this chapter says, the export structure shows how far the transition has gone. Which statement is correct?
+          $$\begin{array}{c|c|c|c}&\text{F}&\text{M}&\text{G}\\ \hline \text{C}&60&25&15\\ \text{D}&20&50&30\\ \text{E}&10&5&85\end{array}$$'
+        options: ['D''s share of raw materials (F plus M) is higher than C''s', 'By the share of goods, the transition has gone furthest in E, then D, then C', 'D''s main export is manufactured goods', 'E''s share of goods is 3 times D''s']
+        hint: 'Raw materials are F plus M; "main" is the largest cell in a row; check "times" by dividing.'
+        explain: 'The larger the share of manufactured goods in exports, the further a country has moved from exporting raw materials to exporting goods: E 85%, D 30%, C 15%, so the transition has gone furthest in E, then D, then C. (1) is wrong: D''s raw materials are $20+50=70$ and C''s $60+25=85$, so D''s are lower. (3) is wrong: D''s largest cell is minerals (50%); goods are only 30%. (4) is wrong: 3 times D''s share is $30\times3=90$, and E''s is 85, not 3 times.'
+    answer: 1
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [geo:Cc-V-4]
+    text:
+      zh-tw:
+        stem: '關於東南亞國協的區域合作，下列敘述何者最適當？'
+        options: ['成員之間逐步降低關稅，讓許多小市場合成較大的市場，吸引外來投資', '所有成員已改用同一種貨幣，由同一個中央銀行決定經濟政策', '成員的發展程度都相同，所以彼此之間沒有競爭', '成員只在軍事上合作，經濟上各自完全封閉']
+        hint: '東南亞國協合作的重點之一是什麼？成員之間的差別，又帶來哪些合作和競爭？'
+        explain: '東南亞國協合作的重點之一，是逐步降低成員之間的關稅，把許多中小型的市場合成較大的市場，吸引投資，也讓區域分工更順暢。(2) 錯：成員各用自己的貨幣、各自決定經濟政策，整合的程度比歐盟低。(3) 錯：成員的發展程度、資源和人口差別很大；發展程度相近的成員出口相似的產品，還會爭取同一批投資和市場，合作與競爭並存。(4) 錯：降低關稅、促進貿易與投資正是經濟上的合作。'
+      en:
+        stem: 'Which statement about regional cooperation in ASEAN is most appropriate?'
+        options: ['Members cut tariffs between them step by step, joining many small markets into a larger one that attracts outside investment', 'All members now use one currency, with one central bank setting economic policy', 'All members are at the same level of development, so they never compete', 'Members cooperate only militarily and keep their economies fully closed to one another']
+        hint: 'What is one focus of ASEAN cooperation? And what cooperation and competition do the differences between members bring?'
+        explain: 'One focus of ASEAN cooperation is cutting tariffs between members step by step, joining many small and medium markets into a larger one that attracts investment and eases the regional division of labour. (2) is wrong: members keep their own currencies and set their own economic policies; integration goes less far than in the EU. (3) is wrong: members differ widely in development, resources and population, and members at similar levels export similar products and compete for the same investment and markets: cooperation and competition coexist. (4) is wrong: cutting tariffs and promoting trade and investment is exactly economic cooperation.'
+    answer: 0
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Cc-V-3, geo:Cc-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：一家美國的軟體公司，把程式測試和客服的工作交給一家印度的公司處理。請寫出兩個使印度適合承接這類資訊服務的條件，合計30字以內。（非選擇題，2分）'
+        explain: '資訊服務經網路傳送，幾乎沒有運費，距離不再是障礙，所以選擇承接的地方要看人力的條件：英國殖民留下的英語普及，和美國的客戶溝通方便；理工與資訊人才多；工資比歐美低。寫出其中兩個不同的條件，各得1分。只寫「有網路」不算印度特有的條件，因為網路是讓分工成為可能的工具，不是印度比別處適合的理由。'
+      en:
+        stem: 'Illustrative scene: a US software company hands program testing and customer service to an Indian company. Write two conditions that make India suited to taking on this kind of IT service, in 30 Chinese characters or fewer in all (about 25 English words). (Written item, 2 points.)'
+        explain: 'IT services travel over the internet at almost no freight cost, so distance stops being an obstacle, and the choice of where to send the work turns on people: English, left by British colonial rule, is widely spoken, so talking with US clients is easy; there are many engineers and IT specialists; and wages are lower than in Europe and North America. Two different conditions from these score 1 point each. "There is internet" alone does not count as a condition of India''s, because the internet is the tool that makes this division of labour possible, not a reason India suits it better than elsewhere.'
+    rubric:
+      criteria:
+        - id: first
+          points: 1
+          text:
+            zh-tw: '寫出第一個正確的條件：英語普及、理工與資訊人才多、工資較低三者之一。'
+            en: 'States a first correct condition: one of English widely spoken, many engineers and IT specialists, or lower wages.'
+        - id: second
+          points: 1
+          text:
+            zh-tw: '寫出第二個不同的正確條件（和第一個不重複），而且兩個條件合計在30字以內。'
+            en: 'States a second, different correct condition (not repeating the first), with both together within the length limit.'
+    model:
+      zh-tw: '英語普及，和美國客戶溝通方便；資訊人才多且工資較低。'
+      en: 'English is widely spoken, so talking with US clients is easy; there are many IT specialists, and wages are lower.'

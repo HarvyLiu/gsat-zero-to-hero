@@ -1,0 +1,187 @@
+# Practice items for geography/s116-islamic-world (116 sprint: 地Ce-Ⅴ-1~4: the environment of the Islamic
+# world's core, shared and differing cultures, competition for water and oil, regional conflict and opportunity).
+# All original; invented numbers are labelled 示意 / illustrative in the stem, and no item uses real statistics.
+# Settings differ from the worked examples: q1 is the irrigation need of a field along an exotic river (the
+# chapter's climograph totals a station's rain, and its water-budget Perspective follows a river's flow); q2 is an oasis aquifer (the Predict is a dam on a shared
+# river); q4 is a tour across three plateaus and a peninsula (the chapter reads a language map); q5 is a gulf
+# with one strait and two places A and B (the chapter's route uses the regional map); q6 is a country that
+# exports almost only crude oil (the chapter's bar chart compares two years); q7 is a hotel in Taiwan (the TryIt
+# is a biscuit ingredient list).
+# Computed keys (q1, q2) are recomputed by harness/checks/m_geography_s116_islamic_world.py; conceptual keys
+# (q-turn, q-route, q3–q6) have an explain that gives the reason for the key and refutes every other option.
+chapter: geography/s116-islamic-world
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Ce-V-1]
+    text:
+      zh-tw:
+        stem: '尼羅河往北流進地中海，下游很長一段穿過沙漠，兩岸幾乎沒有支流匯入，河水卻終年不斷。它的水主要從哪裡來？'
+        options: ['上游較濕潤的熱帶高原，那裡的雨水匯成大河後流進沙漠', '沙漠本地的降雨，雨雖少，但都集中流進河道', '地中海的海水從河口倒灌，補充了河水', '沿岸綠洲湧出的地下水，是河水的主要來源']
+        hint: '沙漠一年下多少雨？沒有支流匯入的河段，水只能從哪個方向來？'
+        explain: '沙漠幾乎不下雨，下游又沒有支流，河水只能從上游來。尼羅河的上游在較濕潤的熱帶高原，雨水匯成大河後才流進沙漠，這種河叫外來河。(2) 錯：沙漠全年少雨、蒸發多於降水，本地的雨撐不起一條終年不斷的大河。(3) 錯：河水由上游往下游流進海裡，海水倒灌只發生在河口附近，而且是鹹水，不能補充往下游流的河水。(4) 錯：綠洲的地下水量很小，河水在沙漠段反而一路被蒸發、滲漏和引走，不是靠綠洲補充。'
+      en:
+        stem: 'The Nile flows north into the Mediterranean. Along a long stretch of its lower course it crosses desert, with hardly any tributaries joining it, yet it never runs dry. Where does its water mainly come from?'
+        options: ['Wetter tropical plateaus upstream, where rain gathers into a big river that flows into the desert', 'Local desert rain, which is scarce but all drains into the channel', 'Seawater from the Mediterranean flowing in at the mouth', 'Groundwater springing up in oases along the banks, the river''s main source']
+        hint: 'How much rain does a desert get in a year? On a stretch with no tributaries, which way can the water come from?'
+        explain: 'The desert gets almost no rain and the lower course has no tributaries, so the water can only come from upstream. The Nile''s upper course is on wetter tropical plateaus, where rain gathers into a big river before it flows into the desert: an exotic river. (2) is wrong: a desert has little rain all year and more evaporation than precipitation, so local rain cannot keep a large river flowing all year. (3) is wrong: the river flows downstream into the sea; seawater pushes in only near the mouth, and it is salt, so it cannot feed the river flowing down. (4) is wrong: oasis groundwater is small, and along the desert stretch the river loses water to evaporation, seepage and irrigation rather than gaining it from oases.'
+    answer: 0
+
+  - id: q-route@1
+    type: single
+    origin: original
+    codes: [geo:Ce-V-3]
+    text:
+      zh-tw:
+        stem: '依本章的區域示意圖：甲在地中海與黑海之間，乙在地中海與紅海之間，丙在紅海南端，丁在波斯灣口。波斯灣沿岸的油輪要走海路駛進地中海，依序最可能經過哪幾個點？'
+        options: ['丁→丙→乙', '丁→甲', '乙→丙→丁', '丙→丁→甲']
+        hint: '油輪先要離開波斯灣。出了波斯灣以後，要從哪一端進紅海？紅海的哪一端接著地中海？'
+        explain: '油輪先從波斯灣口的丁（荷莫茲海峽）出海，往西南繞過阿拉伯半島，從紅海南端的丙（曼德海峽）進紅海，再往北從乙（蘇伊士運河）進地中海。(2) 錯：甲連接的是黑海與地中海，從波斯灣走海路到不了甲，除非先經過乙進地中海。(3) 錯：乙→丙→丁是從地中海往波斯灣的方向，順序反了。(4) 錯：油輪要先出波斯灣才到得了丙，而且甲不在通往地中海的路上。'
+      en:
+        stem: 'On this chapter''s regional schematic, A is between the Mediterranean and the Black Sea, B between the Mediterranean and the Red Sea, C at the south end of the Red Sea, and D at the mouth of the Persian Gulf. A tanker leaves the Persian Gulf coast by sea for the Mediterranean. Which points does it most likely pass, in order?'
+        options: ['D → C → B', 'D → A', 'B → C → D', 'C → D → A']
+        hint: 'First the tanker must leave the Persian Gulf. After that, at which end does it enter the Red Sea? Which end of the Red Sea joins the Mediterranean?'
+        explain: 'The tanker leaves the Gulf at D (the Strait of Hormuz), goes south-west round the Arabian Peninsula, enters the Red Sea at its south end, C (the Bab-el-Mandeb Strait), then goes north into the Mediterranean at B (the Suez Canal). (2) is wrong: A joins the Black Sea to the Mediterranean, and from the Gulf a ship cannot reach A by sea without first entering the Mediterranean at B. (3) is wrong: B → C → D is the direction from the Mediterranean to the Gulf, the wrong way round. (4) is wrong: the tanker must leave the Gulf before it can reach C, and A is not on the way to the Mediterranean.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Ce-V-1]
+    verify: m_geography_s116_islamic_world:iw_oasis_irrigation
+    text:
+      zh-tw:
+        stem: '示意數據：外來河沿岸的一塊灌溉農田，作物每年需要的水，相當於1500毫米的水深；當地年降水量只有60毫米，而且幾乎都下在冬季。假設降水全部能被作物利用，這塊農田每年至少要靠灌溉補多少毫米的水？灌溉水約占總需水的幾%？'
+        options: ['1440毫米，96%', '1440毫米，4%', '1560毫米，96%', '60毫米，4%']
+        hint: '需要的水＝降水＋灌溉。先算灌溉要補多少，再除以總需水。'
+        explain: '灌溉要補 $1500-60=1440$ 毫米，占總需水的 $\frac{1440}{1500}=96\%$：在乾燥地區，作物的水幾乎全靠外來河或地下水，本地的雨只占一小部分。(2) 4%是降水占的比例 $\frac{60}{1500}$，不是灌溉。(3) 1560毫米是把降水加上去，應該減掉。(4) 60毫米是降水本身，不是要補的灌溉水。'
+      en:
+        stem: 'Illustrative data: a field irrigated from an exotic river grows a crop that needs water each year equal to a depth of 1500 mm; the local annual precipitation is only 60 mm, almost all of it in winter. Assuming the crop can use all the precipitation, how much water (mm) must irrigation add each year at least, and about what share of the total need is that?'
+        options: ['1440 mm; 96%', '1440 mm; 4%', '1560 mm; 96%', '60 mm; 4%']
+        hint: 'Water needed = precipitation + irrigation. Find what irrigation must add, then divide by the total need.'
+        explain: 'Irrigation must add $1500-60=1440$ mm, which is $\frac{1440}{1500}=96\%$ of the total need: in a dry region a crop''s water comes almost entirely from exotic rivers or groundwater, and local rain is only a small part. (2) 4% is the share of precipitation, $\frac{60}{1500}$, not of irrigation. (3) 1560 mm adds the precipitation instead of subtracting it. (4) 60 mm is the precipitation itself, not the irrigation water needed.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Ce-V-1, geo:Ce-V-3]
+    verify: m_geography_s116_islamic_world:iw_aquifer_years
+    text:
+      zh-tw:
+        stem: '示意數據：某綠洲靠地下水灌溉。地下的含水層目前約存有1200單位的水，每年由山區補注30單位，綠洲每年抽取70單位。若補注量與抽取量都不變，大約幾年後含水層的水會被抽乾？'
+        options: ['12年', '17年', '30年', '40年']
+        hint: '每年真正減少的水量，是抽取量減去補注量。'
+        explain: '每年淨減少 $70-30=40$ 單位，存水1200單位可以撐 $1200\div40=30$ 年。12年是把補注量加到抽取量上（$1200\div100$）；約17年是忘了扣掉補注（$1200\div70$）；40年是只用補注量去除（$1200\div30$）。抽得比補得快，水位一直下降，綠洲就撐不久。'
+      en:
+        stem: 'Illustrative data: an oasis irrigates with groundwater. The aquifer now holds about 1200 units of water; 30 units a year seep in from the mountains, and the oasis pumps out 70 units a year. If both stay the same, after about how many years will the aquifer run dry?'
+        options: ['12 years', '17 years', '30 years', '40 years']
+        hint: 'The amount the aquifer really loses each year is the pumping minus the recharge.'
+        explain: 'The net loss is $70-30=40$ units a year, so 1200 units last $1200\div40=30$ years. 12 years adds the recharge to the pumping ($1200\div100$); about 17 years forgets the recharge ($1200\div70$); 40 years divides by the recharge alone ($1200\div30$). Pumping faster than the aquifer refills makes the water table keep falling, and the oasis cannot last.'
+    answer: 2
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [geo:Ce-V-2]
+    text:
+      zh-tw:
+        stem: '關於伊斯蘭世界的文化，下列敘述哪些正確？（多選）'
+        options: ['穆斯林每天禮拜時面向麥加', '伊斯蘭世界的人大多以阿拉伯語為母語，所以伊斯蘭世界就是阿拉伯世界', '清真飲食不吃豬肉、不喝酒', '伊斯蘭教主要分成遜尼派與什葉派，伊朗以什葉派為主', '五功中的「齋」是指一年到頭都吃素']
+        hint: '分開兩件事：宗教帶來的共同點，以及語言、民族和教派的差異。'
+        explain: '(1) 每天禮拜面向麥加，是共同的宗教實踐。(3) 清真飲食不吃豬肉、不喝酒，肉類依教規屠宰。(4) 伊斯蘭教主要分成遜尼派與什葉派，伊朗以什葉派為主。(2) 錯：「阿拉伯」指語言與民族；土耳其人說土耳其語、伊朗的波斯人說波斯語，他們大多是穆斯林卻不是阿拉伯人。(5) 錯：「齋」是齋戒月期間白天不吃不喝，不是終年吃素。答案是 (1)(3)(4)。'
+      en:
+        stem: 'Which of these statements about the cultures of the Islamic world are correct? (multiple answers)'
+        options: ['Muslims face Mecca when they pray each day', 'Most people in the Islamic world speak Arabic as their mother tongue, so the Islamic world is the Arab world', 'Halal food means no pork and no alcohol', 'Islam is divided mainly into Sunni and Shia, and Iran is mainly Shia', 'The fasting pillar means eating only vegetarian food all year round']
+        hint: 'Keep two things apart: what the religion brings in common, and the differences of language, ethnic group and branch.'
+        explain: '(1) Praying towards Mecca each day is a shared religious practice. (3) Halal food means no pork and no alcohol, with meat slaughtered as the faith prescribes. (4) Islam is divided mainly into Sunni and Shia, and Iran is mainly Shia. (2) is wrong: "Arab" refers to language and ethnic group; Turks speak Turkish and Iran''s Persians speak Persian, and most of them are Muslims but not Arabs. (5) is wrong: fasting means not eating or drinking in daylight during the month of fasting, not a vegetarian diet all year. The answer is (1)(3)(4).'
+    answer: [0, 2, 3]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Ce-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：一個旅行團依序造訪安納托利亞高原、伊朗高原與阿拉伯半島的城市。下列哪一項最能描述他們在三地看到的文化？'
+        options: ['三地都常見清真寺，主要語言卻依序是土耳其語、波斯語、阿拉伯語', '三地的主要語言都是阿拉伯語，只有主要宗教不同', '三地都常見清真寺，主要語言依序是阿拉伯語、土耳其語、波斯語', '三地的主要宗教各不相同，但都以波斯語為主']
+        hint: '三地共同的是什麼？再把三種語言的核心，對到它所在的高原或半島。'
+        explain: '三地的居民大多是穆斯林，所以都常見清真寺；語言的核心卻不同：安納托利亞高原是土耳其語，伊朗高原是波斯語，阿拉伯半島是阿拉伯語。(2) 錯：三地的主要宗教都是伊斯蘭教，不同的是語言。(3) 錯：順序對錯了，阿拉伯語的核心在阿拉伯半島，不在安納托利亞。(4) 錯：三地的主要宗教相同，而波斯語只是伊朗高原的主要語言。'
+      en:
+        stem: 'Illustrative scenario: a tour group visits cities on the Anatolian Plateau, the Iranian Plateau and the Arabian Peninsula, in that order. Which best describes the cultures they see?'
+        options: ['Mosques are common in all three, but the main languages are Turkish, Persian and Arabic, in that order', 'The main language is Arabic in all three; only the main religion differs', 'Mosques are common in all three, and the main languages are Arabic, Turkish and Persian, in that order', 'The main religion differs in each, but Persian is the main language in all three']
+        hint: 'What do the three places share? Then match the core of each language to its plateau or peninsula.'
+        explain: 'Most people in all three places are Muslims, so mosques are common everywhere; the language cores differ: Turkish on the Anatolian Plateau, Persian on the Iranian Plateau and Arabic on the Arabian Peninsula. (2) is wrong: the main religion is Islam in all three; it is the language that differs. (3) is wrong: the order is mismatched, since the core of Arabic is the Arabian Peninsula, not Anatolia. (4) is wrong: the main religion is the same in all three, and Persian is the main language only on the Iranian Plateau.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Ce-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：一片海灣只有一條狹窄的海峽通往大洋，海灣沿岸甲、乙兩地的石油幾乎都靠油輪經過這條海峽出口。下列哪一項做法，最能降低海峽受阻時的出口風險？'
+        options: ['興建輸油管線，從陸上把石油送到海灣外的港口出口', '增加油輪的數量，讓每天通過海峽的船更多', '在海灣沿岸加蓋煉油廠，改出口石油製品', '提高油田的產量，增加每年的出口量']
+        hint: '海峽受阻時，哪一種做法的石油不必經過這條海峽？'
+        explain: '風險來自所有出口都得經過同一條海峽。輸油管線從陸上把石油送到海灣外的港口，不必經過海峽，海峽受阻時仍能出口。(2) 錯：油輪再多，還是要經過同一條海峽，受阻時一樣出不去。(3) 錯：石油製品仍要用船從海灣經海峽運出，風險沒有改變。(4) 錯：產量增加，經過海峽的量更多，海峽受阻時的損失反而更大。'
+      en:
+        stem: 'Illustrative scenario: a gulf opens to the ocean only through one narrow strait, and almost all the oil of places A and B on its coast is exported by tanker through that strait. Which measure best reduces the export risk if the strait is blocked?'
+        options: ['Build a pipeline that carries the oil overland to a port outside the gulf', 'Add more tankers, so more ships pass the strait each day', 'Build more refineries on the gulf coast and export oil products instead', 'Raise oilfield output to export more each year']
+        hint: 'If the strait is blocked, which measure lets the oil avoid it?'
+        explain: 'The risk is that every export must pass the same strait. A pipeline carries the oil overland to a port outside the gulf, so it need not pass the strait and can still be exported if the strait is blocked. (2) is wrong: however many tankers there are, they still pass the same strait and are stuck if it is blocked. (3) is wrong: the oil products must still be shipped out through the strait, so the risk is unchanged. (4) is wrong: more output means more passing the strait, so a blockade costs even more.'
+    answer: 0
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [geo:Ce-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：甲國位在日照充足的沙漠，出口幾乎都是原油。關於甲國的處境與發展機會，下列敘述哪些合理？（多選）'
+        options: ['原油價格下跌時，甲國的出口收入會大幅減少', '甲國可以利用充足的日照發展太陽能', '只要增加原油產量，就能完全避免油價起落的影響', '發展觀光、航空與轉運等產業，可以降低對原油的依賴', '原油用了還會再生，甲國不必擔心石油用完']
+        hint: '出口只靠一種商品，它的價格變動會怎樣影響收入？石油會不會用完？'
+        explain: '(1) 出口幾乎都是原油，油價下跌，出口收入就跟著大幅減少。(2) 沙漠日照充足，是發展太陽能的資源。(4) 發展其他產業讓出口與收入更多元，就是降低對原油依賴的多角化。(3) 錯：增產不能決定油價；油價下跌時，賣得再多，每一單位的收入仍然減少，風險沒有消失。(5) 錯：石油用掉就沒有了，這正是產油國想多角化的原因之一。答案是 (1)(2)(4)。'
+      en:
+        stem: 'Illustrative scenario: country A lies in a sunny desert, and almost all its exports are crude oil. Which of these statements about its situation and opportunities are reasonable? (multiple answers)'
+        options: ['When the crude-oil price falls, A''s export income falls sharply', 'A can use its plentiful sunshine for solar power', 'Simply producing more crude oil would protect A completely from price swings', 'Building tourism, aviation and transit can make A depend less on crude oil', 'Crude oil renews itself after use, so A need not worry about it running out']
+        hint: 'If exports rely on one product, how do its price changes affect income? Can oil run out?'
+        explain: '(1) With almost all exports in crude oil, a falling price means a sharp fall in export income. (2) A desert''s plentiful sunshine is a resource for solar power. (4) Building other industries makes exports and income more varied: diversifying away from crude oil. (3) is wrong: producing more does not set the price; when the price falls, every unit still earns less, so the risk remains. (5) is wrong: oil once used is gone, which is one reason oil producers want to diversify. The answer is (1)(2)(4).'
+    answer: [0, 1, 3]
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [geo:Ce-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：臺灣一家旅館想接待更多來自伊斯蘭世界的旅客。(1) 寫出旅館在餐飲上可以做的一項調整，並說明它依據的規範（20字內）。(2) 寫出旅館在設施或服務時間上可以做的一項調整，並說明它依據的宗教實踐（20字內）。（非選擇題，4分）'
+        explain: '每一小題都要寫出「調整」和「依據」兩部分。餐飲對應清真飲食的規範：不吃豬肉、不喝酒、肉類依教規屠宰。設施或時間對應宗教實踐：每天面向麥加禮拜，可設祈禱室並標示麥加的方向；齋戒月白天不吃不喝，可在日落後與日出前供餐。只寫調整、不寫依據，只能得一半的分數。'
+      en:
+        stem: 'Illustrative scenario: a hotel in Taiwan wants to welcome more guests from the Islamic world. (1) Give one change the hotel could make to its food, and the rule it follows (in 20 Chinese characters or fewer). (2) Give one change it could make to its facilities or service hours, and the religious practice behind it (in 20 Chinese characters or fewer). (Written item, 4 points.)'
+        explain: 'Each part needs two things: the change and the reason. Food follows the halal rules: no pork, no alcohol, meat slaughtered as the faith prescribes. Facilities or hours follow religious practice: Muslims pray towards Mecca each day, so the hotel can set up a prayer room marked with the direction of Mecca; in the month of fasting they neither eat nor drink in daylight, so it can serve meals after sunset and before sunrise. A change without its reason earns only half the points.'
+    rubric:
+      criteria:
+        - id: food-change
+          points: 1
+          text:
+            zh-tw: '(1) 寫出一項具體的餐飲調整，例如提供不含豬肉與酒的餐點，或取得清真認證。'
+            en: '(1) Gives a concrete food change, such as serving meals without pork or alcohol, or getting halal certification.'
+        - id: food-reason
+          points: 1
+          text:
+            zh-tw: '(1) 的依據是清真飲食的規範（不吃豬肉、不喝酒或肉類依教規屠宰），不是只寫「尊重文化」。'
+            en: '(1) The reason is the halal rules (no pork, no alcohol, or meat slaughtered as the faith prescribes), not just "respect their culture".'
+        - id: facility-change
+          points: 1
+          text:
+            zh-tw: '(2) 寫出一項具體的設施或時間調整，例如設祈禱室並標示麥加方向，或在齋戒月調整供餐時間。'
+            en: '(2) Gives a concrete facility or timing change, such as a prayer room marked with the direction of Mecca, or changed meal times in the month of fasting.'
+        - id: facility-reason
+          points: 1
+          text:
+            zh-tw: '(2) 的依據和調整對得上：祈禱室對應每天面向麥加禮拜，供餐時間對應齋戒月白天不吃不喝。'
+            en: '(2) The reason matches the change: a prayer room goes with praying towards Mecca each day, meal times with not eating or drinking in daylight in the month of fasting.'
+    model:
+      zh-tw: '(1) 提供不含豬肉與酒的餐點：依清真飲食規範。(2) 設祈禱室並標示麥加方向：每天要面向麥加禮拜。'
+      en: '(1) Serve meals without pork or alcohol: the halal food rules. (2) Set up a prayer room marked with the direction of Mecca: Muslims pray towards Mecca each day.'

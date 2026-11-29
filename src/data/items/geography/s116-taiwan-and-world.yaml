@@ -1,0 +1,193 @@
+# Practice items for geography/s116-taiwan-and-world (116 sprint: 地Ca-Ⅴ-1~4: what is special about Taiwan's
+# environment, indigenous peoples and the Austronesian languages, the immigrant society and place names, and
+# Taiwan's economic development in the world).
+# All original; invented numbers are labelled 示意 / illustrative in the stem. Settings differ from the worked
+# examples: q1 is a mountain farm finding a minimum elevation (the Predict finds a summit temperature from sea
+# level, the Perspective compares three places); q4 uses 坪 and 港 in a hill-and-river-mouth scenario (the TryIt
+# sorts five other names); q6 is a factory relocation seen from the receiving place (the chapter's supply-chain
+# figure is a one-week stoppage); q8 is a flow-direction and origin/destination marking task within one basin, with
+# its own 2-point rubric (it does not reuse the format or scoring of 111 Q64, which the chapter only describes).
+# The computed key (q1) is recomputed by harness/checks/m_geography_s116_taiwan_and_world.py; conceptual keys
+# (q-turn, q-name, q2-q7) have an explain that refutes every other option; q8 is a rubric self-check.
+chapter: geography/s116-taiwan-and-world
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Ca-V-1]
+    text:
+      zh-tw:
+        stem: '臺灣本島南北的緯度差不到4度，島上的自然景觀，卻從熱帶的森林，到只剩矮草和灌木的地方都有。最主要的原因是什麼？'
+        options: ['島上有很高的山，海拔差很大，氣溫隨高度降低', '本島南北跨的緯度很大，南北兩端的氣溫差很多', '東方的黑潮是寒流，讓東部比西部冷得多', '冬季的東北季風只吹到北部，讓北部成為寒冷的氣候']
+        hint: '緯度差不到4度，南北的平地氣溫能差多少？什麼東西能讓同一個緯度的地方冷很多？'
+        explain: '臺灣位在聚合型板塊邊界，擠壓隆起許多超過3000公尺的高山；氣溫隨高度降低，爬升幾千公尺，就像往高緯度走了很遠，所以景觀帶垂直排列，山頂只剩矮草和灌木。(2) 錯：本島南北的緯度差不到4度，平地的氣溫差得不多。(3) 錯：黑潮由低緯度往北流，是暖流，不會讓東部變冷。(4) 錯：東北季風在北部和東北部的迎風坡帶來冬雨，但最冷的景觀在高山上，不在北部的平地。'
+      en:
+        stem: 'Taiwan''s main island spans less than 4 degrees of latitude from north to south, yet its natural landscapes range from tropical forest to places with only low grass and shrubs. What is the main reason?'
+        options: ['The island has very high mountains, so elevation varies greatly and temperature falls with height', 'The island spans a wide range of latitude, so its two ends differ greatly in temperature', 'The Kuroshio to the east is a cold current that makes the east much colder than the west', 'The winter north-east monsoon reaches only the north, giving the north a cold climate']
+        hint: 'With less than 4 degrees of latitude, how much can lowland temperatures differ? What else can make a place at the same latitude much colder?'
+        explain: 'Taiwan lies on a convergent plate boundary, and the squeezing has raised many mountains over 3000 metres. Temperature falls with height, so climbing a few thousand metres is like travelling far towards high latitudes: landscape zones are arranged vertically, with only low grass and shrubs at the top. (2) is wrong: the main island spans less than 4 degrees of latitude, so lowland temperatures differ little. (3) is wrong: the Kuroshio flows north from low latitudes and is a warm current; it does not cool the east. (4) is wrong: the north-east monsoon brings winter rain to windward slopes in the north and north-east, but the coldest landscapes are on the high mountains, not on the northern lowlands.'
+    answer: 0
+
+  - id: q-name@1
+    type: single
+    origin: original
+    codes: [geo:Ca-V-3]
+    text:
+      zh-tw:
+        stem: '示意圖：一段西部海岸的地圖上，靠海的地方有一列地名都帶「崙」字，排成和海岸平行的一列。這些地名最可能反映什麼？'
+        options: ['海岸附近隆起的小丘，常是沙丘', '河流的港口與渡口', '合股開墾時分到的土地', '漢人與原住民族交界處的防守設施']
+        hint: '「崙」字在地名裡指什麼樣的地形？靠海、又和海岸平行排成一列的隆起，最可能是什麼？'
+        explain: '「崙」指隆起的小丘，在西部沿海常是沙丘；沙丘靠海、常和海岸平行排列，正符合這一列地名的分布。(2) 錯：港口與渡口的地名多帶「港」「渡」字。(3) 錯：合股開墾分到的土地多帶「份」字。(4) 錯：交界處的防守設施多帶「隘」字。'
+      en:
+        stem: 'Schematic map: on a map of a stretch of the west coast, a row of place names near the sea all contain the character 崙, in a line parallel to the coast. What are these names most likely to reflect?'
+        options: ['Low rises near the coast, often sand dunes', 'River harbours and ferry crossings', 'Land shared out among partners who cleared it together', 'Guard posts where Han and indigenous lands met']
+        hint: 'What kind of landform does 崙 name? A rise near the sea, in a line parallel to the coast, is most likely what?'
+        explain: '崙 means a low rise, and on the west coast it is often a sand dune; dunes lie near the sea and often run parallel to the coast, which matches this row of names. (2) is wrong: harbour and ferry names usually contain 港 or 渡. (3) is wrong: land shared out among partners usually contains 份. (4) is wrong: border guard posts usually contain 隘.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Ca-V-1]
+    verify: m_geography_s116_taiwan_and_world:tw_farm_elevation
+    text:
+      zh-tw:
+        stem: '示意數據：某座山的山腳海拔200公尺，年均溫22℃。題目給定：氣溫隨高度每升高1000公尺，降低約6℃。山上的一座農場想種一種只適合年均溫不高於13℃的作物，農場至少要位在海拔約幾公尺以上？'
+        options: ['1300公尺', '1500公尺', '1700公尺', '2000公尺']
+        hint: '年均溫要從山腳降低幾℃？每降低6℃要升高1000公尺，所以要比山腳高多少？別忘了山腳本身的海拔。'
+        explain: '年均溫要從22℃降到13℃，降低9℃。每升高1000公尺降低6℃，所以要比山腳高 $\frac{9}{6}\times1000=1500$ 公尺，也就是海拔 $200+1500=1700$ 公尺以上。1500公尺忘了加上山腳的200公尺，那裡的年均溫約14.2℃，太暖；1300公尺是把山腳的高度減掉了，年均溫約15.4℃；2000公尺的年均溫約11.2℃，雖然也不高於13℃，卻不是「至少」要到的高度。'
+      en:
+        stem: 'Illustrative data: the foot of a mountain is at 200 metres, with a mean annual temperature of 22℃. Given: temperature falls by about 6℃ for every 1000 metres of height. A farm on the mountain wants to grow a crop suited only to a mean annual temperature of no more than 13℃. At least how high must the farm be?'
+        options: ['1300 metres', '1500 metres', '1700 metres', '2000 metres']
+        hint: 'By how many degrees must the yearly mean fall from the foot? Every 6 degrees takes 1000 metres, so how far above the foot is that? Do not forget the height of the foot itself.'
+        explain: 'The yearly mean must fall from 22℃ to 13℃, by 9℃. It falls 6℃ per 1000 metres, so the farm must be $\frac{9}{6}\times1000=1500$ metres above the foot, that is, at $200+1500=1700$ metres or higher. 1500 metres forgets to add the 200 metres of the foot; its yearly mean is about 14.2℃, too warm. 1300 metres subtracts the foot instead, about 15.4℃. At 2000 metres the yearly mean is about 11.2℃, which is also no more than 13℃, but it is not the least height needed.'
+    answer: 2
+
+  - id: q2@1
+    type: multi
+    origin: original
+    codes: [geo:Ca-V-1]
+    text:
+      zh-tw:
+        stem: '關於臺灣自然環境的特殊性，下列敘述哪些正確？（多選）'
+        options: ['北回歸線穿過臺灣本島', '臺灣位在歐亞板塊和菲律賓海板塊之間的聚合型板塊邊界，多高山與地震', '冬季臺灣吹的是東北季風', '臺灣東方的黑潮由北往南流，是一道寒流', '臺灣的河川多發源於平原，流程長而坡度緩']
+        hint: '想一想示意地圖上的四種位置；黑潮是從低緯度還是高緯度流來的？山高、島又窄，河川會怎樣？'
+        explain: '(1) 北回歸線穿過本島，臺灣位在熱帶與副熱帶之間。(2) 兩個板塊擠壓，山脈隆起、地震頻繁。(3) 冬季大陸較冷，吹東北季風。(4) 錯：黑潮由低緯度往北流，是暖流。(5) 錯：臺灣山高、島又窄，河川從高山很快流到海，短而急。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Which of these statements about what is special in Taiwan''s natural environment are correct? (multiple answers)'
+        options: ['The Tropic of Cancer crosses Taiwan''s main island', 'Taiwan lies on a convergent plate boundary between the Eurasian and Philippine Sea Plates, with many high mountains and earthquakes', 'In winter the wind over Taiwan is the north-east monsoon', 'The Kuroshio east of Taiwan flows from north to south and is a cold current', 'Most of Taiwan''s rivers rise on the plains and are long and gentle']
+        hint: 'Think of the four kinds of position on the schematic map. Does the Kuroshio come from low or high latitudes? With high mountains on a narrow island, what are the rivers like?'
+        explain: '(1) The Tropic of Cancer crosses the main island, which lies between the tropics and the subtropics. (2) The squeezing of the two plates raises mountains and brings frequent earthquakes. (3) In winter the continent is colder and the north-east monsoon blows. (4) is wrong: the Kuroshio flows north from low latitudes and is a warm current. (5) is wrong: with high mountains on a narrow island, rivers run quickly from the mountains to the sea, short and fast. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Ca-V-2]
+    text:
+      zh-tw:
+        stem: '關於南島語族，下列敘述何者正確？'
+        options: ['它是許多族群的總稱，這些族群的語言有共同來源，分布在太平洋與印度洋的許多島嶼', '它是指單一一個民族，只分布在臺灣', '它的分布以大陸的內部為主，很少跨越海洋', '它的分布東到印度洋的馬達加斯加，西到太平洋的復活節島']
+        hint: '南島語族是依什麼把許多族群歸在一起的？想一想示意地圖上最西和最東的兩個點，各在哪一個大洋。'
+        explain: '南島語族是許多族群的總稱，依語言的共同來源劃分，分布以島嶼和海岸為主，橫跨太平洋與印度洋；臺灣原住民族屬於南島語族，臺灣位在分布的北緣。(2) 錯：它不是單一民族，也不只在臺灣。(3) 錯：它的分布以島嶼和海岸為主，靠航海跨越大洋。(4) 錯：方向弄反了，馬達加斯加在最西，復活節島在最東。'
+      en:
+        stem: 'Which statement about the Austronesian peoples is correct?'
+        options: ['The name covers many peoples whose languages share a common origin, spread over many islands of the Pacific and Indian Oceans', 'The name means a single people living only in Taiwan', 'They live mainly in the interiors of continents and rarely across the sea', 'They reach east to Madagascar in the Indian Ocean and west to Easter Island in the Pacific']
+        hint: 'What groups these many peoples together? Think of the westernmost and easternmost points on the schematic map, and which ocean each is in.'
+        explain: 'The Austronesian peoples are many peoples grouped by the common origin of their languages, living mainly on islands and coasts across the Pacific and Indian Oceans; Taiwan''s indigenous peoples belong to them, and Taiwan is at the northern edge. (2) is wrong: it is not a single people, and not only in Taiwan. (3) is wrong: it is spread mainly over islands and coasts, across oceans by sea voyages. (4) is wrong: the directions are swapped; Madagascar is farthest west and Easter Island farthest east.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Ca-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：某山區有一個聚落叫「茶坪」；平原上的河口附近有一個聚落叫「舊港」，現在離海岸已有一段距離。下列解讀何者最合理？'
+        options: ['茶坪位在山上較平坦的地方；舊港過去曾是港口，河口泥沙堆積後離海較遠', '茶坪是合股開墾分到的土地；舊港是漢人與原住民族交界處的防守設施', '茶坪是海岸的沙丘；舊港的地名取錯了，因為那裡從來不靠海', '茶坪是原住民族的社名；舊港是日治時期為了讀音相近而改的名字']
+        hint: '「坪」和「港」各記下什麼樣的環境？地名記下的是今天的環境，還是取名時的環境？'
+        explain: '「坪」指山上較平坦的地方；「港」記下取名時這裡是港口，河流的泥沙在河口堆積、海岸線往外推，港口就離海越來越遠，所以地名是過去環境的證據。(2) 錯：合股開墾的土地多帶「份」字，防守設施多帶「隘」字。(3) 錯：沙丘多帶「崙」字；地名記下的是取名時的環境，不能用今天離海遠就說取錯。(4) 錯：原住民族或平埔族群的聚落多帶「社」字；本章的日治改名例子是艋舺改萬華、打狗改高雄，題目沒有給出這類線索。'
+      en:
+        stem: 'Illustrative scenario: a village in the hills is called 茶坪; near a river mouth on the plain is a village called 舊港 ("old harbour"), now some distance from the coast. Which reading is most reasonable?'
+        options: ['茶坪 is on flatter ground in the hills; 舊港 was once a harbour, now farther from the sea as sediment built up at the river mouth', '茶坪 was land shared out among partners; 舊港 was a guard post where Han and indigenous lands met', '茶坪 is a coastal sand dune; 舊港 was named wrongly, because it never lay by the sea', '茶坪 is the name of an indigenous village; 舊港 is a name changed under Japanese rule for its similar sound']
+        hint: 'What environment do 坪 and 港 record? Does a place name record the place as it is today, or as it was when it was named?'
+        explain: '坪 means flatter ground in the hills; 港 records that the place was a harbour when it was named. Sediment built up at the river mouth and pushed the coastline out, so the harbour ended up farther from the sea: the name is evidence of the past. (2) is wrong: shared-out land usually contains 份, and guard posts 隘. (3) is wrong: dunes usually contain 崙, and a name records the place as it was when named, so being far from the sea today does not make it wrong. (4) is wrong: villages of indigenous or plains peoples usually contain 社, and the chapter''s Japanese-era renamings (艋舺 to 萬華, 打狗 to 高雄) are a different kind of clue that the stem does not give.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Ca-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：某城鎮的車站附近有許多東南亞小吃店，招牌寫著越南文或印尼文，假日聚集許多人。這個景觀最能反映臺灣移民社會的哪一層？'
+        options: ['近年的新住民與移工帶來的文化', '清代閩南與客家移民的開墾', '原住民族的傳統領域', '戰後由中國大陸各省移入的人口']
+        hint: '想一想移民社會那張分層示意圖：東南亞的語言和飲食，是哪一波人群帶來的？'
+        explain: '新住民與移工有許多來自東南亞，東南亞的小吃店、外文招牌和假日的聚會，是最新那一層留下的景觀。(2) 錯：閩客移民留下的是媽祖廟、帶「份」「結」的地名等。(3) 錯：原住民族的痕跡是傳統領域與帶「社」的地名等。(4) 錯：戰後移民留下的景觀例如眷村。'
+      en:
+        stem: 'Illustrative scenario: near a town''s station are many Southeast Asian food stalls with signs in Vietnamese or Indonesian, and crowds gather there at weekends. Which layer of Taiwan''s immigrant society does this landscape best reflect?'
+        options: ['The culture brought by recent new immigrants and migrant workers', 'Land clearing by Hoklo and Hakka settlers in the Qing period', 'The traditional territories of indigenous peoples', 'Post-war migrants from the provinces of mainland China']
+        hint: 'Think of the layered figure of the immigrant society: which wave of people brought Southeast Asian languages and food?'
+        explain: 'Many new immigrants and migrant workers come from Southeast Asia, and Southeast Asian food stalls, signs in their languages and weekend gatherings are landscapes of the newest layer. (2) is wrong: Hoklo and Hakka settlers left Mazu temples and names with 份 or 結, for example. (3) is wrong: indigenous traces include traditional territories and names with 社. (4) is wrong: post-war migrants left landscapes such as military dependants'' villages.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:Ca-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：甲地的一家電子廠，把勞力密集的組裝線移到工資較低的乙地，研發與關鍵零件的生產留在甲地。下列敘述何者最合理？'
+        options: ['乙地得到工作機會與訂單，但關鍵的技術與零件仍要依賴甲地', '甲地一定發生產業空洞化，因為有工廠外移', '乙地從此成為核心，因為工廠移入了', '甲地和乙地從此不再互相需要']
+        hint: '移到乙地的是附加價值高還是低的那一段？外移以後，甲地有沒有留下或補上別的產業？'
+        explain: '移到乙地的是勞力密集、附加價值較低的組裝，乙地得到就業和訂單，可是研發和關鍵零件仍在甲地，乙地要依賴甲地供應。(2) 錯：外移的產業如果被研發、關鍵零件等新的產業補上，就不一定空洞化。(3) 錯：核心掌握技術、資本與市場，只承接組裝的乙地不是核心。(4) 錯：甲地需要乙地組裝，乙地需要甲地的零件和訂單，互賴反而更深。'
+      en:
+        stem: 'Illustrative scenario: an electronics firm in place A moves its labour-intensive assembly line to place B, where wages are lower, and keeps research and key-component production in A. Which statement is most reasonable?'
+        options: ['B gains jobs and orders, but still depends on A for key technology and components', 'A must suffer industrial hollowing-out, because a factory moved out', 'B becomes a core from now on, because the factory moved in', 'A and B no longer need each other']
+        hint: 'Is the stage that moved to B the high-value or the low-value one? After it moved out, did A keep or add other industries?'
+        explain: 'What moved to B is labour-intensive assembly with lower added value: B gains jobs and orders, but research and key components stay in A, so B depends on A for them. (2) is wrong: if the industries that leave are replaced by new ones such as research and key components, hollowing-out need not follow. (3) is wrong: a core holds technology, capital and markets, and B, which only assembles, is not a core. (4) is wrong: A needs B to assemble and B needs A''s components and orders, so they are more interdependent than before.'
+    answer: 0
+
+  - id: q7@1
+    type: multi
+    origin: original
+    codes: [geo:Ca-V-4]
+    text:
+      zh-tw:
+        stem: '關於臺灣經濟發展與世界的關聯，下列敘述哪些正確？（多選）'
+        options: ['加工出口是進口原料與零件，用勞力加工後出口到世界市場', '工資與地價上漲以後，部分勞力密集的產業移到成本較低的地區', '臺灣的產業在全球供應鏈中只負責供應原料', '某一個生產階段集中在臺灣時，臺灣停工會影響其他區域的生產', '出口導向的經濟不受國際市場景氣的影響']
+        hint: '回想臺灣經濟的幾個階段，以及供應鏈示意圖中，中間那一段停工時發生了什麼。'
+        explain: '(1) 加工出口區進口原料和零件，用勞力加工後出口。(2) 工資和地價上漲後，勞力密集產業的區位移到成本較低的地區。(4) 互賴：一段停下，影響沿著供應鏈傳到兩邊的區域。(3) 錯：臺灣的出口早已從農產品轉向勞力密集與技術密集的製品，在供應鏈中常是製造晶片等中間的一段，不是只供應原料。(5) 錯：出口導向的經濟依賴世界市場，國際景氣一變，出口就跟著變。答案是 (1)(2)(4)。'
+      en:
+        stem: 'Which of these statements about how Taiwan''s economic development links to the world are correct? (multiple answers)'
+        options: ['Export processing means importing raw materials and parts, processing them with labour and exporting to world markets', 'After wages and land prices rose, some labour-intensive industries moved to lower-cost areas', 'In global supply chains, Taiwan''s industries only supply raw materials', 'When one stage of production is concentrated in Taiwan, a stoppage in Taiwan affects production in other regions', 'An export-led economy is not affected by the state of world markets']
+        hint: 'Recall the stages of Taiwan''s economy, and what happened in the supply-chain figure when the middle link stopped.'
+        explain: '(1) Export processing zones import raw materials and parts, process them with labour and export the results. (2) After wages and land prices rose, the location of labour-intensive industries moved to lower-cost areas. (4) Interdependence: when one link stops, the effect spreads along the supply chain to regions on both sides. (3) is wrong: Taiwan''s exports long ago shifted from farm products to labour- and technology-intensive goods, and in supply chains it is often a middle link such as making chips, not only a supplier of raw materials. (5) is wrong: an export-led economy depends on world markets, so its exports change when world demand changes. The answer is (1)(2)(4).'
+    answer: [0, 1, 3]
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Ca-V-2]
+    text:
+      zh-tw:
+        stem: '示意圖：上圖畫出甲溪和乙溪兩個流域，兩條溪都向下方流入海，中間隔著一條虛線的稜線。示意情境：某族群的口述歷史說，祖先原本住在乙溪靠近源頭的山區，後來沿著同一條溪往下游移動，在中游定居。請把上圖描在紙上：(1) 在乙溪旁畫一個小箭頭，表示溪水流動的方向；(2) 在祖先原住地的那一點畫一個圓圈，在定居地的那一點旁寫「遷入」。（非選擇題，2分）'
+        explain: '溪水向下方的海流，所以乙溪的流向箭頭指向下方的海；靠近源頭、離海較遠的是上游。祖先原住在乙溪靠近源頭的山區，是寅；往下游移到中游，是卯。所以圈寅，在卯旁寫「遷入」。子、丑在稜線另一側的甲溪流域，不在這次遷移的路線上。'
+      en:
+        stem: 'Schematic map: the map above shows the basins of river A and river B, both flowing down into the sea at the bottom, separated by a dashed ridge. Illustrative scenario: a people''s oral history says their ancestors first lived in the hills near the source of river B, then moved down the same river and settled on its middle course. Trace the map onto paper and (1) draw a small arrow beside river B showing which way its water flows; (2) circle the point where the ancestors first lived, and write "moved in" beside the point where they settled. (Written item, 2 points.)'
+        explain: 'The water flows down to the sea, so the flow arrow beside river B points down towards the sea; the upper course is nearer the source, farther from the sea. The ancestors first lived near the source of river B, at Y; moving downstream to the middle course takes them to Z. So circle Y and write "moved in" beside Z. W and X are in the basin of river A, on the other side of the ridge, and are not on this route.'
+    rubric:
+      criteria:
+        - id: flow
+          points: 1
+          text:
+            zh-tw: '乙溪旁的箭頭順著溪水，指向下方的海。'
+            en: 'The arrow beside river B points downstream, towards the sea at the bottom.'
+        - id: places
+          points: 1
+          text:
+            zh-tw: '圓圈畫在寅（乙溪靠近源頭），「遷入」寫在卯（乙溪中游）；子、丑都沒有標記。'
+            en: 'The circle is at Y (near the source of river B) and "moved in" is beside Z (its middle course); W and X are not marked.'
+    model:
+      zh-tw: '在乙溪旁畫一個指向下方海岸的小箭頭；在寅畫一個圓圈；在卯旁寫「遷入」。'
+      en: 'Draw a small arrow beside river B pointing down towards the coast; draw a circle round Y; write "moved in" beside Z.'
