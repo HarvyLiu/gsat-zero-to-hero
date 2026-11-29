@@ -102,7 +102,7 @@ def ws_flow_difference(item: dict) -> list[bool]:
     """q5: legend width and amount; the two line widths; how many more trips go the wider way."""
     lw, la, w1, w2 = stem_numbers(
         item,
-        r"線寬(\d+)公釐代表(\d+)人次。從戊地到己地的線寬(\d+)公釐，從己地到戊地的線寬(\d+)公釐",
+        r"線寬(\d+) mm代表(\d+)人次。從戊地到己地的線寬(\d+) mm，從己地到戊地的線寬(\d+) mm",
         r"line width of (\d+) millimetres stands for (\d+) trips\. The line from place E to place F is (\d+) millimetres wide, and the line from F to E is (\d+) millimetres",
     )
     key = flow_amount(w1, lw, la) - flow_amount(w2, lw, la)

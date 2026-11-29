@@ -122,10 +122,10 @@ items:
     verify: m_geography_s116_world_system:ws_flow_difference
     text:
       zh-tw:
-        stem: '示意數據：一張旅客流動的線量圖，圖例的線寬2公釐代表50000人次。從戊地到己地的線寬6公釐，從己地到戊地的線寬3公釐。從戊地到己地的旅客，比反方向多約多少人次？'
+        stem: '示意數據：一張旅客流動的線量圖，圖例的線寬2 mm代表50000人次。從戊地到己地的線寬6 mm，從己地到戊地的線寬3 mm。從戊地到己地的旅客，比反方向多約多少人次？'
         options: ['75000人次', '150000人次', '225000人次', '300000人次']
         hint: '先把每條線的寬度換成人次：線寬是圖例的幾倍？'
-        explain: '線寬2公釐代表50000人次，1公釐就是25000人次。戊到己是 $6\times25000=150000$ 人次，己到戊是 $3\times25000=75000$ 人次，相差 $150000-75000=75000$ 人次。150000人次是把1公釐當成50000人次、忘了圖例是2公釐，用寬度差3公釐去乘；225000人次是兩個方向加起來，不是相差；300000人次是用1公釐50000人次算出的戊到己總量，既弄錯圖例，也沒有相減。150000人次也正是戊到己的總量：只算了一個方向，沒有相減。'
+        explain: '線寬2 mm代表50000人次，1 mm就是25000人次。戊到己是 $6\times25000=150000$ 人次，己到戊是 $3\times25000=75000$ 人次，相差 $150000-75000=75000$ 人次。150000人次是把1 mm當成50000人次、忘了圖例是2 mm，用寬度差3 mm去乘；225000人次是兩個方向加起來，不是相差；300000人次是把1 mm當成50000人次算出的戊到己總量，既弄錯圖例，也沒有相減。150000人次也正是戊到己的總量：只算了一個方向，沒有相減。'
       en:
         stem: 'Illustrative data: on a flow map of passenger trips, the legend''s line width of 2 millimetres stands for 50000 trips. The line from place E to place F is 6 millimetres wide, and the line from F to E is 3 millimetres wide. About how many more trips go from E to F than the other way?'
         options: ['75000 trips', '150000 trips', '225000 trips', '300000 trips']

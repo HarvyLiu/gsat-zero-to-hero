@@ -46,7 +46,7 @@ def iw_oasis_irrigation(item: dict) -> list[bool]:
     """q1: which (irrigation needed, irrigation share of the need in %) pair matches the stem.
     irrigation = need - precipitation (all precipitation usable, as the stem assumes)."""
     zh, en = _stems(item)
-    nz = re.search(r"相當於(\d+)毫米的水深；當地年降水量只有(\d+)毫米", zh)
+    nz = re.search(r"相當於(\d+) mm的水深；當地年降水量只有(\d+) mm", zh)
     ne = re.search(r"equal to a depth of (\d+) mm; the local annual precipitation is only (\d+) mm", en)
     assert nz and ne, (nz, ne)
     need, rain = F(nz.group(1)), F(nz.group(2))

@@ -6,6 +6,8 @@ Teaching style: docs/teaching-style.md (binding pacing targets and the model cha
 
 English spelling: British, with -ise (organise, ionise, oxidise, neutralisation), -our (colour, vapour) and -re (centre, metre, litre). This is what most existing lessons already use. Code identifiers and component props (color=, center:) stay as they are, and glossary NAER locators keep NAER's own spelling.
 
+Units in 地理 (owner, 2026-11-30): millimetres are written mm in both locales, never 毫米 or 公釐. In zh, a number takes a space before mm (300 mm), and mm next to Han takes none (單位mm, 雨量（mm）).
+
 ## Cost rules (owner, 2026-11-21)
 - Research is FROZEN. Never read research/verified-2026-11-15.json whole (1.68 MB). Extract only the current subject's or chapter's entries with a short `python -X utf8` query into a slice file in the scratchpad, and give each writer agent only that slice. If a fact is not in the frozen research, flag it to the owner. No web search.
 - Agents: never use Fable. Reviewers get a narrow scope: name the exact files and what to check.
