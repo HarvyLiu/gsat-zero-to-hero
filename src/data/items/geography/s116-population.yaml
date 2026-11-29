@@ -1,0 +1,243 @@
+# Practice items for geography/s116-population (116 sprint: 地Bc-Ⅴ-1~3: population growth and the
+# demographic transition, pyramids and the dependent population, distribution and density, migration by
+# push and pull, and population change against carrying capacity).
+# All original; invented numbers are labelled 示意 / illustrative in the stem. Settings differ from the
+# worked examples: q2 is a county with other numbers (the Predict is a country, the Perspective two mirror
+# countries), q4 compares two districts (the TryIt a town and a township), q5 is retirees leaving a city and
+# q7 a school-leaver leaving an offshore island (the TryIt is a drought-hit villager), q8 is deer on an
+# island after a typhoon (the dialogue is sheep in a drought; 115 Q63 is an epidemic), q6 is an
+# agricultural region (the Perspective is an island's grain).
+# Computed keys (q-turn, q1, q2, q4) are recomputed by harness/checks/m_geography_s116_population.py;
+# conceptual keys (q-pyramid, q-capacity, q3, q5, q6) have an explain that refutes every other option.
+chapter: geography/s116-population
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Bc-V-1]
+    verify: m_geography_s116_population:pop_turn_natural_increase
+    text:
+      zh-tw:
+        stem: '示意數據：甲國每年的出生率是40‰、死亡率是35‰；乙國的出生率是22‰、死亡率是7‰。哪一國的人口自然增加率較高？'
+        options: ['乙國，每1000人每年自然增加15人，甲國只有5人', '甲國，因為甲國的出生率較高', '兩國一樣，因為兩國的出生率都高於死亡率', '無法比較，必須先知道兩國的總人口']
+        hint: '自然增加率是出生率減去死亡率。兩國每1000人一年各多出幾人？'
+        explain: '自然增加率＝出生率－死亡率。甲國 $40-35=5$ ‰，乙國 $22-7=15$ ‰，乙國較高。(2) 只看出生率，忽略了甲國的死亡率也很高。(3) 出生率都高於死亡率只表示兩國都在增加，增加的快慢要看差多少，5‰和15‰並不一樣。(4) ‰是每1000人的比率，比較比率不必知道總人口。'
+      en:
+        stem: 'Illustrative data: country A has a birth rate of 40‰ a year and a death rate of 35‰; country B has a birth rate of 22‰ and a death rate of 7‰. Which country has the higher rate of natural increase?'
+        options: ['B: per 1000 people it gains 15 a year by natural increase, A only 5', 'A, because its birth rate is higher', 'Both the same, because in both the birth rate is above the death rate', 'They cannot be compared without the two total populations']
+        hint: 'The rate of natural increase is the birth rate minus the death rate. How many people per 1000 does each country gain in a year?'
+        explain: 'Rate of natural increase = birth rate − death rate. A has $40-35=5$ ‰ and B has $22-7=15$ ‰, so B is higher. (2) looks only at the birth rate and ignores A''s high death rate. (3) Births above deaths only means both are growing; how fast depends on the difference, and 5‰ is not 15‰. (4) ‰ is a rate per 1000 people, so comparing rates needs no total population.'
+    answer: 0
+
+  - id: q-pyramid@1
+    type: single
+    origin: original
+    codes: [geo:Bc-V-1]
+    text:
+      zh-tw:
+        stem: '三座人口金字塔：甲的底部最寬，往上逐漸變窄，頂端很尖；乙由底部到中年各層的寬度相近，到老年才變窄；丙的底部比中間窄。哪一座最可能屬於人口轉型第二階段（死亡率快速下降、出生率仍高）的國家？'
+        options: ['甲', '乙', '丙', '三座都有可能，金字塔看不出出生率的高低']
+        hint: '出生率高，每年出生的人就多。金字塔的哪一層記錄最近出生的人？'
+        explain: '第二階段出生率仍高，每年出生的人多，最底下幾層最寬；老一輩出生的年代死亡率還高，活到老年的人少，頂端很尖，就是甲。(2) 乙各年齡層差不多寬，表示出生數長期維持在差不多的水準，是出生率與死亡率都已降低的國家。(3) 丙的底部比中間窄，表示最近出生的人比上一代少，出生率已經下降。(4) 金字塔的底部就是最近出生的人，寬窄反映出生數的多少，看得出來。'
+      en:
+        stem: 'Three population pyramids: A is widest at the bottom and narrows steadily to a sharp top; B has bars of similar width from the bottom to middle age and narrows only in old age; C is narrower at the bottom than in the middle. Which is most likely a country in stage 2 of the demographic transition (the death rate falling fast, the birth rate still high)?'
+        options: ['A', 'B', 'C', 'Any of them, since a pyramid does not show whether births are high']
+        hint: 'A high birth rate means many people are born each year. Which bar of a pyramid records the people born most recently?'
+        explain: 'In stage 2 the birth rate is still high, so many people are born each year and the bottom bars are widest; deaths were still high when the older people were born, so few reach old age and the top is sharp: that is A. (2) B''s bars are about the same width, so births held steady for a long time: a country where both rates have already fallen. (3) C is narrower at the bottom than in the middle, so fewer people were born recently than in the generation before: its birth rate has already fallen. (4) The bottom of a pyramid is the people born most recently, so its width does show how many were born.'
+    answer: 0
+
+  - id: q-capacity@1
+    type: single
+    origin: original
+    codes: [geo:Bc-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：一片草原上，羊群的數量多年來都在環境負載力附近。後來連續幾年乾旱，草量明顯減少。接下來最可能的變化是哪一項？'
+        options: ['負載力下降，羊群數量超過新的負載力，之後減少', '負載力不變，因為草原的面積沒有改變', '負載力下降，但羊群數量會繼續增加，因為羊還在繁殖', '負載力上升，因為羊可以吃得比較少']
+        hint: '負載力是環境在現有資源下能長期維持的最大數量。羊的資源是什麼？它變多還是變少？'
+        explain: '羊靠草生活，乾旱使草量減少，草原能長期養活的羊變少，負載力下降；羊群原本在舊負載力附近，現在超過新的負載力，草不夠吃，數量就會減少。(2) 負載力看的是資源，不是面積：面積不變，草變少，能養的羊仍然變少。(3) 數量超過負載力時，資源被消耗得比恢復得快，數量不會繼續增加。(4) 資源減少只會使負載力下降，不會上升。'
+      en:
+        stem: 'Illustrative scenario: on a grassland, a flock of sheep has stayed near carrying capacity for many years. Then several years of drought leave much less grass. What is the most likely change?'
+        options: ['Carrying capacity falls; the flock is above the new capacity, and then shrinks', 'Carrying capacity stays the same, because the grassland''s area has not changed', 'Carrying capacity falls, but the flock keeps growing, because the sheep still breed', 'Carrying capacity rises, because the sheep can eat less']
+        hint: 'Carrying capacity is the largest number an environment can support in the long run with its present resources. What is the sheep''s resource? Has it grown or shrunk?'
+        explain: 'Sheep live on grass, and the drought leaves less of it, so the grassland can support fewer sheep in the long run and its carrying capacity falls; the flock was near the old capacity, so it is now above the new one, there is not enough grass, and it shrinks. (2) Carrying capacity depends on resources, not area: with the same area but less grass, fewer sheep can be fed. (3) Above carrying capacity, resources are used up faster than they recover, so numbers do not keep growing. (4) Fewer resources can only lower carrying capacity, not raise it.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Bc-V-1]
+    verify: m_geography_s116_population:pop_stage
+    text:
+      zh-tw:
+        stem: '示意數據：某國在數十年內，死亡率由30‰降到10‰，出生率一直維持在約38‰。這段期間最可能屬於人口轉型的哪一個階段？'
+        options: ['第二階段，自然增加率由約8‰升到約28‰，人口快速增加', '第一階段，出生率與死亡率都高，人口增加緩慢', '第三階段，出生率下降，人口增加變慢', '第四階段，出生率與死亡率都低，人口幾乎不增加']
+        hint: '哪一條線在動、哪一條線不動？兩線之間的差，在這段期間變大還是變小？'
+        explain: '死亡率快速下降，出生率仍維持在高處，是第二階段。自然增加率由 $38-30=8$ ‰升到 $38-10=28$ ‰，人口快速增加。(2) 第一階段兩條線都高、都不太變，這裡的死亡率卻下降了三分之二。(3) 第三階段的特徵是出生率下降，這裡的出生率沒有降。(4) 出生率38‰仍很高，不是第四階段的「都低」，自然增加率28‰也不是「幾乎不增加」。'
+      en:
+        stem: 'Illustrative data: over a few decades, a country''s death rate fell from 30‰ to 10‰, while the birth rate stayed at about 38‰. Which stage of the demographic transition is this period most likely to be?'
+        options: ['Stage 2: natural increase rises from about 8‰ to about 28‰, and the population grows fast', 'Stage 1: both rates are high, and the population grows slowly', 'Stage 3: the birth rate falls, and growth slows', 'Stage 4: both rates are low, and the population barely grows']
+        hint: 'Which line moves and which stays put? Does the gap between them grow or shrink over this period?'
+        explain: 'The death rate falls fast while the birth rate stays high: stage 2. Natural increase rises from $38-30=8$ ‰ to $38-10=28$ ‰, so the population grows fast. (2) In stage 1 both lines are high and barely change, but here the death rate fell by two thirds. (3) Stage 3 is marked by a falling birth rate, and here it did not fall. (4) A birth rate of 38‰ is still high, not stage 4''s "both low", and natural increase of 28‰ is not "barely grows".'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Bc-V-1]
+    verify: m_geography_s116_population:pop_dependency
+    text:
+      zh-tw:
+        stem: '示意數據：某縣有幼年人口（0–14歲）8萬人、青壯年人口（15–64歲）50萬人、老年人口（65歲以上）22萬人。該縣的扶養比是多少？'
+        options: ['60', '44', '16', '37.5']
+        hint: '扶養比的分子是幼年加老年人口，分母是青壯年人口，再乘100。'
+        explain: '依賴人口 $8+22=30$ 萬人，扶養比 $\frac{30}{50}\times100=60$。44只算了老年人口 $\frac{22}{50}\times100$；16只算了幼年人口 $\frac{8}{50}\times100$；37.5是把依賴人口除以總人口80萬人，那是依賴人口占總人口的百分比，不是扶養比。'
+      en:
+        stem: 'Illustrative data: a county has 80000 children (aged 0–14), 500000 working-age people (aged 15–64) and 220000 old people (aged 65 and over). What is its dependency ratio?'
+        options: ['60', '44', '16', '37.5']
+        hint: 'The dependency ratio is children plus old people, over the working-age group, times 100.'
+        explain: 'Dependants: $80000+220000=300000$; dependency ratio $\frac{300000}{500000}\times100=60$. 44 counts only old people, $\frac{220000}{500000}\times100$; 16 counts only children, $\frac{80000}{500000}\times100$; 37.5 divides the dependants by the total population of 800000, which is their percentage share of the population, not the dependency ratio.'
+    answer: 0
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [geo:Bc-V-1, geo:Bc-V-2]
+    text:
+      zh-tw:
+        stem: '關於人口金字塔與依賴人口，下列敘述哪些正確？（多選）'
+        options: ['底部很寬、頂端很尖的人口金字塔，表示幼年人口的比例高', '底部比中間窄的人口金字塔，表示近年出生的人數比上一代少', '扶養比相同的兩個國家，依賴人口的組成也一定相同', '人口金字塔只看得出年齡組成，看不出性別組成', '一個地區的青壯年人口大量移出、依賴人口多半留下，該地區的扶養比會升高']
+        hint: '金字塔的底部是誰？扶養比的分子是兩組人加起來，分母是哪一組？'
+        explain: '(1) 底部是最年輕的人，底部寬表示幼年人口多、比例高。(2) 底部比中間窄，表示最近出生的人比他們父母那一代少。(5) 移出的是分母的青壯年人口，分子的依賴人口多半留下，扶養比就升高。(3) 錯：扶養比是幼年與老年人口加起來，同一個數字可以是幼年多、老年少，也可以相反，就像本章兩個扶養比都是60的國家。(4) 錯：人口金字塔左右兩半分別是男性與女性，看得出性別組成。答案是 (1)(2)(5)。'
+      en:
+        stem: 'Which of these statements about population pyramids and the dependent population are correct? (multiple answers)'
+        options: ['A pyramid that is very wide at the bottom with a sharp top shows a high share of children', 'A pyramid narrower at the bottom than in the middle shows that fewer people were born recently than in the generation before', 'Two countries with the same dependency ratio must have the same mix of dependants', 'A population pyramid shows age structure but not sex structure', 'If many working-age people leave a region while most dependants stay, its dependency ratio rises']
+        hint: 'Who is at the bottom of a pyramid? The dependency ratio adds two groups on top; which group is underneath?'
+        explain: '(1) The bottom is the youngest people, so a wide bottom means many children and a high share. (2) A bottom narrower than the middle means fewer were born recently than in their parents'' generation. (5) The migrants are working-age people, the denominator, while most dependants, the numerator, stay, so the ratio rises. (3) is wrong: the ratio adds children and old people, so one number can mean many children and few old people or the reverse, like the chapter''s two countries that both have a ratio of 60. (4) is wrong: the two halves of a pyramid are males and females, so it does show sex structure. The answer is (1)(2)(5).'
+    answer: [0, 1, 4]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Bc-V-2]
+    verify: m_geography_s116_population:pop_density
+    text:
+      zh-tw:
+        stem: '示意數據：甲區面積250平方公里，人口50萬人；乙區面積40平方公里，人口12萬人。下列敘述何者正確？'
+        options: ['乙區的人口密度較高，約是甲區的1.5倍', '甲區的人口較多，所以人口密度也較高', '兩區的人口密度相同', '乙區的人口密度較高，約是甲區的6倍']
+        hint: '人口密度是人口數除以面積。先換成同樣的單位，人／平方公里。'
+        explain: '甲區 $\frac{500000}{250}=2000$ 人／平方公里，乙區 $\frac{120000}{40}=3000$ 人／平方公里；乙區較高，是甲區的 $\frac{3000}{2000}=1.5$ 倍。(2) 人口多不等於密度高，甲區面積大得多，密度反而較低。(3) 2000和3000並不相同。(4) 6倍約是兩區面積的比 $\frac{250}{40}$，沒有考慮兩區的人口數。'
+      en:
+        stem: 'Illustrative data: district A covers 250 square kilometres and has 500000 people; district B covers 40 square kilometres and has 120000 people. Which statement is correct?'
+        options: ['B has the higher population density, about 1.5 times A''s', 'A has more people, so it also has the higher population density', 'The two districts have the same population density', 'B has the higher population density, about 6 times A''s']
+        hint: 'Population density is population divided by area, in people per square kilometre.'
+        explain: 'A has $\frac{500000}{250}=2000$ people per square kilometre and B has $\frac{120000}{40}=3000$; B is higher, $\frac{3000}{2000}=1.5$ times A''s. (2) More people does not mean higher density: A is far larger, so its density is lower. (3) 2000 and 3000 are not the same. (4) About 6 is the ratio of the areas, $\frac{250}{40}$, ignoring the two populations.'
+    answer: 0
+
+  - id: q5@1
+    type: multi
+    origin: original
+    codes: [geo:Bc-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：一對退休夫婦從一座大都市，搬到另一個區域的海岸小鎮居住。關於這次遷移，下列敘述哪些正確？（多選）'
+        options: ['大都市房價高、空氣品質較差，是大都市的推力', '小鎮環境安靜、生活費較低，是小鎮的拉力', '兩地距離遠、搬家費用高，是小鎮的拉力', '夫婦的兒孫都住在大都市，是讓他們留在大都市的因素', '只要小鎮有拉力，這對夫婦就一定會搬家']
+        hint: '推力在原居地、拉力在目的地，阻礙在兩地之間；每個地方都同時有吸引人和排斥人的因素。'
+        explain: '(1) 房價高、空氣差是原居地（大都市）讓人想離開的因素，是推力。(2) 安靜、生活費低是目的地（小鎮）吸引人前往的因素，是拉力。(4) 兒孫在大都市，是原居地吸引人留下的「＋」因素。(3) 錯：距離和搬家費用是途中的阻礙，不是目的地的拉力。(5) 錯：遷移要比較兩地的＋和－，還要能克服途中的阻礙，有拉力不保證一定搬家。答案是 (1)(2)(4)。'
+      en:
+        stem: 'Illustrative scenario: a retired couple move from a big city to a coastal town in another region. Which of these statements about this move are correct? (multiple answers)'
+        options: ['High house prices and poorer air in the big city are push factors of the city', 'The town''s quiet and lower living costs are pull factors of the town', 'The long distance and high moving costs are pull factors of the town', 'Their children and grandchildren living in the big city is a factor that keeps them there', 'As long as the town has pull factors, the couple are sure to move']
+        hint: 'Push factors are at the origin, pull factors at the destination, and obstacles between them; every place has factors that attract and factors that repel.'
+        explain: '(1) High prices and poor air make people want to leave the origin, the big city: push factors. (2) Quiet and low living costs attract people to the destination, the town: pull factors. (4) Family in the city is a + at the origin that holds people there. (3) is wrong: distance and moving costs are obstacles on the way, not the destination''s pull. (5) is wrong: a move depends on comparing the + and − of both places and on overcoming the obstacles, so pull factors alone do not guarantee it. The answer is (1)(2)(4).'
+    answer: [0, 1, 3]
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:Bc-V-3]
+    text:
+      zh-tw:
+        stem: '下列哪一項最可能提高一個多山坡地的農業區域的環境負載力？'
+        options: ['在山坡開闢梯田並修建蓄水池', '該區域的人口持續增加', '過度放牧使草地退化', '該區域的出生率下降']
+        hint: '負載力看的是環境在現有資源與技術下能養活多少，不是現在住了多少人。'
+        explain: '梯田和蓄水池讓山坡地能穩定耕種、提高糧食產量：這是技術改變，同樣的土地能養活更多人，負載力提高。(2) 人口是拿來和負載力比較的數量，人口增加不會讓資源變多，反而可能超過負載力。(3) 草地退化使資源減少，負載力下降。(4) 出生率下降只改變人口增加的速度，資源和技術沒有改變，負載力不變。'
+      en:
+        stem: 'Which of these is most likely to raise the carrying capacity of a hilly agricultural region?'
+        options: ['Building terraces and water-storage ponds on the slopes', 'The region''s population going on growing', 'Overgrazing that degrades the grassland', 'A fall in the region''s birth rate']
+        hint: 'Carrying capacity is how many the environment can feed with its present resources and technology, not how many live there now.'
+        explain: 'Terraces and storage ponds let the slopes be farmed steadily and raise food output: a change in technology, so the same land feeds more people and carrying capacity rises. (2) Population is the number compared with carrying capacity; more people do not add resources, and may exceed capacity. (3) Degraded grassland means fewer resources, so capacity falls. (4) A lower birth rate changes only how fast the population grows; resources and technology are unchanged, so capacity is too.'
+    answer: 0
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [geo:Bc-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：一位高中畢業生從一座離島，搬到本島的大學城讀書。離島的狀況：沒有大學、工作機會少，但家人都住在島上。大學城的狀況：有大學、實習機會多、生活機能便利，但生活費較高。兩地之間要搭船，冬季風浪大時常停航。請在紙上畫出這次遷移的推拉示意圖：畫出原居地與目的地，用「＋」「－」標出兩地各自吸引與排斥人的因素並寫出因素，再畫出移動的方向與途中的阻礙。（非選擇題，4分）'
+        explain: '先分清地點：離島是原居地，大學城是目的地。原居地的「－」（沒有大學、工作機會少）是推力，「＋」（家人在島上）是留住人的因素；目的地的「＋」（大學、實習機會、生活便利）是拉力，「－」（生活費高）是排斥人的因素。搭船和冬季停航是途中的阻礙。移動只有一個方向，由離島指向大學城。'
+      en:
+        stem: 'Illustrative scenario: a school-leaver moves from an offshore island to a university town on the main island to study. On the island: no university and few jobs, but all the family live there. In the university town: a university, many internships and convenient services, but higher living costs. The journey between them is by boat, often cancelled when winter seas are rough. On paper, draw a push–pull diagram of this move: draw the origin and the destination, mark with + and − the factors that attract and repel people in each place and write each factor, then draw the direction of the move and the obstacle on the way. (Written item, 4 points.)'
+        explain: 'First sort out the places: the island is the origin and the university town the destination. The origin''s − (no university, few jobs) are push factors, and its + (family on the island) holds people; the destination''s + (university, internships, convenient services) are pull factors, and its − (higher living costs) repels. The boat and the winter cancellations are the obstacle on the way. The move has one direction, from the island to the university town.'
+    rubric:
+      criteria:
+        - id: places
+          points: 1
+          text:
+            zh-tw: '畫出兩個地點，並標明原居地是離島、目的地是大學城。'
+            en: 'Draws two places, labelled with the island as the origin and the university town as the destination.'
+        - id: origin
+          points: 1
+          text:
+            zh-tw: '原居地至少有一個「－」（如沒有大學、工作機會少）和一個「＋」（家人在島上），並寫出因素。'
+            en: 'The origin has at least one − (such as no university, few jobs) and one + (family on the island), each with its factor written.'
+        - id: destination
+          points: 1
+          text:
+            zh-tw: '目的地至少有一個「＋」（如有大學、實習機會多）和一個「－」（生活費較高），並寫出因素。'
+            en: 'The destination has at least one + (such as a university, internships) and one − (higher living costs), each with its factor written.'
+        - id: arrow
+          points: 1
+          text:
+            zh-tw: '只畫一個由原居地指向目的地的箭頭，並在兩地之間標出途中的阻礙（搭船、冬季常停航）。'
+            en: 'Draws a single arrow from the origin to the destination, and marks the obstacle between them (the boat, frequent winter cancellations).'
+    model:
+      zh-tw: '左邊畫一個圈，標「原居地：離島」，圈內寫「－沒有大學」「－工作機會少」「＋家人在島上」。右邊畫一個圈，標「目的地：大學城」，圈內寫「＋有大學」「＋實習機會多」「＋生活機能便利」「－生活費較高」。由左圈到右圈畫一個箭頭，箭頭中段畫一道橫跨的線，標「阻礙：搭船、冬季常停航」。'
+      en: 'On the left draw a circle labelled "Origin: island" containing "− no university", "− few jobs" and "+ family on the island". On the right draw a circle labelled "Destination: university town" containing "+ university", "+ many internships", "+ convenient services" and "− higher living costs". Draw one arrow from the left circle to the right one, with a bar across its middle labelled "Obstacle: boat, often cancelled in winter".'
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Bc-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境、示意數據：一座小島上的鹿群，原本數量穩定在環境負載力800頭附近。第10年一場強烈颱風毀掉島上一半的植被，負載力降為400頭；之後植被逐年恢復，到第20年負載力回到800頭。請在紙上以時間（第0到30年）為橫軸、鹿的數量為縱軸，用虛線畫出負載力的折線，用實線畫出鹿群數量的變化。（非選擇題，4分）'
+        explain: '先畫負載力：第0到10年是800頭，第10年降到400頭，第10到20年逐漸回升，第20年回到800頭，之後維持。再畫鹿群：颱風前在800頭附近；颱風後鹿群一時還有約800頭，超過新的負載力400頭，食物不夠，數量下降到400頭附近；之後跟著植被恢復慢慢增加，不會長期超過負載力，最後回到800頭附近。數量的變化會比負載力慢一步。'
+      en:
+        stem: 'Illustrative scenario and data: the deer on a small island were steady near a carrying capacity of 800 animals. In year 10 a severe typhoon destroyed half the island''s vegetation, and carrying capacity fell to 400 animals; the vegetation then recovered year by year, and by year 20 carrying capacity was back at 800. On paper, with time (years 0 to 30) on the horizontal axis and the number of deer on the vertical axis, draw carrying capacity as a dashed line graph and the number of deer as a solid line. (Written item, 4 points.)'
+        explain: 'Draw carrying capacity first: 800 from year 0 to 10, down to 400 in year 10, rising gradually from year 10 to 20, back at 800 in year 20 and steady after. Then the deer: near 800 before the typhoon; just after it there are still about 800, above the new capacity of 400, so food runs short and numbers fall to around 400; then they rise slowly as the vegetation recovers, never staying above capacity for long, and end near 800. The numbers change a step behind the capacity.'
+    rubric:
+      criteria:
+        - id: axes
+          points: 1
+          text:
+            zh-tw: '橫軸標「時間（年）」並有第0到30年，縱軸標「數量（頭）」並標出400與800。'
+            en: 'The horizontal axis is labelled time (years) and runs from year 0 to 30; the vertical axis is labelled number (animals) and marks 400 and 800.'
+        - id: capacity
+          points: 1
+          text:
+            zh-tw: '負載力的虛線：第0到10年在800，第10年降到400，第10到20年回升，第20年起維持在800。'
+            en: 'The dashed capacity line: 800 from year 0 to 10, down to 400 in year 10, rising from year 10 to 20, and 800 from year 20 on.'
+        - id: decline
+          points: 1
+          text:
+            zh-tw: '鹿群的實線：第10年前在800附近；第10年後先高於新的負載力，再下降到400附近，不是在第10年瞬間降到400。'
+            en: 'The solid deer line: near 800 before year 10; after year 10 it is at first above the new capacity, then falls to around 400, rather than dropping to 400 instantly in year 10.'
+        - id: recovery
+          points: 1
+          text:
+            zh-tw: '之後鹿群跟著負載力回升，沒有長期高於負載力，最後回到800附近。'
+            en: 'Afterwards the deer rise with the capacity, never staying above it for long, and end near 800.'
+    model:
+      zh-tw: '橫軸「時間（年）」0到30，縱軸「數量（頭）」標400和800。虛線：0到10年水平在800，第10年垂直降到400，10到20年斜向回升到800，之後水平。實線：0到10年在800附近；第10年後由約800逐漸降到約400，比虛線晚一些；接著跟在虛線下方慢慢回升，約在第20年後回到800附近並維持。'
+      en: 'Horizontal axis "time (years)" from 0 to 30; vertical axis "number (animals)" marking 400 and 800. Dashed line: level at 800 from year 0 to 10, straight down to 400 in year 10, sloping back up to 800 from year 10 to 20, then level. Solid line: near 800 from year 0 to 10; after year 10 it falls gradually from about 800 to about 400, a little behind the dashed line; then it rises slowly just below the dashed line and gets back near 800 some time after year 20, staying there.'

@@ -1,0 +1,200 @@
+# Practice items for geography/s116-industries (116 sprint: 地Bf-Ⅴ-1~4: industry types and systems,
+# location of farming, manufacturing and services, vertical and horizontal division of labour, the information
+# revolution and the knowledge-based economy, industrial change and hollowing-out).
+# All original, only modelled on the 111-115 papers; invented numbers are labelled 示意 / illustrative in the
+# stem. Settings differ from the worked examples: q1 is a fishing port (the TryIt is rice), q2 is flowers and
+# pasture around a city at 48/1.5 and 18/0.3 (the Predict is vegetables and grain at 60/2 and 30/0.5), q3 is a
+# market-oriented drinks plant over 80 km (the Predict is a raw-material-oriented plant, 3:1 over 100 km), q5
+# is machine tools and medical devices (the figure is cars and home appliances), q7 is a table of three periods
+# (the figure is a 40-year line chart), q8 is a wool-to-sweater chain (the figure is design-parts-assembly).
+# Computed keys (q2, q3, q7) are recomputed by harness/checks/m_geography_s116_industries.py; conceptual keys
+# (q-turn, q-division, q1, q4, q5, q6) have an explain that refutes every other option.
+chapter: geography/s116-industries
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Bf-V-1]
+    text:
+      zh-tw:
+        stem: '一家芒果乾工廠，把產品的包裝設計交給另一家設計公司負責。這家設計公司的工作屬於哪一級產業？'
+        options: ['第一級產業，因為芒果是農產品', '第二級產業，因為它替製造業的工廠做事', '第三級產業，因為它提供的是設計服務，不生產實體物品', '無法分類，因為它同時和農業、製造業有關']
+        hint: '分類看的是這個活動本身在做什麼：直接向自然取得產品、把原料加工，還是提供服務？'
+        explain: '設計公司賣的是設計這項服務，沒有直接向自然取得產品，也沒有把原料加工成實體物品，所以是第三級產業。(1) 錯：種芒果的果園才是第一級，設計公司並不種植。(2) 錯：替誰工作不影響分類；把芒果加工成芒果乾的工廠才是第二級。(4) 錯：每一個活動都依它本身的性質分類，和上下游有關不代表無法分類。'
+      en:
+        stem: 'A dried-mango factory hands the design of its packaging to a separate design firm. Which industry sector does the design firm''s work belong to?'
+        options: ['Primary, because mangoes are a farm product', 'Secondary, because it works for a manufacturing plant', 'Tertiary, because it provides a design service and makes no physical goods', 'It cannot be classified, because it is linked to both farming and manufacturing']
+        hint: 'Classify the activity itself: does it take products directly from nature, process raw materials, or provide a service?'
+        explain: 'The design firm sells a service, design. It takes nothing directly from nature and turns no raw material into a physical product, so it is tertiary. (1) is wrong: the orchard that grows the mangoes is primary, and the design firm grows nothing. (2) is wrong: who it works for does not decide the sector; the factory that turns mangoes into dried mango is the secondary activity. (4) is wrong: every activity is classified by what it does itself; being linked to other stages does not make it unclassifiable.'
+    answer: 2
+
+  - id: q-division@1
+    type: single
+    origin: original
+    codes: [geo:Bf-V-2]
+    text:
+      zh-tw:
+        stem: '一家公司在同一個園區裡自己種草莓、自己做草莓果醬，再在園區的門市販售。這樣的經營方式最適合用哪一個概念描述？'
+        options: ['垂直分工', '水平分工', '垂直整合', '水平整合']
+        hint: '「分工」要把不同的階段分到不同的區域。這三個階段在哪裡做？由誰經營？'
+        explain: '種草莓、做果醬、賣果醬是同一產品上下游的不同階段，全部由同一家企業經營，這是垂直整合。(1) 錯：垂直分工是上下游的階段分在不同的區域，這裡三個階段都在同一個園區。(2) 錯：水平分工是各區域生產同一層級、種類不同的產品再互相交換，這裡沒有區域之間的交換。(4) 錯：水平整合是合併許多做同一階段的同業，這裡是一家公司經營上下游的不同階段。'
+      en:
+        stem: 'On a single site, a company grows its own strawberries, makes its own strawberry jam and sells it in the shop on the site. Which idea describes this way of operating best?'
+        options: ['Vertical division of labour', 'Horizontal division of labour', 'Vertical integration', 'Horizontal integration']
+        hint: 'A division of labour puts different stages in different regions. Where are these three stages carried out, and who runs them?'
+        explain: 'Growing strawberries, making jam and selling it are successive upstream and downstream stages of one product, all run by one company: that is vertical integration. (1) is wrong: a vertical division of labour puts the upstream and downstream stages in different regions, but here all three are on one site. (2) is wrong: a horizontal division of labour is regions making different products at the same level and exchanging them; there is no exchange between regions here. (4) is wrong: horizontal integration is merging many firms that work at the same stage, while here one company runs different stages.'
+    answer: 2
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Bf-V-1]
+    text:
+      zh-tw:
+        stem: '某漁港周邊有三種活動：甲、漁船出海捕魚；乙、工廠把漁獲做成罐頭；丙、物流公司把罐頭運到各地的超市。甲、乙、丙依序屬於哪一級產業？'
+        options: ['第一級、第二級、第三級', '第一級、第一級、第三級', '第一級、第二級、第二級', '第二級、第二級、第三級']
+        hint: '一個活動一個活動看：直接向自然取得、把原料加工，還是提供服務？'
+        explain: '捕魚直接向自然取得產品，是第一級；把漁獲加工成罐頭，是第二級；運輸是服務，是第三級。(2) 錯：做罐頭已經把原料加工成新的產品，不再是直接取自自然。(3) 錯：物流公司沒有加工任何東西，提供的是運輸服務，屬於第三級。(4) 錯：捕魚沒有加工，屬於第一級。'
+      en:
+        stem: 'Around a fishing port there are three activities: A, boats go out and catch fish; B, a factory turns the catch into canned fish; C, a logistics firm carries the cans to supermarkets everywhere. Which sectors do A, B and C belong to, in that order?'
+        options: ['Primary, secondary, tertiary', 'Primary, primary, tertiary', 'Primary, secondary, secondary', 'Secondary, secondary, tertiary']
+        hint: 'Take one activity at a time: taking from nature, processing raw materials, or providing a service?'
+        explain: 'Fishing takes a product directly from nature, so it is primary; canning the catch processes it into a new product, so it is secondary; transport is a service, so it is tertiary. (2) is wrong: canning has already turned the raw material into a new product, so it no longer takes directly from nature. (3) is wrong: the logistics firm processes nothing; it provides transport, a tertiary service. (4) is wrong: fishing processes nothing, so it is primary.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Bf-V-2]
+    verify: m_geography_s116_industries:mc_crop_boundary
+    text:
+      zh-tw:
+        stem: '示意數據：某平原中央有一座城市，四周農地的自然條件都相同。種花卉每公頃的收益，在城市旁是48萬元，每離城市1公里少1.5萬元；種牧草，在城市旁是18萬元，每離城市1公里少0.3萬元。農民都選收益較高的作物。種花卉的農地，最遠大約分布到離城市幾公里？'
+        options: ['20公里', '25公里', '32公里', '60公里']
+        hint: '兩種作物的收益在哪個距離相等？注意兩條收益直線都在下降。'
+        explain: '設距離 $d$ 公里時收益相等：$48-1.5d=18-0.3d$，$1.2d=30$，$d=25$。25公里以內花卉的收益較高，以外改種牧草。(1) 錯：$30\div1.5=20$ 只用了花卉每公里少的1.5萬元，忘了牧草的收益也在下降。(3) 錯：32公里是花卉收益降為0的地方，可是在那之前牧草的收益已經比較高。(4) 錯：60公里是牧草收益降為0的地方，是農地的最外緣，不是花卉的範圍。'
+      en:
+        stem: 'Illustrative data: a city stands in the middle of a plain, and the farmland around it has the same natural conditions everywhere. Revenue is in units of 10,000 元 per hectare. Flowers earn 48 next to the city, 1.5 less for every 1 km from it; pasture earns 18 next to the city, 0.3 less for every 1 km from it. Farmers grow whichever crop earns more. Up to about how many kilometres from the city does flower farming extend?'
+        options: ['20 km', '25 km', '32 km', '60 km']
+        hint: 'At what distance do the two crops earn the same? Note that both revenue lines are falling.'
+        explain: 'Let the revenues be equal at $d$ km: $48-1.5d=18-0.3d$, so $1.2d=30$ and $d=25$. Within 25 km flowers earn more; beyond it farmers switch to pasture. (1) is wrong: $30\div1.5=20$ uses only the 1.5 that flowers lose per kilometre and forgets that pasture revenue falls too. (3) is wrong: 32 km is where flower revenue reaches 0, but pasture already earns more before that. (4) is wrong: 60 km is where pasture revenue reaches 0, the outer edge of all farming, not the edge of the flowers.'
+    answer: 1
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Bf-V-2]
+    verify: m_geography_s116_industries:mc_freight_site
+    text:
+      zh-tw:
+        stem: '示意數據：某飲料工廠每天生產12噸瓶裝飲料，要從原料地運入3噸濃縮原料，其餘的水和瓶子各地都取得到，不計運費。原料地和市場相距80公里，每噸貨物每公里的運費都相同。若只考慮運費，工廠設在哪裡最省？'
+        options: ['原料地', '原料地和市場的正中間', '市場', '設在哪裡，總運費都一樣']
+        hint: '設工廠離原料地 $x$ 公里。原料要運多遠？成品要運多遠？兩者各有幾噸？'
+        explain: '設工廠離原料地 $x$ 公里，每天要運原料3噸走 $x$ 公里、飲料12噸走 $80-x$ 公里，總運費和 $3x+12(80-x)=960-9x$ 成正比，$x$ 越大越省，$x=80$（市場）最省，只有240噸·公里。成品比運進來的原料重，這是市場導向。(1) 錯：設在原料地要把12噸飲料運80公里，是960噸·公里，最貴。(2) 錯：正中間是 $3\times40+12\times40=600$ 噸·公里，比市場貴。(4) 錯：原料和成品的重量不同，工廠的位置會改變總運費。'
+      en:
+        stem: 'Illustrative data: a drinks plant makes 12 t of bottled drinks a day from 3 t of concentrate brought in from the raw-material site; the water and bottles can be had anywhere, at no transport cost. The raw-material site and the market are 80 km apart, and every tonne costs the same per kilometre. Counting transport costs only, where is the plant cheapest to run?'
+        options: ['At the raw-material site', 'Halfway between the site and the market', 'At the market', 'Anywhere: the total transport cost is the same']
+        hint: 'Put the plant $x$ km from the raw-material site. How far must the concentrate travel, and how far the drinks? How many tonnes of each?'
+        explain: 'With the plant $x$ km from the site, each day 3 t of concentrate travel $x$ km and 12 t of drinks travel $80-x$ km, so the cost is proportional to $3x+12(80-x)=960-9x$. The larger $x$, the cheaper, so $x=80$ (the market) is cheapest, at only 240 tonne-kilometres. The product is heavier than the materials brought in: a market-oriented industry. (1) is wrong: at the site, 12 t of drinks travel 80 km, 960 tonne-kilometres, the dearest. (2) is wrong: halfway costs $3\times40+12\times40=600$ tonne-kilometres, more than at the market. (4) is wrong: the material and the product weigh different amounts, so the plant''s position changes the total.'
+    answer: 2
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [geo:Bf-V-2]
+    text:
+      zh-tw:
+        stem: '關於產業的區位與成本，下列敘述哪些正確？（多選）'
+        options: ['相關的工廠集中在同一地區，可以共用基礎設施、供應商和熟練勞工，降低成本，這是聚集經濟', '一家工廠的產量越大，平均每件產品分攤的固定成本越低，這是規模經濟', '規模經濟指的是許多不同的工廠集中在同一地區', '聚集經濟只發生在製造業，服務業不會聚集', '原料在加工時重量大減的工業，若只考慮運費，較適合設在原料地']
+        hint: '規模經濟看一家工廠的產量，聚集經濟看許多家靠在一起。服務業的總部和研發，分布在哪裡？'
+        explain: '(1) 相關工廠聚在一起共用設施、供應商和勞工，是聚集經濟。(2) 產量越大，固定成本分攤到每件越少，是規模經濟。(5) 原料重量大減，運成品比運原料省，設在原料地運費最低，是原料導向。(3) 錯：許多工廠集中在同一地區是聚集經濟；規模經濟說的是一家工廠變大。(4) 錯：銀行總部、研發等高層級的服務和知識密集的活動也集中在大都市，服務業同樣有聚集經濟。答案是 (1)(2)(5)。'
+      en:
+        stem: 'Which of these statements about where industries locate, and what it costs, are correct? (multiple answers)'
+        options: ['Related plants gathered in one area can share infrastructure, suppliers and skilled workers, which lowers costs: this is an agglomeration economy', 'The more a plant produces, the less fixed cost each item carries on average: this is economies of scale', 'Economies of scale means many different plants gathering in one area', 'Agglomeration economies occur only in manufacturing; services do not cluster', 'Counting transport costs only, an industry whose raw material loses much of its weight in processing is better placed at the raw-material site']
+        hint: 'Economies of scale are about one plant''s output; agglomeration is about many plants close together. Where do head offices and research labs locate?'
+        explain: '(1) Related plants clustering to share facilities, suppliers and workers is an agglomeration economy. (2) The larger the output, the less fixed cost each item carries: economies of scale. (5) If the material loses much of its weight, shipping the product is cheaper than shipping the material, so the raw-material site has the lowest transport cost: raw-material oriented. (3) is wrong: many plants in one area is agglomeration; economies of scale are about one plant growing. (4) is wrong: high-order services such as bank head offices, and knowledge-intensive work such as research, also cluster in large cities, so services have agglomeration economies too. The answer is (1)(2)(5).'
+    answer: [0, 1, 4]
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Bf-V-2]
+    text:
+      zh-tw:
+        stem: '甲、乙是兩個工業化程度相近的區域：甲區域生產工具機，乙區域生產醫療器材，兩地彼此把自己的產品輸出給對方。這種關係最適合用哪一個概念描述？'
+        options: ['垂直分工，因為兩地在不同的區域生產', '水平分工，因為兩地生產同一層級、種類不同的成品再互相交換', '垂直整合，因為兩地的產品都屬於製造業', '產業空洞化，因為兩地都把產品輸出到對方']
+        hint: '一地的產出，是不是另一地的投入？還是兩地交換的都是成品？'
+        explain: '工具機和醫療器材都是成品，屬於同一層級、種類不同，兩地互相交換，這是水平分工。(1) 錯：分在不同區域還不夠，垂直分工要有上下游的關係，一地的產出是另一地的投入；這裡兩地的產品都不是對方的原料或零件。(3) 錯：垂直整合是同一家企業經營上下游的不同階段，和產品是不是製造業無關。(4) 錯：產業空洞化是產業外移而沒有新產業補上，互相輸出產品不是外移。'
+      en:
+        stem: 'A and B are two regions at a similar level of industrialisation: region A makes machine tools, region B makes medical devices, and each exports its products to the other. Which idea describes this relationship best?'
+        options: ['A vertical division of labour, because the two produce in different regions', 'A horizontal division of labour, because the two make different finished goods at the same level and exchange them', 'Vertical integration, because both products are manufactured goods', 'Industrial hollowing-out, because each exports its products to the other']
+        hint: 'Is one region''s output the other''s input, or are both exchanging finished goods?'
+        explain: 'Machine tools and medical devices are both finished goods, at the same level but of different kinds, and the regions exchange them: a horizontal division of labour. (1) is wrong: being in different regions is not enough; a vertical division needs an upstream-downstream link, one region''s output being the other''s input, and neither product is a material or part for the other. (3) is wrong: vertical integration is one company running different stages of a product, whatever the product is. (4) is wrong: hollowing-out is industry moving away without new industry replacing it; exporting products to each other is not moving away.'
+    answer: 1
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [geo:Bf-V-3]
+    text:
+      zh-tw:
+        stem: '關於資訊革命與知識經濟，下列敘述哪些正確？（多選）'
+        options: ['網路讓部分辦公室工作可以遠距進行，客服等例行性的服務可以移到成本較低的地區', '資訊通訊科技普及以後，研發等知識密集的活動不再聚集，平均分散到各地', '在知識經濟中，研發、設計、品牌等知識是創造附加價值的主要來源', '在微笑曲線上，組裝製造是附加價值最高的階段', '農業也能結合品種改良、品牌與網路行銷，提高產品的附加價值']
+        hint: '網路讓哪一種工作可以分散？哪一種工作仍然需要面對面和人才聚集？微笑曲線的最低點在哪裡？'
+        explain: '(1) 資訊的傳遞又快又便宜，例行性的服務可以移到成本較低的地區。(3) 知識經濟以研發、設計、專利、品牌等知識為創造價值的主要來源。(5) 知識經濟不只屬於高科技業，農產品也能靠品種、技術、品牌和行銷提高價值。(2) 錯：知識密集的活動需要面對面交流、大量專業人才和合作廠商，仍然聚集。(4) 錯：組裝製造在微笑曲線中間的最低點，兩端的研發和品牌附加價值較高。答案是 (1)(3)(5)。'
+      en:
+        stem: 'Which of these statements about the information revolution and the knowledge-based economy are correct? (multiple answers)'
+        options: ['The internet lets some office work be done remotely, so routine services such as customer support can move to lower-cost areas', 'Once information and communication technology spread, knowledge-intensive work such as research stopped clustering and spread out evenly', 'In a knowledge-based economy, knowledge such as research, design and brands is the main source of added value', 'On the smile curve, assembly is the stage with the highest added value', 'Farming too can raise the added value of its products by combining plant breeding, brands and online marketing']
+        hint: 'Which kinds of work can the internet spread out? Which still need face-to-face contact and a pool of talent? Where is the lowest point of the smile curve?'
+        explain: '(1) Information travels fast and cheaply, so routine services can move to lower-cost areas. (3) A knowledge-based economy draws its value mainly from knowledge: research, design, patents and brands. (5) The knowledge economy is not only for high-tech industry; farm products can gain value through breeding, technology, brands and marketing. (2) is wrong: knowledge-intensive work needs face-to-face exchange, many skilled people and partner firms, so it still clusters. (4) is wrong: assembly is at the lowest point in the middle of the smile curve; research and brands at the two ends add more value. The answer is (1)(3)(5).'
+    answer: [0, 2, 4]
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [geo:Bf-V-4]
+    verify: m_geography_s116_industries:mc_sector_shares
+    text:
+      zh-tw:
+        stem: '示意數據：下表是某國三個時期的就業人口結構，只列出第一級和第二級產業的比例（%），其餘都是第三級產業。下列敘述何者正確？$$\begin{array}{c|c|c}\text{時期}&\text{一級}&\text{二級}\\ \hline \text{甲}&40&25\\ \text{乙}&20&38\\ \text{丙}&8&30\end{array}$$'
+        options: ['第三級產業的比例從甲到丙持續上升', '第二級產業的比例從甲到丙持續上升', '丙時期第三級產業的比例未滿一半', '甲時期就業比例最高的是第三級產業']
+        hint: '三級產業的比例加起來是100%。先算出每個時期的第三級產業比例。'
+        explain: '第三級產業的比例是100減去一級和二級：甲 $100-40-25=35$，乙 $100-20-38=42$，丙 $100-8-30=62$，從甲到丙持續上升。(2) 錯：第二級是25、38、30，乙到丙下降了。(3) 錯：丙時期第三級產業是62%，超過一半。(4) 錯：甲時期第一級是40%，比第三級的35%高。'
+      en:
+        stem: 'Illustrative data: the table shows the employment structure of a country in three periods. It lists only the primary (1st) and secondary (2nd) shares (%); everyone else works in the tertiary sector. Which statement is correct? $$\begin{array}{c|c|c}\text{Period}&\text{1st}&\text{2nd}\\ \hline \text{A}&40&25\\ \text{B}&20&38\\ \text{C}&8&30\end{array}$$'
+        options: ['The tertiary share rises steadily from A to C', 'The secondary share rises steadily from A to C', 'In period C the tertiary share is under half', 'In period A the tertiary sector employs the largest share']
+        hint: 'The three shares add up to 100%. First work out the tertiary share in each period.'
+        explain: 'The tertiary share is 100 minus the primary and secondary shares: A $100-40-25=35$, B $100-20-38=42$, C $100-8-30=62$, rising steadily from A to C. (2) is wrong: the secondary share is 25, 38, 30, falling from B to C. (3) is wrong: in period C the tertiary share is 62%, over half. (4) is wrong: in period A the primary share, 40%, is larger than the tertiary 35%.'
+    answer: 0
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Bf-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：甲區域的牧場生產羊毛，運到乙區域的工廠紡成毛線、織成布料，再運到丙區域的工廠縫製成毛衣，銷售到各地。（1）這是垂直分工還是水平分工？（2）用30字以內說明你判斷的依據。（非選擇題，3分）'
+        explain: '羊毛是布料的原料，布料又是毛衣的原料：甲、乙、丙做的是同一種產品上下游的不同生產階段，上游的產出是下游的投入，而且分在不同的區域，所以是垂直分工。依據要點出「同一產品的上下游階段」和「分在不同區域」兩件事；只照抄甲、乙、丙各做什麼，沒有寫出上下游的關係，就沒有說明依據。'
+      en:
+        stem: 'Illustrative setting: ranches in region A produce wool, which goes to mills in region B to be spun into yarn and woven into cloth, which goes on to factories in region C to be sewn into sweaters and sold everywhere. (1) Is this a vertical or a horizontal division of labour? (2) In one short sentence (at most 30 Chinese characters in the Chinese version), give the basis for your answer. (Written item, 3 points.)'
+        explain: 'Wool is the material for cloth, and cloth is the material for sweaters: A, B and C carry out different upstream and downstream stages of one product, each stage''s output being the next one''s input, in different regions, so this is a vertical division of labour. The basis must name both points, "upstream and downstream stages of one product" and "in different regions"; merely copying what A, B and C each do, without the upstream-downstream link, gives no basis.'
+    rubric:
+      criteria:
+        - id: kind
+          points: 1
+          text:
+            zh-tw: '（1）寫出「垂直分工」。'
+            en: '(1) Writes "vertical division of labour".'
+        - id: stages
+          points: 1
+          text:
+            zh-tw: '（2）指出羊毛、布料、毛衣是同一產品上下游的不同生產階段（上游的產出是下游的投入）；只照抄甲、乙、丙各做什麼，這一項不給分。'
+            en: '(2) States that wool, cloth and sweaters are different upstream and downstream stages of one product (each output is the next input); merely copying what A, B and C each do scores 0 here.'
+        - id: regions
+          points: 1
+          text:
+            zh-tw: '（2）指出這些階段分在不同的區域，並且全文在30字以內。'
+            en: '(2) States that the stages are in different regions, within the length limit.'
+    model:
+      zh-tw: '（1）垂直分工。（2）羊毛、布料到毛衣是同一產品上下游的生產階段，分在不同區域。'
+      en: '(1) A vertical division of labour. (2) Wool, cloth and sweaters are upstream and downstream stages of one product, carried out in different regions.'

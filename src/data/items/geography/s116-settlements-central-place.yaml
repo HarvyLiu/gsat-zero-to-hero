@@ -1,0 +1,181 @@
+# Practice items for geography/s116-settlements-central-place (116 sprint: 地Bd-Ⅴ-1~4: settlement systems,
+# transport, central place theory, and central-place ideas in everyday life).
+# All original; invented numbers are labelled 示意 / illustrative in the stem. Settings differ from the
+# worked examples: q2 is weekend shopping trips from towns 己庚辛 (the chapter's flow map is daily commuting
+# from 丙丁戊), q3 is a population density with three services' range areas (the chapter's example is a
+# dentist and villages of 600), q5 is a fast ferry to an island (the Perspective is a new road to a town),
+# q6 is a county library system (the chapter uses clinics and hospitals), q7 is a new map with cities 子 and 丑.
+# Computed keys (q2, q3, q7) are recomputed by harness/checks/m_geography_s116_settlements_central_place.py;
+# conceptual keys (q-turn, q-clinic, q1, q4, q5, q6) have an explain that refutes every other option.
+chapter: geography/s116-settlements-central-place
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Bd-V-3]
+    text:
+      zh-tw:
+        stem: '住宅區裡走幾分鐘就有一家便利商店，百貨公司卻往往要搭車到市中心才找得到。下列哪一個說法最能解釋這個差異？'
+        options: ['百貨公司要有很多顧客才撐得下去，必須從很大的範圍吸引顧客，只能開在少數交通方便的地方', '便利商店需要的最少顧客數比百貨公司多，所以要開得很密', '百貨公司的顧客只願意走很短的距離，所以要集中在市中心', '兩種商店的分布只是巧合，和顧客的多少、遠近無關']
+        hint: '一家店至少要有多少顧客才撐得下去？住家附近走得到的範圍裡，顧客夠不夠？'
+        explain: '百貨公司的商品較高級，至少要有很多顧客才撐得下去（商閾高），住家附近的人不夠，必須從大範圍吸引顧客；消費者也願意為它跑遠一點（商品圈大），所以只開在少數交通方便的市中心。便利商店的商閾低，附近的人就夠，可以開得多又近。(2) 把兩者弄反了：便利商店需要的最少顧客數較少。(3) 也弄反了：消費者願意為百貨公司走得比較遠，而不是比較近。(4) 分布的差異正是由需要的顧客數和顧客願意走的距離決定的，不是巧合。'
+      en:
+        stem: 'In a housing area there is a convenience store every few minutes'' walk, but you usually have to take a bus or train into the city centre to find a department store. Which explanation fits this difference best?'
+        options: ['A department store needs many customers to survive, so it must draw them from a large area and can only open in a few easy-to-reach places', 'A convenience store needs more customers than a department store, so convenience stores must be packed closely', 'Department-store customers will only travel a short distance, so the stores must cluster in the centre', 'The two patterns are a coincidence, unrelated to how many customers there are or how far they travel']
+        hint: 'How many customers must a shop have at least to survive? Are there enough within walking distance of home?'
+        explain: 'A department store sells higher-order goods: it needs many customers to survive (a high threshold), more than live near any one home, so it must draw them from a large area; and people will travel farther for it (a large range). So it opens only in a few easy-to-reach centres. A convenience store has a low threshold, so nearby residents are enough and the stores can be many and close. (2) swaps the two: the convenience store needs fewer customers. (3) is also backwards: people travel farther, not less far, for a department store. (4) is wrong: the difference is decided by the customers needed and how far customers will go, not by chance.'
+    answer: 0
+
+  - id: q-clinic@1
+    type: single
+    origin: original
+    codes: [geo:Bd-V-4]
+    text:
+      zh-tw:
+        stem: '依中地的概念，「小病先到住家附近的診所，需要時再轉診到較大的醫院」這種分級醫療的安排，最能用下列哪一個說法解釋？'
+        options: ['診所提供低級服務，商閾低，可以多而近；醫學中心提供高級服務，數量少、要服務很大的範圍，應留給真正需要它的病人', '醫學中心的商閾比診所低，所以應該設得比診所多', '診所的商品圈比醫學中心大，病人願意走很遠去診所', '中地的等級和醫療無關，病人只會去離家最近的院所']
+        hint: '診所和醫學中心，哪一個像低級中地、哪一個像高級中地？高級中地的數量和服務範圍怎樣？'
+        explain: '診所看小病，是低級服務：商閾低、商品圈小，可以設得多又離家近。醫學中心是高級服務：商閾高、數量少，一家要服務很大的範圍。小病也擠向醫學中心，高級服務就被低級需求占用，重症病人反而排不到，所以分級醫療讓不同等級的需求到不同等級的院所。(2) 錯：醫學中心的商閾比診所高，所以數量少。(3) 錯：診所的商品圈小，病人只願意為小病走一小段路。(4) 錯：院所正有等級之分，而且有人小病也跑去醫學中心，可見病人不一定只去最近的院所。'
+      en:
+        stem: 'Using central-place ideas, which explanation best fits the tiered health-care arrangement "minor illnesses first at a nearby clinic, with referral to a larger hospital when needed"?'
+        options: ['A clinic is a low-order service with a low threshold, so clinics can be many and close; a medical centre is high-order, few and serving a large area, and should be kept for the patients who need it', 'A medical centre has a lower threshold than a clinic, so there should be more medical centres than clinics', 'A clinic has a larger range than a medical centre, so patients will travel far to a clinic', 'Central-place order has nothing to do with health care; patients only ever go to the nearest one']
+        hint: 'Which is like a low-order central place, the clinic or the medical centre? How many high-order places are there, and how large an area does each serve?'
+        explain: 'A clinic treating minor illnesses is a low-order service: a low threshold and a small range, so clinics can be many and close to home. A medical centre is a high-order service: a high threshold, few of them, each serving a large area. If minor cases crowd into medical centres too, high-order care is taken up by low-order needs and serious cases have to wait, so tiered care sends each level of need to the matching level of provider. (2) is wrong: a medical centre has a higher threshold than a clinic, which is why there are few of them. (3) is wrong: a clinic has a small range; people will only go a short way for a minor illness. (4) is wrong: providers do come in orders, and some people with minor illnesses go to a medical centre, so patients do not always go to the nearest one.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Bd-V-1]
+    text:
+      zh-tw:
+        stem: '某區域的聚落有大、中、小三個等級。依聚落體系的一般規律，下列敘述何者正確？'
+        options: ['大聚落數量最少、彼此間距最遠，提供的商品與服務種類最多', '小聚落數量最少，所以彼此間距最遠', '中聚落彼此的間距，比小聚落彼此的間距近', '聚落的等級只由人口決定，和提供的商品與服務無關']
+        hint: '回想本章第一張圖：大、中、小聚落各有幾個？哪一種彼此離得最遠？'
+        explain: '聚落體系的規律是等級越高，數量越少、間距越遠；大聚落提供的機能最多，也替最大的範圍服務。(2) 錯：小聚落數量最多，彼此間距最近。(3) 錯：中聚落比小聚落少，間距比小聚落遠。(4) 錯：地理上判斷聚落等級更重視機能，也就是它提供哪些商品與服務、替多大的範圍服務。'
+      en:
+        stem: 'The settlements of a region come in three orders: large, medium and small. By the usual pattern of a settlement system, which statement is correct?'
+        options: ['Large settlements are the fewest and farthest apart, and offer the widest range of goods and services', 'Small settlements are the fewest, so they are the farthest apart', 'Medium settlements are closer to one another than small settlements are', 'A settlement''s order depends only on its population, not on the goods and services it offers']
+        hint: 'Recall the chapter''s first figure: how many large, medium and small settlements were there? Which kind were farthest apart?'
+        explain: 'In a settlement system, the higher the order, the fewer the settlements and the farther apart they are; large settlements offer the most functions and serve the largest area. (2) is wrong: small settlements are the most numerous and the closest together. (3) is wrong: medium settlements are fewer than small ones and farther apart. (4) is wrong: geography judges a settlement''s order more by its functions, the goods and services it offers and the size of the area it serves.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Bd-V-1, geo:Bd-V-2]
+    verify: m_geography_s116_settlements_central_place:sc_flow_shares
+    text:
+      zh-tw:
+        stem: '示意數據：下表是三個鎮每個週末往甲市、乙市的購物人次。下列敘述何者正確？$$\begin{array}{c|c|c}\text{鎮}&\text{往甲市}&\text{往乙市}\\ \hline \text{己}&420&180\\ \text{庚}&90&210\\ \text{辛}&260&340\end{array}$$'
+        options: ['庚鎮屬於乙市的生活圈，而且三鎮之中，庚鎮流向乙市的比例最高', '辛鎮流向乙市的人次最多，所以三鎮之中，辛鎮流向乙市的比例也最高', '己鎮流向乙市的人次比甲市少，但仍屬於乙市的生活圈', '三個鎮都屬於甲市的生活圈']
+        hint: '一個鎮屬於哪個生活圈，比較它往兩市的人次。要比較不同的鎮，先算出每個鎮往乙市的比例。'
+        explain: '往乙市的比例：己 $\frac{180}{600}=30\%$，庚 $\frac{210}{300}=70\%$，辛 $\frac{340}{600}\approx57\%$。庚鎮往乙市多於往甲市，屬於乙市的生活圈，比例70%也是三鎮最高。(2) 錯：辛鎮往乙市的人次340最多，但辛鎮流出的總量也大，比例只有約57%，低於庚鎮；比較不同的鎮要用比例。(3) 錯：己鎮的主要流向是甲市，屬於甲市的生活圈。(4) 錯：庚鎮和辛鎮往乙市都多於往甲市，屬於乙市的生活圈。'
+      en:
+        stem: 'Illustrative data: the table gives weekend shopping trips from three towns to city A and city B. Which statement is correct? $$\begin{array}{c|c|c}\text{Town}&\text{To A}&\text{To B}\\ \hline \text{F}&420&180\\ \text{G}&90&210\\ \text{H}&260&340\end{array}$$'
+        options: ['G is in B''s daily-life zone, and of the three towns G sends the largest share to B', 'H sends the most trips to B, so of the three towns H also sends the largest share to B', 'F sends fewer trips to B than to A, but is still in B''s daily-life zone', 'All three towns are in A''s daily-life zone']
+        hint: 'For one town, compare its trips to the two cities. To compare different towns, first work out each town''s share going to B.'
+        explain: 'Shares going to B: F $\frac{180}{600}=30\%$, G $\frac{210}{300}=70\%$, H $\frac{340}{600}\approx57\%$. G sends more to B than to A, so it is in B''s daily-life zone, and its 70% is the largest share of the three. (2) is wrong: H sends the most trips to B, 340, but its total outflow is also large, so its share is only about 57%, below G''s; comparing different towns needs shares. (3) is wrong: F''s main flow is to A, so it is in A''s zone. (4) is wrong: G and H both send more to B than to A, so they are in B''s zone.'
+    answer: 0
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Bd-V-3]
+    verify: m_geography_s116_settlements_central_place:sc_threshold
+    text:
+      zh-tw:
+        stem: '示意數據：一片平原的人口均勻分布，每平方公里150人。下表是三種服務的商閾（單位：人），以及各自商品圈範圍的面積（單位：平方公里）。哪些服務能在這裡的中地維持下去？$$\begin{array}{c|c|c}\text{服務}&\text{商閾}&\text{面積}\\ \hline \text{甲}&9000&50\\ \text{乙}&3000&30\\ \text{丙}&60000&300\end{array}$$'
+        options: ['只有乙', '甲與乙', '乙與丙', '甲、乙、丙都可以']
+        hint: '先算每一種服務的商品圈範圍內住了多少人，再和它的商閾比較。'
+        explain: '商品圈內的人口＝人口密度×面積。甲：$150\times50=7500$ 人，少於商閾9000人；乙：$150\times30=4500$ 人，達到商閾3000人；丙：$150\times300=45000$ 人，少於商閾60000人。只有乙的商品圈內人口達到商閾。(2) 錯：甲的商品圈內只有7500人，湊不滿9000人。(3) 錯：丙的商品圈面積雖大，人口45000人仍湊不滿60000人；只看面積大小不夠，要和商閾比。(4) 錯：甲和丙都達不到商閾。'
+      en:
+        stem: 'Illustrative data: on a plain, population is spread evenly at 150 people per square kilometre. The table gives the thresholds of three services, A, B and C (in people), and the area within each one''s range (in square kilometres). Which services can be sustained at a central place here? $$\begin{array}{c|c|c}&\text{Threshold}&\text{Area}\\ \hline \text{A}&9000&50\\ \text{B}&3000&30\\ \text{C}&60000&300\end{array}$$'
+        options: ['B only', 'A and B', 'B and C', 'All three']
+        hint: 'First work out how many people live within each service''s range, then compare that with its threshold.'
+        explain: 'People within the range = population density × area. A: $150\times50=7500$, fewer than its threshold of 9000; B: $150\times30=4500$, enough for its threshold of 3000; C: $150\times300=45000$, fewer than its threshold of 60000. Only B has enough people within its range. (2) is wrong: A''s range holds only 7500 people, short of 9000. (3) is wrong: C''s range covers a large area, but its 45000 people still fall short of 60000; a large area is not enough on its own, it must be compared with the threshold. (4) is wrong: A and C both fall short.'
+    answer: 0
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [geo:Bd-V-3]
+    text:
+      zh-tw:
+        stem: '關於中地理論，下列敘述哪些正確？（多選）'
+        options: ['高級的商品或服務，商閾較高、商品圈也較大', '高級中地也提供低級的商品與服務', '在理想的假設下，同一等級中地的服務範圍會排成六邊形', '低級中地的數量較少，彼此間距較遠', '商閾是消費者願意為一項商品前往的最遠距離']
+        hint: '商閾和商品圈，一個是人數、一個是距離。高級中地和低級中地，哪一種多、哪一種近？'
+        explain: '(1) 高級機能（如百貨公司）要很多顧客才撐得下去，消費者也願意為它走得遠。(2) 高級中地同時提供高級和低級機能，所以也有自己的低級服務範圍。(3) 均質平原、人口均勻、交通各方向一樣方便、就近購買時，同級中地等距排列，服務範圍以垂直平分線為界，成為六邊形。(4) 錯：低級中地數量多、彼此間距近。(5) 錯：這是商品圈；商閾是維持一項機能所需的最少顧客人數。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Which of these statements about central place theory are correct? (multiple answers)'
+        options: ['Higher-order goods or services have a higher threshold and a larger range', 'A high-order central place also offers low-order goods and services', 'Under the ideal assumptions, the service areas of central places of one order form hexagons', 'Low-order central places are fewer and farther apart', 'The threshold is the farthest distance consumers will travel for a good']
+        hint: 'Of threshold and range, one is a number of people and one is a distance. Which are more numerous and closer together, high-order or low-order places?'
+        explain: '(1) A high-order function such as a department store needs many customers to survive, and people will travel far for it. (2) A high-order central place offers both high-order and low-order functions, so it also has its own low-order service area. (3) On an even plain with even population, equally easy travel in every direction and nearest-place shopping, places of one order are evenly spaced, and service areas bounded by perpendicular bisectors become hexagons. (4) is wrong: low-order places are many and close together. (5) is wrong: that is the range; the threshold is the minimum number of customers needed to keep a function going. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Bd-V-2, geo:Bd-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：一座離島和本島的大城市之間，新開了班次多、航程時間大幅縮短的快速船班。依中地理論推論，下列哪一種變化最可能發生？'
+        options: ['島上鎮內的家電行等較高級商店顧客減少，因為居民更容易到本島的大城市購買', '島上的便利商店大量關門，因為居民每天都改搭船到本島買日用品', '本島大城市的高級商品，商品圈縮小', '島上的鎮因此成為比本島大城市等級更高的中地']
+        hint: '航程變短後，同樣的時間能走多遠？哪一類商品，居民願意為了它跑一趟本島？'
+        explain: '航程縮短，同樣的時間能走得更遠，本島大城市高級商品的商品圈擴大到涵蓋離島。居民原本在島上買的較高級商品，有一部分改到選擇更多的大城市購買，島上這類商店顧客減少，可能掉到商閾以下。(2) 錯：日用品是低級商品，商品圈小，居民仍在住家附近購買，不會為它天天搭船。(3) 錯：交通改善讓大城市的商品圈擴大，不是縮小。(4) 錯：顧客流向大城市，島上的鎮可能流失較高級的機能，等級不會因此高過大城市。'
+      en:
+        stem: 'Illustrative scenario: a new fast ferry, frequent and much quicker, now links an offshore island with a large city on the main island. By central place theory, which change is most likely?'
+        options: ['Higher-order shops in the island''s town, such as appliance stores, lose customers, because residents can now shop in the large city more easily', 'Many convenience stores on the island close, because residents now take the ferry every day to buy everyday goods', 'The range of the large city''s high-order goods shrinks', 'The island''s town becomes a central place of higher order than the large city']
+        hint: 'With a shorter crossing, how far can people go in the same time? For which kinds of goods will residents make a trip to the main island?'
+        explain: 'With a shorter crossing, people get farther in the same time, so the range of the large city''s high-order goods grows to take in the island. Some of the higher-order goods residents used to buy on the island are now bought in the city, which has more choice; those island shops lose customers and may fall below their threshold. (2) is wrong: everyday goods are low-order, with a small range, so residents still buy them near home and will not take a ferry every day for them. (3) is wrong: better transport enlarges the city''s range; it does not shrink it. (4) is wrong: customers flow to the city, so the island town may lose higher-order functions; it does not overtake the city.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:Bd-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：某縣要規劃圖書館，包括一座收藏大量專業書籍與檔案的總館，以及許多以借閱一般書籍為主的分館。依中地的概念，下列哪一種規劃最合理？'
+        options: ['總館設一座，放在全縣交通最方便的地方；分館設很多座，靠近各地的住家', '總館和分館都只設一座，放在同一個地方', '分館集中設在全縣交通最方便的地方，總館分散到各個村落', '總館和分館的數量應該相同，平均分布在全縣']
+        hint: '總館和分館，哪一種是高級服務、商閾較高？高級服務該設多少處、放在哪裡？'
+        explain: '總館的專業書籍與檔案是高級服務，使用的人較少，要服務全縣才湊得到足夠的使用者（商閾高），所以只設一座，放在全縣最容易到達的地方。分館借閱一般書籍是低級服務，商閾低、商品圈小，可以設很多座、靠近住家。(2) 錯：只設一座分館，遠處的居民不會為了借一般書籍跑那麼遠。(3) 錯：把高級和低級服務的位置弄反了，分散在村落的總館湊不到足夠的使用者。(4) 錯：高級服務數量少、低級服務數量多，兩者不該一樣多。'
+      en:
+        stem: 'Illustrative scenario: a county is planning its libraries: one main library holding a large collection of specialist books and archives, and many branch libraries mainly for lending general books. Using central-place ideas, which plan is the most reasonable?'
+        options: ['One main library in the most accessible place in the county, and many branches close to where people live', 'Just one main library and one branch, both in the same place', 'Branches gathered in the most accessible place, and the main library split among the villages', 'Equal numbers of main and branch libraries, spread evenly over the county']
+        hint: 'Which is the high-order service with the higher threshold, the main library or a branch? How many high-order places should there be, and where?'
+        explain: 'The main library''s specialist books and archives are a high-order service used by fewer people; it needs the whole county to gather enough users (a high threshold), so there is one, in the easiest place to reach. Lending general books is a low-order service with a low threshold and a small range, so there can be many branches close to homes. (2) is wrong: with only one branch, distant residents will not travel that far to borrow general books. (3) swaps the high-order and low-order services: a main library split among villages could not gather enough users. (4) is wrong: high-order services are few and low-order ones many, so their numbers should not be equal.'
+    answer: 0
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [geo:Bd-V-1, geo:Bd-V-2]
+    verify: m_geography_s116_settlements_central_place:sc_arrow
+    text:
+      zh-tw:
+        stem: '示意圖、示意數據：上圖中，寅鎮每天往子市的通勤通學人次是130，往丑市是270。請把上圖描在紙上，從寅鎮畫一個箭頭，指向它所屬生活圈的中心，並用20字以內說明理由。（非選擇題，3分）'
+        explain: '一個鎮屬於哪個生活圈，比較它流向各中心的人次：寅鎮往丑市270人次，多於往子市的130人次，約占它流出總量的 $\frac{270}{400}\approx68\%$，所以屬於丑市的生活圈，箭頭由寅鎮指向丑市。題目要求一個箭頭：111學測第64題畫兩個以上的箭頭就不給分，畫圖題要照題目要求的數量畫。'
+      en:
+        stem: 'Schematic, illustrative data: in the map above, town R sends 130 commuters and students a day to city P and 270 to city Q. Trace the map onto paper, draw one arrow from town R to the centre of the daily-life zone it belongs to, and give your reason in at most 20 Chinese characters (one short sentence). (Written item, 3 points.)'
+        explain: 'To decide which daily-life zone a town is in, compare its flows to each centre: R sends 270 to Q, more than its 130 to P, about $\frac{270}{400}\approx68\%$ of its outflow, so it is in Q''s zone and the arrow runs from R to Q. The item asks for one arrow: in item 64 of the 111 GSAT, drawing two or more arrows scored nothing, so draw exactly the number asked for.'
+    rubric:
+      criteria:
+        - id: direction
+          points: 1
+          text:
+            zh-tw: '箭頭由寅鎮指向丑市（往丑市的人次270多於往子市的130）。'
+            en: 'The arrow runs from town R to city Q (270 trips to Q is more than 130 to P).'
+        - id: one-arrow
+          points: 1
+          text:
+            zh-tw: '只畫一個箭頭，起點在寅鎮、尖端在丑市，不是畫在附近。'
+            en: 'Exactly one arrow is drawn, starting at town R and ending at city Q, not just near them.'
+        - id: reason
+          points: 1
+          text:
+            zh-tw: '理由寫出寅鎮往丑市的人次較多，例如「寅鎮往丑市的人次多於往子市」，或寫出約占68%。'
+            en: 'The reason says that more trips from R go to Q, for example "more trips go from R to Q than to P", or gives the share of about 68%.'
+    model:
+      zh-tw: '從寅鎮畫一個箭頭，尖端指向丑市。理由：寅鎮往丑市的人次多於往子市。'
+      en: 'Draw one arrow from town R with its point at city Q. Reason: more trips go from R to Q than to P.'

@@ -1,0 +1,221 @@
+# Practice items for geography/s116-world-system (116 sprint: 地Bg-Ⅴ-1~4: regional interdependence and
+# unequal exchange, spread and backwash effects, the core-semi-periphery-periphery system, flow maps, and
+# reflecting on regional development). All original; invented numbers and regions are labelled 示意 /
+# illustrative in the stem. Settings differ from the worked examples: q1 reads a price-index table year by year (the opening
+# is one before-and-after price pair), q3 is a region moving up over time (the TryIt sorts three regions from a
+# table), q4 is a food plant and hill farmers (the mid-chapter turn is a science park), q5 is passenger trips
+# measured in millimetres (the figure is freight against a legend band), q7 draws a two-way freight pair,
+# q8 is a cocoa exporter (the reflection TryIt is out-migration from a hill place).
+# Computed keys (q-turn, q1, q5, q7) are recomputed by harness/checks/m_geography_s116_world_system.py;
+# conceptual keys (q-spread, q2, q3, q4, q6) have an explain that refutes every other option; q8 is a written
+# item marked by its rubric.
+chapter: geography/s116-world-system
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Bg-V-1]
+    verify: m_geography_s116_world_system:ws_turn_terms
+    text:
+      zh-tw:
+        stem: '示意數據：甲區出口一種農礦原料，向乙區進口機械。過去原料每噸賣400元，機械每臺賣2000元；現在原料跌到每噸250元，機械漲到每臺2500元。甲區現在要出口幾噸原料，才換得到1臺機械？'
+        options: ['5噸', '6.25噸', '8噸', '10噸']
+        hint: '1臺機械的價格，除以1噸原料的價格。用的是現在的價格。'
+        explain: '現在1臺機械2500元，1噸原料250元，$2500\div250=10$ 噸；過去是 $2000\div400=5$ 噸，同樣1臺機械要多出口一倍的原料。5噸是用過去的價格算的。8噸 $=2000\div250$，只算了原料跌價，忘了機械也漲價。6.25噸 $=2500\div400$，只算了機械漲價，忘了原料也跌價。'
+      en:
+        stem: 'Illustrative data: region A exports a farm or mineral raw material and imports machines from region B. A tonne of the raw material used to sell for 400 元 and a machine for 2000 元; now the raw material has fallen to 250 元 a tonne and a machine has risen to 2500 元. How many tonnes must region A export now to pay for 1 machine?'
+        options: ['5 tonnes', '6.25 tonnes', '8 tonnes', '10 tonnes']
+        hint: 'Divide the price of 1 machine by the price of 1 tonne of raw material, using today''s prices.'
+        explain: 'Now a machine costs 2500 元 and a tonne 250 元, so $2500\div250=10$ tonnes; before it was $2000\div400=5$ tonnes, so the same machine now takes twice as much raw material. 5 tonnes uses the old prices. 8 tonnes $=2000\div250$ counts only the fall in the raw-material price and forgets that machines got dearer. 6.25 tonnes $=2500\div400$ counts only the rise in the machine price and forgets that raw materials got cheaper.'
+    answer: 3
+
+  - id: q-spread@1
+    type: single
+    origin: original
+    codes: [geo:Bg-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某個核心都市設了一座大型科學園區。鄰近的乙地有些工廠接到園區的零件訂單，可是乙地的年輕人也大量搬到都市上班。這最能說明哪一種情形？'
+        options: ['只有擴散效應', '只有反吸效應', '擴散效應和反吸效應同時發生', '兩者都不是，這是不平等交換']
+        hint: '把情境拆成兩件事：零件訂單往哪個方向走？年輕人往哪個方向走？'
+        explain: '零件訂單從核心流向乙地，帶動乙地的工廠，是擴散效應；年輕人從乙地移向核心，是反吸效應。兩件事同時發生，所以是兩種效應並存，乙地最後被帶動還是被拉開，要看哪一種比較強。(1) 漏了年輕人移出。(2) 漏了零件訂單。(4) 不平等交換說的是用低附加價值的產品交換高附加價值的產品，情境裡講的是訂單和人往哪裡流，不是交換的條件。'
+      en:
+        stem: 'Illustrative scenario: a core city sets up a large science park. Some factories in nearby place B get orders for parts from the park, but many of B''s young people also move to the city to work. What does this show best?'
+        options: ['Only a spread effect', 'Only a backwash effect', 'Spread and backwash effects at the same time', 'Neither; this is unequal exchange']
+        hint: 'Split the scenario into two things: which way do the parts orders go, and which way do the young people go?'
+        explain: 'The parts orders flow from the core to B and lift B''s factories: a spread effect. The young people move from B to the core: a backwash effect. Both happen at once, so the two effects coexist, and whether B ends up lifted or left behind depends on which is stronger. (1) leaves out the young people leaving. (2) leaves out the parts orders. (4) Unequal exchange is about trading low-value-added products for high-value-added ones; the scenario is about which way orders and people flow, not the terms of a trade.'
+    answer: 2
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Bg-V-1]
+    verify: m_geography_s116_world_system:ws_terms_index
+    text:
+      zh-tw:
+        stem: '示意數據：癸區出口香蕉、進口曳引機。以第0年的價格為100，下表是兩者的價格指數。從第幾年起，同樣一船香蕉賣得的錢，能買的曳引機不到第0年的一半？ $$\begin{array}{c|c|c}\text{年}&\text{香蕉}&\text{曳引機}\\ \hline 0&100&100\\ 5&90&140\\ 10&80&150\\ 15&70&150\\ 20&60&160\end{array}$$'
+        options: ['第5年', '第10年', '第15年', '第20年']
+        hint: '能買的臺數，按「香蕉指數÷曳引機指數」的比例變化。每一年算一次，和 $\frac{1}{2}$ 比。'
+        explain: '一船香蕉賣得的錢跟著香蕉指數變，每臺曳引機的價格跟著曳引機指數變，能買的臺數是第0年的 $\frac{\text{香蕉}}{\text{曳引機}}$ 倍。第15年 $\frac{70}{150}\approx0.47$，第一次不到一半。第5年 $\frac{90}{140}\approx0.64$：兩個指數相差50，不等於換得的量減半。第10年 $\frac{80}{150}\approx0.53$，還多於一半。第20年 $\frac{60}{160}=0.375$ 確實不到一半，但第15年就已經不到，題目問的是從哪一年起。同樣的出口換到的製品越來越少，正是不平等交換。'
+      en:
+        stem: 'Illustrative data: region K exports bananas and imports tractors. With each price in year 0 set to 100, the table gives their price indices, B for bananas and T for tractors. From which year does the money from the same shipload of bananas buy fewer than half as many tractors as in year 0? $$\begin{array}{c|c|c}\text{Year}&B&T\\ \hline 0&100&100\\ 5&90&140\\ 10&80&150\\ 15&70&150\\ 20&60&160\end{array}$$'
+        options: ['Year 5', 'Year 10', 'Year 15', 'Year 20']
+        hint: 'The number of tractors scales with banana index ÷ tractor index. Work it out for each year and compare it with $\frac{1}{2}$.'
+        explain: 'The money a shipload earns follows the banana index and each tractor''s price follows the tractor index, so the shipload buys $\frac{\text{bananas}}{\text{tractors}}$ times as many tractors as in year 0. In year 15 that is $\frac{70}{150}\approx0.47$, below half for the first time. Year 5 gives $\frac{90}{140}\approx0.64$: the indices differ by 50, but that does not halve what is bought. Year 10 gives $\frac{80}{150}\approx0.53$, still more than half. Year 20 gives $\frac{60}{160}=0.375$, below half, but year 15 was already below, and the question asks from which year. The same exports buy fewer and fewer manufactured goods: unequal exchange.'
+    answer: 2
+
+  - id: q2@1
+    type: multi
+    origin: original
+    codes: [geo:Bg-V-3]
+    text:
+      zh-tw:
+        stem: '依世界體系的觀點，關於核心、半邊陲與邊陲，下列敘述哪些正確？（多選）'
+        options: ['核心區域多以資本與技術密集、附加價值高的產業為主', '邊陲區域多出口原料或勞力密集的產品，依賴核心的資本、技術與市場', '半邊陲區域只和核心交換，不和邊陲往來', '一個區域在世界體系中的位置固定不變', '半邊陲區域對核心像邊陲，對邊陲像核心']
+        hint: '想一想半邊陲向上和向下各交換什麼；再想一個邊陲區域發展工業以後會怎樣。'
+        explain: '(1) 核心掌握研發、品牌、金融等資本與技術密集的產業。(2) 邊陲提供原料或勞力密集的產品，依賴核心的資本、技術與市場。(5) 半邊陲向核心引進技術、送出一般製品，是附加價值較低的一方；又把製品賣給邊陲、買進原料，是附加價值較高的一方。(3) 錯：半邊陲正是同時和核心、邊陲交換，才會「對核心像邊陲，對邊陲像核心」。(4) 錯：邊陲引進技術、發展工業後可能上升為半邊陲，核心衰退也可能往下掉。答案是 (1)(2)(5)。'
+      en:
+        stem: 'In the world-system view, which of these statements about core, semi-periphery and periphery are correct? (multiple answers)'
+        options: ['Core regions mostly have capital- and technology-intensive, high-value-added industries', 'Peripheral regions mostly export raw materials or labour-intensive goods, and depend on the core''s capital, technology and markets', 'A semi-peripheral region trades only with the core, never with the periphery', 'A region''s position in the world system never changes', 'A semi-peripheral region is a periphery to the core and a core to the periphery']
+        hint: 'Think what the semi-periphery exchanges with the regions above and below it; then think what happens when a periphery builds up industry.'
+        explain: '(1) The core holds capital- and technology-intensive industries such as R&D, brands and finance. (2) The periphery supplies raw materials or labour-intensive goods and depends on the core''s capital, technology and markets. (5) The semi-periphery takes in technology from the core and sends out ordinary goods, the lower-value-added side; it sells goods to the periphery and buys raw materials, the higher-value-added side. (3) is wrong: it is precisely because the semi-periphery trades with both that it is a periphery to the core and a core to the periphery. (4) is wrong: a periphery that takes in technology and builds up industry may rise to semi-periphery, and a declining core may slip down. The answer is (1)(2)(5).'
+    answer: [0, 1, 4]
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Bg-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：子區二十年前主要出口木材和天然橡膠，幾乎所有工業製品都向核心區域進口。現在，子區的工廠用從核心引進的技術和零件生產輪胎與家具，一部分賣到核心區域，一部分賣給仍以出口原料為主的鄰近區域，並向它們購買原料。依世界體系的觀點，子區的位置最可能有什麼變化？'
+        options: ['由邊陲上升為半邊陲', '由半邊陲下降為邊陲', '由邊陲直接上升為核心', '位置沒有改變，因為它仍向核心引進技術']
+        hint: '比較子區過去和現在：它出口什麼？它和核心、和鄰近區域各交換什麼？'
+        explain: '過去子區出口原料、進口製品，是邊陲。現在它向核心引進技術和零件、送出一般製品，又把製品賣給以原料為主的鄰近區域並買進原料：對核心像邊陲，對邊陲像核心，是半邊陲。所以它由邊陲上升為半邊陲。(2) 方向弄反了：它從出口原料變成出口製品，是往上。(3) 核心掌握技術與研發，子區的技術和零件仍要向核心引進，還不是核心。(4) 半邊陲本來就向核心引進技術；仍引進技術不代表位置沒變，它和鄰近區域的交換已經改變了。'
+      en:
+        stem: 'Illustrative scenario: twenty years ago region Z exported mainly timber and natural rubber and imported almost all its manufactured goods from core regions. Now Z''s factories make tyres and furniture with technology and parts taken from the core, selling some to core regions and some to neighbouring regions that still mainly export raw materials, from which Z also buys raw materials. In the world-system view, how has Z''s position most likely changed?'
+        options: ['It rose from periphery to semi-periphery', 'It fell from semi-periphery to periphery', 'It rose straight from periphery to core', 'It has not changed, because it still takes technology from the core']
+        hint: 'Compare Z then and now: what does it export? What does it exchange with the core, and with its neighbours?'
+        explain: 'Before, Z exported raw materials and imported manufactured goods: a periphery. Now it takes technology and parts from the core and sends out ordinary goods, and sells goods to raw-material-exporting neighbours while buying their raw materials: a periphery to the core and a core to the periphery, a semi-periphery. So it rose from periphery to semi-periphery. (2) has the direction backwards: going from exporting raw materials to exporting manufactured goods is a move up. (3) The core holds technology and R&D, and Z still has to take technology and parts from the core, so it is not a core. (4) A semi-periphery takes technology from the core anyway; still doing so does not mean nothing changed, since Z''s exchange with its neighbours has changed.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Bg-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：一座都會區的食品加工廠和周邊山區的農民簽約，收購他們種的高山蔬菜，並派技術人員指導栽培。山區農家的收入提高，也有年輕人回鄉種菜。這最能說明哪一種現象？'
+        options: ['擴散效應', '反吸效應', '不平等交換', '山區由邊陲變成核心']
+        hint: '訂單、技術和人往哪個方向流？周邊和核心的差距變大還是變小？'
+        explain: '核心（都會區）的訂單和技術流向周邊的山區，帶動山區的收入，年輕人也回鄉，差距縮小，是擴散效應。(2) 反吸效應是周邊的人才、資本被吸向核心，這裡年輕人反而回鄉。(3) 不平等交換說的是交換條件對一方長期不利，情境沒有提到價格或交換條件，講的是核心帶動周邊。(4) 山區的技術由都會區派人指導，仍依賴核心的訂單，沒有變成掌握技術與市場的核心。'
+      en:
+        stem: 'Illustrative scenario: a food-processing plant in a metropolitan area signs contracts with farmers in the surrounding hills to buy the highland vegetables they grow, and sends technicians to advise them. Hill farm incomes rise, and some young people move back to farm. What does this show best?'
+        options: ['A spread effect', 'A backwash effect', 'Unequal exchange', 'The hills turning from periphery into core']
+        hint: 'Which way do orders, technology and people flow? Does the gap between the surroundings and the core grow or shrink?'
+        explain: 'Orders and technology flow from the core (the metropolitan area) to the surrounding hills and raise hill incomes; young people even move back and the gap narrows: a spread effect. (2) A backwash effect draws talent and capital from the surroundings into the core, but here young people move back. (3) Unequal exchange is about terms of trade staying against one side; the scenario says nothing about prices or terms, only about the core lifting its surroundings. (4) The hills get their know-how from technicians the metropolitan area sends and still depend on its orders, so they have not become a core that holds technology and markets.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Bg-V-1]
+    verify: m_geography_s116_world_system:ws_flow_difference
+    text:
+      zh-tw:
+        stem: '示意數據：一張旅客流動的線量圖，圖例的線寬2公釐代表50000人次。從戊地到己地的線寬6公釐，從己地到戊地的線寬3公釐。從戊地到己地的旅客，比反方向多約多少人次？'
+        options: ['75000人次', '150000人次', '225000人次', '300000人次']
+        hint: '先把每條線的寬度換成人次：線寬是圖例的幾倍？'
+        explain: '線寬2公釐代表50000人次，1公釐就是25000人次。戊到己是 $6\times25000=150000$ 人次，己到戊是 $3\times25000=75000$ 人次，相差 $150000-75000=75000$ 人次。150000人次是把1公釐當成50000人次、忘了圖例是2公釐，用寬度差3公釐去乘；225000人次是兩個方向加起來，不是相差；300000人次是用1公釐50000人次算出的戊到己總量，既弄錯圖例，也沒有相減。150000人次也正是戊到己的總量：只算了一個方向，沒有相減。'
+      en:
+        stem: 'Illustrative data: on a flow map of passenger trips, the legend''s line width of 2 millimetres stands for 50000 trips. The line from place E to place F is 6 millimetres wide, and the line from F to E is 3 millimetres wide. About how many more trips go from E to F than the other way?'
+        options: ['75000 trips', '150000 trips', '225000 trips', '300000 trips']
+        hint: 'First turn each width into trips: how many times the legend''s width is it?'
+        explain: '2 millimetres stands for 50000 trips, so 1 millimetre is 25000 trips. E to F is $6\times25000=150000$ trips and F to E is $3\times25000=75000$ trips, a difference of $150000-75000=75000$ trips. 150000 trips takes 1 millimetre as 50000 trips, forgetting that the legend is 2 millimetres, and multiplies the 3 millimetre difference by it; 225000 trips adds the two directions instead of subtracting; 300000 trips is the E to F total worked out at 50000 trips per millimetre, with the legend misread and nothing subtracted. 150000 trips is also the E to F total itself: one direction counted, nothing subtracted.'
+    answer: 0
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [geo:Bg-V-1]
+    text:
+      zh-tw:
+        stem: '關於線量圖的判讀，下列敘述哪些正確？（多選）'
+        options: ['線的寬度通常表示流量的多寡', '箭頭表示流動的方向', '線量圖只能表示貨物，不能表示人口或旅客的流動', '比較同一區域兩個年份的線量圖，可以看出它和哪些區域的往來變多或變少', '兩區之間的線畫得越長，代表兩區之間的流量越大']
+        hint: '線量圖用線的哪些性質表示資料？線的長短又是由什麼決定的？'
+        explain: '(1) 線量圖用線的寬度表示流量多寡，讀圖要先讀圖例。(2) 箭頭表示從哪裡流向哪裡。(4) 一張線量圖是一個時間的切面，比較兩個年份才看得出互賴的對象怎麼改變。(3) 錯：貨物、人口、旅客和資金的流動都可以畫成線量圖。(5) 錯：線的長短只反映兩地的位置，和流量無關，流量要看寬度。答案是 (1)(2)(4)。'
+      en:
+        stem: 'Which of these statements about reading flow maps are correct? (multiple answers)'
+        options: ['The width of a line usually shows how large the flow is', 'The arrow shows the direction of the flow', 'A flow map can show only goods, not flows of people or passengers', 'Comparing a region''s flow maps for two years shows with which regions its exchanges grew or shrank', 'The longer the line between two regions, the larger the flow between them']
+        hint: 'Which properties of a line does a flow map use to show data? And what decides how long a line is?'
+        explain: '(1) A flow map shows the size of a flow by line width, which is why you read the legend first. (2) The arrow shows from where to where. (4) One flow map is a snapshot of one moment; comparing two years shows how the partners of interdependence change. (3) is wrong: flows of goods, people, passengers and money can all be drawn as flow maps. (5) is wrong: a line''s length only reflects where the two places are and says nothing about the flow, which is read from the width. The answer is (1)(2)(4).'
+    answer: [0, 1, 3]
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [geo:Bg-V-1]
+    verify: m_geography_s116_world_system:ws_draw_flows
+    text:
+      zh-tw:
+        stem: '示意數據：在紙上畫兩個點，左邊標庚地、右邊標辛地，相距約6公分。圖例規定線寬1公分代表400000公噸。一年內從庚地運到辛地的貨物有1200000公噸，從辛地運到庚地的有200000公噸。請畫出這兩條流動線，完成這張線量圖。（非選擇題，3分）'
+        explain: '先用圖例換算線寬：$1200000\div400000=3$，庚到辛的線寬3公分；$200000\div400000=0.5$，辛到庚的線寬0.5公分。兩個方向各畫一條線、各有一個箭頭，箭頭指向貨物去的地方。線的寬度和箭頭的方向都是答案的一部分。'
+      en:
+        stem: 'Illustrative data: draw two points on paper, place G on the left and place H on the right, about 6 centimetres apart. The legend says a line width of 1 centimetre stands for 400000 tonnes. In one year 1200000 tonnes of goods go from G to H, and 200000 tonnes from H to G. Draw the two flow lines to complete this flow map. (Written item, 3 points.)'
+        explain: 'First use the legend to work out each width: $1200000\div400000=3$, so the line from G to H is 3 centimetres wide; $200000\div400000=0.5$, so the line from H to G is 0.5 centimetres wide. Draw one line for each direction, each with one arrowhead pointing to where the goods go. Both the width and the direction of each arrow are part of the answer.'
+    rubric:
+      criteria:
+        - id: width-gh
+          points: 1
+          text:
+            zh-tw: '庚到辛的線寬約3公分（1200000公噸是圖例400000公噸的3倍）。'
+            en: 'The line from G to H is about 3 centimetres wide (1200000 tonnes is 3 times the legend''s 400000 tonnes).'
+        - id: width-hg
+          points: 1
+          text:
+            zh-tw: '辛到庚的線寬約0.5公分（200000公噸是圖例的一半）。'
+            en: 'The line from H to G is about 0.5 centimetres wide (200000 tonnes is half the legend).'
+        - id: arrows
+          points: 1
+          text:
+            zh-tw: '畫成兩條分開的線，各只有一個箭頭，分別指向辛地和庚地；不是一條兩端都有箭頭的線。'
+            en: 'Two separate lines, each with a single arrowhead, one pointing to H and one to G; not one line with arrowheads at both ends.'
+    model:
+      zh-tw: '庚到辛：畫一條寬3公分的線，箭頭指向辛地。辛到庚：在旁邊另畫一條寬0.5公分的線，箭頭指向庚地。'
+      en: 'G to H: draw a line 3 centimetres wide with its arrowhead pointing to H. H to G: beside it, draw a separate line 0.5 centimetres wide with its arrowhead pointing to G.'
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Bg-V-1, geo:Bg-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：某邊陲區域寅區的出口有八成是可可豆（示意數據），工業製品幾乎都要進口。(1) 用「不平等交換」說明寅區的出口收入為什麼不穩定，而且換到的製品可能越來越少（30字以內）。(2) 提出一個改善的做法，並說出它的一個限制（30字以內）。（非選擇題，4分）'
+        explain: '(1) 要寫出原因的因果：可可豆是附加價值低的原料，價格容易波動；寅區用大量低附加價值的原料交換高附加價值的製品，原料一跌價，收入就跟著跌，同樣的出口換到的製品變少。(2) 做法要對準問題：例如自己加工可可豆、提高附加價值，或讓出口多樣化；限制要說出代價，例如加工需要的資本和技術常要向核心引進，可能形成新的依賴。只重抄題目的文字不算說明。'
+      en:
+        stem: 'Illustrative scenario: eight tenths of the exports of peripheral region Y are cocoa beans (illustrative data), and almost all its manufactured goods are imported. (1) Use "unequal exchange" to explain why Y''s export income is unstable and may buy fewer and fewer manufactured goods (within 30 Chinese characters). (2) Suggest one way to improve this and give one limit of it (within 30 Chinese characters). (Written item, 4 points.)'
+        explain: '(1) Give the cause and effect: cocoa beans are a low-value-added raw material whose price swings easily; Y trades large amounts of low-value-added raw materials for high-value-added manufactured goods, so when the raw-material price falls its income falls and the same exports buy fewer goods. (2) The measure must target the problem: for example, processing its own cocoa to raise value added, or diversifying exports; the limit must name a cost, for example that the capital and technology for processing often have to come from the core, which can create a new dependence. Copying the stem does not count as an explanation.'
+    rubric:
+      criteria:
+        - id: low-value
+          points: 1
+          text:
+            zh-tw: '指出可可豆是附加價值低、價格容易波動的原料。'
+            en: 'States that cocoa beans are a low-value-added raw material whose price swings easily.'
+        - id: exchange
+          points: 1
+          text:
+            zh-tw: '說出用大量低附加價值的原料交換高附加價值的製品，原料跌價時同樣的出口換到的製品變少。'
+            en: 'Says Y trades large amounts of low-value-added raw materials for high-value-added goods, so when the raw-material price falls the same exports buy fewer goods.'
+        - id: measure
+          points: 1
+          text:
+            zh-tw: '提出一個對準問題的做法，例如自己加工提高附加價值，或讓出口多樣化。'
+            en: 'Suggests a measure that targets the problem, such as processing to raise value added or diversifying exports.'
+        - id: limit
+          points: 1
+          text:
+            zh-tw: '說出這個做法的一個限制，例如加工的資本和技術要向核心引進而形成新的依賴，或多樣化需要時間。'
+            en: 'Gives one limit of that measure, such as processing capital and technology coming from the core and creating a new dependence, or diversifying taking time.'
+    model:
+      zh-tw: '(1) 可可豆附加價值低、價格易波動，用它換高價製品，跌價時換得更少。(2) 自己加工可可提高附加價值；但資本技術常需向核心引進，形成新依賴。'
+      en: '(1) Cocoa is low-value-added and its price swings; traded for dear manufactured goods, it buys less when prices fall. (2) Process its own cocoa to raise value added; but the capital and technology often come from the core, creating a new dependence.'

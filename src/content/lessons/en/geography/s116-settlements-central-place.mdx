@@ -1,0 +1,280 @@
+---
+title: Settlements, transport and central places
+description: A review of settlement systems; transport networks and accessibility; flow data and daily-life zones; threshold and range in central place theory; the orders of central places and how their service areas are arranged; and central-place ideas in everyday life, such as tiered health care.
+goals:
+  - Explain how settlement systems and transport shape each other
+  - Use central place theory to explain where services of different orders are found
+  - Read flow data and service-area maps
+aha: To read settlements is to read how people move. Where people go each day, and for what, traces out the orders of settlements and their daily-life zones.
+minutes: 25
+status: reviewed
+lastVerified: 2026-11-28
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter looked at how [population](/en/geography/s116-population/) grows and where people migrate. Wherever people move, they live in settlements. This chapter looks at how settlements are tied into a system by transport.
+S: Settlements are villages and cities, right? We did that in junior high: some are big, some small.
+T: Right. First a guess; a wrong one costs nothing. In a housing area there's a convenience store every few minutes' walk, but you usually have to take a bus or train into the city centre to find a department store. Why are the two kinds of shop spread so differently?
+>> turn: q-turn
+S: A department store needs lots of customers to survive. There aren't enough people near any one home, so it opens in the centre, which is easy to reach and draws people from far away. A convenience store only needs the people nearby to drop in often.
+T: Right. "How many customers it needs to survive" and "how far customers will travel" are the two core ideas of central place theory. We start with settlements and transport.
+```
+
+This is a 116 sprint review: it assumes you studied required geography (<Zh>必修地理</Zh>) in school and remember settlements and transport networks from junior high. Every map and diagram in this chapter is schematic: it shows only rough shapes and relative positions. Numbers marked "illustrative data" were made up to explain an idea; they are not real data.
+
+## Settlement systems: size, number and spacing
+
+Settlements range from a hamlet of a few households to a city of a million, and they are not isolated: people in small settlements go to larger ones to shop, study and see a doctor, and large settlements rely on the small ones for customers and workers. Linked together, they form a **settlement system** (<Zh>聚落體系</Zh>).
+
+Below is a schematic map: settlements and roads on a plain.
+
+<Graph desc="Schematic map of settlements and roads on a plain. Green is land, with a blue river flowing from left to right near the top. Red circles are settlements in three sizes: one large circle in the middle; three medium circles, at the lower left, the lower right and at the top near the river; and eight small circles scattered around the medium and large ones. Thin lines are roads, running from the large circle to the three medium ones, and from the medium or large circles to nearby small ones. The legend below shows, from left to right, small, medium and large settlements." x={[-0.3, 9.8]} y={[-1.9, 6.8]} height={300} axes={false}
+  polygons={[{ points: [[0, 0], [9.5, 0], [9.5, 6.5], [0, 6.5]], color: 'green' }]}
+  segments={[{ from: [0, 5.7], to: [2.4, 5.35], color: 'blue' }, { from: [2.4, 5.35], to: [4.2, 5.75], color: 'blue' }, { from: [4.2, 5.75], to: [6.4, 5.45], color: 'blue' }, { from: [6.4, 5.45], to: [9.5, 5.85], color: 'blue' }, { from: [5, 2.8], to: [1.9, 1.3], color: 'ink' }, { from: [5, 2.8], to: [8.1, 1.3], color: 'ink' }, { from: [5, 2.8], to: [5, 4.9], color: 'ink' }, { from: [0.8, 3], to: [1.9, 1.3], color: 'ink' }, { from: [3.3, 0.6], to: [1.9, 1.3], color: 'ink' }, { from: [2.9, 3.4], to: [5, 2.8], color: 'ink' }, { from: [7.1, 3.4], to: [5, 2.8], color: 'ink' }, { from: [6.7, 0.6], to: [8.1, 1.3], color: 'ink' }, { from: [9, 3], to: [8.1, 1.3], color: 'ink' }, { from: [3.4, 5], to: [5, 4.9], color: 'ink' }, { from: [6.6, 5], to: [5, 4.9], color: 'ink' }]}
+  circles={[{ center: [5, 2.8], r: 0.6, color: 'red' }, { center: [1.9, 1.3], r: 0.38, color: 'red' }, { center: [8.1, 1.3], r: 0.38, color: 'red' }, { center: [5, 4.9], r: 0.38, color: 'red' }, { center: [0.8, 3], r: 0.18, color: 'red' }, { center: [2.9, 3.4], r: 0.18, color: 'red' }, { center: [3.3, 0.6], r: 0.18, color: 'red' }, { center: [6.7, 0.6], r: 0.18, color: 'red' }, { center: [7.1, 3.4], r: 0.18, color: 'red' }, { center: [9, 3], r: 0.18, color: 'red' }, { center: [3.4, 5], r: 0.18, color: 'red' }, { center: [6.6, 5], r: 0.18, color: 'red' }, { center: [0.6, -1.2], r: 0.18, color: 'red' }, { center: [3.6, -1.2], r: 0.38, color: 'red' }, { center: [6.8, -1.2], r: 0.6, color: 'red' }]}
+  labels={[{ at: [0.95, -1.45], text: 'small' }, { at: [4.1, -1.45], text: 'medium' }, { at: [7.5, -1.45], text: 'large' }, { at: [8.2, 6.0], text: 'river', color: 'blue' }]} />
+
+Count: how many large, medium and small settlements are there? Where in the road network is the large one? How does the spacing between small settlements compare with the spacing between medium ones?
+
+There are 1 large, 3 medium and 8 small settlements. The large one sits where several roads meet; the small ones cluster close together around the medium ones, which are farther apart. **The higher the order, the fewer the settlements and the farther apart they lie.** That is the basic pattern of a settlement system, and central place theory explains it.
+
+<StudentAsks q="Is a settlement's order just a matter of how many people live there?">
+
+Population is the easiest measure to get, but geography cares more about **functions**: which goods and services a settlement offers, and how large an area it serves. A small town with the area's only hospital and senior high school, which the surrounding villages all visit, ranks above a village of similar size with only a general store. To judge order, look at the area a place serves.
+
+</StudentAsks>
+
+## Transport networks: nodes, links and accessibility
+
+Settlements are joined by transport. Simplify a transport network and the settlements become **nodes** (<Zh>節點</Zh>), and the roads or railways joining them become **links** (<Zh>路線</Zh>). The easier a node is to reach from elsewhere, the higher its **accessibility** (<Zh>可及性</Zh>). Highly accessible nodes attract shops, schools and offices, and the settlements there tend to grow; that is why large settlements are often where routes meet.
+
+Below is a schematic transport network: five nodes joined by seven links.
+
+<Graph desc="Schematic transport network. Five points are the nodes A, B, C, D and E: A on the left, B at the top a little left of centre, C in the middle towards the bottom, D at the upper right and E at the lower right. Thin lines are the links, seven in all: A–B, A–C, B–C, B–D, C–D, C–E and D–E." x={[-0.3, 9]} y={[-0.2, 6.2]} height={240} axes={false}
+  segments={[{ from: [1, 4], to: [4, 5.2], color: 'ink' }, { from: [1, 4], to: [4.2, 2], color: 'ink' }, { from: [4, 5.2], to: [4.2, 2], color: 'ink' }, { from: [4, 5.2], to: [7.4, 4.4], color: 'ink' }, { from: [4.2, 2], to: [7.4, 4.4], color: 'ink' }, { from: [4.2, 2], to: [7, 0.8], color: 'ink' }, { from: [7.4, 4.4], to: [7, 0.8], color: 'ink' }]}
+  points={[{ at: [1, 4], color: 'ink' }, { at: [4, 5.2], color: 'ink' }, { at: [4.2, 2], color: 'ink' }, { at: [7.4, 4.4], color: 'ink' }, { at: [7, 0.8], color: 'ink' }]}
+  labels={[{ at: [0.3, 4.15], text: 'A' }, { at: [4.15, 5.35], text: 'B' }, { at: [4.35, 1.4], text: 'C' }, { at: [7.6, 4.55], text: 'D' }, { at: [7.2, 0.3], text: 'E' }]} />
+
+<TryIt>
+
+Count how many links leave each node. Then work out: starting from each node, what is the fewest number of links needed to reach each of the other four nodes, and what do those numbers add up to?
+
+</TryIt>
+
+C has 4 links and reaches each of the other four nodes in 1, a total of 4, the smallest. B and D each have 3 links and a total of 5; A and E each have 2 links and a total of 6. Judged by connections alone, C has the highest accessibility.
+
+Which mode of transport goods and passengers use depends on distance, quantity, time and value:
+
+| Mode | Strengths | Limits |
+|---|---|---|
+| Road | flexible, door to door | small loads at a time |
+| Rail | large loads, punctual | only between stations |
+| Water | largest loads, low cost per unit | slow, needs ports |
+| Air | fastest | costly; suits light, valuable or urgent goods |
+
+<Perspective title="A different yardstick: accessibility by travel time">
+
+Counting links only asks "is there a connection?", not how good the road is. Use travel times instead (illustrative data): A–B 15 minutes, A–C 50 minutes (a mountain road), B–C 30, B–D 25, C–D 40, C–E 20 and D–E 25. The shortest times from B and from C to every other node are:
+
+| To | From B (min) | From C (min) |
+|---|---|---|
+| A | 15 | 45 (via B) |
+| B | — | 30 |
+| C | 30 | — |
+| D | 25 | 40 |
+| E | 50 | 20 |
+| Total | 120 | 135 |
+
+The direct mountain road from C to A takes 50 minutes, but going round through B takes only $30+15=45$. By time, B's total of 120 minutes beats C's 135, and the totals for A, D and E are all over 120 too, as you can check. C wins on links, B on time: check whether a question gives connections or real times.
+
+</Perspective>
+
+## Flow data and daily-life zones
+
+People and goods move between settlements every day: commuting to work and school, shopping, seeing a doctor. Draw those trips as arrows and you have a **flow map** (<Zh>流量圖</Zh>). A centre together with the surrounding settlements whose people regularly go there forms a **daily-life zone** (<Zh>生活圈</Zh>): a region drawn by flows. Item 18 of the 115 GSAT paired flow data with a daily-life zone map ([115 GSAT item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0Q105359543716106563&sid=0Q105616965176736879)).
+
+Below is a schematic flow map (illustrative data): the numbers beside the arrows are daily commuting trips to work and school from each town to city A and city B, and only flows of 100 trips or more are drawn.
+
+<Graph desc="Schematic map, illustrative data: a flow map. The large blue circle on the left is city A and the one on the right is city B. Town C lies above, between the two cities, with two red arrows: one to city A marked 360 and one to city B marked 240. Town D lies below, between the two cities, with two red arrows: to city A marked 150 and to city B marked 350. Town E is up and to the left of city A, with one red arrow to city A marked 400." x={[-0.3, 9.8]} y={[-0.4, 6.4]} height={250} axes={false}
+  circles={[{ center: [1.5, 3.2], r: 0.5, color: 'blue' }, { center: [8.2, 3.2], r: 0.5, color: 'blue' }]}
+  points={[{ at: [4.8, 5.4], color: 'ink' }, { at: [5, 0.8], color: 'ink' }, { at: [0.7, 5.9], color: 'ink' }]}
+  vectors={[{ tail: [4.55, 5.25], tip: [2.0, 3.5], color: 'red' }, { tail: [5.05, 5.25], tip: [7.75, 3.5], color: 'red' }, { tail: [4.75, 0.95], tip: [2.0, 2.9], color: 'red' }, { tail: [5.25, 0.95], tip: [7.75, 2.9], color: 'red' }, { tail: [0.8, 5.6], tip: [1.35, 3.75], color: 'red' }]}
+  labels={[{ at: [0.7, 1.95], text: 'city A' }, { at: [7.6, 1.95], text: 'city B' }, { at: [4.95, 5.55], text: 'C' }, { at: [5.35, 0.1], text: 'D' }, { at: [0.0, 6.0], text: 'E' }, { at: [2.4, 4.6], text: '360' }, { at: [6.6, 4.6], text: '240' }, { at: [3.4, 1.1], text: '150' }, { at: [6.5, 1.1], text: '350' }, { at: [1.3, 4.7], text: '400' }]} />
+
+<Predict id="flow-share" prompt="Illustrative data: of town C's commuting trips to cities A and B, what percentage go to city A?" answer={60} unit="%">
+
+Town C sends 360 trips to city A and 240 to city B, 600 in all:
+
+$$
+\frac{360}{360+240}=\frac{360}{600}=0.6=60\%
+$$
+
+Town C's main flow is to city A, so it belongs to A's daily-life zone; but 40% still go to city B, so it lies on the edge between two zones. That edge is not a clean line: the nearer a town is to it, the more its flows are split.
+
+</Predict>
+
+Read towns D and E the same way: D sends 350 trips to city B and 150 to city A, so it is in B's zone. E sends 400 trips to city A; its trips to B are under 100 and not drawn, so it is in A's zone.
+
+<StudentAsks q="When comparing flows, do I compare numbers of trips or shares?">
+
+It depends on what you compare. To decide which zone **one town** is in, compare its trips to each centre: the total is the same. To compare how much **several towns** depend on a centre, use shares, because a big town sends more trips anyway. A big town sending 500 trips to city B may send only half its outflow there; a small town sending 200 may send nine-tenths, and depends on B more.
+
+</StudentAsks>
+
+<Perspective title="The same flows as an origin–destination table">
+
+A flow map shows direction and spatial pattern. Put the same data (illustrative data) into an origin–destination table and you can calculate exactly:
+
+| From | To A | To B | Share to A |
+|---|---|---|---|
+| C | 360 | 240 | 60% |
+| D | 150 | 350 | 30% |
+| E | 400 | 50 | about 89% |
+
+The table restores the small flow the map left out: town E does send 50 trips to city B. It also ranks dependence on city A at a glance: E > C > D. But the table cannot show where the towns are; the map shows at once that A's zone is on the left, B's on the right, and C caught in between. Use the table for shares, the map for spatial pattern.
+
+</Perspective>
+
+## Central place theory: threshold and range
+
+Why do settlements come in orders? <Term t="geography.central-place-theory">Central place theory</Term> answers through goods and services. A settlement that supplies goods and services to the area around it is a **central place** (<Zh>中地</Zh>), and the goods and services it supplies are its **central functions** (<Zh>中地機能</Zh>). Whether a function can exist depends on two things:
+
+- **Threshold** (<Zh>商閾</Zh>): the fewest customers needed to keep the function going, also called the threshold population (<Zh>門檻人口</Zh>). A breakfast shop has a low threshold; a department store has a high one.
+- **Range** (<Zh>商品圈</Zh>): the farthest distance consumers will travel for the good or service, the limit of its service area. Most people will walk only a few minutes for breakfast, but will travel a long way for a wedding dress or for treatment of a serious illness.
+
+A function survives only when the people within its range reach its threshold. Below is a schematic diagram comparing the same kind of shop in places A and B.
+
+<Graph desc="Schematic diagram: two sets of concentric circles. On the left, centred on point A, a small orange dashed circle lies inside a large blue solid circle. On the right, centred on point B, a small blue solid circle lies inside a large orange dashed circle. The legend below: the orange dashed line is the threshold area and the blue solid line is the range." x={[-0.3, 10]} y={[-1.6, 4.4]} height={220} axes={false}
+  curves={[{ x: '2.5+1.1*cos(t)', y: '2.2+1.1*sin(t)', t: [0, 6.2832], color: 'amber', dashed: true }, { x: '2.5+1.9*cos(t)', y: '2.2+1.9*sin(t)', t: [0, 6.2832], color: 'blue' }, { x: '7.6+1.9*cos(t)', y: '2.2+1.9*sin(t)', t: [0, 6.2832], color: 'amber', dashed: true }, { x: '7.6+1.1*cos(t)', y: '2.2+1.1*sin(t)', t: [0, 6.2832], color: 'blue' }]}
+  segments={[{ from: [0.2, -1.0], to: [1.0, -1.0], color: 'amber', dashed: true }, { from: [5.2, -1.0], to: [6.0, -1.0], color: 'blue' }]}
+  points={[{ at: [2.5, 2.2], color: 'ink' }, { at: [7.6, 2.2], color: 'ink' }]}
+  labels={[{ at: [2.85, 2.55], text: 'A' }, { at: [7.95, 2.55], text: 'B' }, { at: [1.2, -1.25], text: 'threshold' }, { at: [6.2, -1.25], text: 'range' }]} />
+
+Read the diagram: the orange dashed circle is the area needed to gather the threshold, and the blue solid circle is the range. In which place, A or B, can this shop survive?
+
+At A the range is larger than the threshold area, so there are enough customers. At B the range is smaller: the area people will travel across cannot supply the minimum number of customers, so the shop cannot survive. An example with illustrative data: a dental clinic has a threshold of 3000 people, and the villages around it have 600 people each, so it must draw people from at least $3000\div600=5$ villages. If consumers will travel only as far as the nearest 4 villages, that is only 2400 people, and the clinic cannot open.
+
+**High-order** goods and services (such as department stores and medical centres) have high thresholds and large ranges; **low-order** ones (such as convenience stores and breakfast shops) have low thresholds and small ranges.
+
+<StudentAsks q="Is the threshold just the number of customers a shop actually has?">
+
+No. The threshold is the number a shop must have at least: a bar to clear. Actual customers can be more, and then there may be room for a second shop of the same kind. If people move away or shop elsewhere and customers fall below the threshold, the shop closes. Reasoning from central place theory, when a place loses population, the shops with higher thresholds are the first that can no longer survive.
+
+</StudentAsks>
+
+<Perspective title="Reasoning from the range: after transport improves">
+
+How far consumers will travel depends largely on how long it takes. Suppose (illustrative data) that driving from small town B to big city A used to take 60 minutes, and after a new road opens it takes 20.
+
+Reason it through with central place theory. For city A's high-order goods, the time consumers will spend has not changed, but the distance they can cover in it has grown, so the range now takes in town B. Some fairly high-order goods B's residents used to buy in town, such as appliances and clothes, are now bought in city A, which has more choice. Those shops in B lose customers and close once they fall below their threshold; breakfast shops and convenience stores are still used near home and are less affected. So A gains functions and B loses its higher-order ones: better transport can send people to the bigger central place.
+
+</Perspective>
+
+## Orders and arrangement of central places
+
+Functions of different orders gather in central places of different orders: a high-order central place offers high-order functions and low-order ones too, while a low-order central place offers only low-order functions. The theory starts from some ideal assumptions: an even plain, population spread evenly, travel equally easy in every direction, and consumers always buying at the nearest central place. Under these assumptions, central places of one order are evenly spaced, the same distance apart.
+
+<Predict id="hex-neighbours" prompt="On such a plain, central places of one order are packed as closely as possible, and each is the same distance from its nearest neighbours of the same order. How many nearest neighbours of the same order does each central place have?" answer={6} unit="neighbours">
+
+Six. Points that are equally spaced and packed as closely as possible form equilateral triangles, and each point has exactly 6 nearest neighbours. Consumers buy at the nearest central place, so the service areas of two neighbouring places meet along the perpendicular bisector of the line joining them; 6 such boundaries enclose each place, so its service area is a regular hexagon.
+
+</Predict>
+
+Below is a schematic of one ideal arrangement: a high-order central place A and the low-order central places around it.
+
+<Graph desc="Schematic of an ideal arrangement of central places. The red point in the middle is the high-order central place A; the six smaller points around it are low-order central places, at the six corners of a regular hexagon. The orange lines are A's high-order service area, a large regular hexagon with those six points as its corners. The blue lines are low-order service areas: A and each of the six low-order places is surrounded by a smaller blue regular hexagon, and the small hexagons fit together with no gaps. The legend below: orange lines are the high-order area, blue lines the low-order area." x={[-4.8, 4.8]} y={[-5.6, 4.7]} height={360} axes={false} equal={true}
+  segments={[{ from: [1.5, 0.866], to: [0, 1.732], color: 'blue' }, { from: [0, 1.732], to: [-1.5, 0.866], color: 'blue' }, { from: [-1.5, 0.866], to: [-1.5, -0.866], color: 'blue' }, { from: [-1.5, -0.866], to: [0, -1.732], color: 'blue' }, { from: [0, -1.732], to: [1.5, -0.866], color: 'blue' }, { from: [1.5, -0.866], to: [1.5, 0.866], color: 'blue' }, { from: [4.5, 0.866], to: [3, 1.732], color: 'blue' }, { from: [3, 1.732], to: [1.5, 0.866], color: 'blue' }, { from: [1.5, -0.866], to: [3, -1.732], color: 'blue' }, { from: [3, -1.732], to: [4.5, -0.866], color: 'blue' }, { from: [4.5, -0.866], to: [4.5, 0.866], color: 'blue' }, { from: [3, 3.464], to: [1.5, 4.33], color: 'blue' }, { from: [1.5, 4.33], to: [0, 3.464], color: 'blue' }, { from: [0, 3.464], to: [0, 1.732], color: 'blue' }, { from: [3, 1.732], to: [3, 3.464], color: 'blue' }, { from: [0, 3.464], to: [-1.5, 4.33], color: 'blue' }, { from: [-1.5, 4.33], to: [-3, 3.464], color: 'blue' }, { from: [-3, 3.464], to: [-3, 1.732], color: 'blue' }, { from: [-3, 1.732], to: [-1.5, 0.866], color: 'blue' }, { from: [-3, 1.732], to: [-4.5, 0.866], color: 'blue' }, { from: [-4.5, 0.866], to: [-4.5, -0.866], color: 'blue' }, { from: [-4.5, -0.866], to: [-3, -1.732], color: 'blue' }, { from: [-3, -1.732], to: [-1.5, -0.866], color: 'blue' }, { from: [-3, -1.732], to: [-3, -3.464], color: 'blue' }, { from: [-3, -3.464], to: [-1.5, -4.33], color: 'blue' }, { from: [-1.5, -4.33], to: [0, -3.464], color: 'blue' }, { from: [0, -3.464], to: [0, -1.732], color: 'blue' }, { from: [0, -3.464], to: [1.5, -4.33], color: 'blue' }, { from: [1.5, -4.33], to: [3, -3.464], color: 'blue' }, { from: [3, -3.464], to: [3, -1.732], color: 'blue' }, { from: [3, 0], to: [1.5, 2.598], color: 'amber' }, { from: [1.5, 2.598], to: [-1.5, 2.598], color: 'amber' }, { from: [-1.5, 2.598], to: [-3, 0], color: 'amber' }, { from: [-3, 0], to: [-1.5, -2.598], color: 'amber' }, { from: [-1.5, -2.598], to: [1.5, -2.598], color: 'amber' }, { from: [1.5, -2.598], to: [3, 0], color: 'amber' }, { from: [-4.4, -5.0], to: [-3.6, -5.0], color: 'amber' }, { from: [0.6, -5.0], to: [1.4, -5.0], color: 'blue' }]}
+  points={[{ at: [0, 0], color: 'red' }, { at: [3, 0], color: 'ink' }, { at: [1.5, 2.598], color: 'ink' }, { at: [-1.5, 2.598], color: 'ink' }, { at: [-3, 0], color: 'ink' }, { at: [-1.5, -2.598], color: 'ink' }, { at: [1.5, -2.598], color: 'ink' }]}
+  labels={[{ at: [0.15, 0.15], text: 'A', color: 'red' }, { at: [-3.4, -5.3], text: 'high order' }, { at: [1.6, -5.3], text: 'low order' }]} />
+
+Count: how many low-order central places lie on the boundary of A's high-order service area (the large orange hexagon)? Does A itself have a low-order service area (a small blue hexagon)?
+
+One low-order place sits at each of the orange hexagon's 6 corners. A has a small blue hexagon too: a high-order central place also offers low-order functions. High-order places serve large areas and are few and far apart; low-order places serve small areas and are many and close together: the settlement system of the first figure.
+
+<Perspective title="Why hexagons and not circles?">
+
+A range starts out as a circle: consumers will travel the same distance in every direction. But put many circles side by side and there is a problem. Below are three touching circles (schematic).
+
+<Graph desc="Schematic diagram: three blue circles of the same size, each touching the other two, arranged in a triangle. Between the three circles is a small gap that no circle covers, with a red point in it." x={[-1.3, 3.3]} y={[-1.3, 2.9]} height={300} axes={false}
+  circles={[{ center: [0, 0], r: 1, color: 'blue' }, { center: [2, 0], r: 1, color: 'blue' }, { center: [1, 1.732], r: 1, color: 'blue' }]}
+  points={[{ at: [1, 0.577], color: 'red' }]} />
+
+Look: is the place where the red point sits served by any central place?
+
+No. The red point is in the gap, inside no circle, so the people there are not served. Enlarge the circles to cover the gap and they overlap; consumers in an overlap go to the nearer place, so the overlap is cut by the perpendicular bisector between the two places. Cut the overlaps, fill the gaps, and each share becomes a hexagon. Of the regular polygons that tile a plane (the equilateral triangle, the square and the regular hexagon), the hexagon is the closest to a circle: the farthest any consumer must travel is the shortest, with no gaps and no overlaps.
+
+</Perspective>
+
+<StudentAsks q="Where are the hexagons on a real map?">
+
+You will hardly ever see them, because the real world doesn't meet those assumptions: mountains and rivers block travel, roads make places along them especially easy to reach, and population is uneven. So central place theory works as a **yardstick**: know what the ideal looks like, then see where the real pattern departs from it, and you can look for the cause. For example, central places strung out in a line along a valley show relief and transport reshaping the ideal arrangement.
+
+</StudentAsks>
+
+## Central-place ideas in everyday life: tiered health care
+
+```dialogue
+T: Central-place ideas apply to everyday life. When you catch a cold, where do you go to see a doctor?
+S: The clinic near home. But some people go straight to a medical centre for a cold, saying it's better there.
+T: What would happen if everyone went to a medical centre for every minor illness? Think with central-place ideas, and pick an answer first.
+>> turn: q-clinic
+S: A medical centre is a high-order service: there are few of them, each serving a big area. If minor cases crowd in too, the seriously ill patients who really need it can't get seen, and the clinics near home lose patients and might even fall below their threshold.
+T: Right. So tiered care says: minor illnesses go first to a clinic near home, with referral to a larger hospital when needed.
+```
+
+Below is a schematic of the orders of health-care providers: the number of points shows only the trend in numbers, not real counts.
+
+<Graph desc="Schematic diagram: four orders of health-care providers, in four rows from top to bottom. The top row, medical centres, has 1 red point; the second row, regional hospitals, 2 points; the third row, district hospitals, 4 points; the bottom row, primary-care clinics, 8 points. Each row's name is written on the left." x={[-0.3, 10]} y={[-0.6, 3.6]} height={200} axes={false}
+  points={[{ at: [6.6, 3], color: 'red' }, { at: [5.1, 2], color: 'ink' }, { at: [8.1, 2], color: 'ink' }, { at: [4.2, 1], color: 'ink' }, { at: [6, 1], color: 'ink' }, { at: [7.6, 1], color: 'ink' }, { at: [9.3, 1], color: 'ink' }, { at: [3.6, 0], color: 'ink' }, { at: [4.45, 0], color: 'ink' }, { at: [5.3, 0], color: 'ink' }, { at: [6.15, 0], color: 'ink' }, { at: [7, 0], color: 'ink' }, { at: [7.85, 0], color: 'ink' }, { at: [8.7, 0], color: 'ink' }, { at: [9.55, 0], color: 'ink' }]}
+  labels={[{ at: [-0.2, 2.85], text: 'Med. centre' }, { at: [-0.2, 1.85], text: 'Regional' }, { at: [-0.2, 0.85], text: 'District' }, { at: [-0.2, -0.15], text: 'Clinic' }]} />
+
+Read the diagram: going up from the bottom, how does the number of providers in each row change? In which row must each provider serve the largest area?
+
+The numbers fall going up, and medical centres (<Zh>醫學中心</Zh>) at the top are the fewest. The fewer there are, the larger the area each serves and the farther patients travel. It is the shape of a settlement system: primary-care clinics (<Zh>基層診所</Zh>) are like low-order central places, many and close, with low thresholds; medical centres are like high-order ones, few and far apart, with high thresholds and the most services.
+
+<TryIt>
+
+Sort these services into a lower-order group and a higher-order group: convenience store, primary school, university, department store, breakfast shop, medical centre. What is your basis for sorting?
+
+</TryIt>
+
+Suggested answer: the convenience store, primary school and breakfast shop are lower-order, with low thresholds and small ranges, everywhere and close to home. The university, department store and medical centre are higher-order, with high thresholds and large ranges, found only in a few large, accessible central places.
+
+<Perspective title="Reading the service area from where patients come from">
+
+Above, theory told us a medical centre serves a large area. You can also go the other way and read it from flow data. The table shows where two providers' patients come from (illustrative data):
+
+| Provider | Own township | Other townships |
+|---|---|---|
+| Local clinic | 85% | 15% |
+| Medical centre | 30% | 70% |
+
+85% of the local clinic's patients come from its own township, so its service area is small; 70% of the medical centre's come from other townships, so its service area spans many of them. Without knowing a provider's order in advance, you can judge it just from where its patients come from: the same method we used earlier to draw daily-life zones from flows.
+
+</Perspective>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6']} />
+
+The last item is a drawing item. Item 64 of the 111 GSAT asked candidates to draw one arrow, and drawing two or more scored nothing (the CEEC's notes on scoring the 111 GSAT written items): in a drawing item, draw exactly the number asked for. Trace the schematic map below onto paper, answer, then check yourself against the scoring criteria.
+
+<Graph desc="Schematic map: two cities and a town on a stretch of land. Green is land. The large blue circle on the left is city P, the large blue circle on the right is city Q, and town R is a point above, between the two cities. No arrows have been drawn yet." x={[-0.3, 9.8]} y={[-0.3, 6.4]} height={250} axes={false}
+  polygons={[{ points: [[0, 0], [9.5, 0], [9.5, 6.2], [0, 6.2]], color: 'green' }]}
+  circles={[{ center: [1.6, 3], r: 0.5, color: 'blue' }, { center: [8, 3], r: 0.5, color: 'blue' }]}
+  points={[{ at: [5.2, 5], color: 'ink' }]}
+  labels={[{ at: [1.0, 1.8], text: 'city P' }, { at: [7.4, 1.8], text: 'city Q' }, { at: [5.35, 5.15], text: 'town R' }]} />
+
+<Quiz items={['q7']} />
+
+```dialogue
+S: Let me sum up. In a settlement system, the higher the order, the fewer the settlements and the farther apart they are; large settlements are often where routes meet, with high accessibility.
+T: And flow data?
+S: A town belongs to the daily-life zone of the centre it sends the most trips to; to compare different towns, use shares. The table gives the numbers, the map the spatial pattern.
+T: And central place theory?
+S: A function can exist only if the people within its range reach its threshold. High-order functions have high thresholds and large ranges and are found only in a few high-order central places; the ideal service area is a hexagon. Better transport can send people to the bigger central places. Tiered health care sends each order of need to the matching order of provider.
+T: Good. The highest-order settlements are cities. Next chapter, "[Urbanisation, city rank-size and urban–rural links](/en/geography/s116-cities/)", looks at how cities grow and how they rank.
+```

@@ -1,0 +1,293 @@
+---
+title: "Industries: types, location and the knowledge economy"
+description: A review of industry types and industry systems; where farming, manufacturing and services locate; vertical and horizontal division of labour; the information revolution and the knowledge economy; and industrial change and hollowing-out.
+goals:
+  - Tell industry types and industry systems apart
+  - Explain where industries locate from location factors, and tell vertical from horizontal division of labour
+  - Explain how the information revolution and the knowledge economy change industries
+aha: Where an industry settles comes from comparing costs and conditions. Each activity goes where the condition it needs most is most plentiful and cheapest. When conditions change, the map of industry changes with them.
+minutes: 30
+status: reviewed
+lastVerified: 2026-11-28
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter, "[Urbanisation, city rank-size and urban–rural links](/en/geography/s116-cities/)", looked at what cities do: they hold factories, shops, banks and offices. This chapter asks which industries that work belongs to, and why it settles where it does.
+S: Factories are industry and shops are commerce. I know that much.
+T: Then a guess; a wrong one costs nothing. A dried-mango factory hands the design of its packaging to a separate design firm. Which sector does the design firm's work belong to?
+>> turn: q-turn
+S: I was going to say secondary, because it works for a factory. But it makes nothing physical; it sells design. So it should be tertiary.
+T: Right. The class depends on what the activity itself does, not on who it works for or what the final product is. First we sort out the types of industry, then how farming, manufacturing and services choose a [[geography.location|location]], and last how information technology and knowledge change their map.
+```
+
+This is a 116 sprint review: it assumes you studied required geography (<Zh>必修地理</Zh>) in school. Every figure in this chapter is schematic, with rough shapes and positions. Numbers marked "illustrative data" were made up to explain an idea; they are not real data. A, B and C in the examples are imaginary regions, not real places.
+
+## Industry types and industry systems
+
+By the nature of the activity, industries are usually sorted into three sectors:
+
+- **Primary industry** takes products directly from nature: farming, forestry, fishing, herding, and also mining (some classifications put mining in the secondary sector).
+- **Secondary industry** processes raw materials into new products: manufacturing and construction.
+- **Tertiary industry** provides services and makes no physical goods: commerce, transport, finance, education, health care, design and so on.
+
+Another view treats an industry as an **industry system**. Inputs (natural conditions such as land, climate and water; human conditions such as labour, capital, technology, markets and policy) go through a production process and become outputs (products, and also waste). The profit from selling the products, and the market's response, feed back to the inputs and shape what goes in next time, and how much. Here is a schematic diagram.
+
+<Graph desc="Schematic: an industry system. Three boxes from left to right read input, production and output, with arrows from input to production and from production to output. Below the output box a line loops back to the input box, labelled feedback." x={[0, 12]} y={[0, 5.5]} height={200} axes={false} equal={false}
+  polygons={[{ points: [[0.3, 2.4], [3.3, 2.4], [3.3, 4.4], [0.3, 4.4]], color: 'blue' }, { points: [[4.5, 2.4], [7.5, 2.4], [7.5, 4.4], [4.5, 4.4]], color: 'amber' }, { points: [[8.7, 2.4], [11.7, 2.4], [11.7, 4.4], [8.7, 4.4]], color: 'green' }]}
+  vectors={[{ tail: [3.3, 3.4], tip: [4.5, 3.4], color: 'ink' }, { tail: [7.5, 3.4], tip: [8.7, 3.4], color: 'ink' }, { tail: [1.8, 1.1], tip: [1.8, 2.4], color: 'ink' }]}
+  segments={[{ from: [10.2, 2.4], to: [10.2, 1.1] }, { from: [10.2, 1.1], to: [1.8, 1.1] }]}
+  labels={[{ at: [0.85, 3.1], text: 'Input' }, { at: [4.9, 3.1], text: 'Process' }, { at: [9.1, 3.1], text: 'Output' }, { at: [4.9, 0.2], text: 'Feedback' }]} />
+
+<TryIt>
+
+Take rice, and put each of these in a box of the diagram: (1) the paddy's land and climate; (2) the farmers who plant and harvest; (3) milling the grain into white rice; (4) packed white rice; (5) the husks left by milling; (6) planting more next year of the variety that sold well this year.
+
+</TryIt>
+
+Suggested answer: (1) and (2) are inputs, natural and human conditions; (3) is the production process; (4) and (5) are outputs, waste as well as product; (6) is feedback.
+
+<Perspective title="Types look at the activity, systems look at the flow">
+
+Classifying and systems thinking are two different views. A rice farmer growing rice is primary, a mill husking and packing it is secondary, and a supermarket selling it is tertiary: to classify, take one activity at a time. An industry system strings the three into one flow: the primary output is the secondary input, and the secondary output reaches consumers through the tertiary sector.
+
+So in a question, "which sector?" is answered from the activity itself, while "why is it here, and what affects it?" is answered from its inputs.
+
+</Perspective>
+
+## Farming location: nature filters first, then markets and transport decide
+
+Farming is limited most directly by natural conditions: climate (temperature, rainfall), terrain, soil and water decide what a place **can** grow. Human conditions then decide what is **worth** growing: distance to market and demand, transport, capital, technology and policy.
+
+Suppose natural conditions are the same everywhere and only distance to market matters. Illustrative data: a market stands in the middle of a plain, and revenue is in units of 10,000 <Zh>元</Zh> per hectare (the price minus production and transport costs). Vegetables earn 60 next to the market and 2 less for every kilometre away; grain earns 30 next to the market and only 0.5 less per kilometre. Vegetables sell for more, but they spoil easily and cost a lot per kilometre to move; grain keeps well and is cheap to move.
+
+<Predict id="crop-switch" prompt="Farmers grow whichever crop earns more. Up to how many kilometres from the market are vegetables grown, before farmers switch to grain?" answer={20} unit="km">
+
+Let the two crops earn the same at $d$ km from the market:
+
+$$
+\begin{aligned}
+60-2d&=30-0.5d\\
+1.5d&=30\\
+d&=20
+\end{aligned}
+$$
+
+Within 20 km vegetables earn more; beyond 20 km grain does.
+
+</Predict>
+
+The graph below draws the two crops' revenue as straight lines (illustrative data).
+
+<Graph desc="Illustrative data: revenue per hectare of two crops against distance from the market. The horizontal axis is distance from the market in kilometres, 0 to 40; the vertical axis is revenue per hectare in units of 10,000 元, 0 to 70. The red line is vegetables: 60 at distance 0, falling by 2 per kilometre to 0 at 30 km. The blue line is grain: 30 at distance 0, falling by 0.5 per kilometre to 10 at 40 km. The lines cross at 20 km, at a revenue of 20." x={[0, 42]} y={[-5, 79]} height={280}
+  functions={[{ expr: '60-2*x', color: 'red', domain: [0, 30] }, { expr: '30-0.5*x', color: 'blue', domain: [0, 40] }]}
+  labels={[{ at: [5, 52], text: 'Vegetables', color: 'red' }, { at: [8, 16.5], text: 'Grain', color: 'blue' }, { at: [2.5, 74], text: '10k 元/ha' }, { at: [37, 3], text: 'km' }]} />
+
+Check it on the graph: where do the two lines cross? At 30 km from the market, which crop still earns something?
+
+The red vegetable line is steeper because it costs more per kilometre to move; the blue grain line overtakes it at 20 km, and it falls to 0 at 30 km. The grain line is flatter and still earns 15 at 30 km. So **crops that spoil easily, cost a lot to move and earn a lot per hectare grow near the market; crops that keep and travel well grow further out**.
+
+<Perspective title="Drawing the lines back onto a map: rings">
+
+The graph shows revenue against distance. Draw it back onto a map: points at the same distance from the market form a circle, so farm land use falls into rings. Here is a schematic map.
+
+<Graph desc="Schematic: seen from above, a market in the middle of a plain, with the same natural conditions on all the farmland around it. Two circles surround the market: vegetables grow inside the red inner circle, grain between it and the blue outer circle, and nothing is farmed beyond the outer circle." x={[-7, 7]} y={[-6.6, 6.6]} height={300} axes={false}
+  circles={[{ center: [0, 0], r: 2, color: 'red' }, { center: [0, 0], r: 6, color: 'blue' }]}
+  points={[{ at: [0, 0], color: 'ink' }]}
+  labels={[{ at: [-1.2, 0.3], text: 'Market' }, { at: [-1.3, -1.4], text: 'Veg.', color: 'red' }, { at: [2.4, 2.6], text: 'Grain', color: 'blue' }, { at: [-6.8, -6.5], text: 'Not farmed' }]} />
+
+Read the map: the inner circle's radius is the 20 km you just found. What is the outer circle's radius? Work it out from the grain line: why is nothing farmed beyond it?
+
+Grain revenue $30-0.5d=0$ when $d=60$, so the outer radius is 60 km; further out, both crops earn less than 0 and would lose money. Real maps are never this tidy: rivers, roads, terrain and soil all bend the rings.
+
+</Perspective>
+
+<StudentAsks q="So is land nearer the market always used for vegetables?">
+
+Not always. Real farmland is limited first by climate, terrain and water: where slopes are too steep or water is short, vegetables grow badly however close the market. Transport changes the result too: an expressway or refrigerated transport lowers costs, flattening the vegetable line, so vegetables can grow further out.
+
+</StudentAsks>
+
+How a farm is run also matters. A large area under a single crop can be worked by machines on a large scale, lowering the cost per unit; small farms may grow many crops and sell directly to nearby consumers. Item 16 of the 113 GSAT set small farms' vegetable boxes during the pandemic against large-scale single-crop farming, and 46% of candidates answered it correctly ([113 GSAT item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&sid=0O106429614743104681)).
+
+## Industrial location: work out the transport cost first
+
+Where a plant is set up is its <Term t="geography.industrial-location">industrial location</Term>. Common location factors are raw materials, power, labour, market, transport, capital, technology, policy, and the benefits of related plants gathering together. Which factor matters most depends on where most of the industry's costs go.
+
+Start with transport. Here is a schematic diagram: a road 100 km long, with raw-material site A at its left end, market B at its right end, and C halfway, at 50 km.
+
+<Graph desc="Schematic: a straight horizontal road. The green point at the left end is raw-material site A, the red point at the right end is market B, and the point halfway is C. Below the line are the marks 0, 50 km and 100 km." x={[-0.5, 10.5]} y={[-1.6, 2.4]} height={160} axes={false} equal={false}
+  segments={[{ from: [0, 0], to: [10, 0] }]}
+  points={[{ at: [0, 0], color: 'green' }, { at: [5, 0], color: 'ink' }, { at: [10, 0], color: 'red' }]}
+  labels={[{ at: [-0.2, 0.4], text: 'A site' }, { at: [4.85, 0.4], text: 'C' }, { at: [8.1, 0.4], text: 'B market' }, { at: [-0.1, -1.0], text: '0' }, { at: [4.4, -1.0], text: '50 km' }, { at: [8.5, -1.0], text: '100 km' }]} />
+
+<Predict id="freight-ratio" prompt="Illustrative data: a plant makes 1 t of product a day from 3 t of raw material. The material is found only at A, all the product is sold at B, and every tonne costs the same per kilometre. How many times A's daily transport cost is the cost with the plant at B?" answer={3} unit="times">
+
+Say each tonne costs 10 <Zh>元</Zh> per kilometre:
+
+| Plant at | Goods to carry | Daily cost (<Zh>元</Zh>) |
+|---|---|---|
+| A (site) | 1 t of product, 100 km | 1000 |
+| C (halfway) | 3 t of material 50 km, 1 t of product 50 km | 2000 |
+| B (market) | 3 t of material, 100 km | 3000 |
+
+At B the total is 3 times A's. Every kilometre the plant moves towards B saves 1 tonne-kilometre of product but adds 3 of material, so the nearer A, the cheaper.
+
+</Predict>
+
+These are two common kinds of location. If the raw material loses much of its weight in processing, or spoils easily, the raw-material site has the lowest transport cost: the industry is **raw-material oriented**. If instead the product is heavier, bulkier or more fragile than the materials brought in, the market is cheapest: the industry is **market oriented**.
+
+<StudentAsks q="Electronic parts are small and light, so transport hardly matters. What does such a plant look at?">
+
+Its other costs. When transport is a small share, other factors decide: plants that need much assembly by hand go where workers are plentiful and wages lower (labour oriented); industries that need research go where skilled people and capital gather (technology oriented).
+
+</StudentAsks>
+
+Item 60 of the 111 GSAT asked candidates to write each of two cities' locational advantages. The scoring keywords were "technology" and "capital" (<Zh>技術、資本</Zh>) for San Diego and "labour" (<Zh>勞工</Zh>) for Tijuana. <Zh>勞力</Zh> and <Zh>勞動力</Zh> were also accepted, but <Zh>工人</Zh>, <Zh>人工</Zh> and <Zh>人力</Zh> were not, and "low capital" was wrong. Written answers need the precise term.
+
+Besides transport, there are two more ways to save:
+
+- <Term t="geography.agglomeration-economy">Agglomeration economy</Term>: related plants gathered in one area share roads, ports, power and other infrastructure, find parts suppliers and skilled workers close by, and swap information easily, which lowers their costs.
+- <Term t="geography.economies-of-scale">Economies of scale</Term>: the more a plant produces, the less of its fixed costs (buildings, machines) each item carries, so the average cost falls.
+
+The graph below shows one plant's average cost (illustrative data): fixed costs of 12 million <Zh>元</Zh>, plus 200 <Zh>元</Zh> for each item made.
+
+<Graph desc="Illustrative data: a plant's average cost against output. The horizontal axis is output in units of 10,000 items, 0 to 10; the vertical axis is the average cost per item in units of 100 元, 0 to 16. The blue curve starts at 14 at an output of 1 and drops steeply: 8 at 2, 4 at 6, then ever more slowly, 3.2 at 10, approaching 2." x={[0, 10]} y={[0, 17.9]} height={260}
+  functions={[{ expr: '12/x+2', color: 'blue', domain: [1, 10] }]}
+  labels={[{ at: [1.1, 16.4], text: '100 元/item' }, { at: [7.3, 0.6], text: '10k items' }]} />
+
+Read the graph: at outputs of 20,000 and 60,000 items, about what is the average cost per item?
+
+About 800 <Zh>元</Zh> at 20,000 and 400 <Zh>元</Zh> at 60,000: three times the output halves the average cost. But the curve flattens to the right, so each further increase in output saves less and less.
+
+<Perspective title="Working out the average cost in a table">
+
+Average cost = total cost ÷ output. Work the curve out again in numbers:
+
+| Output | Total cost (<Zh>元</Zh>) | Per item (<Zh>元</Zh>) |
+|---|---|---|
+| 10,000 | 12m + 2m = 14m | 1400 |
+| 20,000 | 12m + 4m = 16m | 800 |
+| 60,000 | 12m + 12m = 24m | 400 |
+
+The fixed 12 million <Zh>元</Zh> does not change with output, so the larger the output, the less each item carries; but the extra 200 <Zh>元</Zh> per item never shrinks, so the average cost approaches 200 <Zh>元</Zh> and never falls below it.
+
+Notice the difference between the two terms, too: economies of scale are about **one** plant growing, a matter of output; an agglomeration economy is about **many** plants close together, a matter of location.
+
+</Perspective>
+
+## Division of labour: vertical and horizontal
+
+From raw material to finished product, a good passes through many stages of production. Once transport and communication are easy, different stages can sit in different regions, each in the location that suits it best: a division of labour. When it crosses national borders, it is an international division of labour.
+
+- **Vertical division of labour**: different upstream and downstream stages of one product sit in different regions; the upstream output is the downstream input.
+- **Horizontal division of labour**: regions make different kinds of products at the same level and exchange them.
+
+Here is a schematic diagram.
+
+<Graph desc="Schematic. The top row is labelled vertical: three boxes from left to right read region A design, region B parts and region C assembly, with arrows from A to B and from B to C. The bottom row is labelled horizontal: region D making cars on the left and region E making home appliances on the right, with two arrows between the boxes pointing opposite ways." x={[0, 12]} y={[0, 9]} height={300} axes={false} equal={false}
+  polygons={[{ points: [[0.1, 5.4], [3.5, 5.4], [3.5, 7.4], [0.1, 7.4]], color: 'blue' }, { points: [[4.3, 5.4], [7.7, 5.4], [7.7, 7.4], [4.3, 7.4]], color: 'blue' }, { points: [[8.5, 5.4], [11.9, 5.4], [11.9, 7.4], [8.5, 7.4]], color: 'blue' }, { points: [[0.8, 1.2], [4.6, 1.2], [4.6, 3.2], [0.8, 3.2]], color: 'green' }, { points: [[7.4, 1.2], [11.2, 1.2], [11.2, 3.2], [7.4, 3.2]], color: 'green' }]}
+  vectors={[{ tail: [3.5, 6.4], tip: [4.3, 6.4], color: 'ink' }, { tail: [7.7, 6.4], tip: [8.5, 6.4], color: 'ink' }, { tail: [4.6, 2.6], tip: [7.4, 2.6], color: 'ink' }, { tail: [7.4, 1.8], tip: [4.6, 1.8], color: 'ink' }]}
+  labels={[{ at: [0.1, 7.8], text: 'Vertical' }, { at: [0.45, 6.6], text: 'Region A' }, { at: [0.78, 5.7], text: 'Design' }, { at: [4.65, 6.6], text: 'Region B' }, { at: [5.14, 5.7], text: 'Parts' }, { at: [8.85, 6.6], text: 'Region C' }, { at: [8.85, 5.7], text: 'Assembly' }, { at: [0.2, 3.6], text: 'Horizontal' }, { at: [1.35, 2.4], text: 'Region D' }, { at: [2.0, 1.5], text: 'Cars' }, { at: [7.95, 2.4], text: 'Region E' }, { at: [7.62, 1.5], text: 'Appliances' }]} />
+
+Read the diagram: in the top row, which stage of the same product does each region carry out? Which stage needs technology and capital most, and which needs many workers? In the bottom row, what do the two regions exchange?
+
+The top row is a vertical division of labour: A designs, B makes the parts and C assembles the product. Design needs technology and capital most; assembly needs many workers. The bottom row is a horizontal division: D and E both make finished goods, just of different kinds, and exchange them.
+
+Item 58 of the 114 GSAT set a cross-border tomato-paste supply chain and asked candidates to tick vertical division of labour and explain why in at most 30 Chinese characters (5 points). The key was the cross-border "upstream raw material, downstream product" relation; answers that only restated the stem got partial credit. Item 58 of the 111 GSAT likewise asked candidates to identify an international division of labour and state the basis.
+
+```dialogue
+T: Another guess. On a single site, a company grows its own strawberries, makes its own strawberry jam and sells it in the shop on the site. Is this a vertical division of labour?
+>> turn: q-division
+S: Surely? Growing strawberries, making jam, selling jam: that runs from upstream to downstream.
+T: Upstream to downstream, yes, but all three stages are run by one company in one place; nothing is split between regions. One company taking on the upstream and downstream stages of a product is vertical integration; one company merging with many firms at the same stage to grow larger is horizontal integration.
+S: So "division" is about stages in different regions, and "integration" is about one company running them.
+T: Yes. The four terms look alike, and an answer must not mix them up.
+```
+
+<Perspective title="From locational advantage: where each stage settles">
+
+A division of labour is industrial location again: each stage has a different cost structure, so each goes where conditions suit it best.
+
+| Stage | Needs most | Suited region |
+|---|---|---|
+| Design | technology, capital, talent | skilled people and capital gather |
+| Parts | technology, capital, scale | related plants already cluster |
+| Assembly | many workers | many workers, lower wages |
+
+So to judge a region's role in a division of labour, first ask what its locational advantage is; the other way round, knowing which stage it carries out tells you its advantage.
+
+</Perspective>
+
+## Services, the information revolution and the knowledge economy
+
+Tertiary industry sells services, and most services need to be near their customers: convenience stores and clinics spread through residential areas, while high-order services such as bank head offices and consultancies need many customers and much information, so they gather in the centres of large cities.
+
+The **information revolution** means that computers and the internet make passing information fast and cheap, so distance hinders the flow of information far less. It brings these changes:
+
+- firms can put their head office, research and plants in different regions and coordinate them online in real time, so divisions of labour cross borders more easily;
+- routine services such as customer support and data processing can move to lower-cost areas.
+
+<StudentAsks q="With the internet, do firms no longer need to cluster?">
+
+Routine work can indeed spread out, but **knowledge-intensive** work such as research and design still clusters. New ideas often come from face-to-face discussion, and they need a large pool of skilled people, universities and research institutes, and partner firms close by: an agglomeration economy. The internet lets the places where things are made spread out, while the places where they are thought up still cluster.
+
+</StudentAsks>
+
+When knowledge (research, design, patents, brands, information) becomes the main source of value, the result is a <Term t="geography.knowledge-economy">knowledge-based economy</Term>. The knowledge economy is not only for high-tech industry: farm products can also gain value through plant breeding, processing technology, brands and online marketing. Example 16 of the exam specification (<Zh>考試說明</Zh>) used Taiwanese oolong tea to check whether candidates understand the knowledge economy, under the curriculum code <Zh>地Bf-Ⅴ-4</Zh> ([GSAT social studies exam specification](https://www.ceec.edu.tw/files/file_pool/1/0J305554304528923536/111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%B5%B7%E9%81%A9%E7%94%A8%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%80%83%E7%A7%91%E8%80%83%E8%A9%A6%E8%AA%AA%E6%98%8E%28%E5%AE%9A%E7%A8%BF%29-1101.pdf)).
+
+<Perspective title="The smile curve: where the value lies along one chain">
+
+Lay out a product's stages from left to right and plot the value each stage adds upwards, and the result is often drawn as a curve high at both ends and low in the middle: the smile curve (<Zh>微笑曲線</Zh>). Here is a schematic diagram.
+
+<Graph desc="Schematic: the smile curve. The horizontal axis runs through a product's stages from left to right, marked research at the left end, assembly in the middle and brand at the right end; the vertical axis is added value. The red curve is high at both ends and low in the middle, like a smiling mouth." x={[-1.4, 10.4]} y={[-1.6, 8.2]} height={260} axes={false} equal={false}
+  segments={[{ from: [0, 0], to: [10, 0] }, { from: [0, 0], to: [0, 7.5] }]}
+  functions={[{ expr: '0.24*(x-5)^2+1', color: 'red', domain: [0.4, 9.6] }]}
+  labels={[{ at: [0.0, -1], text: 'Research' }, { at: [3.6, -1], text: 'Assembly' }, { at: [8.3, -1], text: 'Brand' }, { at: [0.3, 7.4], text: 'Added value' }]} />
+
+Read the diagram: which stage adds the least value? If a region wants its industry to add more value, which two ways along the curve can it move?
+
+Assembly sits at the lowest point in the middle; to the left are research and design, to the right brands and marketing services, and both ends create value from knowledge. So a region that mainly assembles can upgrade towards either end: invest in research, or build its own brands.
+
+</Perspective>
+
+## Industrial change: structural shift and hollowing-out
+
+As a region's economy develops, its industrial structure usually shifts: employment moves first from the primary to the secondary sector, then on to the tertiary. The graph below shows country A's employment structure (illustrative data).
+
+<Graph desc="Illustrative data: the share of employment in each of three sectors in country A over forty years. The horizontal axis is years, 0 to 40; the vertical axis is the share in %, 0 to 80. The green line is the primary sector, falling from 50% in year 0 to 30% in year 10, 15% in year 20, 8% in year 30 and 5% in year 40. The blue line is the secondary sector, rising from 20% in year 0 to 35% in year 10 and 40% in year 20, then falling to 32% in year 30 and 25% in year 40. The red line is the tertiary sector, rising from 30% in year 0 to 35% in year 10, 45% in year 20, 60% in year 30 and 70% in year 40. At the top left, coloured labels mark primary, secondary and tertiary." x={[0, 42]} y={[-5.5, 88]} height={280}
+  segments={[{ from: [0, 50], to: [10, 30], color: 'green' }, { from: [10, 30], to: [20, 15], color: 'green' }, { from: [20, 15], to: [30, 8], color: 'green' }, { from: [30, 8], to: [40, 5], color: 'green' }, { from: [0, 20], to: [10, 35], color: 'blue' }, { from: [10, 35], to: [20, 40], color: 'blue' }, { from: [20, 40], to: [30, 32], color: 'blue' }, { from: [30, 32], to: [40, 25], color: 'blue' }, { from: [0, 30], to: [10, 35], color: 'red' }, { from: [10, 35], to: [20, 45], color: 'red' }, { from: [20, 45], to: [30, 60], color: 'red' }, { from: [30, 60], to: [40, 70], color: 'red' }]}
+  labels={[{ at: [3.5, 82], text: 'Share (%)' }, { at: [8, 74], text: '1st', color: 'green' }, { at: [16, 74], text: '2nd', color: 'blue' }, { at: [24, 74], text: '3rd', color: 'red' }, { at: [35.5, 10], text: 'Year' }]} />
+
+Read the graph: in which year is the secondary share highest? From when does the tertiary sector employ more than half?
+
+The secondary share peaks in year 20 (40%). The tertiary share is 45% in year 20 and 60% in year 30, so it passes half between them. After year 20 the secondary share falls while the tertiary share keeps rising.
+
+When wages and land prices rise, labour-intensive plants often move out to lower-cost areas. If the industry that leaves is not replaced by new industry adding more value, the home region loses jobs and productive capacity: <Term t="geography.industrial-hollowing-out">industrial hollowing-out</Term>.
+
+<StudentAsks q="If the secondary sector's share falls, is that hollowing-out?">
+
+Not necessarily. A share is relative: if the tertiary sector grows fast, the secondary share falls even though not a single plant has closed. Hollowing-out needs two things: manufacturing moving away so that it **shrinks**, and no new industry **taking its place**. If, while plants leave, the research, design and high-value manufacturing that stay keep growing, that is upgrading, not hollowing-out.
+
+</StudentAsks>
+
+<Perspective later title="The other end of the move: core and periphery" needs="core, semi-periphery and periphery (next chapter, The world system)" href="/en/geography/s116-world-system/">
+
+When plants move from country A to country B, B gains jobs and industry. But if B gets only low-value stages such as assembly, while research and brands stay in A, the gap between them need not narrow. The next chapter uses the ideas of core, semi-periphery and periphery to look at this unequal relationship between regions.
+
+</Perspective>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8']} />
+
+```dialogue
+S: Let me sum up. Three sectors, judged by the activity itself; an industry system is input, production, output and feedback.
+T: And location?
+S: Farming: nature first, then markets and transport, so crops that spoil and cost a lot to move grow near the market. Manufacturing: transport first, near the material if it loses much weight, near the market if the product is heavier; otherwise labour, technology and capital. Agglomeration is many plants together; economies of scale are one plant growing.
+T: And division of labour and change?
+S: A vertical division puts one product's upstream and downstream stages in different regions; a horizontal one exchanges different products at the same level; integration is one company running the stages. The information revolution spreads routine work out, knowledge-intensive work still clusters, and the knowledge economy earns from research and brands. Plants leaving with nothing to replace them is hollowing-out.
+T: Well done. Next chapter, "[The world system: interdependence, spread and core–periphery](/en/geography/s116-world-system/)", looks at the relationships these divisions of labour weave between the world's regions.
+```

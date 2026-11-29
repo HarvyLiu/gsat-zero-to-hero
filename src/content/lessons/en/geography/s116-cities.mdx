@@ -1,0 +1,307 @@
+---
+title: "Urbanisation, city rank-size and urban–rural links"
+description: A review of urban growth and urbanisation, rank-size on log axes and primate cities, land value and land use, the concentric zone model, and urban functions and urban–rural links.
+goals:
+  - Explain urbanisation, and read and draw rank-size curves on log–log axes
+  - Explain land use and the internal structure of a city from land value
+  - Analyse urban functions and urban–rural relations
+aha: How big cities are, how land inside them is used and how they trade with the countryside all come from one thing. People and activities gather where opportunities are many and transport is easy. When you read a figure, first ask who gathers where, and why; then read the shape of the line.
+minutes: 30
+status: reviewed
+lastVerified: 2026-11-28
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter, [Settlements, transport and central places](/en/geography/s116-settlements-central-place/), showed that the higher a central place's order, the fewer such places there are and the higher-order the services they offer. A country's cities are large and small too. Is there a pattern when you rank them?
+S: Few big cities and many small ones, I know that. But I don't know by how much.
+T: Then a guess; a wrong one costs nothing. A country's city sizes follow the rank-size rule, and its largest city has 6 million people. About how many people live in its third-largest city?
+>> turn: q-turn
+S: A third of 6 million, so 2 million?
+T: Right. By the [[geography.rank-size-rule|rank-size rule]], the $n$th-largest city has about $\frac{1}{n}$ of the largest city's population: 3 million for the second, 2 million for the third. But many countries don't fit: their largest city is out of all proportion. We start with how cities grow, rank them on log axes, then see how land value decides land use inside a city, and how city and countryside trade.
+```
+
+This is a 116 sprint review: it assumes you studied required geography (<Zh>必修地理</Zh>) in school and met [common logarithms](/en/math/s116-logarithms/) in maths. Every figure in this chapter is schematic; numbers marked "illustrative data" were made up to explain an idea and are not real data, so the countries and cities in the examples are called A, B, C and so on.
+
+## Urban growth and urbanisation
+
+<Term t="geography.urbanisation">Urbanisation</Term> is the process by which a region's population gathers more and more in cities, so that **the urban share of the total population** rises. Urban population grows in two ways: natural increase in the cities themselves, and people moving in from the countryside, who are mostly drawn by the cities' greater range of jobs and services.
+
+Plotted against time, the urban share usually traces an S-shaped curve (schematic):
+
+<Graph desc="Schematic: the urbanisation curve. The horizontal axis is time; the vertical axis is the urban share of the total population, from 0 to 100%. A blue S-shaped curve: on the left it stays near 10% and rises slowly; in the middle it rises steeply; on the right it levels off near 90%. Two dashed lines divide it into three stages, labelled from left to right early, accelerating and late." x={[-1.8, 11]} y={[-1.6, 12.2]} height={275} axes={false}
+  functions={[{ expr: '0.8+8.4/(1+exp(-1.1*(x-5)))', domain: [0, 10], color: 'blue' }]}
+  segments={[{ from: [0, 0], to: [10.5, 0] }, { from: [0, 0], to: [0, 10] }, { from: [-0.2, 5], to: [0, 5] }, { from: [-0.2, 10], to: [0, 10] }, { from: [3.2, 0], to: [3.2, 9.6], dashed: true }, { from: [7, 0], to: [7, 9.6], dashed: true }]}
+  labels={[{ at: [-0.9, -0.3], text: '0' }, { at: [-1.2, 4.7], text: '50' }, { at: [-1.6, 9.7], text: '100' }, { at: [-1.6, 11.2], text: 'Urban (%)' }, { at: [0.4, 3.0], text: 'Early' }, { at: [3.3, 9.0], text: 'Accelerating' }, { at: [7.6, 6.0], text: 'Late' }, { at: [9.0, -1.2], text: 'Time' }, { at: [7.5, 0.6], text: 'Schematic' }]} />
+
+Read the figure: in which stage does the urban share rise fastest? Why does the last level off?
+
+In the early stage the share is low and rises slowly. In the accelerating stage many people move from the countryside into cities, and the curve is steepest. By the late stage most people already live in cities and fewer rural people are left to move into them, so the share nears its ceiling and its rise slows.
+
+<StudentAsks q="If a country's urban population keeps growing, does its level of urbanisation always rise?">
+
+Not necessarily: the level of urbanisation is a **share**. Illustrative data: ten years ago a county had 300,000 urban and 200,000 rural residents, an urban share of $\frac{30}{50}=60\%$; ten years later it has 400,000 urban and also 400,000 rural residents. Urban population grew by 100,000, yet the share fell to $\frac{40}{80}=50\%$. When the rural population grows faster, urban population rises while the level of urbanisation falls.
+
+</StudentAsks>
+
+When the urban share rises but the economy and jobs do not grow with it, this is **pseudo-urbanisation** (<Zh>假性都市化</Zh>).
+
+<Perspective title="Look at jobs instead: cities growing faster than work">
+
+So far urbanisation was read from population. From another angle, ask whether jobs keep up. Illustrative data: in ten years city C grew from 2 million to 3 million people, while its formal jobs grew only from 800,000 to 900,000. Jobs per 100 residents:
+
+$$
+\begin{aligned}
+\text{ten years ago}&=\frac{80}{200}\times100=40\\
+\text{now}&=\frac{90}{300}\times100=30
+\end{aligned}
+$$
+
+Population grew by half, jobs by only an eighth. Newcomers who find no formal work take insecure casual jobs and live in settlements lacking water, power and other services. The urban share has risen but jobs have not kept up: this is pseudo-urbanisation. So to judge a place's urbanisation, look not only at the urban share but also at whether jobs and services keep up.
+
+</Perspective>
+
+## The rank-size rule: ranking cities on log axes
+
+Rank a country's cities by population from largest down, first, second, third and so on, and that is their rank. The <Term t="geography.rank-size-rule">rank-size rule</Term> says that the population $P_n$ of the $n$th-largest city is about $\frac{1}{n}$ of the largest city's population $P_1$:
+
+$$
+P_n=\frac{P_1}{n}
+$$
+
+Such graphs are usually drawn on log axes. Recall the maths chapter on common logarithms: $\log1=0$, $\log10=1$, and $\log(ab)=\log a+\log b$. On a log axis the number $a$ is plotted at $\log a$, so 1, 10, 100 and 1000 are equally spaced, and "times 2" is always a step of $\log2\approx0.3010$, wherever you start. The two axes in example 2-3 of the exam specification are labelled "urban population (log value)" and "urban rank (log value)" (<Zh>都市人口數（對數值）</Zh>, <Zh>都市等級（對數值）</Zh>; [exam specification](https://www.ceec.edu.tw/files/file_pool/1/0J305554304528923536/111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%B5%B7%E9%81%A9%E7%94%A8%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%80%83%E7%A7%91%E8%80%83%E8%A9%A6%E8%AA%AA%E6%98%8E%28%E5%AE%9A%E7%A8%BF%29-1101.pdf)).
+
+<Predict id="rank-size-slope" prompt="With log n on the horizontal axis and log Pₙ on the vertical axis, cities that follow the rank-size rule lie on a straight line. What is its slope?" answer={-1}>
+
+From $P_n=\frac{P_1}{n}$ we get $P_1=n\times P_n$; take logs of both sides: $\log P_1=\log n+\log P_n$, that is
+
+$$
+\log P_n=\log P_1-\log n
+$$
+
+Each time $\log n$ on the horizontal axis grows by 1, $\log P_n$ on the vertical axis falls by 1, so the slope is $-1$. Put another way: double the rank and the population halves; on log axes both are a step of $\log2$.
+
+</Predict>
+
+The figure below shows country A's six largest cities (illustrative data): the largest has 6 million people, and the rest follow the rank-size rule. Both axes are logarithmic, and the ticks show the original numbers.
+
+<Graph desc="Illustrative data: rank-size graph of country A's six largest cities on log–log axes. The horizontal axis is city rank, with ticks 1, 2, 3, 5 and 10 spaced logarithmically; the vertical axis is population in millions, with ticks 0.5, 1, 2, 5 and 10 spaced logarithmically. Six red points run from top left to bottom right along a blue straight line: rank 1 has 6 million, rank 2 3 million, rank 3 2 million, rank 4 1.5 million, rank 5 1.2 million and rank 6 1 million." x={[-0.3, 1.25]} y={[1.5, 3.25]} height={280} axes={false}
+  segments={[{ from: [0, 1.699], to: [1.08, 1.699] }, { from: [0, 1.699], to: [0, 3.05] }, { from: [0, 2.7782], to: [1, 1.7782], color: 'blue' }, { from: ['log(2)', 1.699], to: ['log(2)', 1.67] }, { from: ['log(3)', 1.699], to: ['log(3)', 1.67] }, { from: ['log(5)', 1.699], to: ['log(5)', 1.67] }, { from: [1, 1.699], to: [1, 1.67] }, { from: [-0.025, 2], to: [0, 2] }, { from: [-0.025, 'log(200)'], to: [0, 'log(200)'] }, { from: [-0.025, 'log(500)'], to: [0, 'log(500)'] }, { from: [-0.025, 3], to: [0, 3] }]}
+  points={[{ at: [0, 'log(600)'], color: 'red' }, { at: ['log(2)', 'log(300)'], color: 'red' }, { at: ['log(3)', 'log(200)'], color: 'red' }, { at: ['log(4)', 'log(150)'], color: 'red' }, { at: ['log(5)', 'log(120)'], color: 'red' }, { at: ['log(6)', 'log(100)'], color: 'red' }]}
+  labels={[{ at: [-0.02, 1.55], text: '1' }, { at: ['log(2)-0.02', 1.55], text: '2' }, { at: ['log(3)-0.02', 1.55], text: '3' }, { at: ['log(5)-0.02', 1.55], text: '5' }, { at: [0.97, 1.55], text: '10' }, { at: [1.1, 1.73], text: 'Rank' }, { at: [-0.25, 1.66], text: '0.5' }, { at: [-0.19, 1.96], text: '1' }, { at: [-0.19, 2.26], text: '2' }, { at: [-0.19, 2.66], text: '5' }, { at: [-0.23, 2.96], text: '10' }, { at: [0.03, 3.1], text: 'Pop. (million)' }, { at: [0.62, 2.75], text: 'Illustrative' }]} />
+
+Read the figure: how far does the vertical position drop from the first point to the second, and from the third to the sixth?
+
+Both drop by $\log2\approx0.30$. From rank 1 to rank 2 the rank doubles and population halves from 6 million to 3 million; from rank 3 to rank 6 the rank doubles too and population halves from 2 million to 1 million. Changes by the same ratio are the same distance on log axes, which is why the rule plots as a straight line.
+
+<StudentAsks q="Why use log axes at all? Can't we just plot on ordinary axes?">
+
+You can, but it is hard to read. Cities range from tens of thousands to millions of people; on an ordinary 0 to 6 million axis, every city below sixth place is squashed into a thin strip at the bottom, and the rule plots as a bending curve. On log axes ratios become distances and the rule a straight line, so any city that departs from it shows at a glance.
+
+</StudentAsks>
+
+<Perspective title="Check with ratios instead of a graph">
+
+The same numbers for country A can be checked without a graph, by working out how many times the largest city is the $n$th-largest (illustrative data):
+
+| Rank $n$ | $P_n$ (millions) | $P_1\div P_n$ |
+|---|---|---|
+| 1 | 6 | 1 |
+| 2 | 3 | 2 |
+| 3 | 2 | 3 |
+| 4 | 1.5 | 4 |
+| 5 | 1.2 | 5 |
+| 6 | 1 | 6 |
+
+Under the rule $\frac{P_1}{P_n}=n$: the largest city is twice the second-largest. With a country's real data, look first at $\frac{P_1}{P_2}$: if it is far above 2, the largest city is unusually big. The table gives exact numbers; the log–log graph shows the shape of the whole set at a glance.
+
+</Perspective>
+
+## Primate cities and pseudo-urbanisation
+
+```dialogue
+T: Now country B (illustrative data): its largest city has 8 million people, its second-largest only 1.6 million, then 1.2 million, 1 million, 880,000 and 800,000. Plot them on the same log–log axes and join them up. What shape do you get?
+>> turn: q-shape
+S: A line going down, surely? Each city is smaller than the last, so whichever way it bends should be fine.
+T: No: the shape is the answer. Example 2-3 of the exam specification asks students to draw Argentina's city-size distribution on log–log axes. Full credit needs the largest city's primacy: the whole curve concave up, with a steep drop from city 1 to city 2 and flattening after that; a curve that is concave down overall scores 0. Let's work out country B's line.
+```
+
+Work out the slope of each segment ($1\to2$ means rank 1 to rank 2) and the shape shows itself:
+
+$$
+\begin{aligned}
+1\to2&:\ \frac{\log1.6-\log8}{\log2-\log1}\\
+&\ =\frac{-\log5}{\log2}\approx-2.32\\
+2\to3&:\ \frac{\log1.2-\log1.6}{\log3-\log2}\approx-0.71
+\end{aligned}
+$$
+
+The later segments are about $-0.63$, $-0.57$ and $-0.52$, flatter and flatter. The slope goes from very steep to gentle, so the line is concave up.
+
+<Graph desc="Illustrative data: rank-size graph of country B's six largest cities on log–log axes, with the same ticks as country A's graph. A blue dashed line is the rank-size rule starting from 8 million. A red broken line is country B: rank 1 has 8 million, rank 2 drops sharply to 1.6 million, then 1.2 million, 1 million, 880,000 and 800,000, falling more and more slowly, so the whole line is concave up." x={[-0.3, 1.25]} y={[1.5, 3.25]} height={280} axes={false}
+  segments={[{ from: [0, 1.699], to: [1.08, 1.699] }, { from: [0, 1.699], to: [0, 3.05] }, { from: [0, 2.9031], to: [1, 1.9031], color: 'blue', dashed: true }, { from: ['log(2)', 1.699], to: ['log(2)', 1.67] }, { from: ['log(3)', 1.699], to: ['log(3)', 1.67] }, { from: ['log(5)', 1.699], to: ['log(5)', 1.67] }, { from: [1, 1.699], to: [1, 1.67] }, { from: [-0.025, 2], to: [0, 2] }, { from: [-0.025, 'log(200)'], to: [0, 'log(200)'] }, { from: [-0.025, 'log(500)'], to: [0, 'log(500)'] }, { from: [-0.025, 3], to: [0, 3] }, { from: [0, 'log(800)'], to: ['log(2)', 'log(160)'], color: 'red' }, { from: ['log(2)', 'log(160)'], to: ['log(3)', 'log(120)'], color: 'red' }, { from: ['log(3)', 'log(120)'], to: ['log(4)', 'log(100)'], color: 'red' }, { from: ['log(4)', 'log(100)'], to: ['log(5)', 'log(88)'], color: 'red' }, { from: ['log(5)', 'log(88)'], to: ['log(6)', 'log(80)'], color: 'red' }]}
+  points={[{ at: [0, 'log(800)'], color: 'red' }, { at: ['log(2)', 'log(160)'], color: 'red' }, { at: ['log(3)', 'log(120)'], color: 'red' }, { at: ['log(4)', 'log(100)'], color: 'red' }, { at: ['log(5)', 'log(88)'], color: 'red' }, { at: ['log(6)', 'log(80)'], color: 'red' }]}
+  labels={[{ at: [-0.02, 1.55], text: '1' }, { at: ['log(2)-0.02', 1.55], text: '2' }, { at: ['log(3)-0.02', 1.55], text: '3' }, { at: ['log(5)-0.02', 1.55], text: '5' }, { at: [0.97, 1.55], text: '10' }, { at: [1.1, 1.73], text: 'Rank' }, { at: [-0.25, 1.66], text: '0.5' }, { at: [-0.19, 1.96], text: '1' }, { at: [-0.19, 2.26], text: '2' }, { at: [-0.19, 2.66], text: '5' }, { at: [-0.23, 2.96], text: '10' }, { at: [0.03, 3.1], text: 'Pop. (million)' }, { at: [0.62, 2.75], text: 'Illustrative' }, { at: [0.78, 2.19], text: 'Rule', color: 'blue' }, { at: [0.33, 2.28], text: 'B', color: 'red' }]} />
+
+Read the figure: between ranks 1 and 2, is country B's red line steeper or gentler than the blue dashed line? And after rank 2?
+
+From rank 1 to 2 the slope is about $-2.32$, much steeper than the dashed line's $-1$; after rank 2 it is between about $-0.5$ and $-0.7$, gentler than the dashed line. In other words, the medium and small cities differ little from one another, while the largest city is far ahead: $\frac{P_1}{P_2}=\frac{8}{1.6}=5$, far above the rule's 2. Such a largest city is a <Term t="geography.primate-city">primate city</Term>, in which the country's population and its economic and political functions are highly concentrated. Conversely, a concave-down line means the top few cities are similar in size and the drop comes later: the largest city does not stand out, so the line cannot show primacy.
+
+<Perspective title="From the shape back to the cause: colonial economy and pseudo-urbanisation">
+
+Above, the primate city was judged from the shape of the graph; it can also be seen from how it formed. The explanation in example 2-3 has to link a **colonial (dependent) economy** (<Zh>殖民地式（依賴式）經濟</Zh>) to **pseudo-urbanisation**.
+
+A common line of reasoning: a colonial economy was built mainly on exporting raw materials, gathered in one port or capital; imports came in through it and the government sat there, so building and jobs concentrated in that city while the interior lacked development. Rural people poured into that city, and its population grew faster than its jobs, the pseudo-urbanisation seen earlier; the more people poured in, the bigger the city grew, until it became a primate city. The steep drop from rank 1 to rank 2 on the graph is the shape this process leaves behind. Question 20 of the 112 GSAT, on Latin American urban problems, is good practice.
+
+</Perspective>
+
+## Land value and land use: bid-rent curves
+
+In a city, the nearer the centre, the easier transport is and the easier it is to reach customers and jobs; this ease of access is called accessibility. So land value is usually highest in the city centre and falls outwards. The rent each use is willing to pay for a plot of land falls as distance from the centre grows; drawn as a line, this is a <Term t="geography.bid-rent-curve">bid-rent curve</Term>. In the end each plot goes to the use that bids the most.
+
+Illustrative data: in a certain city, commerce is willing to pay a rent of $R=120-30d$ <Zh>元</Zh> per square metre per year, and housing $R=60-10d$, where $d$ is the distance from the city centre in kilometres.
+
+<Predict id="bid-rent-boundary" prompt="Illustrative data: commerce bids a rent of R = 120 − 30d and housing R = 60 − 10d (d in kilometres from the city centre). Within how many kilometres of the centre does commerce outbid housing?" answer={3} unit="km">
+
+Set the two equal:
+
+$$
+\begin{aligned}
+120-30d&=60-10d\\
+60&=20d\\
+d&=3
+\end{aligned}
+$$
+
+Within 3 kilometres commerce bids more, so the land is used for commerce; beyond 3 kilometres housing bids more.
+
+</Predict>
+
+The figure below draws these two lines and adds farming's line, $R=20-2d$ (illustrative data).
+
+<Graph desc="Illustrative data: three bid-rent curves. The horizontal axis is distance from the city centre, 0 to 10 kilometres; the vertical axis is rent per square metre per year, in 元, 0 to 120, with ticks at 50 and 100. The red line is commerce, falling steeply from 120 元 to 0 at 4 kilometres; the blue line is housing, falling from 60 元 to 0 at 6 kilometres; the green line is farming, falling gently from 20 元 to 0 at 10 kilometres." x={[-1.6, 10.8]} y={[-38, 140]} height={270} axes={false}
+  segments={[{ from: [0, 0], to: [10.3, 0] }, { from: [0, 0], to: [0, 125] }, { from: [2, 0], to: [2, -3] }, { from: [4, 0], to: [4, -3] }, { from: [6, 0], to: [6, -3] }, { from: [8, 0], to: [8, -3] }, { from: [10, 0], to: [10, -3] }, { from: [-0.2, 50], to: [0, 50] }, { from: [-0.2, 100], to: [0, 100] }, { from: [0, 120], to: [4, 0], color: 'red' }, { from: [0, 60], to: [6, 0], color: 'blue' }, { from: [0, 20], to: [10, 0], color: 'green' }]}
+  labels={[{ at: [-0.3, -15], text: '0' }, { at: [1.75, -15], text: '2' }, { at: [3.75, -15], text: '4' }, { at: [5.75, -15], text: '6' }, { at: [7.75, -15], text: '8' }, { at: [9.6, -15], text: '10' }, { at: [2.5, -33], text: 'Distance (km)' }, { at: [-1.2, 45], text: '50' }, { at: [-1.5, 95], text: '100' }, { at: [0.2, 128], text: 'Rent (元)' }, { at: [6.6, 125], text: 'Illustrative' }, { at: [1.2, 92], text: 'Commerce', color: 'red' }, { at: [4.2, 25], text: 'Housing', color: 'blue' }, { at: [7.2, 12], text: 'Farming', color: 'green' }]} />
+
+Read the figure: at how many kilometres do the housing and farming lines cross? Going out from the centre, which uses bid the most, in order?
+
+Set $60-10d=20-2d$: $40=8d$, so $d=5$. Going out from the centre: commerce from 0 to 3 kilometres, housing from 3 to 5 kilometres, farming beyond 5 kilometres. At each distance only the top line counts: the broken line along the top of the three lines decides land use.
+
+<StudentAsks q="Why is commerce's line the steepest?">
+
+Shops and offices depend on customers coming in. The centre has the highest accessibility, so the same plot earns more there and commerce will pay a high rent; away from the centre customers quickly thin out, and so does its bid. Housing also wants to be near jobs and services but cares more about space, so its bid falls more slowly. Farming needs large areas of land and earns little per unit area; distance from the centre matters little to it, so its line is the flattest.
+
+</StudentAsks>
+
+<Perspective title="Stand on one plot: who bids the most?">
+
+The curve graph shows every distance at once. You can also turn it round and look at one plot at a time, like an auction. Using the three lines above (illustrative data):
+
+| Distance | Bids: commerce, housing, farming (<Zh>元</Zh>) | Winner |
+|---|---|---|
+| 2 km | 60, 40, 16 | commerce |
+| 4 km | 0, 20, 12 | housing |
+| 6 km | no bid, 0, 8 | farming |
+
+At 4 kilometres commerce's bid has already fallen to 0, and at 6 kilometres commerce's line has long ended, so it does not bid. The three plots fall in the three bands 0 to 3, 3 to 5 and beyond 5 kilometres, the same boundaries the curve graph gave.
+
+</Perspective>
+
+## The internal structure of a city: the concentric zone model
+
+The <Term t="geography.concentric-zone-model">concentric zone model</Term> sees a city as bands of land use arranged ring by ring outwards from the city centre. Below is a schematic, numbered 1 to 5 from the inside out:
+
+<Graph desc="Schematic: the concentric zone model. Five concentric circles; the innermost is red. A dashed line runs right from the centre, and along it the numbers 1, 2, 3, 4 and 5 mark the five rings from the inside out. The word schematic is at the top right." x={[-5.6, 5.6]} y={[-5.6, 5.6]} height={300} axes={false}
+  circles={[{ center: [0, 0], r: 1, color: 'red' }, { center: [0, 0], r: 2, color: 'ink' }, { center: [0, 0], r: 3, color: 'ink' }, { center: [0, 0], r: 4, color: 'ink' }, { center: [0, 0], r: 5, color: 'ink' }]}
+  segments={[{ from: [0, 0], to: [5, 0], dashed: true }]}
+  points={[{ at: [0, 0], color: 'red' }]}
+  labels={[{ at: [0.3, 0.2], text: '1', color: 'red' }, { at: [1.3, 0.2], text: '2' }, { at: [2.3, 0.2], text: '3' }, { at: [3.3, 0.2], text: '4' }, { at: [4.3, 0.2], text: '5' }, { at: [2.7, 4.9], text: 'Schematic' }]} />
+
+1. **Central business district** (<Zh>中心商業區</Zh>): the highest land value and the tallest buildings, with shops, banks and offices crowded together. By day crowds come in to work and shop; at night few people live there, so the gap between daytime and night-time population is large.
+2. **Zone of transition** (<Zh>過渡帶</Zh>): next to the central business district, with many old buildings; commerce and light industry gradually move into what were housing areas.
+3. **Zone of workers' housing** (<Zh>勞工住宅帶</Zh>): workers' homes close to their workplaces.
+4. **Zone of middle-class housing** (<Zh>中產階級住宅帶</Zh>): newer, roomier homes.
+5. **Commuter zone** (<Zh>通勤帶</Zh>): on the city's edge, where residents commute to the centre to work every day.
+
+Read the figure: compared with the bid-rent curves in the last section, ring 1 is the range where which use bids the most? Going outwards, does the land each home can use usually grow or shrink?
+
+Ring 1 matches the stretch where commerce bids the most: it is the central business district. Going outwards, rent falls and the same money buys or rents more land, so homes in the outer rings are usually roomier.
+
+<Perspective title="Spin the bid-rent curve round">
+
+A bid-rent curve is a profile running out from the city centre. If transport were equally easy in every direction, the profile drawn east, west, south or north would be the same; spin that profile round the centre and each stretch of distance becomes a ring. Commerce's 0 to 3 kilometres, where it bids the most, becomes the central circle; housing's 3 to 5 kilometres becomes the ring outside it; farmland lies beyond.
+
+This is the same relation as [contours and terrain profiles](/en/geography/s116-maps-contours/) in the maps chapter: the concentric zones are land use seen from above, and the bid-rent curve is rent seen from the side. Slice a concentric-zone diagram in your head and you get a rent line falling outwards; spin bid-rent curves and you get rings.
+
+</Perspective>
+
+<StudentAsks q="Are real cities really laid out ring by ring?">
+
+No. The concentric zone model assumes flat ground and equally easy transport in every direction. In reality, accessibility and land value are higher along main roads and railways, so commerce stretches out along them; rivers and hillsides break the rings; and new commercial centres may appear on the edge. So the concentric zones are a reference frame for reading figures, not what every city really looks like.
+
+</StudentAsks>
+
+## Urban functions and urban–rural links
+
+The main jobs a city does for itself and the area around it are its urban functions, for example administration, commerce, industry, transport, education and culture, and tourism. In the last chapter's terms, a city is a higher-order central place: higher-order services such as large hospitals, universities and department stores serve not only the city's residents but the countryside around it too. The countryside in turn supplies the city with food, water and labour. Below is a schematic.
+
+<Graph desc="Schematic: flows between countryside and city. On the left a green box is the countryside; on the right an orange box is the city; between them are four arrows. The top two point from the countryside to the city, labelled food and water, and labour; the bottom two point from the city to the countryside, labelled manufactured goods, and services." x={[0, 10.4]} y={[0, 6.4]} height={250} axes={false}
+  polygons={[{ points: [[0.3, 0.6], [3.4, 0.6], [3.4, 5.6], [0.3, 5.6]], color: 'green' }, { points: [[6.8, 0.6], [9.9, 0.6], [9.9, 5.6], [6.8, 5.6]], color: 'amber' }]}
+  vectors={[{ tail: [3.5, 4.6], tip: [6.7, 4.6], color: 'ink' }, { tail: [3.5, 3.4], tip: [6.7, 3.4], color: 'ink' }, { tail: [6.7, 2.2], tip: [3.5, 2.2], color: 'ink' }, { tail: [6.7, 1.0], tip: [3.5, 1.0], color: 'ink' }]}
+  labels={[{ at: [1.1, 2.9], text: 'Rural', color: 'green' }, { at: [7.9, 2.9], text: 'City', color: 'amber' }, { at: [3.6, 4.9], text: 'Food, water' }, { at: [3.6, 3.7], text: 'Labour' }, { at: [3.6, 2.5], text: 'Goods' }, { at: [3.6, 1.3], text: 'Services' }, { at: [3.6, 0.05], text: 'Schematic' }]} />
+
+Read the figure: which two arrows are what the countryside supplies to the city? And what does the city use to draw people in from the countryside, some travelling back and forth every day, others moving in for good?
+
+The top two (food and water, and labour) are what the countryside supplies. The city draws people with more jobs and higher-order services: daily travellers are commuters, and those who stay for good are migrants, one source of urbanisation.
+
+To find out what functions a city has, you can start from data. Question 20 of the 111 GSAT was set on a group using telephone directories to investigate an urban issue, and assessed extracting information and using directory data to investigate urban development ([111 GSAT item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0M096363415298462880&sid=0M101421965639896893)).
+
+<TryIt>
+
+The table below gives the number of businesses of each kind in towns A and B, compiled from a telephone directory; the two towns have similar populations (illustrative data). Which town's tourist function stands out more? What function does the other town look more like? Which two rows does each judgement rest on?
+
+| Kind | Town A | Town B |
+|---|---|---|
+| Hotels, guesthouses | 45 | 6 |
+| Restaurants | 80 | 30 |
+| Factories | 5 | 40 |
+| Haulage firms | 3 | 12 |
+
+</TryIt>
+
+Suggested answer: town A has far more hotels, guesthouses and restaurants than town B, so its tourist function stands out; town B has more factories and haulage firms, so it looks more like an industrial function. Counts compare directly only because the populations are similar; otherwise, first convert them to businesses per 10,000 people.
+
+<Perspective title="Look at how people move instead: commuting data">
+
+A directory shows what a place has. You can also look at where people go. Illustrative data: every morning 12,000 people leave town C to work in a nearby big city, while only 2,000 come into the town to work, a net outflow of
+
+$$
+12000-2000=10000\text{ people}
+$$
+
+Daytime work is mostly in the big city, and town C is mainly where residents come back to sleep: its function is mainly residential, while the big city provides the jobs. Business data show the facilities; commuting data show how people relate to jobs. Together they show how a city and its surroundings divide the work.
+
+</Perspective>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7']} />
+
+The last item is a drawing task. Trace the blank log–log axes below onto paper, answer on them, and then check yourself against the scoring criteria.
+
+<Graph desc="Schematic: blank log–log axes. The horizontal axis is city rank, with ticks 1, 2, 3, 4 and 5 spaced logarithmically; the vertical axis is urban population in millions, with ticks 1, 2, 5, 10 and 20 spaced logarithmically." x={[-0.3, 0.95]} y={[1.85, 3.5]} height={260} axes={false}
+  segments={[{ from: [0, 2], to: [0.78, 2] }, { from: [0, 2], to: [0, 3.35] }, { from: ['log(2)', 2], to: ['log(2)', 1.97] }, { from: ['log(3)', 2], to: ['log(3)', 1.97] }, { from: ['log(4)', 2], to: ['log(4)', 1.97] }, { from: ['log(5)', 2], to: ['log(5)', 1.97] }, { from: [-0.02, 'log(200)'], to: [0, 'log(200)'] }, { from: [-0.02, 'log(500)'], to: [0, 'log(500)'] }, { from: [-0.02, 3], to: [0, 3] }, { from: [-0.02, 'log(2000)'], to: [0, 'log(2000)'] }]}
+  labels={[{ at: [-0.02, 1.88], text: '1' }, { at: ['log(2)-0.02', 1.88], text: '2' }, { at: ['log(3)-0.02', 1.88], text: '3' }, { at: ['log(4)-0.02', 1.88], text: '4' }, { at: ['log(5)-0.02', 1.88], text: '5' }, { at: [0.8, 2.03], text: 'Rank' }, { at: [-0.17, 1.96], text: '1' }, { at: [-0.17, 2.26], text: '2' }, { at: [-0.17, 2.66], text: '5' }, { at: [-0.21, 2.96], text: '10' }, { at: [-0.21, 3.26], text: '20' }, { at: [0.03, 3.4], text: 'Pop. (million)' }, { at: [0.45, 3.15], text: 'Schematic' }]} />
+
+<Quiz items={['q8']} />
+
+```dialogue
+S: Let me sum up. The level of urbanisation is the urban share of the population, and it often follows an S-shaped curve; when population grows faster than jobs, that is pseudo-urbanisation.
+T: And rank-size?
+S: The $n$th-largest city is about $\frac{1}{n}$ of the largest, a straight line of slope $-1$ on log–log axes. A primate city's line is concave up: a steep drop from rank 1 to rank 2, then flatter; drawing it concave down scores 0. The cause has to link a colonial economy to pseudo-urbanisation.
+T: And inside and around the city?
+S: Bid-rent curves: commerce is steepest and takes the centre, housing comes next and farming beyond; spin them round and you get the concentric zones. The city gives the countryside higher-order services and jobs, the countryside gives the city food, water and labour, and functions can be judged from business data and commuting data.
+T: Good. Where do the jobs in cities come from, and why are factories, shops and farms located where they are? Next chapter, [Industries: types, location and the knowledge economy](/en/geography/s116-industries/), looks at that.
+```

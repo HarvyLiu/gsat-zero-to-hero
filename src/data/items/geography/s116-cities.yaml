@@ -1,0 +1,211 @@
+# Practice items for geography/s116-cities (116 sprint: 地Be-Ⅴ-1~4: urban growth and urbanisation,
+# rank-size on log axes and primate cities, land value and land use, the concentric zone model, urban
+# functions and urban–rural relations). All original; invented numbers are labelled 示意 / illustrative in
+# the stem. Settings differ from the worked examples: q1 starts from a second-largest city (the opening and
+# figure start from the largest), q3 compares four countries by P1/P2 (the chapter has one country at a
+# time), q4 is a river-port city at 8 km with other lines (the Predict and auction use 120-30d, 60-10d,
+# 20-2d at 2, 3, 4, 5 and 6 km), q7 gives total and urban population per year (the StudentAsks gives urban
+# and rural for a county), q8 is country D with five cities (the figure is country B with six).
+# Computed keys (q-turn, q-shape, q1, q3, q4, q7, q8) are recomputed by
+# harness/checks/m_geography_s116_cities.py; conceptual keys (q2, q5, q6) have an explain that refutes
+# every other option.
+chapter: geography/s116-cities
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Be-V-1]
+    verify: m_geography_s116_cities:ct_turn_third_city
+    text:
+      zh-tw:
+        stem: '某國的都市大小符合等級大小法則，最大的都市有600萬人。第3大的都市大約有多少人？'
+        options: ['100萬人', '200萬人', '300萬人', '400萬人']
+        hint: '等級大小法則：第 $n$ 大都市的人口，約是最大都市的幾分之幾？'
+        explain: '依等級大小法則，第 $n$ 大都市的人口約是最大都市的 $\frac{1}{n}$，所以第3大約是 $600\div3=200$ 萬人。100萬人是 $600\div6$，那是第6大；300萬人是 $600\div2$，那是第2大；400萬人是把600萬減去200萬，法則說的是除以等級，不是減去。'
+      en:
+        stem: 'A country''s city sizes follow the rank-size rule, and its largest city has 6 million people. About how many people live in its third-largest city?'
+        options: ['1 million', '2 million', '3 million', '4 million']
+        hint: 'By the rank-size rule, what fraction of the largest city''s population does the $n$th-largest city have?'
+        explain: 'By the rank-size rule the $n$th-largest city has about $\frac{1}{n}$ of the largest city''s population, so the third-largest has about $6\div3=2$ million. 1 million is $6\div6$, the sixth-largest; 3 million is $6\div2$, the second-largest; 4 million subtracts 2 million from 6 million, but the rule divides by the rank, it does not subtract.'
+    answer: 1
+
+  - id: q-shape@1
+    type: single
+    origin: original
+    codes: [geo:Be-V-1]
+    verify: m_geography_s116_cities:ct_shape_primate
+    text:
+      zh-tw:
+        stem: '示意數據：乙國最大的都市有800萬人，第2到第6大的都市依序是160萬、120萬、100萬、88萬、80萬人。把這6個都市畫在雙對數座標上（橫軸為都市等級的對數，縱軸為都市人口的對數）連成線，最可能是下列哪一種形狀？'
+        options: ['凹口向上：第1到第2名陡降，之後變平緩', '凹口向下：前段平緩，後段陡降', '斜率為 $-1$ 的直線', '由左往右上升的線']
+        hint: '算一算第1到第2名、第2到第3名這兩段的斜率，哪一段比較陡？'
+        explain: '第1到第2名的斜率是 $\frac{\log160-\log800}{\log2}\approx-2.32$，第2到第3名約 $-0.71$，之後約 $-0.63$、$-0.57$、$-0.52$：先陡後緩，凹口向上，這是首要型都市的形狀。凹口向下要前段平緩、後段陡降，和乙國相反；斜率 $-1$ 的直線是符合等級大小法則的情形，乙國第1到第2名比它陡得多；等級越後面人口越少，線一定由左往右下降，不會上升。'
+      en:
+        stem: 'Illustrative data: country B''s largest city has 8 million people, and its second to sixth largest have 1.6 million, 1.2 million, 1 million, 0.88 million and 0.8 million. Plot the six cities on log–log axes (log of rank across, log of population up) and join them. Which shape is the line most likely to have?'
+        options: ['Concave up: a steep drop from rank 1 to 2, then flattening', 'Concave down: gentle at first, then a steep drop', 'A straight line of slope $-1$', 'A line rising from left to right']
+        hint: 'Work out the slopes from rank 1 to 2 and from rank 2 to 3. Which is steeper?'
+        explain: 'From rank 1 to 2 the slope is $\frac{\log1.6-\log8}{\log2}\approx-2.32$, from rank 2 to 3 about $-0.71$, then about $-0.63$, $-0.57$ and $-0.52$: steep and then gentle, so concave up, the shape of a primate city. Concave down would be gentle first and steep later, the opposite of country B; a straight line of slope $-1$ is what the rank-size rule gives, and country B drops much more steeply from rank 1 to 2; lower ranks have smaller populations, so the line must fall from left to right, never rise.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Be-V-1]
+    verify: m_geography_s116_cities:ct_rank_size_sixth
+    text:
+      zh-tw:
+        stem: '示意數據：丙國的都市大小符合等級大小法則，第2大的都市有240萬人。第6大的都市約有多少人？'
+        options: ['40萬人', '80萬人', '120萬人', '160萬人']
+        hint: '先由第2大都市求出最大都市的人口，再除以6。'
+        explain: '依法則 $P_2=\frac{P_1}{2}$，所以最大都市 $P_1=2\times240=480$ 萬人，第6大 $P_6=\frac{480}{6}=80$ 萬人。40萬人是直接拿240萬除以6，忘了先求最大都市；120萬人是把240萬再減半；160萬人是 $480\div3$，那是第3大。'
+      en:
+        stem: 'Illustrative data: country C''s city sizes follow the rank-size rule, and its second-largest city has 2.4 million people. About how many people live in its sixth-largest city?'
+        options: ['0.4 million', '0.8 million', '1.2 million', '1.6 million']
+        hint: 'First find the largest city''s population from the second-largest, then divide by 6.'
+        explain: 'By the rule $P_2=\frac{P_1}{2}$, so the largest city has $P_1=2\times2.4=4.8$ million and the sixth-largest $P_6=\frac{4.8}{6}=0.8$ million. 0.4 million divides 2.4 million by 6 directly, skipping the largest city; 1.2 million halves 2.4 million again; 1.6 million is $4.8\div3$, the third-largest.'
+    answer: 1
+
+  - id: q2@1
+    type: multi
+    origin: original
+    codes: [geo:Be-V-1]
+    text:
+      zh-tw:
+        stem: '關於都市化與假性都市化，下列敘述哪些正確？（多選）'
+        options: ['都市化是都市人口占總人口的比例提高的過程', '一國的都市人口增加，都市化程度就一定提高', '都市化曲線的終期，都市人口比例已高，上升趨緩', '假性都市化是指都市人口增加得比工作機會快，經濟和就業沒有跟著發展', '假性都市化表示都市的人口其實沒有增加']
+        hint: '都市化程度看的是人數還是比例？假性都市化的「假」，指的是人口還是發展？'
+        explain: '(1) 都市化看的是都市人口占總人口的比例。(3) 終期大部分人已住在都市，能再移出的人變少，比例接近上限，上升趨緩。(4) 人口湧入的速度超過工作機會，經濟和就業沒有跟上，就是假性都市化。(2) 錯：鄉村人口增加得更快時，都市人口變多，比例反而可能下降。(5) 錯：假性都市化時都市人口確實大量增加，「假」是指經濟和就業沒有跟著發展。答案是 (1)(3)(4)。'
+      en:
+        stem: 'Which of these statements about urbanisation and pseudo-urbanisation are correct? (multiple answers)'
+        options: ['Urbanisation is the process by which the urban share of the total population rises', 'If a country''s urban population grows, its level of urbanisation must rise', 'In the late stage of the urbanisation curve the urban share is already high and rises slowly', 'Pseudo-urbanisation means urban population grows faster than jobs, and the economy and employment do not develop with it', 'Pseudo-urbanisation means the urban population has not really grown']
+        hint: 'Is the level of urbanisation a number of people or a share? In pseudo-urbanisation, what is "pseudo": the population or the development?'
+        explain: '(1) Urbanisation is about the urban share of the total population. (3) In the late stage most people already live in cities and fewer are left to move, so the share nears its ceiling and rises slowly. (4) Population pouring in faster than jobs, with the economy and employment not keeping up, is pseudo-urbanisation. (2) is wrong: if the rural population grows faster, urban population rises while the share can fall. (5) is wrong: in pseudo-urbanisation the urban population really does grow a lot; what is "pseudo" is that the economy and employment do not develop with it. The answer is (1)(3)(4).'
+    answer: [0, 2, 3]
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Be-V-1]
+    verify: m_geography_s116_cities:ct_primacy_ratio
+    text:
+      zh-tw:
+        stem: '示意數據：下表是四國最大與第2大都市的人口（萬人）。哪一國的最大都市最符合首要型都市的特徵？
+          $$\begin{array}{c|c|c}\text{國家}&\text{最大}&\text{第2大}\\ \hline \text{甲}&500&260\\ \text{乙}&900&150\\ \text{丙}&300&140\\ \text{丁}&700&320\end{array}$$'
+        options: ['甲國', '乙國', '丙國', '丁國']
+        hint: '依等級大小法則，最大都市是第2大都市的幾倍？哪一國遠遠超過這個倍數？'
+        explain: '算 $\frac{P_1}{P_2}$：甲 $\frac{500}{260}\approx1.9$，乙 $\frac{900}{150}=6$，丙 $\frac{300}{140}\approx2.1$，丁 $\frac{700}{320}\approx2.2$。依等級大小法則，這個比是2；甲、丙、丁都接近2，最大都市沒有特別突出；只有乙國的最大都市是第2大的6倍，遠大於2，最符合首要型都市。最大都市人口最多的是乙國，但判斷首要性要看它和第2大都市的比，不是只看人數。'
+      en:
+        stem: 'Illustrative data: the table gives the populations of the largest and second-largest cities of four countries, in units of 10,000 people. In which country does the largest city best fit the features of a primate city?
+          $$\begin{array}{c|c|c}\text{Country}&\text{1st}&\text{2nd}\\ \hline \text{A}&500&260\\ \text{B}&900&150\\ \text{C}&300&140\\ \text{D}&700&320\end{array}$$'
+        options: ['Country A', 'Country B', 'Country C', 'Country D']
+        hint: 'By the rank-size rule, how many times the second-largest city is the largest? Which country is far above that?'
+        explain: 'Work out $\frac{P_1}{P_2}$: A $\frac{500}{260}\approx1.9$, B $\frac{900}{150}=6$, C $\frac{300}{140}\approx2.1$, D $\frac{700}{320}\approx2.2$. By the rank-size rule this ratio is 2; A, C and D are all close to 2, so their largest cities do not stand out; only in country B is the largest city 6 times the second-largest, far above 2, so it fits a primate city best. Country B also has the most populous largest city, but primacy is judged from the ratio to the second-largest city, not from the number of people alone.'
+    answer: 1
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Be-V-2]
+    verify: m_geography_s116_cities:ct_bid_rent_use
+    text:
+      zh-tw:
+        stem: '示意數據：某河港城市中，商業、住宅、農業每平方公尺每年願付的地租（元）分別是 $R=90-15d$、$R=50-5d$、$R=20-d$，$d$ 為離市中心的公里數，地租算出來小於0的用途就不出價。離市中心8公里處的土地，最可能作為哪一種用途？'
+        options: ['商業', '住宅', '農業', '三種用途出價相同']
+        hint: '把 $d=8$ 代入三條式子，看哪一種用途出價最高。'
+        explain: '代入 $d=8$：商業 $90-15\times8=-30$，小於0，不出價；住宅 $50-5\times8=10$ 元；農業 $20-8=12$ 元。農業出價最高，土地作為農業使用。商業的線最陡，8公里處早已降到0以下；住宅在5公里處還比農業高，到8公里處已低於農業；三者的出價並不相同。'
+      en:
+        stem: 'Illustrative data: in a river-port city, commerce, housing and farming are willing to pay rents (元 per square metre per year) of $R=90-15d$, $R=50-5d$ and $R=20-d$, where $d$ is the distance from the city centre in kilometres; a use whose rent works out below 0 does not bid. What is land 8 kilometres from the centre most likely to be used for?'
+        options: ['Commerce', 'Housing', 'Farming', 'All three uses bid the same']
+        hint: 'Put $d=8$ into the three formulas and see which use bids the most.'
+        explain: 'With $d=8$: commerce $90-15\times8=-30$, below 0, so no bid; housing $50-5\times8=10$ 元; farming $20-8=12$ 元. Farming bids the most, so the land is farmed. Commerce''s line is the steepest and has fallen below 0 long before 8 kilometres; housing still outbids farming at 5 kilometres but is below it by 8 kilometres; the three bids are not the same.'
+    answer: 2
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Be-V-3]
+    text:
+      zh-tw:
+        stem: '依同心圓模式，地價最高、建築最高，而且白天與晚上人口差距最大的是哪一帶？'
+        options: ['中心商業區', '過渡帶', '勞工住宅帶', '通勤帶']
+        hint: '哪一種用途的競租曲線最陡、占住市中心？白天湧進來的人，晚上住在哪裡？'
+        explain: '中心商業區在市中心，可及性最高，商業出價最高，所以地價和建築都最高；白天大量的人進來上班、購物，晚上住在這裡的人少，日夜人口差距最大。過渡帶緊鄰中心商業區，舊建築多、商業和輕工業與住宅混雜，地價不如中心商業區。勞工住宅帶以住宅為主，晚上居民回家，白天和晚上的人口差距不像中心商業區那麼大，地價也較低。通勤帶在外圍，地價低，居民白天反而出去上班。'
+      en:
+        stem: 'In the concentric zone model, which zone has the highest land value, the tallest buildings and the largest gap between daytime and night-time population?'
+        options: ['The central business district', 'The zone of transition', 'The zone of workers'' housing', 'The commuter zone']
+        hint: 'Which use has the steepest bid-rent curve and takes the centre? Where do the people who pour in by day live at night?'
+        explain: 'The central business district is at the centre, where accessibility is highest and commerce bids the most, so land value and buildings are highest; by day crowds come in to work and shop, at night few people live there, so the gap between daytime and night-time population is largest. The zone of transition is next to it, with old buildings and commerce and light industry mixed with housing, and its land value is below the central business district''s. The zone of workers'' housing is mainly homes, whose residents come back at night, so its day–night gap is not as large and its land value is lower. The commuter zone is on the edge, with low land value, and its residents go out to work by day.'
+    answer: 0
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [geo:Be-V-4]
+    text:
+      zh-tw:
+        stem: '關於都市機能與城鄉關係，下列敘述哪些正確？（多選）'
+        options: ['鄉村提供都市糧食、水和勞動力', '都市提供周圍鄉村較高級的服務，例如大型醫院', '每天從鄰近鄉鎮到都市上班、晚上回家的人，是通勤的人口', '一個都市只能有一種都市機能', '都市與鄉村之間的往來，只有鄉村人口移入都市一種']
+        hint: '回想城鄉往來的示意圖：箭頭有幾個方向？一個都市可以同時是商業中心和交通中心嗎？'
+        explain: '(1) 鄉村提供都市糧食、水和勞動力。(2) 都市是等級較高的中地，大型醫院這類高級服務也服務周圍的鄉村。(3) 每天往返上班的是通勤，長期留下的才是移入。(4) 錯：都市機能可以同時有好幾種，例如行政、商業、交通、文教，只是有的較明顯。(5) 錯：往來是雙向的，除了人口移入，還有每天的通勤、糧食和水流向都市，商品和服務流向鄉村。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Which of these statements about urban functions and urban–rural relations are correct? (multiple answers)'
+        options: ['The countryside supplies the city with food, water and labour', 'The city provides the countryside around it with higher-order services, such as large hospitals', 'People who travel from nearby towns to work in the city every day and go home at night are commuters', 'A city can have only one urban function', 'The only flow between city and countryside is rural people moving to the city']
+        hint: 'Recall the schematic of urban–rural flows: how many directions do the arrows go? Can one city be both a commercial centre and a transport centre?'
+        explain: '(1) The countryside supplies the city with food, water and labour. (2) A city is a higher-order central place, and higher-order services such as large hospitals also serve the countryside around it. (3) Those who travel to work and back every day are commuters; those who stay for good are migrants. (4) is wrong: a city can have several functions at once, such as administration, commerce, transport, and education and culture, though some stand out more. (5) is wrong: the flows go both ways: besides migration there is daily commuting, food and water flow to the city, and goods and services flow to the countryside. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [geo:Be-V-1]
+    verify: m_geography_s116_cities:ct_urban_share
+    text:
+      zh-tw:
+        stem: '示意數據：某國甲年的總人口是1200萬人，其中都市人口720萬人；乙年的總人口是1600萬人，其中都市人口880萬人。下列敘述何者正確？'
+        options: ['乙年的都市人口較多，但都市化程度較低', '乙年的都市人口較多，都市化程度也較高', '兩年的都市化程度相同', '甲年的都市人口較多，都市化程度也較高']
+        hint: '都市化程度要用都市人口除以總人口。'
+        explain: '甲年的都市人口比例是 $\frac{720}{1200}=60\%$，乙年是 $\frac{880}{1600}=55\%$。乙年的都市人口多了160萬人，比例卻較低，所以都市化程度較低。(2) 只看都市人口的多寡，沒有算比例；(3) 60%和55%不同；(4) 甲年的都市人口720萬人比乙年的880萬人少，前半句就錯了。'
+      en:
+        stem: 'Illustrative data: in year A a country had a total population of 12 million, of whom 7.2 million lived in cities; in year B the total was 16 million, of whom 8.8 million lived in cities. Which statement is correct?'
+        options: ['Year B had more urban residents but a lower level of urbanisation', 'Year B had more urban residents and a higher level of urbanisation too', 'The two years had the same level of urbanisation', 'Year A had more urban residents and a higher level of urbanisation']
+        hint: 'The level of urbanisation is the urban population divided by the total population.'
+        explain: 'The urban share in year A is $\frac{7.2}{12}=60\%$ and in year B $\frac{8.8}{16}=55\%$. Year B had 1.6 million more urban residents, yet a lower share, so a lower level of urbanisation. (2) looks only at the number of urban residents and never works out the share; (3) 60% and 55% differ; (4) year A''s 7.2 million urban residents are fewer than year B''s 8.8 million, so its first half is already wrong.'
+    answer: 0
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Be-V-1]
+    verify: m_geography_s116_cities:ct_draw_primate
+    text:
+      zh-tw:
+        stem: '示意數據：丁國前5大都市的人口依序是1200萬、300萬、200萬、160萬、140萬人。請把上面的空白雙對數座標描在紙上作答：(1) 描出這5個都市的點，再連成線，畫出丁國的都市等級大小分布；(2) 用一句話說明這種分布可能和哪一種經濟型態、哪一種都市化現象有關。（非選擇題，4分）'
+        explain: '先描點：第1名1200萬在1000和2000之間，第2名300萬在200和500之間，第3名200萬在200的刻度上，第4、5名在100和200之間。第1到第2名的斜率約 $-2.0$，第2到第3名約 $-1.0$，之後約 $-0.78$、$-0.60$：先陡後緩，整條線凹口向上，最大都市是第2大的4倍，有首要性。凹口向下的畫法表示前幾名都市大小相近，畫不出首要性。原因要把殖民地式（依賴式）經濟和假性都市化連起來：建設和工作集中在一個輸出原料的港口或首都，鄉村人口湧入得比工作快。'
+      en:
+        stem: 'Illustrative data: country D''s five largest cities have 12 million, 3 million, 2 million, 1.6 million and 1.4 million people. Trace the blank log–log axes above onto paper and answer on them: (1) plot the five cities and join the points to draw country D''s rank-size distribution; (2) in one sentence, say which type of economy and which urbanisation phenomenon this distribution may be linked to. (Written item, 4 points.)'
+        explain: 'Plot first: rank 1, 12 million, lies between 10 and 20; rank 2, 3 million, between 2 and 5; rank 3, 2 million, on the 2 tick; ranks 4 and 5 between 1 and 2. The slope is about $-2.0$ from rank 1 to 2, about $-1.0$ from rank 2 to 3, then about $-0.78$ and $-0.60$: steep and then gentle, so the whole line is concave up, and the largest city is 4 times the second-largest, showing primacy. A concave-down drawing means the top cities are similar in size and cannot show primacy. The cause has to link a colonial (dependent) economy to pseudo-urbanisation: building and jobs concentrate in one port or capital that exports raw materials, and rural people pour in faster than jobs grow.'
+    rubric:
+      criteria:
+        - id: points
+          points: 1
+          text:
+            zh-tw: '5個點的位置正確：第1名在1000到2000之間，第2名在200到500之間，第3名在200的刻度上，第4、5名在100到200之間，橫軸依序在等級1到5的刻度上。'
+            en: 'The five points are in the right places: rank 1 between 10 and 20 million, rank 2 between 2 and 5 million, rank 3 on the 2 million tick, ranks 4 and 5 between 1 and 2 million, on the rank ticks 1 to 5 in order.'
+        - id: shape
+          points: 1
+          text:
+            zh-tw: '整條線凹口向上：第1到第2名陡降，之後變平緩。畫成凹口向下，這一項不得分。'
+            en: 'The whole line is concave up: a steep drop from rank 1 to 2, flattening after that. A concave-down line gets no credit here.'
+        - id: economy
+          points: 1
+          text:
+            zh-tw: '說明中寫出殖民地式（依賴式）經濟。'
+            en: 'The sentence names a colonial (dependent) economy.'
+        - id: phenomenon
+          points: 1
+          text:
+            zh-tw: '說明中寫出假性都市化，並把它和殖民地式經濟連起來，不是只抄題目的數字。'
+            en: 'The sentence names pseudo-urbanisation and links it to the colonial economy, rather than only repeating the numbers in the stem.'
+    model:
+      zh-tw: '(1) 描出5個點後連線：第1到第2名陡降，第2名以後變平緩，整條線凹口向上。(2) 這種首要型的分布可能和殖民地式（依賴式）經濟有關：建設和工作集中在最大都市，鄉村人口湧入得比工作快，形成假性都市化。'
+      en: '(1) Plot the five points and join them: a steep drop from rank 1 to 2, flattening after rank 2, so the whole line is concave up. (2) This primate distribution may be linked to a colonial (dependent) economy: building and jobs concentrate in the largest city, and rural people pour in faster than jobs grow, producing pseudo-urbanisation.'
