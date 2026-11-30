@@ -1,0 +1,206 @@
+# Practice items for geography/s116-united-states (116 sprint: 地Cg-Ⅴ-1~4: the environment of the United States,
+# a culture shaped by many groups and the position of disadvantaged minorities, industry and urban civilisation,
+# and the prospects and challenges of US development).
+# All original; invented numbers are labelled 示意 / illustrative in the stem, and no item uses real statistics.
+# Settings differ from the worked examples: q2 is a west-coast station's rain table (the chapter draws an east-west
+# rainfall profile of the plains); q4 is a remote reservation and one link of the cycle (the chapter's figure task
+# is open, and its worked links are the other two); q5 is a medical-device firm's assembly cost (the chapter only
+# describes 111 Q60 in words); q7 is the suburbs' share of jobs (the chapter's figure is a residential density
+# profile); q8 is a lakeside car city with a university, a lake port
+# and a railway (the chapter's competition-and-cooperation Perspective names none of these conditions).
+# Computed keys (q2, q5, q7) are recomputed by harness/checks/m_geography_s116_united_states.py; conceptual keys
+# (q-turn, q-belt, q1, q3, q4, q6) have an explain that gives the reason for the key and refutes every other option.
+chapter: geography/s116-united-states
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Cg-V-1]
+    text:
+      zh-tw:
+        stem: '冬天，北極一帶的冷空氣南下，在美國常能一路吹到南邊的墨西哥灣沿岸，讓那裡也突然變冷。最主要的原因是什麼？'
+        options: ['中部是一大片平原，沒有東西走向的高山阻擋冷空氣南下', '墨西哥灣沿岸的緯度很高，本來就很冷', '墨西哥灣有寒流流過，把冷空氣帶到沿岸', '中部的海拔很高，冷空氣容易停留並往南堆積']
+        hint: '冷空氣由北往南走，路上如果有一道東西走向的高山，會發生什麼事？美國中部是什麼地形？'
+        explain: '美國西部的洛磯山脈和東部的阿帕拉契山脈大致都是南北走向，中間是一大片平原，沒有東西走向的高山擋住南北往來的空氣，北方的冷空氣可以一路南下。(2) 錯：墨西哥灣沿岸在美國的南端，是美國緯度最低的一帶之一，平時並不冷，所以寒潮來時才「突然變冷」。(3) 錯：題目說的是冷空氣由北方南下，不是洋流帶來的；而且洋流只影響沿岸，不能說明冷空氣為什麼一路暢通。(4) 錯：中部是地勢低平的大平原，不是高地。'
+      en:
+        stem: 'In winter, cold air moving south from the Arctic often blows all the way to the Gulf of Mexico coast in the United States, making it suddenly cold there too. What is the main reason?'
+        options: ['The centre is a vast plain, with no east–west mountains to stop the cold air moving south', 'The Gulf coast is at a high latitude, so it is cold anyway', 'A cold current in the Gulf of Mexico carries cold air to the coast', 'The centre is high, so cold air stays there and piles up southwards']
+        hint: 'Cold air moves from north to south. What would happen if an east–west mountain range stood in its way? What landform is the centre of the US?'
+        explain: 'The Rocky Mountains in the west and the Appalachians in the east both run roughly north–south, with a vast plain between them and no east–west mountains to block air moving north or south, so cold air from the north can sweep all the way south. (2) is wrong: the Gulf coast is at the south end of the US, among its lowest latitudes, and is not usually cold; that is why a cold wave makes it "suddenly cold". (3) is wrong: the stem describes cold air coming down from the north, not air brought by a current; a current affects only the coast and cannot explain why the cold air travels unhindered. (4) is wrong: the centre is the low, flat Central Plains, not high ground.'
+    answer: 0
+
+  - id: q-belt@1
+    type: single
+    origin: original
+    codes: [geo:Cg-V-3]
+    text:
+      zh-tw:
+        stem: '本章的區域示意圖中，甲區是東北部的製造業帶，乙區是橫跨南部的帶狀區域。甲區的工廠老舊、工資與土地成本高，工作機會流失以後，工廠和人最可能移往哪裡？'
+        options: ['乙區：土地便宜、工資較低，氣候溫暖', '甲區內的五大湖沿岸：原有的工廠最集中', '西部高山的山間高原：海拔高、交通不便', '更北方的寒冷地區：冬季更長、更冷']
+        hint: '用推力與拉力想：甲區把工廠推走的是什麼？哪一區的條件正好相反？'
+        explain: '甲區的推力是工資與土地成本高、設備老舊、冬季寒冷；乙區正好相反：土地便宜、工資較低、氣候溫暖，吸引工廠，工作機會又吸引人口，所以產業與人口移向乙區，也就是陽光帶。(2) 錯：五大湖沿岸就在甲區，正是成本高、工作流失的地方。(3) 錯：海拔高、交通不便，不利工廠設立與運輸。(4) 錯：更寒冷的地方沒有消除甲區冬季寒冷的推力，反而更不利。'
+      en:
+        stem: 'On the chapter''s schematic regional map, region A is the Manufacturing Belt in the north-east and region B is a band across the south. Region A''s plants are old and its wages and land costly. Once its jobs were lost, where were factories and people most likely to move?'
+        options: ['Region B: cheap land, lower wages, a warm climate', 'The Great Lakes shores in region A, where the old plants are most concentrated', 'The high plateaus among the western mountains, with poor transport', 'Colder areas farther north, with longer, colder winters']
+        hint: 'Think in push and pull factors: what pushes plants out of region A? Which region has the opposite conditions?'
+        explain: 'Region A''s push factors are high wages and land costs, old equipment and cold winters; region B is the opposite, with cheap land, lower wages and a warm climate, which draws plants, and the jobs draw people, so industry and people move to region B, the Sun Belt. (2) is wrong: the Great Lakes shores are in region A itself, where costs are high and jobs are being lost. (3) is wrong: high, poorly connected land does not suit plants or transport. (4) is wrong: colder places do not remove the push of region A''s cold winters; they make it worse.'
+    answer: 0
+
+  - id: q1@1
+    type: multi
+    origin: original
+    codes: [geo:Cg-V-1]
+    text:
+      zh-tw:
+        stem: '關於美國的地形與氣候，下列敘述哪些正確？（多選）'
+        options: ['西部是高大的山地與高原，東部的阿帕拉契山脈較低緩', '洛磯山脈和阿帕拉契山脈都是東西走向', '密西西比河由北往南，注入墨西哥灣', '大平原的年雨量大致由東往西遞增', '太平洋的水氣能輕易越過西部的山地，使大平原的西半部多雨']
+        hint: '想像地形剖面：西風帶來的水氣在哪裡被抬升？大平原的水氣又主要從哪個方向來？'
+        explain: '(1) 西部是洛磯山脈與山間的高原、盆地，東部的阿帕拉契山脈較低緩。(3) 密西西比河在中央大平原由北往南流，注入墨西哥灣。(2) 錯：兩條山脈大致都是南北走向，所以南北的空氣能在平原上往來。(4) 錯：大平原的水氣主要來自墨西哥灣與大西洋，離這些來源越遠雨越少，雨量由東往西遞減。(5) 錯：太平洋的濕空氣在西部的迎風坡就降下大部分的水氣，大平原的西半部在背風側，相當乾燥。答案是 (1)(3)。'
+      en:
+        stem: 'Which of these statements about the landforms and climate of the United States are correct? (multiple answers)'
+        options: ['The west is high mountains and plateaus, while the Appalachians in the east are lower and gentler', 'The Rocky Mountains and the Appalachians both run east–west', 'The Mississippi flows from north to south into the Gulf of Mexico', 'Annual rainfall on the plains generally increases from east to west', 'Moisture from the Pacific easily crosses the western mountains, making the western half of the plains wet']
+        hint: 'Picture the terrain profile: where is the westerlies'' moisture lifted? From which direction does the plains'' moisture mainly come?'
+        explain: '(1) The west is the Rocky Mountains with plateaus and basins between ranges, and the Appalachians in the east are lower and gentler. (3) The Mississippi flows from north to south across the Central Plains into the Gulf of Mexico. (2) is wrong: both ranges run roughly north–south, which is why air can move north and south across the plains. (4) is wrong: the plains get their moisture mainly from the Gulf of Mexico and the Atlantic, and the farther from these sources, the less rain, so rainfall decreases from east to west. (5) is wrong: moist Pacific air drops most of its water on the windward slopes in the west, and the western half of the plains lies on the leeward side and is quite dry. The answer is (1)(3).'
+    answer: [0, 2]
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Cg-V-1]
+    verify: m_geography_s116_united_states:us_station_rain
+    text:
+      zh-tw:
+        stem: '示意數據：中緯度大陸西岸的一個測站，四個月份的雨量如下。$$\begin{array}{c|c}\text{月}&\text{雨量（mm）}\\ \hline 1&120\\ 4&40\\ 7&4\\ 10&30\end{array}$$ 1月的雨量是7月的幾倍？這個測站最可能是哪一種氣候？'
+        options: ['30倍；溫帶地中海型氣候', '30倍；溫帶海洋性氣候', '3倍；溫帶地中海型氣候', '30倍；季風氣候']
+        hint: '先算 1月 ÷ 7月。再看雨集中在哪個季節：冬雨夏乾、全年有雨，還是夏雨冬乾？'
+        explain: '$120\div4=30$，冬季的1月雨量是夏季7月的30倍：冬雨多、夏季幾乎無雨，是夏乾冬雨的溫帶地中海型氣候，和美國西南部的加州沿岸一樣。(2) 錯：溫帶海洋性氣候全年有雨，夏季不會只有4 mm。(3) 錯：3倍是把 $120\div40$ 當成了1月與7月的比，40 mm是4月的雨量。(4) 錯：季風氣候是夏雨冬乾，這個測站正好相反。'
+      en:
+        stem: 'Illustrative data: a station on the west coast of a continent in the mid-latitudes has this rainfall in four months. $$\begin{array}{c|c}\text{month}&\text{mm}\\ \hline 1&120\\ 4&40\\ 7&4\\ 10&30\end{array}$$ January''s rainfall is how many times July''s? Which climate is the station most likely to have?'
+        options: ['30 times; Mediterranean climate', '30 times; temperate marine climate', '3 times; Mediterranean climate', '30 times; monsoon climate']
+        hint: 'First work out January ÷ July. Then see which season the rain falls in: wet winter and dry summer, rain all year, or wet summer and dry winter?'
+        explain: '$120\div4=30$: January, in winter, gets 30 times the rain of July, in summer. Wet winters and almost rainless summers mean the summer-dry, winter-wet Mediterranean climate, as on the coast of California in the south-west US. (2) is wrong: a temperate marine climate has rain all year, so its summer would not have only 4 mm. (3) is wrong: 3 times is $120\div40$, and 40 mm is April''s rainfall, not July''s. (4) is wrong: a monsoon climate has wet summers and dry winters, the opposite of this station.'
+    answer: 0
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [geo:Cg-V-2]
+    text:
+      zh-tw:
+        stem: '關於多元族群如何塑造美國的文化，下列敘述哪些正確？（多選）'
+        options: ['早期的英國移民帶來英語，以及法律與政治制度', '西南部常見西班牙語的地名，和西班牙人的殖民與拉丁裔的分布有關', '非洲裔的祖先大多是自願移民，來東北部的工廠工作', '「沙拉碗」的比喻強調各族群保留自己的文化，同時共存', '美洲原住民是最晚移入美國的族群']
+        hint: '把各族群依進入美國的時間與方式排一排：誰最早？誰是被強迫運來的？'
+        explain: '(1) 早期的移民以英國人為主，帶來英語與法律、政治制度。(2) 地名是文化景觀：西南部的西班牙語地名，反映西班牙人的殖民，靠近墨西哥的西南部也有許多拉丁裔居民。(4) 沙拉碗的比喻，是各族群像沙拉裡的菜一樣保有原味，再一起組成一盤。(3) 錯：歷史上大批非洲人是被強迫運來，在南方的農場勞動，不是自願移民到東北部的工廠。(5) 錯：美洲原住民是最早住在這片土地上的人。答案是 (1)(2)(4)。'
+      en:
+        stem: 'Which of these statements about how many groups shaped American culture are correct? (multiple answers)'
+        options: ['Early English settlers brought the English language and their law and political institutions', 'Spanish place names are common in the south-west, linked to Spanish colonisation and where Latino people live', 'The ancestors of African Americans mostly came as free migrants to work in north-eastern factories', 'The salad-bowl image stresses that each group keeps its own culture while living side by side', 'Native Americans were the last group to arrive in the United States']
+        hint: 'Line the groups up by when and how they came: who was first? Who was brought by force?'
+        explain: '(1) Early settlers were mainly English and brought the English language and their law and political institutions. (2) Place names are a cultural landscape: the Spanish place names of the south-west reflect Spanish colonisation, and the south-west, near Mexico, also has many Latino residents. (4) In the salad-bowl image each group keeps its own flavour, like the vegetables in a salad, and together they make one dish. (3) is wrong: historically, large numbers of Africans were brought by force to work on farms in the South, not as free migrants to factories in the north-east. (5) is wrong: Native Americans were the first people living on this land. The answer is (1)(2)(4).'
+    answer: [0, 1, 3]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [geo:Cg-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：丙地是一處位置偏遠的保留區，居民的收入普遍偏低，社區學校缺少經費與老師，年輕人畢業後多只能找到工資低的工作。依本章的貧窮循環，下列哪一項做法，直接作用在「居住環境差→教育資源少」這一環？'
+        options: ['由政府補助社區學校的經費，並增聘老師', '修築一條通往大都市的公路', '在保留區附近設立工廠，增加工作機會', '興建租金低廉的住宅']
+        hint: '這一環說的是：住在資源少的社區，所以學校的資源也少。哪一種做法直接補上學校的資源？'
+        explain: '這一環的意思是：社區的收入低、稅收少，學校的經費與老師也跟著少。由政府從外部補助學校的經費、增聘老師，學校的資源就不再取決於社區的貧富，這一環就被切斷。(2) 錯：公路縮短了到工作地點的距離，作用在「工作機會少→收入低」，不是學校的資源。(3) 錯：設立工廠增加的是當地的工作機會，同樣作用在「工作機會少→收入低」。(4) 錯：低租金的住宅改善的是「收入低→居住環境差」這一環，學校的經費並沒有因此增加。'
+      en:
+        stem: 'Illustrative scenario: C is a remote reservation. Most residents have low incomes, the community school lacks funds and teachers, and young people leaving school mostly find only low-wage work. Using this chapter''s poverty cycle, which measure acts directly on the link "poor housing → weak schools"?'
+        options: ['The government funds the community school and hires more teachers', 'Build a road to a big city', 'Set up a factory near the reservation to add jobs', 'Build low-rent housing']
+        hint: 'This link says: living in a community with few resources means the school has few resources too. Which measure directly adds to the school''s resources?'
+        explain: 'This link means that a community with low incomes raises little tax, so its school has few funds and teachers. If the government funds the school from outside and hires more teachers, the school''s resources no longer depend on how poor the community is, and the link is cut. (2) is wrong: a road shortens the trip to work, so it acts on "few jobs → low income", not on the school''s resources. (3) is wrong: a factory adds local jobs, which also acts on "few jobs → low income". (4) is wrong: low-rent housing works on the link "low income → poor housing", and it does not add to the school''s funds.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [geo:Cg-V-3]
+    verify: m_geography_s116_united_states:us_assembly_saving
+    text:
+      zh-tw:
+        stem: '示意數據：一家醫療器材公司在甲地研發，考慮把組裝移到乙地。每組裝1000件產品需要500小時的人工；每小時的人工成本，甲地是40元，乙地是8元。組裝移到乙地以後，每1000件產品要多付6000元的運費。只考慮人工與運費，移到乙地以後每1000件產品可以省下多少元？這種依工資選擇區位的工廠屬於哪一種導向？'
+        options: ['10000元；勞力導向', '16000元；勞力導向', '10000元；技術導向', '4000元；勞力導向']
+        hint: '分別算出在甲地與在乙地組裝1000件的成本，乙地要加上運費。'
+        explain: '在甲地組裝：$500\times40=20000$ 元。在乙地組裝：$500\times8+6000=10000$ 元。省下 $20000-10000=10000$ 元。組裝需要大量人工，依工資高低選擇區位，是勞力導向。(2) 錯：16000元是忘了加上運費（$20000-4000$）。(3) 錯：金額對了，但依工資選擇區位的是勞力導向；技術導向的研發往人才和資本集中的地方去。(4) 錯：4000元只是乙地的人工成本，不是省下的錢。'
+      en:
+        stem: 'Illustrative data: a medical-device firm does its research in A and is thinking of moving assembly to B. Assembling 1000 products takes 500 hours of labour; an hour of labour costs 40 元 in A and 8 元 in B. With assembly in B, the firm pays an extra 6000 元 of transport for every 1000 products. Counting only labour and transport, how much does moving to B save per 1000 products? Which orientation does a plant that picks its location by wages have?'
+        options: ['10000 元; labour oriented', '16000 元; labour oriented', '10000 元; technology oriented', '4000 元; labour oriented']
+        hint: 'Work out the cost of assembling 1000 products in A and in B, adding the transport cost for B.'
+        explain: 'Assembly in A: $500\times40=20000$ 元. Assembly in B: $500\times8+6000=10000$ 元. The saving is $20000-10000=10000$ 元. Assembly needs a lot of labour and picks its location by wages: labour oriented. (2) is wrong: 16000 元 forgets the transport cost ($20000-4000$). (3) is wrong: the amount is right, but choosing a location by wages is labour oriented; technology-oriented research goes where skilled people and capital gather. (4) is wrong: 4000 元 is only the labour cost in B, not the saving.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:Cg-V-3]
+    text:
+      zh-tw:
+        stem: '產業與人口由東北部的製造業帶移向陽光帶。下列哪一項最「不能」解釋陽光帶的成長？'
+        options: ['靠近阿帕拉契山區的煤與五大湖一帶的鐵礦', '氣候溫暖，日照充足', '土地便宜，工資較低', '石油、航太與高科技產業的發展']
+        hint: '哪一項說的其實是早期製造業帶的區位條件？'
+        explain: '阿帕拉契山區的煤與五大湖一帶的鐵礦，是早期東北部製造業帶發展鋼鐵業的區位條件，說明的是製造業帶的興起，不是陽光帶的成長。其他三項都是陽光帶的拉力：(2) 溫暖的氣候吸引工作的年輕人與退休的人；(3) 土地與工資的成本較低，吸引工廠與公司；(4) 新興產業在這裡成長，帶來更多工作機會。'
+      en:
+        stem: 'Industry and people moved from the Manufacturing Belt of the north-east to the Sun Belt. Which of these can LEAST explain the growth of the Sun Belt?'
+        options: ['Being near the coal of the Appalachians and the iron ore of the Great Lakes area', 'A warm, sunny climate', 'Cheap land and lower wages', 'The growth of oil, aerospace and high-tech industries']
+        hint: 'Which one is really a location factor of the early Manufacturing Belt?'
+        explain: 'The coal of the Appalachians and the iron ore of the Great Lakes area were the location factors of the steel industry in the early north-eastern Manufacturing Belt: they explain the rise of the Manufacturing Belt, not the growth of the Sun Belt. The other three are pull factors of the Sun Belt: (2) the warm climate draws young workers and retired people; (3) lower land and labour costs draw plants and firms; (4) new industries growing there bring more jobs.'
+    answer: 0
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [geo:Cg-V-3]
+    verify: m_geography_s116_united_states:us_suburb_jobs
+    text:
+      zh-tw:
+        stem: '示意數據：某大都市區在兩個時期的工作機會（萬個）如下。$$\begin{array}{c|c|c}\text{時期}&\text{中心城}&\text{郊區}\\ \hline 1&60&40\\ 2&50&75\end{array}$$ 郊區的工作機會占全都市區的比例，由多少變為多少？'
+        options: ['40%→60%', '40%→75%', '67%→150%', '60%→40%']
+        hint: '比例＝郊區÷（中心城＋郊區）。兩個時期各算一次。'
+        explain: '時期1：$\frac{40}{60+40}=40\%$；時期2：$\frac{75}{50+75}=60\%$。工作機會和住宅一樣往郊區移動。(2) 錯：75是郊區的工作機會數量，不是比例，要除以全都市區的125。(3) 錯：67%與150%是郊區除以中心城（$\frac{40}{60}$、$\frac{75}{50}$），不是占全都市區的比例。(4) 錯：60%與40%是中心城的比例，方向也看反了。'
+      en:
+        stem: 'Illustrative data: jobs in a metropolitan area in two periods, in 10,000s (T is the period, C the central city, S the suburbs). $$\begin{array}{c|c|c}\text{T}&\text{C}&\text{S}\\ \hline 1&60&40\\ 2&50&75\end{array}$$ What share of the whole area''s jobs is in the suburbs, before and after?'
+        options: ['40% → 60%', '40% → 75%', '67% → 150%', '60% → 40%']
+        hint: 'Share = suburbs ÷ (central city + suburbs). Work it out for each period.'
+        explain: 'Period 1: $\frac{40}{60+40}=40\%$; period 2: $\frac{75}{50+75}=60\%$. Jobs move out to the suburbs, as homes do. (2) is wrong: 75 is the number of suburban jobs, not a share; it must be divided by the area''s 125. (3) is wrong: 67% and 150% divide the suburbs by the central city ($\frac{40}{60}$, $\frac{75}{50}$), not by the whole area. (4) is wrong: 60% and 40% are the central city''s shares, read the wrong way round.'
+    answer: 0
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [geo:Cg-V-3, geo:Cg-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：丁市位在湖邊，過去以汽車工廠為主。工廠陸續關閉、遷走以後，沒有新的產業補上，人口外移，空屋增加。丁市有一所大型大學，也有湖港與鐵路。(1) 用一個地理概念說明丁市面臨的問題（25字內）。(2) 從題目給的條件中選一項，提出一種發展策略，並說明理由（30字內）。（非選擇題，4分）'
+        explain: '(1) 產業移走、又沒有新的產業補上，是產業空洞化，人口因此外移。只寫「工廠關閉」是重述題幹，沒有用到概念。(2) 策略要接到題目給的條件：大學提供人才與技術，可以發展研發與新創產業，走知識經濟；湖港與鐵路提供運輸，可以發展物流與轉運。策略與條件之間要說出因果，不能只列出條件。概念詞要寫對字，錯字不給分。'
+      en:
+        stem: 'Illustrative scenario: D is a lakeside city that used to depend on car plants. After the plants closed or moved away and no new industry took their place, people moved out and empty houses multiplied. D has a large university, a lake port and a railway. (1) Name D''s problem with one geographic concept (in 25 Chinese characters or fewer). (2) Choose one condition given in the stem, propose a development strategy that uses it, and give the reason (in 30 Chinese characters or fewer). (Written item, 4 points.)'
+        explain: '(1) Industry leaving with nothing new to replace it is industrial hollowing-out, and people move out as a result. Writing only "the plants closed" restates the stem without using a concept. (2) The strategy must connect to a condition in the stem: a university supplies skilled people and technology, so D can grow research and start-ups in a knowledge economy; the lake port and railway supply transport, so D can grow logistics and transit. State the cause and effect between condition and strategy; listing the condition is not enough. Concept words must be written correctly: a miswritten keyword earns no credit.'
+    rubric:
+      criteria:
+        - id: concept
+          points: 1
+          text:
+            zh-tw: '(1) 寫出精確的概念：產業空洞化（錯字不給分）。'
+            en: '(1) Gives the precise concept: industrial hollowing-out (產業空洞化; a miswritten keyword earns no credit).'
+        - id: concept-link
+          points: 1
+          text:
+            zh-tw: '(1) 說明產業移走、沒有新產業補上，造成人口外移，不是只重述「工廠關閉」。'
+            en: '(1) Explains that industry left with nothing new to replace it, so people moved out, rather than only restating "the plants closed".'
+        - id: strategy
+          points: 1
+          text:
+            zh-tw: '(2) 策略用到題目給的一項條件，例如利用大學發展研發與新創，或利用湖港與鐵路發展物流。'
+            en: '(2) The strategy uses one condition from the stem, such as using the university for research and start-ups, or the lake port and railway for logistics.'
+        - id: strategy-reason
+          points: 1
+          text:
+            zh-tw: '(2) 理由說出條件與策略的因果，例如大學提供人才與技術、港口與鐵路提供運輸，不是只列出條件。'
+            en: '(2) The reason gives the cause and effect between condition and strategy, such as the university supplying skilled people and technology, or the port and railway supplying transport, not just the condition.'
+    model:
+      zh-tw: '(1) 產業空洞化：產業移走、無新產業補上，人口外移。(2) 利用大學的人才與技術，發展研發與新創產業。'
+      en: '(1) Industrial hollowing-out: industry left, nothing new replaced it, and people moved out. (2) Use the university''s skilled people and technology to grow research and start-ups.'

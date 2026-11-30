@@ -1,0 +1,245 @@
+# Practice items for geography/s116-geo-map-items (116 sprint, geography exam skills: reading maps and
+# charts in three steps, drawing exactly what is asked, short written answers). All original.
+# This chapter has no curriculum codes (geography.json: codes []), so the items carry none.
+# Settings differ from the worked examples. The chapter uses: tea from a hill farm to a port (the turn and
+# the arrow figure), a region with four settlements on a plain and in a valley (the statements and q-mid),
+# a mountain with contours 1200-1350 m every 50 m (the Predict), four transfer stations at 80/260/410/150 t
+# (legend design), mountain town A's population at years 0/5/10/20 (line graph) and the backwash effect
+# for that town (written). The items use: a peninsula with five ports (q1), three towns in a table (q2),
+# a point between two contours on a volcanic island (q3), five fishing ports (q4), which period of a beach's
+# narrowing (years 0/3/4/9) is fastest (q5), a commuter arrow from a satellite town (q6), motorcycle-parts plants (q7) and an
+# overgrazed island (q8). All data are illustrative and labelled so in the stems.
+# Computed keys (q2, q3, and the mixed q4, q5) are recomputed by
+# harness/checks/m_geography_s116_geo_map_items.py; conceptual keys (q-turn, q-mid, q1, q6, q8) have an
+# explain that refutes every other option. q7 is a written item marked by its rubric.
+# Strings with TeX are single-quoted so YAML keeps backslashes.
+chapter: geography/s116-geo-map-items
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意題：題目要你在地圖上「畫一個箭頭」，表示茶葉從山區茶園運到港口出口的方向。小華怕畫錯，畫了兩個箭頭：一個從茶園指向港口，一個從港口指向茶園。這一小題若照111學測第64題的評分原則，他會得幾分？'
+        options: ['滿分，因為其中一個箭頭是對的', '一半的分數', '0分', '看閱卷者認為哪一個是主要的箭頭']
+        hint: '題目要的是「一個」箭頭。多畫一個反方向的箭頭，這張圖說的話變成什麼？'
+        explain: '0分。111學測第64題要考生畫一個遷移的箭頭，大考中心的評分原則說明寫明：畫兩個以上的箭頭得0分。多畫的反方向箭頭等於說「茶葉也從港口運回茶園」，圖說的話就錯了。(1) 錯：評分看的是整個作答，不會只挑對的那個箭頭。(2) 錯：這套評分原則是畫兩個以上就得0分，沒有因為「其中一個對」而給一半。(4) 錯：閱卷者照評分原則給分，不替考生挑選哪一個箭頭才算數。'
+      en:
+        stem: 'An illustrative item asks you to "draw one arrow" on a map to show the direction in which tea travels from a hill tea farm to a port for export. Afraid of getting it wrong, Hua draws two arrows: one from the tea farm to the port, and one from the port to the tea farm. If it is marked by the rules used for item 64 of the 111 GSAT, how many points does this part earn?'
+        options: ['Full marks, because one of the arrows is right', 'Half the points', 'Zero', 'It depends on which arrow the marker thinks is the main one']
+        hint: 'The item asks for one arrow. With an extra arrow pointing the other way, what does the map now say?'
+        explain: 'Zero. Item 64 of the 111 GSAT asked candidates to draw one migration arrow, and CEEC''s notes on its marking rules say that drawing two or more arrows scores 0. The extra arrow pointing back says that tea also travels from the port to the farm, so the map now says something wrong. (1) is wrong: the whole answer is marked, and the marker does not pick out the correct arrow. (2) is wrong: under these rules two or more arrows score 0, with no half credit for "one of them is right". (4) is wrong: markers follow the marking rules and do not choose for you which arrow counts.'
+    answer: 2
+
+  - id: q-mid@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意圖：一個區域的海、平原和山地上，畫著甲、乙、丙、丁四個大小相同的聚落點，圖上沒有圖例說明點代表多少人。只看這張圖，敘述「甲聚落的人口是全區最多」屬於哪一種？'
+        options: ['資料支持', '資料否定', '資料沒說']
+        hint: '圖上有哪一樣東西告訴你各聚落有多少人？'
+        explain: '資料沒說。四個點畫得一樣大，也沒有圖例說點代表多少人，這張圖只告訴你聚落的位置。(1) 錯：「河口通常比較熱鬧」是腦中的推論，不是圖上讀得到的資料。(2) 錯：要否定一個敘述，圖上也得讀得到相反的資料，例如另一個聚落的符號比甲大；這張圖同樣沒有。'
+      en:
+        stem: 'A schematic map of a region''s sea, plain and mountains shows four settlements A, B, C and D as dots of the same size, with no legend saying how many people a dot stands for. Using only this map, which kind is the statement "settlement A has the most people in the region"?'
+        options: ['Supported by the data', 'Contradicted by the data', 'Not covered by the data']
+        hint: 'What on the map tells you how many people each settlement has?'
+        explain: 'Not covered by the data. The four dots are the same size and no legend says how many people a dot stands for, so the map only tells you where the settlements are. (1) is wrong: "river mouths tend to be busy" is an inference in your head, not data you can read on the map. (2) is wrong: to contradict the statement, the map would also need data pointing the other way, such as a larger symbol for another settlement, and it has none.'
+    answer: 2
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意情境：一張示意圖畫出某半島的海岸、山地和五個港口，五個港口都在半島的西岸。下列哪一句屬於「推論」，而不是「讀圖」或「表達觀點」？'
+        options: ['五個港口都位在半島的西岸', '西岸可能有較多避風的海灣，較適合建港', '應該優先在西岸的港口之間興建快速道路', '圖上的山地位在半島的東半部']
+        hint: '讀圖只說圖上看得到的；推論用概念解釋圖上的分布；觀點提出判斷或建議。'
+        explain: '(2) 是推論：它用建港需要避風的海灣這個概念，解釋「港口都在西岸」這個分布；圖上並沒有畫出風或海灣的條件，所以用「可能」。(1) 錯：港口在西岸是圖上直接看得到的，屬於讀圖。(3) 錯：「應該優先興建」是一個建議，屬於表達觀點。(4) 錯：山地在哪裡也是圖上直接看得到的，屬於讀圖。'
+      en:
+        stem: 'In an illustrative case, a schematic map shows a peninsula''s coast, its mountains and five ports, all on the west coast. Which sentence is an inference, rather than map reading or stating a view?'
+        options: ['All five ports are on the west coast of the peninsula', 'The west coast may have more sheltered bays, which suit ports better', 'Expressways between the west-coast ports should come first', 'The mountains on the map lie in the eastern half of the peninsula']
+        hint: 'Map reading says only what is on the map; an inference uses a concept to explain the pattern; a view makes a judgement or a proposal.'
+        explain: '(2) is the inference: it uses an idea (ports need sheltered bays) to explain the pattern that all ports are on the west coast. The map shows nothing about wind or bays, so it says "may". (1) is wrong: the ports being on the west coast can be read straight off the map, so it is map reading. (3) is wrong: "should come first" is a proposal, so it states a view. (4) is wrong: where the mountains lie can also be read straight off the map, so it is map reading.'
+    answer: 1
+
+  - id: q2@1
+    type: multi
+    origin: original
+    codes: []
+    verify: m_geography_s116_geo_map_items:gm_table_statements
+    text:
+      zh-tw:
+        stem: '示意數據：下表是某河谷三個聚落的海拔（公尺）和人口（千人）。根據這張表，下列哪些敘述是資料支持的？（多選）$$\begin{array}{c|c|c}\text{聚落}&\text{海拔}&\text{人口}\\ \hline \text{甲}&30&54\\ \text{乙}&420&9\\ \text{丙}&880&3\end{array}$$'
+        options: ['人口最多的聚落，海拔最低', '甲的人口是丙的18倍', '乙和丙的海拔相差560公尺', '丙的人口少，是因為山坡地不利耕作', '海拔每升高100公尺，人口都減少相同的人數']
+        hint: '每個敘述先問：表上讀得到嗎？讀得到的，算一算是否相符；讀不到的，就是資料沒說。'
+        explain: '(1) 支持：人口最多的是甲（54千人），海拔也最低（30公尺）。(2) 支持：$54\div3=18$。(3) 否定：$880-420=460$ 公尺，不是560公尺。(4) 資料沒說：表上只有海拔和人口，沒有坡度或耕作的資料，「因為」後面的原因讀不到。(5) 否定：甲到乙升高390公尺，人口少45千人；乙到丙升高460公尺，只少6千人，每100公尺減少的人數並不相同。'
+      en:
+        stem: 'Illustrative data: the table gives the elevation (Elev, in metres) and the population (Pop, in thousands) of three settlements in a valley. Which statements are supported by the table? (multiple answers) $$\begin{array}{c|c|c}\text{Town}&\text{Elev}&\text{Pop}\\ \hline \text{A}&30&54\\ \text{B}&420&9\\ \text{C}&880&3\end{array}$$'
+        options: ['The most populous town is the lowest', 'A has 18 times the population of C', 'B and C differ in elevation by 560 m', 'C has few people because its slopes are poor for farming', 'Each extra 100 m of elevation lowers the population by the same amount']
+        hint: 'For each statement, ask first: can it be read from the table? If so, work it out and check; if not, the data do not cover it.'
+        explain: '(1) Supported: A has the most people (54 thousand) and is also the lowest (30 m). (2) Supported: $54\div3=18$. (3) Contradicted: $880-420=460$ m, not 560 m. (4) Not covered: the table has only elevation and population, nothing on slopes or farming, so the cause after "because" cannot be read from it. (5) Contradicted: from A to B the elevation rises 390 m and the population falls by 45 thousand; from B to C it rises 460 m but falls by only 6 thousand, so the fall per 100 m is not the same.'
+    answer: [0, 1]
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: []
+    verify: m_geography_s116_geo_map_items:gm_summit_range
+    text:
+      zh-tw:
+        stem: '示意情境：某座火山島的等高線圖，等高距是20公尺。甲點位在相鄰的兩條等高線之間：靠海的一條是640公尺，靠山頂的一條是660公尺，兩條線之間沒有其他等高線。甲點的海拔不可能是下列哪一個？'
+        options: ['663公尺', '642公尺', '651公尺', '658公尺']
+        hint: '兩條相鄰的等高線之間沒有別的線，那裡的海拔可以超出這兩條線的範圍嗎？'
+        explain: '兩條等高線之間沒有其他等高線，甲點的海拔一定高於640公尺、低於660公尺。663公尺高於660公尺：如果甲點有這麼高，從640公尺的線走到甲點，途中就會越過660公尺的等高線，兩條線之間就不會是空的。所以不可能的是663公尺。642、651、658公尺都在640到660公尺之間，都可能是甲點的海拔。'
+      en:
+        stem: 'In an illustrative case, a contour map of a volcanic island has a contour interval of 20 m. Point A lies between two neighbouring contours: the one towards the sea is 640 m and the one towards the summit is 660 m, with no other contour between them. Which of these cannot be the elevation of A?'
+        options: ['663 m', '642 m', '651 m', '658 m']
+        hint: 'With no other contour between two neighbouring ones, can the elevation there go outside the range of those two lines?'
+        explain: 'With no other contour between the two lines, A must be above 640 m and below 660 m. 663 m is above 660 m: if A were that high, walking from the 640 m line to A would cross the 660 m contour, so the space between the two lines would not be empty. So 663 m is impossible. 642 m, 651 m and 658 m all lie between 640 m and 660 m, so each could be A''s elevation.'
+    answer: 0
+
+  - id: q4@1
+    type: mixed
+    origin: original
+    codes: []
+    verify: m_geography_s116_geo_map_items:gm_legend_classes
+    text:
+      zh-tw:
+        stem: '示意數據：某海灣沿岸有五個漁港，一年的漁獲量（千公噸）是甲4、乙13、丙27、丁8、戊19。(1) 設計一個分成三級的等級符號圖例：每一級寫出範圍和單位，三個圓由小到大；(2) 依你的圖例，寫出每個漁港該畫哪一級的圓。（非選擇題，4分）'
+        explain: '設計圖例時先檢查兩件事：每個數值都落得進某一級，而且只落進一級。用「以上」「未滿」寫界線，界線上的數值就只屬於一級；三個圓由小到大，符號的大小才和數量的多寡一致。'
+      en:
+        stem: 'Illustrative data: five fishing ports around a bay land these yearly catches (thousand tonnes): A 4, B 13, C 27, D 8, E 19. (1) Design a three-class legend for a graduated-symbol map: give each class its range and unit, with three circles from small to large. (2) Using your legend, state which class of circle each port gets. (Written item, 4 points.)'
+        explain: 'When designing a legend, check two things first: every value fits into some class, and into only one. Writing the class limits as "or more" and "under" puts a value on a limit into one class only; circles that grow from small to large make symbol size match the amount.'
+    rubric:
+      criteria:
+        - id: cover
+          points: 1
+          text:
+            zh-tw: '三級的範圍包含4到27的所有數值，沒有任何漁港放不進去。'
+            en: 'The three classes together cover every value from 4 to 27, so no port is left out.'
+        - id: no-overlap
+          points: 1
+          text:
+            zh-tw: '各級的界線用「以上」「未滿」寫清楚，沒有一個數值同時屬於兩級。'
+            en: 'The class limits are written clearly with "or more" and "under", so no value belongs to two classes.'
+        - id: sizes
+          points: 1
+          text:
+            zh-tw: '三個圓由小到大對應數量由少到多，圖例寫出單位（千公噸）。'
+            en: 'The three circles grow from small to large as the amounts grow, and the legend states the unit (thousand tonnes).'
+        - id: classify
+          points: 1
+          text:
+            zh-tw: '五個漁港的分級都和自己設計的圖例一致。'
+            en: 'All five ports are classed consistently with your own legend.'
+    model:
+      zh-tw: '(1) 圖例（單位：千公噸）：小圓，未滿10；中圓，10以上未滿20；大圓，20以上。(2) 小圓：甲（4）、丁（8）；中圓：乙（13）、戊（19）；大圓：丙（27）。（其他分法，只要包含所有數值、沒有重疊，也符合要求。）'
+      en: '(1) Legend (unit: thousand tonnes): small circle, under 10; medium circle, 10 or more but under 20; large circle, 20 or more. (2) Small circle: A (4), D (8); medium circle: B (13), E (19); large circle: C (27). (Other class limits also meet the task, as long as they cover every value without overlapping.)'
+
+  - id: q5@1
+    type: mixed
+    origin: original
+    codes: []
+    verify: m_geography_s116_geo_map_items:gm_beach_line_graph
+    text:
+      zh-tw:
+        stem: '示意數據：某沙灘的寬度在第0、3、4、9年分別是60、54、50、35公尺。(1) 在紙上畫出折線圖，橫軸是年、縱軸是沙灘寬度；(2) 哪一段期間，沙灘平均每年變窄得最快？寫出計算過程。（非選擇題，4分）'
+        explain: '四個年份的間隔不相等：0到3差3年，3到4差1年，4到9差5年。刻度要照數值畫，三段的寬度比是3:1:5。如果一格一個年份等距排開，第4到第9年少了15公尺，看起來最陡，其實每年只變窄3公尺。比較快慢，要把每一段的變化除以它的年數。'
+      en:
+        stem: 'Illustrative data: a beach is 60, 54, 50 and 35 metres wide in years 0, 3, 4 and 9. (1) Draw a line graph on paper, with years on the horizontal axis and the beach''s width on the vertical axis. (2) In which period did the beach narrow fastest per year, on average? Show your working. (Written item, 4 points.)'
+        explain: 'The four years are not evenly spaced: 0 to 3 is 3 years, 3 to 4 is 1 year and 4 to 9 is 5 years. Ticks follow the values, so the three periods take widths in the ratio 3:1:5. Spacing the years one per step would make years 4 to 9, which lose 15 m, look steepest, though they narrow by only 3 m a year. To compare rates, divide each period''s change by its number of years.'
+    rubric:
+      criteria:
+        - id: axes
+          points: 1
+          text:
+            zh-tw: '兩條座標軸都寫上名稱和單位：橫軸「年」，縱軸「沙灘寬度（公尺）」。'
+            en: 'Both axes carry a name and a unit: "year" across, "beach width (m)" up.'
+        - id: scale
+          points: 1
+          text:
+            zh-tw: '橫軸刻度照數值畫：第0到3、3到4、4到9年三段的寬度比是3:1:5。'
+            en: 'The horizontal ticks follow the values: years 0 to 3, 3 to 4 and 4 to 9 take widths in the ratio 3:1:5.'
+        - id: points
+          points: 1
+          text:
+            zh-tw: '四個點描在正確的位置，相鄰的點用直線連起來。'
+            en: 'The four points are plotted correctly, with neighbouring points joined by straight lines.'
+        - id: rate
+          points: 1
+          text:
+            zh-tw: '算出三段每年平均變窄 $6\div3=2$、$4\div1=4$、$15\div5=3$ 公尺，答第3到第4年最快。'
+            en: 'Works out the three average rates, $6\div3=2$, $4\div1=4$ and $15\div5=3$ m a year, and answers years 3 to 4.'
+    model:
+      zh-tw: '(1) 橫軸「年」刻度0到9，間隔照數值畫；縱軸「沙灘寬度（公尺）」刻度0到60；描出(0, 60)、(3, 54)、(4, 50)、(9, 35)四點，相鄰的點用直線相連。(2) 第0到第3年 $6\div3=2$，第3到第4年 $4\div1=4$，第4到第9年 $15\div5=3$（公尺／年）。第3到第4年變窄得最快，平均每年4公尺。'
+      en: '(1) Horizontal axis "year" with ticks 0 to 9, spaced by value; vertical axis "beach width (m)" with ticks 0 to 60; plot the points (0, 60), (3, 54), (4, 50) and (9, 35) and join neighbouring points with straight lines. (2) Years 0 to 3: $6\div3=2$; years 3 to 4: $4\div1=4$; years 4 to 9: $15\div5=3$ (m per year). Years 3 to 4 narrowed fastest, at 4 m per year.'
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意題：住在衛星市鎮甲的上班族，每天早上到核心都市乙上班。題目要求在地圖上「以一個箭頭表示早上通勤的方向」。下列哪一種作答符合要求？'
+        options: ['從乙指向甲的一個箭頭', '從甲指向乙的一個箭頭', '連接甲乙、兩端都有尖端的一個箭頭', '甲指向乙、乙指向甲的兩個箭頭', '連接甲乙、沒有尖端的一條線']
+        hint: '早上的通勤從哪裡出發、到哪裡去？箭頭的尾端和尖端各代表什麼？'
+        explain: '(2) 正確：早上的通勤從甲出發、到乙上班，箭頭的尾端是起點甲，尖端指向終點乙，而且只畫一個。(1) 錯：方向反了，表示從乙到甲。(3) 錯：兩端都有尖端表示兩個方向都有，沒有說出早上的方向。(4) 錯：題目要一個箭頭，畫兩個不符合規定。(5) 錯：沒有尖端就沒有方向。'
+      en:
+        stem: 'In an illustrative item, office workers who live in satellite town A travel every morning to work in core city B. The item asks you to "show the morning commute with one arrow" on a map. Which answer meets the requirement?'
+        options: ['One arrow from B to A', 'One arrow from A to B', 'One arrow joining A and B with a head at each end', 'Two arrows, one from A to B and one from B to A', 'A line joining A and B with no head']
+        hint: 'Where does the morning commute start, and where does it go? What do the tail and the head of an arrow stand for?'
+        explain: '(2) is correct: the morning commute starts at A and goes to work at B, so the tail sits at the start, A, the head points to the end, B, and there is only one arrow. (1) is wrong: it points the other way, from B to A. (3) is wrong: a head at each end means travel both ways, so it does not show the morning direction. (4) is wrong: the item asks for one arrow, and two do not meet the requirement. (5) is wrong: with no head there is no direction.'
+    answer: 1
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意情境：某港市郊區的工業區裡，十多家機車零件廠和組裝廠聚在一起，彼此就近供應零件，也共用港口和道路。(1) 寫出這種現象對應的產業概念（5字以內）；(2) 以25字以內說明它為什麼能降低成本。（非選擇題，3分）'
+        explain: '先寫精確的概念詞，再寫因果：工廠聚在一起，零件就近供應、基礎設施共用，運費和時間因此減少。只寫「工廠很多」或重述題幹，都沒有說出成本為什麼降低。'
+      en:
+        stem: 'Illustrative case: in an industrial park on the edge of a port city, more than ten motorcycle-parts and assembly plants have gathered together; they supply parts to each other nearby and share the port and roads. (1) Name the industry concept this shows (no more than 5 Chinese characters; in English, a short term). (2) In no more than 25 Chinese characters (one short sentence in English), explain why it lowers costs. (Written item, 3 points.)'
+        explain: 'Write the precise concept word first, then the cause and effect: with the plants close together, parts are supplied nearby and infrastructure is shared, so freight costs and time fall. Writing only "there are many factories", or repeating the stem, does not say why costs fall.'
+    rubric:
+      criteria:
+        - id: concept
+          points: 1
+          text:
+            zh-tw: '(1) 寫出「聚集經濟」，沒有錯字。'
+            en: '(1) Writes "agglomeration economies" (聚集經濟), spelled correctly.'
+        - id: cause
+          points: 1
+          text:
+            zh-tw: '(2) 說出成本降低的原因，例如零件就近供應、共用港口和道路等基礎設施。'
+            en: '(2) Gives the reason costs fall, such as parts supplied nearby or shared infrastructure like the port and roads.'
+        - id: effect
+          points: 1
+          text:
+            zh-tw: '(2) 說出結果（運費、時間或成本減少），而且在25字以內，不是只重述題幹。'
+            en: '(2) States the effect (lower freight costs, less time or lower costs) within the limit, rather than only repeating the stem.'
+    model:
+      zh-tw: '(1) 聚集經濟。(2) 零件就近供應、共用港口道路，運費與時間減少（連標點共21字）。'
+      en: '(1) Agglomeration economies. (2) Parts come from nearby and the port and roads are shared, so freight costs and time fall.'
+
+  - id: q8@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意情境：一座小島因為放牧過度，草地退化，島上能長期養活的羊變少。題目要你「寫出對應的概念並說明原因（20字以內）」。下列哪一個答案最符合「概念詞加因果」的作答原則？'
+        options: ['環境負載力。', '草地退化，島上能養的羊變少。', '環境負載力下降：草地退化，可養的羊變少', '羊太多了，所以羊變少了。']
+        hint: '一個拿得到分的短答要有兩樣東西：精確的概念詞，以及為什麼會這樣。'
+        explain: '(3) 正確：先寫概念詞「環境負載力下降」，再寫原因（草地退化）和結果（可養的羊變少），連標點19字，在20字以內。(1) 錯：只有概念詞，沒有說出原因。(2) 錯：只是重述題幹的情境，沒有寫出概念詞。(4) 錯：沒有概念詞，「羊太多所以變少」也沒有說出中間的原因：是草地退化讓環境能長期維持的數量下降。'
+      en:
+        stem: 'Illustrative case: overgrazing on a small island has degraded the grassland, so the island can support fewer sheep in the long run. The item asks you to "name the concept and give the reason (no more than 20 Chinese characters)". Which answer best follows the "concept word plus cause and effect" principle?'
+        options: ['Carrying capacity.', 'The grass degraded, so the island can feed fewer sheep.', 'Carrying capacity fell: degraded grass feeds fewer sheep', 'There were too many sheep, so there are fewer sheep.']
+        hint: 'A short answer that scores needs two things: a precise concept word, and why it happens.'
+        explain: '(3) is correct: it gives the concept word first ("carrying capacity fell"), then the cause (degraded grass) and the effect (fewer sheep can be fed); its Chinese version, 環境負載力下降：草地退化，可養的羊變少, is 19 characters, within the limit of 20. (1) is wrong: it has the concept word but no reason. (2) is wrong: it only repeats the situation in the stem, with no concept word. (4) is wrong: it has no concept word, and "too many sheep, so fewer sheep" skips the reason in between: the degraded grass lowered the number the environment can support in the long run.'
+    answer: 2

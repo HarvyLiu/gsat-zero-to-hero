@@ -1,0 +1,188 @@
+# Practice items for geography/s116-europe (116 sprint: 地Cf-Ⅴ-1~4: Europe's environment and the growth of
+# civilisation, the Industrial Revolution and overseas expansion, rivalry, cooperation and the EU, and the
+# Western cultural sphere).
+# All original; invented numbers are labelled 示意 / illustrative in the stem, and no item uses real statistics.
+# Settings differ from the worked examples: q1 is a seasonal rainfall table of a Mediterranean station (the
+# chapter's graph compares the monthly temperatures of two stations); q2 asks for the tariff rate at which a
+# food factory switches to a member supplier (the Predict computes a price gap before and after joining); q3 is a colonial port city (the chapter uses a three-box flow diagram); q5 is one new eastern member
+# (the chapter's turn asks where workers go); q6 is ancient sea trade (the chapter's Perspective compares
+# farming under two climates); q7 is a city in a former Southeast Asian colony where European culture mixed with
+# local culture (the chapter's Perspective is a settler city in the Americas).
+# Computed keys (q1, q2) are recomputed by harness/checks/m_geography_s116_europe.py; conceptual keys
+# (q-turn, q-east, q3–q6, and q7's rubric) have an explain that gives the reason for the key and refutes every other option.
+chapter: geography/s116-europe
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [geo:Cf-V-1]
+    text:
+      zh-tw:
+        stem: '在北緯約50°，歐亞大陸的西岸和東岸各有一座海港。1月時，哪一邊比較暖？最主要的原因是什麼？'
+        options: ['西岸較暖：全年吹從大西洋來的西風，外海又有暖流', '東岸較暖：東岸面對太平洋，冬季吹從海上來的風', '兩岸一樣：緯度相同，太陽照射的角度相同', '東岸較暖：冬季東岸受副熱帶高壓籠罩，晴朗溫暖']
+        hint: '中緯度全年吹什麼風？冬季時，歐亞大陸東岸吹的風是從海上來，還是從大陸來？'
+        explain: '中緯度全年吹盛行西風。西岸的西風從大西洋吹來，海水降溫慢，空氣冬季溫和；外海的暖流把低緯度的暖水帶來，讓沿岸更暖。(2) 錯：冬季大陸冷、海洋暖，東岸吹的是從寒冷大陸吹來的季風，不是海風。(3) 錯：緯度相同只代表太陽照射相近，海陸位置、風和洋流不同，氣溫仍然差很多。(4) 錯：副熱帶高壓帶大約在北緯30°附近，冬季還會南移，不會籠罩北緯50°的東岸。'
+      en:
+        stem: 'At about 50°N there is a seaport on the west coast of Eurasia and another on the east coast. In January, which is warmer, and what is the main reason?'
+        options: ['The west coast: westerlies blow from the Atlantic all year, and there is a warm current offshore', 'The east coast: it faces the Pacific, and in winter the wind blows from the sea', 'They are the same: at the same latitude the sun shines at the same angle', 'The east coast: in winter the subtropical high covers it with clear, warm weather']
+        hint: 'What wind blows all year in the mid-latitudes? In winter, does the wind on Eurasia''s east coast come from the sea or from the continent?'
+        explain: 'Prevailing westerlies blow all year in the mid-latitudes. On the west coast they come from the Atlantic, and since the sea cools slowly the air is mild in winter; the warm current offshore brings warm water from low latitudes and warms the coast further. (2) is wrong: in winter the continent is cold and the sea warm, so the east coast gets a monsoon blowing from the cold continent, not a sea wind. (3) is wrong: the same latitude means similar sunshine, but position relative to land and sea, winds and currents still make temperatures very different. (4) is wrong: the subtropical high lies near 30°N and moves south in winter, so it does not cover an east coast at 50°N.'
+    answer: 0
+
+  - id: q-east@1
+    type: single
+    origin: original
+    codes: [geo:Cf-V-3]
+    text:
+      zh-tw:
+        stem: '東歐國家加入歐盟以後，成員之間的商品免關稅，人員也能自由移動。西歐企業需要大量人工的組裝廠，最可能往哪裡移？'
+        options: ['移到東歐的新成員', '集中到西歐的大都市', '留在原地，因為搬遷以後運費一定變高', '移到同盟以外的地區']
+        hint: '組裝廠最在意哪一種成本？加入以後，產品運回西歐還要不要課關稅？'
+        explain: '需要大量人工的組裝廠是勞力導向的工業，最在意工資。東歐的工資和土地成本較低，加入以後產品又能免關稅賣回西歐，所以工廠和資金往東移，這是擴散效應。(2) 錯：西歐大都市的工資和土地成本最高，對組裝廠最不利。(3) 錯：勞力導向的工業，工資的差距比運費重要；而且東歐和西歐相鄰，產品運回西歐也不必課關稅。(4) 錯：移到同盟以外，產品賣回西歐要課關稅，失去單一市場免關稅的好處。'
+      en:
+        stem: 'After Eastern European countries joined the EU, goods moved between members without tariffs, and people could move freely too. Where are Western European firms'' labour-hungry assembly plants most likely to move?'
+        options: ['To the new eastern members', 'Into Western Europe''s big cities', 'Nowhere, because moving always raises transport costs', 'To places outside the union']
+        hint: 'Which cost matters most to an assembly plant? After joining, do products sent back west still pay tariffs?'
+        explain: 'A labour-hungry assembly plant is a labour-oriented industry, and wages matter most to it. Wages and land cost less in Eastern Europe, and after joining the products can be sold back west without tariffs, so factories and capital move east: a spread effect. (2) is wrong: wages and land cost most in Western Europe''s big cities, the worst place for assembly. (3) is wrong: for a labour-oriented industry the wage gap matters more than transport, and Eastern Europe is next to Western Europe, with no tariffs on products sent back. (4) is wrong: outside the union, products sold back west would pay tariffs, losing the single market''s tariff-free trade.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [geo:Cf-V-1]
+    verify: m_geography_s116_europe:eu_seasonal_rain
+    text:
+      zh-tw:
+        stem: '示意數據：歐洲某測站各季的雨量如下表（單位mm）。這個測站的年雨量是多少？夏季（6到8月）的雨量約占全年的幾%？它最可能屬於哪一種氣候？$$\begin{array}{c|c}\text{月份}&\text{雨量}\\ \hline \text{12–2}&270\\ \text{3–5}&120\\ \text{6–8}&24\\ \text{9–11}&186\end{array}$$'
+        options: ['600 mm，夏季占4%，溫帶地中海型氣候', '600 mm，夏季占4%，乾燥氣候', '576 mm，夏季占4%，溫帶地中海型氣候', '600 mm，夏季占24%，溫帶海洋性氣候']
+        hint: '先把四季的雨量加起來，再用夏季的雨量除以全年。雨多半下在哪一季？'
+        explain: '年雨量 $270+120+24+186=600$ mm；夏季 $\frac{24}{600}=4\%$。雨集中在冬季（12到2月最多），夏季幾乎無雨：夏乾冬雨，是溫帶地中海型氣候。(2) 錯：乾燥氣候全年少雨，這裡一年有600 mm，只是集中在冬季，要看完全年。(3) 錯：576 mm是把夏季的24 mm減掉了，年雨量要把四季都加起來。(4) 錯：24是夏季的雨量（mm），不是百分比；溫帶海洋性氣候全年有雨，不會夏季幾乎無雨。'
+      en:
+        stem: 'Illustrative data: the table gives the rainfall in each season at a station in Europe (in mm). What is its annual rainfall? About what percentage of the year''s rain falls in summer (June to August)? Which climate does it most likely have? $$\begin{array}{c|c}\text{Month}&\text{Rain}\\ \hline \text{12–2}&270\\ \text{3–5}&120\\ \text{6–8}&24\\ \text{9–11}&186\end{array}$$'
+        options: ['600 mm; summer 4%; Mediterranean', '600 mm; summer 4%; arid', '576 mm; summer 4%; Mediterranean', '600 mm; summer 24%; temperate marine']
+        hint: 'Add the four seasons first, then divide the summer rain by the year''s total. In which season does most of the rain fall?'
+        explain: 'The annual rainfall is $270+120+24+186=600$ mm; summer is $\frac{24}{600}=4\%$. The rain is concentrated in winter (most in December to February), and summer is almost dry: dry summers and wet winters, a Mediterranean climate. (2) is wrong: an arid climate has little rain all year, but this station gets 600 mm, only concentrated in winter; judge the whole year. (3) is wrong: 576 mm subtracts the summer''s 24 mm; the annual total adds all four seasons. (4) is wrong: 24 is the summer rain in mm, not a percentage; a temperate marine climate has rain all year, not an almost dry summer.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [geo:Cf-V-3]
+    verify: m_geography_s116_europe:eu_tariff_choice
+    text:
+      zh-tw:
+        stem: '示意數據：某同盟的成員丁國有一家食品工廠，要進口橄欖油。向同盟內的成員戊國買，每公升60元，免關稅；向同盟外的己國買，每公升50元，另加關稅。同盟對己國課的關稅率（占價格的%）要高於多少，工廠向戊國買才比較便宜？'
+        options: ['高於20%', '高於10%', '高於120%', '高於0%，只要課關稅就會改買']
+        hint: '己國的價格要加多少元，才會超過戊國的60元？這些元是己國價格50元的百分之幾？'
+        explain: '己國要比戊國貴，關稅要超過 $60-50=10$ 元；10元是己國價格的 $\frac{10}{50}=20\%$，所以關稅率要高於20%。(2) 錯：10是相差的元數，不是占價格的百分比。(3) 錯：120%是 $\frac{60}{50}$，是戊國價格對己國價格的比，忘了減去原價的100%。(4) 錯：關稅率低於20%時，己國含關稅仍比60元便宜，工廠不會改買。'
+      en:
+        stem: 'Illustrative data: a food factory in country D, a member of a union, imports olive oil. From country E, another member, it costs 60 元 a litre with no tariff; from country F, outside the union, it costs 50 元 a litre plus a tariff. Above what tariff rate (as a % of the price) on F is buying from E cheaper?'
+        options: ['Above 20%', 'Above 10%', 'Above 120%', 'Above 0%: any tariff will do']
+        hint: 'How many 元 must be added to F''s price before it passes E''s 60 元? What percentage of F''s price of 50 元 is that?'
+        explain: 'For F to cost more than E, the tariff must exceed $60-50=10$ 元, and 10 元 is $\frac{10}{50}=20\%$ of F''s price, so the rate must be above 20%. (2) is wrong: 10 is the gap in 元, not a percentage of the price. (3) is wrong: 120% is $\frac{60}{50}$, E''s price as a ratio of F''s, without taking away the original 100%. (4) is wrong: at any rate below 20%, F with its tariff still costs less than 60 元, so the factory does not switch.'
+    answer: 0
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [geo:Cf-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：工業革命以後，某殖民地的一座港口城市迅速成長。下列哪一項最可能是它成長的主要原因？'
+        options: ['把內陸生產的棉花、橡膠等原料集中裝船運往歐洲，並進口歐洲的工業製品', '在當地大量興建工廠，把工業製品出口到歐洲', '歐洲把工業原料運到這個港口，由殖民地加工成製品後留在當地使用', '港口附近的居民大量移往歐洲，城市因此成為移民的出發地而成長']
+        hint: '殖民地在歐洲工業國家的分工裡，扮演什麼角色？原料和製品各往哪個方向走？'
+        explain: '工業革命後，殖民地被安排成歐洲工廠的原料產地和工業製品的市場：原料從內陸集中到港口裝船運往歐洲，製品再從歐洲運進來，港口城市因此成長。(2) 錯：工廠主要在歐洲，殖民地出口的是原料，不是工業製品。(3) 錯：方向反了，原料是從殖民地運往歐洲。(4) 錯：這個時期的移民主要由歐洲移往美洲和大洋洲，不是殖民地居民大量移往歐洲。'
+      en:
+        stem: 'Illustrative scenario: after the Industrial Revolution, a port city in a colony grew fast. Which is most likely the main reason?'
+        options: ['It gathered raw materials such as cotton and rubber from the interior and shipped them to Europe, and imported Europe''s manufactured goods', 'Many factories were built there, exporting manufactured goods to Europe', 'Europe shipped industrial raw materials to the port, where the colony made them into goods for local use', 'Many local people emigrated to Europe, so the city grew as a starting point for migrants']
+        hint: 'What role did colonies play in the division of labour of Europe''s industrial countries? Which way did raw materials and goods each travel?'
+        explain: 'After the Industrial Revolution, colonies were cast as suppliers of raw materials to Europe''s factories and markets for manufactured goods: raw materials were gathered from the interior at the port and shipped to Europe, goods came back from Europe, and the port city grew. (2) is wrong: the factories were mainly in Europe, and the colonies exported raw materials, not manufactured goods. (3) is wrong: that is the reverse; raw materials went from the colonies to Europe. (4) is wrong: migration in this period went mainly from Europe to the Americas and Oceania, not from colonies to Europe.'
+    answer: 0
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [geo:Cf-V-4]
+    text:
+      zh-tw:
+        stem: '關於西方文化圈，下列敘述哪些正確？（多選）'
+        options: ['天主教的核心地區在歐洲南部的地中海沿岸', '東正教主要分布在歐洲的西北部', '西方文化圈以希臘、羅馬的古典文明和基督宗教為基礎', '美洲、澳洲與紐西蘭也屬於西方文化圈，因為歐洲移民在那裡成為多數人口', '歐洲各地的語言都屬於拉丁語系，所以都使用拉丁字母']
+        hint: '把三個教派對到歐洲的南部、北部和東部；再想一想，西方文化圈為什麼不只在歐洲。'
+        explain: '(1) 天主教的核心在南部與中部，就在地中海沿岸。(3) 西方文化圈的兩個基礎是希臘、羅馬的古典文明與基督宗教。(4) 歐洲移民在美洲、澳洲與紐西蘭成為多數人口，基督宗教和歐洲語言成為主流。(2) 錯：西北部以新教為主，東正教在東部與東南部。(5) 錯：拉丁語系主要在南部，北部與西北部多是日耳曼語系，東部多是斯拉夫語系；東部有些地區用西里爾字母。答案是 (1)(3)(4)。'
+      en:
+        stem: 'Which of these statements about the Western cultural sphere are correct? (multiple answers)'
+        options: ['The core of Catholicism is on the Mediterranean coast of southern Europe', 'Orthodoxy is found mainly in north-western Europe', 'The Western cultural sphere rests on the classical civilisations of Greece and Rome and on Christianity', 'The Americas, Australia and New Zealand also belong to the Western cultural sphere, because European migrants became most of the population there', 'All of Europe''s languages are Romance languages, so they all use the Latin alphabet']
+        hint: 'Match the three branches to Europe''s south, north and east; then think about why the Western cultural sphere is not only in Europe.'
+        explain: '(1) The core of Catholicism is in the south and centre, on the Mediterranean coast. (3) The two foundations of the Western cultural sphere are the classical civilisations of Greece and Rome and Christianity. (4) European migrants became most of the population in the Americas, Australia and New Zealand, and Christianity and European languages became the mainstream. (2) is wrong: the north-west is mainly Protestant; Orthodoxy is in the east and south-east. (5) is wrong: Romance languages are mainly in the south, the north and north-west mostly speak Germanic languages and the east mostly Slavic ones, and some areas in the east use Cyrillic. The answer is (1)(3)(4).'
+    answer: [0, 2, 3]
+
+  - id: q5@1
+    type: multi
+    origin: original
+    codes: [geo:Cf-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：東歐的庚國加入一個像歐盟這樣有單一市場的同盟。下列關於加入以後的敘述，哪些合理？（多選）'
+        options: ['西歐成員的企業到庚國設組裝廠，帶來就業機會', '庚國的年輕勞工移往工資較高的西歐成員，庚國的勞動力減少', '庚國的產品賣到其他成員，仍要課很高的關稅', '加入以後，庚國的工資立刻和西歐相同，所以不會有工廠移入', '庚國的工廠向其他成員買原料免關稅，進口原料的成本降低']
+        hint: '單一市場讓商品、勞工和資金都能自由流動。工廠和勞工各往哪一邊走？'
+        explain: '(1) 庚國工資較低，產品又能免關稅賣回西歐，企業到這裡設組裝廠，這是擴散效應。(2) 勞工可以自由移動，年輕勞工被西歐較高的工資吸引，這是反吸效應。(5) 成員之間免關稅，向其他成員買原料的成本降低。(3) 錯：單一市場的成員之間不課關稅。(4) 錯：加入不會讓工資立刻相同；正因為工資有差距，工廠才會往東移。答案是 (1)(2)(5)。'
+      en:
+        stem: 'Illustrative scenario: country G in Eastern Europe joins a union with a single market like the EU. Which of these statements about the time after it joins are reasonable? (multiple answers)'
+        options: ['Firms from western members set up assembly plants in G, bringing jobs', 'Young workers from G move to higher-wage western members, and G''s workforce shrinks', 'G''s products still pay high tariffs when sold to other members', 'Once G joins, its wages instantly equal Western Europe''s, so no factories move in', 'G''s factories buy raw materials from other members free of tariffs, lowering their import costs']
+        hint: 'A single market lets goods, workers and capital all move freely. Which way do factories and workers each go?'
+        explain: '(1) Wages in G are lower and its products can return west tariff-free, so firms set up assembly plants there: a spread effect. (2) Workers can move freely, and young workers are drawn by higher Western wages: a backwash effect. (5) Members charge each other no tariffs, so raw materials bought from other members cost less. (3) is wrong: members of a single market charge each other no tariffs. (4) is wrong: joining does not equalise wages at once; it is the wage gap that makes factories move east. The answer is (1)(2)(5).'
+    answer: [0, 1, 4]
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [geo:Cf-V-1]
+    text:
+      zh-tw:
+        stem: '古代地中海沿岸的海上貿易很早就興盛。下列哪一項自然條件最有利於這種貿易？'
+        options: ['地中海是被陸地環繞的內海，半島和島嶼多，港口之間的航程短', '地中海沿岸全年多雨，河川水量大，船可以由河川直通大西洋', '地中海沿岸全年吹從大西洋來的西風，夏季也有充足的雨', '地中海的北岸是一大片完全沒有山地的平原，方便修築道路']
+        hint: '海上貿易需要什麼？地中海被什麼圍繞？沿岸有哪些半島和島嶼？'
+        explain: '地中海被陸地環繞，半島和島嶼很多，港口之間的航程短，船可以沿著海岸一站一站地航行，有利於貿易和交流。(2) 錯：地中海沿岸夏乾冬雨，不是全年多雨；而且地中海本身就和大西洋相通，貿易靠的是海，不是河川。(3) 錯：夏季副熱帶高壓北移，沿岸乾熱少雨，只有冬季落入西風帶才有雨。(4) 錯：北岸有阿爾卑斯山等山地，而且這一項說的是陸路，不是海上貿易的條件。'
+      en:
+        stem: 'Sea trade flourished early on the ancient Mediterranean coast. Which natural condition favoured it most?'
+        options: ['The Mediterranean is an inland sea surrounded by land, with many peninsulas and islands, so voyages between ports are short', 'The Mediterranean coast has rain all year and large rivers, so ships could sail by river straight to the Atlantic', 'The Mediterranean coast gets westerlies from the Atlantic all year and plenty of rain in summer too', 'The northern shore is one wide plain with no uplands at all, which made road building easy']
+        hint: 'What does sea trade need? What surrounds the Mediterranean, and what peninsulas and islands lie along it?'
+        explain: 'Land surrounds the Mediterranean, and it has many peninsulas and islands, so ports are close together and ships could sail from stop to stop along the coast, which favoured trade and exchange. (2) is wrong: the coast has dry summers and wet winters, not rain all year, and the Mediterranean itself opens to the Atlantic, so trade went by sea, not by river. (3) is wrong: in summer the subtropical high moves north and the coast is hot and dry; it gets rain only in winter, inside the westerlies. (4) is wrong: the northern shore has uplands such as the Alps, and this option is about land routes, not a condition for sea trade.'
+    answer: 0
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [geo:Cf-V-2, geo:Cf-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：東南亞一座曾是歐洲殖民地的城市，舊市區有一座殖民時期建的新教教堂。可是城裡多數居民日常說當地的語言，市場和宗教場所也保有當地的傳統。(1) 這座新教教堂，指向歐洲哪一部分的文化？說明理由（20字內）。(2) 美洲有許多城市，多數人口說歐洲的語言。說明這座城市的歐洲文化為什麼沒有成為唯一的主流（30字內）。（非選擇題，4分）'
+        explain: '(1) 新教的核心在歐洲的北部與西北部，所以教堂指向歐洲西北部的文化。(2) 要寫出兩種地方的差別：這裡是殖民地，歐洲人只是少數的統治者，歐洲文化和當地文化接觸、混合，當地的語言和傳統保留下來；美洲則是歐洲移民成為多數人口，他們的語言和宗教才成為主流。只寫「受西方影響比較少」而沒有寫出殖民地和移民社會的差別，(2) 不能得分。'
+      en:
+        stem: 'Illustrative scenario: a city in Southeast Asia that was once a European colony has a Protestant church from colonial times in its old quarter. Yet most residents speak a local language every day, and the markets and places of worship keep local traditions. (1) Which part of Europe does this Protestant church point to? Give the reason (in 20 Chinese characters or fewer). (2) Many cities in the Americas have a majority that speaks a European language. Explain why European culture did not become the only mainstream in this city (in 30 Chinese characters or fewer). (Written item, 4 points.)'
+        explain: '(1) The core of Protestantism is in northern and north-western Europe, so the church points to the culture of north-western Europe. (2) Give the difference between the two kinds of place: this was a colony where Europeans were a ruling minority, so European culture met and mixed with local culture, and the local language and traditions survived; in the Americas, European migrants became most of the population, and so their language and religion became the mainstream. Writing only "less Western influence", without the difference between a colony and a migrant society, earns no points for (2).'
+    rubric:
+      criteria:
+        - id: church-clue
+          points: 1
+          text:
+            zh-tw: '(1) 說出新教教堂指向歐洲西北部（新教的核心在北部與西北部）。'
+            en: '(1) Says the Protestant church points to north-western Europe (the core of Protestantism is in the north and north-west).'
+        - id: colony-minority
+          points: 1
+          text:
+            zh-tw: '(2) 說出這裡是殖民地，歐洲人是少數，沒有成為多數人口。'
+            en: '(2) Says this was a colony where Europeans were a minority, not most of the population.'
+        - id: contact-mixing
+          points: 1
+          text:
+            zh-tw: '(2) 說出歐洲文化和當地文化接觸、混合，當地的語言和傳統保留下來。'
+            en: '(2) Says European culture met and mixed with local culture, and the local language and traditions survived.'
+        - id: americas-contrast
+          points: 1
+          text:
+            zh-tw: '(2) 和美洲對照：美洲是歐洲移民成為多數人口（所以他們的語言和宗教成為主流）。'
+            en: '(2) Contrasts the Americas: there European migrants became most of the population (so their language and religion became the mainstream).'
+    model:
+      zh-tw: '(1) 新教的核心在歐洲西北部。(2) 殖民地的歐洲人是少數，文化和當地混合；美洲的移民則成為多數。'
+      en: '(1) The core of Protestantism is in north-western Europe. (2) In the colony Europeans were a minority and cultures mixed; in the Americas the migrants became the majority.'
