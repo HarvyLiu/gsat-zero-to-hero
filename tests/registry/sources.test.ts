@@ -10,9 +10,18 @@ import { buildRegistry, LICENCES, registryProblems, REGISTRY_DATA, SOURCES, type
 
 const RESEARCH = fileURLToPath(new URL('../../research/verified-2026-11-15.json', import.meta.url));
 
-/** Every string value in the frozen research, joined, so a URL can be looked up as a substring. */
+/**
+ * Owner-approved addenda to the frozen research: official pages fetched later, one dated file each.
+ * Their URLs count as traced, and their sources may carry the addendum's own access date.
+ */
+const ADDENDA: Record<string, string> = {
+  '2026-12-02': fileURLToPath(new URL('../../research/civics-statutes-2026-12-02.md', import.meta.url)),
+};
+const addendumText = (date: string): string => readFileSync(ADDENDA[date], 'utf8');
+
+/** Every string value in the frozen research (plus the addenda), joined, so a URL can be looked up as a substring. */
 function researchText(): string {
-  const parts: string[] = [];
+  const parts: string[] = Object.keys(ADDENDA).map(addendumText);
   const walk = (v: unknown) => {
     if (typeof v === 'string') parts.push(v);
     else if (Array.isArray(v)) v.forEach(walk);
@@ -87,7 +96,9 @@ describe('sources.json', () => {
   });
 
   it('stamps every source with a real access date no later than the research freeze', () => {
-    const bad = [...SOURCES.values()].filter((s) => Number.isNaN(Date.parse(s.accessed)) || s.accessed > '2026-11-15').map((s) => s.id);
+    // a later access date is allowed only for a URL that the addendum of that date records
+    const late = (s: { url: string; accessed: string }) => s.accessed > '2026-11-15' && !(s.accessed in ADDENDA && addendumText(s.accessed).includes(s.url));
+    const bad = [...SOURCES.values()].filter((s) => Number.isNaN(Date.parse(s.accessed)) || late(s)).map((s) => s.id);
     expect(bad).toEqual([]);
   });
 

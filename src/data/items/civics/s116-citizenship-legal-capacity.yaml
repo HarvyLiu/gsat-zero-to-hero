@@ -1,0 +1,187 @@
+# Practice items for civics/s116-citizenship-legal-capacity (116 sprint: 公Aa-Ⅴ-1, Aa-Ⅴ-2, Ab-Ⅴ-1, Ab-Ⅴ-2:
+# how citizenship spread to a universal status, how civic rights developed in Taiwan, legal capacity versus
+# the capacity to make juridical acts, juridical persons, and the legal capacity of tribes and indigenous peoples).
+# All original. Statute wording follows research/civics-statutes-2026-12-02.md and the research slice; ages and
+# thresholds that change with the law are stated in the stem as given or are taught with <Fact> in the chapter.
+# Settings differ from the worked examples: q1's religious office rule is new (the figure's country A widens by
+# land, sex and race); q2 sorts four age rules by where they are written (the StudentAsks explains only adulthood
+# against the voting age); q3 judges four imagined results against the bar for an illustrative 16-million
+# electorate, incl. yes above half of the votes cast but not of the electorate, and yes at exactly half (the
+# chapter reads the one real 2022 result against its bar); q4 tests statements (the TryIt follows one girl at three ages);
+# q5 is a hiking association (the figure and Perspective are a company and its shareholders); q6 tests statements
+# on collective rights (the Perspective is a filmed ceremony); q7 is a donation and a repair contract for a
+# tribe's meeting hall.
+# Computed keys (q-referendum, q3) are recomputed by harness/checks/m_civics_s116_citizenship_legal_capacity.py;
+# conceptual keys (q-turn, q1, q2, q4, q5, q6) have an explain that refutes every other option; q7 is a written
+# item with a rubric self-check.
+chapter: civics/s116-citizenship-legal-capacity
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Ab-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：阿嬤要把一間房子過戶給剛出生三天的孫女小禾。小禾可以成為這間房子的所有權人嗎？'
+        options: ['可以，人出生就有權利能力，年紀小不影響能不能擁有權利', '不可以，要成年才能擁有房子', '不可以，要滿七歲才能擁有財產', '可以，但要等她成年以後，房子才算是她的']
+        hint: '「能不能擁有一樣東西」和「能不能自己去辦買賣、簽約」，是不是同一個問題？'
+        explain: '民法第6條：人之權利能力，始於出生，終於死亡。權利能力是當權利主人的資格，人人一出生就有，所以小禾現在就可以是所有權人，是 (1)。(2) 錯：成年是行為能力的門檻，決定能不能自己處理，不決定能不能擁有。(3) 錯：七歲是民法第13條區分無行為能力與限制行為能力的界線，和能不能擁有財產無關。(4) 錯：房子現在就是她的；要等年紀的，是她自己處理房子的能力。'
+      en:
+        stem: 'Illustrative scenario: a grandmother wants to transfer a flat to her granddaughter Hé, who is three days old. Can Hé become the owner of the flat?'
+        options: ['Yes: a person has legal capacity from birth, and being young does not affect whether you can hold rights', 'No: you must be an adult to own a flat', 'No: you must be seven to own property', 'Yes, but the flat only counts as hers once she is an adult']
+        hint: 'Are "can you own something?" and "can you buy, sell or sign a contract yourself?" the same question?'
+        explain: 'Civil Code Art. 6: a person''s legal capacity begins at birth and ends at death. Legal capacity is the standing to hold rights, and everyone has it from birth, so Hé can be the owner now: the answer is (1). (2) is wrong: adulthood is the line for the capacity to make juridical acts, which decides whether you can act yourself, not whether you can own. (3) is wrong: seven is where Civil Code Art. 13 divides no capacity to make juridical acts from limited capacity; it has nothing to do with owning property. (4) is wrong: the flat is hers now; what waits for age is her power to handle it herself.'
+    answer: 0
+
+  - id: q-referendum@1
+    type: single
+    origin: original
+    codes: [civ:Aa-V-2]
+    verify: m_civics_s116_citizenship_legal_capacity:cl_referendum
+    text:
+      zh-tw:
+        stem: '2022年舉行過一次修憲複決，要降低選舉權年齡。依報導者報導的約數：同意票約564.7萬，不同意票約501.6萬，選舉人總額約1924萬。同意票比不同意票多，選舉權年齡卻沒有改，原因是什麼？'
+        options: ['修憲要有效同意票超過選舉人總額的一半，約564.7萬沒有超過約962萬', '同意票沒有達到選舉人總額的四分之一', '同意票沒有多於不同意票', '修憲只要立法院通過，複決的結果只是參考']
+        hint: '修憲的最後一關，同意票是和不同意票比，還是和全體選舉人比？'
+        explain: '增修條文第12條：修憲案經公告半年後，由自由地區選舉人投票複決，有效同意票過選舉人總額之半數，即通過。$1924\div2=962$ 萬，同意票約564.7萬沒有超過，所以沒有通過，是 (1)。(2) 錯：$1924\div4=481$ 萬，564.7萬已超過四分之一，而且四分之一不是修憲的門檻。(3) 錯：564.7萬多於501.6萬。(4) 錯：修憲案由立法院提出以後，還要經人民投票複決，複決的結果決定通不通過。'
+      en:
+        stem: 'In 2022 a constitutional-amendment referendum tried to lower the voting age. In the approximate figures The Reporter (報導者) reported, there were about 5.647 million yes votes, about 5.016 million no votes, and about 19.24 million eligible voters. Yes outnumbered no, yet the voting age did not change. Why?'
+        options: ['An amendment needs valid yes votes above half of all eligible voters: about 5.647 million is not above about 9.62 million', 'The yes votes did not reach a quarter of all eligible voters', 'The yes votes did not outnumber the no votes', 'An amendment needs only the Legislative Yuan; the referendum result is only advisory']
+        hint: 'At the last step of an amendment, are the yes votes compared with the no votes, or with all eligible voters?'
+        explain: 'Article 12 of the Additional Articles: after half a year''s announcement, an amendment goes to a referendum of the electors of the free area, and passes when valid yes votes exceed half of all eligible voters. $19.24\div2=9.62$ million, and about 5.647 million yes votes did not exceed it, so the amendment failed: the answer is (1). (2) is wrong: $19.24\div4=4.81$ million, and 5.647 million is already above a quarter; besides, a quarter is not the amendment bar. (3) is wrong: 5.647 million is more than 5.016 million. (4) is wrong: once the Legislative Yuan proposes an amendment, it still goes to a referendum of the people, and the referendum decides whether it passes.'
+    answer: 0
+
+  - id: q1@1
+    type: multi
+    origin: original
+    codes: [civ:Aa-V-1]
+    text:
+      zh-tw:
+        stem: '關於公民身分的演變與內涵，下列敘述哪些正確？（多選）'
+        options: ['公民身分曾由特定群體享有，後來逐漸擴張為普遍的身分', '我國憲法第7條規定人民無分男女、宗教、種族、階級、黨派，在法律上一律平等', '平等寫進條文以後，公民權利就自動完全實現，不必再看制度怎麼運作', '公民身分只帶來權利，不帶來義務', '示意情境：某國取消「只有信奉國教的人才能擔任公職」的規定，這是不再以宗教劃分公民權利']
+        hint: '公民身分包括哪兩面？條文寫了平等，和權利真的做得到，是同一件事嗎？'
+        explain: '(1) 是課綱描述的演變方向：由特定群體擴張為普遍身分。(2) 是憲法第7條的內容。(5) 取消以信仰決定能否擔任公職，拿掉的是第7條所列的「宗教」區分。(3) 錯：條文是起點，權利能不能行使還要看制度的配套，課綱因此談公民權的「實踐」。(4) 錯：公民身分是成員所享有的權利和負擔的義務，兩面都有。答案是 (1)(2)(5)。'
+      en:
+        stem: 'Which of these statements about how citizenship evolved and what it means are correct? (multiple answers)'
+        options: ['Citizenship was once held by particular groups and gradually spread to a universal status', 'Article 7 of Taiwan''s Constitution says that the people, irrespective of sex, religion, race, class or party, are equal before the law', 'Once equality is written into the text, civic rights are fully realised automatically, whatever the institutions do', 'Citizenship brings rights but no duties', 'Illustrative scenario: a country scraps its rule that only followers of the state religion may hold office; it no longer divides civic rights by religion']
+        hint: 'What two sides does citizenship have? Is writing equality into the text the same as rights really working?'
+        explain: '(1) is the direction the curriculum describes: from particular groups to a universal status. (2) is what Article 7 says. (5) scrapping a religious test for office removes the "religion" distinction in Article 7. (3) is wrong: the text is a starting point, and whether rights can be used depends on the institutions that support them, which is why the curriculum speaks of putting civic rights into practice. (4) is wrong: citizenship is the rights a member enjoys and the duties a member bears, both sides. The answer is (1)(2)(5).'
+    answer: [0, 1, 4]
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [civ:Aa-V-2]
+    text:
+      zh-tw:
+        stem: '依現行規定，下列哪一項改變，必須經過修憲程序（包括人民投票複決）才能做到？'
+        options: ['改變選舉權的年齡', '改變成年的年齡', '改變公民投票權的年齡', '改變民法中無行為能力的年齡界線']
+        hint: '先找出每一條年齡線寫在哪裡：憲法，還是一般的法律？'
+        explain: '選舉權年齡寫在憲法第130條，要改就得修憲，依增修條文第12條走到人民投票複決，是 (1)。(2) 錯：成年年齡寫在民法第12條，修改法律即可，不必修憲。(3) 錯：公民投票權年齡寫在公民投票法第7條，也是法律。(4) 錯：無行為能力的界線寫在民法第13條，同樣是法律。'
+      en:
+        stem: 'Under current rules, which of these changes can be made only through the amendment procedure, including a referendum of the people?'
+        options: ['Changing the voting age for elections', 'Changing the age of majority', 'Changing the referendum voting age', 'Changing the Civil Code''s age line for no capacity to make juridical acts']
+        hint: 'First find where each age line is written: in the Constitution, or in an ordinary law?'
+        explain: 'The voting age is written in Constitution Art. 130, so changing it means amending the Constitution, through Article 12 of the Additional Articles and a referendum of the people: the answer is (1). (2) is wrong: the age of majority is in Civil Code Art. 12, so amending a law is enough. (3) is wrong: the referendum age is in Referendum Act Art. 7, also a law. (4) is wrong: the line for no capacity to make juridical acts is in Civil Code Art. 13, again a law.'
+    answer: 0
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [civ:Aa-V-2]
+    verify: m_civics_s116_citizenship_legal_capacity:cl_amendment_bar
+    text:
+      zh-tw:
+        stem: '示意數據：選舉人總額為1600萬人（題目給定），依憲法增修條文第12條舉行修憲複決。下列四次假想的結果中，哪一次修憲案會通過？'
+        options: ['甲：同意820萬，不同意300萬', '乙：同意700萬，不同意100萬', '丙：同意800萬，不同意780萬', '丁：同意500萬，不同意400萬']
+        hint: '先算出門檻：同意票要超過多少？「過半數」包不包括剛好一半？'
+        explain: '增修條文第12條：有效同意票過選舉人總額之半數，即通過。$1600\div2=800$ 萬，同意票要超過800萬；只有甲的820萬超過，是 (1)。(2) 錯：乙的同意票占投出票數的八成以上，但700萬沒有超過選舉人總額的一半；門檻和投票的人數無關。(3) 錯：丙的同意票剛好800萬，「過半數」要超過一半，剛好一半不夠。(4) 錯：丁的同意票多於不同意票，但500萬遠不到800萬。'
+      en:
+        stem: 'Illustrative data: there are 16 million eligible voters in all (given), and an amendment goes to a referendum under Article 12 of the Additional Articles. In which of these four imagined results does the amendment pass?'
+        options: ['A: 8.2m yes, 3m no', 'B: 7m yes, 1m no', 'C: 8m yes, 7.8m no', 'D: 5m yes, 4m no']
+        hint: 'Find the bar first: how many yes votes must be exceeded? Does "more than half" include exactly half?'
+        explain: 'Article 12 of the Additional Articles: the amendment passes when valid yes votes exceed half of all eligible voters. $16\div2=8$ million, so yes votes must exceed 8 million; only A''s 8.2 million does: the answer is (1). (2) is wrong: B''s yes votes are over 80% of the votes cast, but 7 million is not above half of all eligible voters; the bar does not depend on how many vote. (3) is wrong: C has exactly 8 million yes votes, and "more than half" means above half, so exactly half is not enough. (4) is wrong: D''s yes votes outnumber the no votes, but 5 million is far below 8 million.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [civ:Ab-V-1]
+    text:
+      zh-tw:
+        stem: '關於權利能力與行為能力，下列敘述何者正確？'
+        options: ['權利能力始於出生、終於死亡，人人平等', '未滿七歲的人沒有權利能力', '成年以後，一個人的權利能力才完整', '權利能力和行為能力一樣，都依年齡分級']
+        hint: '哪一種能力回答「能不能當權利的主人」，哪一種回答「能不能自己處理」？'
+        explain: '民法第6條：人之權利能力，始於出生，終於死亡；它回答能不能當權利的主體，人人平等，是 (1)。(2) 錯：未滿七歲是無行為能力（民法第13條），權利能力出生就有。(3) 錯：成年改變的是行為能力，權利能力從出生起就一樣完整。(4) 錯：依年齡分級的只有行為能力；權利能力若分等，就違反在法律上一律平等。'
+      en:
+        stem: 'Which statement about legal capacity and the capacity to make juridical acts is correct?'
+        options: ['Legal capacity begins at birth, ends at death, and is equal for everyone', 'A person under seven has no legal capacity', 'A person''s legal capacity is complete only from adulthood', 'Legal capacity, like the capacity to make juridical acts, is graded by age']
+        hint: 'Which capacity answers "can you be the holder of a right?", and which answers "can you act on it yourself?"'
+        explain: 'Civil Code Art. 6: a person''s legal capacity begins at birth and ends at death; it answers whether you are a holder of rights, and it is equal for everyone: the answer is (1). (2) is wrong: under seven means no capacity to make juridical acts (Civil Code Art. 13); legal capacity comes at birth. (3) is wrong: adulthood changes the capacity to make juridical acts; legal capacity is complete from birth. (4) is wrong: only the capacity to make juridical acts is graded by age; grading legal capacity would break equality before the law.'
+    answer: 0
+
+  - id: q5@1
+    type: multi
+    origin: original
+    codes: [civ:Ab-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：某登山協會已依法登記為法人。下列敘述哪些正確？（多選）'
+        options: ['協會可以用自己的名義買下山屋、簽訂契約', '十年後會員全部換過一輪，協會仍然存在，原本的契約仍由協會負責', '協會可以用自己的名義投票選總統', '在法令限制內，協會有享受權利、負擔義務的能力', '登記在協會名下的山屋，屬於當時每一位會員各自所有']
+        hint: '法人和成員是不是同一個「人」？民法第26條的但書排除了什麼？'
+        explain: '(1) 法人以自己的名義享受權利、負擔義務，可以買屋、簽約。(2) 法人和成員是不同的「人」，成員換了，法人還是同一個，契約仍由它負責。(4) 是民法第26條的內容。(3) 錯：選舉權依憲法第130條以年齡為條件，給的是國民，屬於專屬於自然人的權利，法人沒有。(5) 錯：登記在法人名下的財產是法人的，不是個別成員的。答案是 (1)(2)(4)。'
+      en:
+        stem: 'Illustrative scenario: a hiking association has been registered as a juridical person. Which of these statements are correct? (multiple answers)'
+        options: ['The association can buy a mountain hut and sign contracts in its own name', 'Ten years on, every member has been replaced, yet the association still exists and is still bound by its earlier contracts', 'The association can vote for the President in its own name', 'Within the limits of laws and regulations, the association can enjoy rights and bear duties', 'The hut registered in the association''s name belongs to each member of the time, each owning a part']
+        hint: 'Are the juridical person and its members the same "person"? What does the second sentence of Civil Code Art. 26 exclude?'
+        explain: '(1) A juridical person enjoys rights and bears duties in its own name, so it can buy a hut and sign contracts. (2) The juridical person and its members are different "persons"; when the members change, the juridical person is the same, and its contracts still bind it. (4) is what Civil Code Art. 26 says. (3) is wrong: the vote is set by age in Constitution Art. 130 and given to citizens; it belongs exclusively to natural persons, so a juridical person has none. (5) is wrong: property registered in the juridical person''s name belongs to it, not to individual members. The answer is (1)(2)(4).'
+    answer: [0, 1, 3]
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [civ:Ab-V-2]
+    text:
+      zh-tw:
+        stem: '關於部落與原住民族的權利能力，下列敘述何者正確？'
+        options: ['族語、文化與部落的公共事務屬於整個群體，群體本身要被承認為權利主體，才能主張和管理這些權利', '族人個人沒有權利能力，所以要由部落代替族人擁有權利', '部落成為公法人以後，族人個人就失去權利能力', '部落只要有人居住，不必經過任何程序就是公法人']
+        hint: '每一位族人有沒有權利能力？有些東西屬於個人，有些屬於整個群體嗎？'
+        explain: '族語、文化與部落的公共事務屬於整個群體，任何一位族人都不能替全體決定或放棄，所以群體本身要能當權利主體；增修條文第10條也要求「依民族意願」保障原住民族，是 (1)。(2) 錯：每一位族人都是自然人，出生就有權利能力。(3) 錯：個人與集體的權利能力並存，不互相取代。(4) 錯：原住民族基本法第2-1條規定部落應設部落會議，經中央原住民族主管機關核定者，才是公法人。'
+      en:
+        stem: 'Which statement about the legal capacity of tribes and indigenous peoples is correct?'
+        options: ['Languages, cultures and a tribe''s common affairs belong to the whole group, so the group itself must be recognised as a holder of rights to claim and manage them', 'Individual members have no legal capacity, so the tribe holds rights for them', 'Once a tribe becomes a public juridical person, its members lose their own legal capacity', 'A tribe is a public juridical person as soon as people live there, with no procedure']
+        hint: 'Does each member have legal capacity? Do some things belong to individuals and others to the whole group?'
+        explain: 'Languages, cultures and a tribe''s common affairs belong to the whole group, and no single member can decide or give them up for everyone, so the group itself must be able to hold rights; Article 10 of the Additional Articles also requires the indigenous peoples to be safeguarded "in accordance with the will of the peoples": the answer is (1). (2) is wrong: every member is a natural person with legal capacity from birth. (3) is wrong: individual and collective legal capacity exist side by side and do not replace each other. (4) is wrong: Indigenous Peoples Basic Law Art. 2-1 says a tribe shall set up a tribal assembly, and only a tribe approved by the central competent authority for indigenous peoples is a public juridical person.'
+    answer: 0
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [civ:Ab-V-1, civ:Ab-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：一家企業要捐一筆錢給某部落，用來修繕部落的聚會所，部落也要和工程行簽訂修繕契約。(1) 為什麼這件事需要部落本身具有權利能力，而不是由一位族人以個人名義辦理？(2) 依原住民族基本法，部落要經過哪兩個步驟才成為公法人？（共60字以內）（非選擇題，3分）'
+        explain: '先說聚會所屬於誰：它是部落全體的公共財產與事務，需要一個能代表整體、以自己名義接受捐款和簽約的權利主體。再說個人辦理的問題：用一位族人的名義，捐款和契約就成了他個人的，不能代表全體，他離開或過世也會出問題。最後寫程序：原住民族基本法第2-1條，部落應設部落會議，經中央原住民族主管機關核定者，為公法人；兩步都要寫。'
+      en:
+        stem: 'Illustrative scenario: a firm wants to donate money to a tribe to repair the tribe''s meeting hall, and the tribe also needs to sign a repair contract with a builder. (1) Why does this call for the tribe itself to have legal capacity, rather than one member acting in his own name? (2) Under the Indigenous Peoples Basic Law, what two steps make a tribe a public juridical person? (In 60 Chinese characters, or about 45 English words, in all.) (Written item, 3 points.)'
+        explain: 'First say whose the hall is: it is the whole tribe''s common property and business, so it needs a holder of rights that can speak for the whole and accept the gift and sign the contract in its own name. Then say what goes wrong with one member: in his name, the money and the contract become his own, which cannot stand for everyone, and his leaving or death would cause trouble. Last, the procedure: under Indigenous Peoples Basic Law Art. 2-1, a tribe shall set up a tribal assembly, and a tribe approved by the central competent authority for indigenous peoples is a public juridical person; both steps must be written.'
+    rubric:
+      criteria:
+        - id: whole
+          points: 1
+          text:
+            zh-tw: '寫出聚會所和捐款屬於部落全體（是部落的公共事務），需要能代表整體的權利主體。'
+            en: 'States that the hall and the gift belong to the whole tribe (its common affairs), so a holder of rights that speaks for the whole is needed.'
+        - id: individual
+          points: 1
+          text:
+            zh-tw: '寫出以一位族人個人名義辦理，捐款與契約會歸他個人，不能代表全體（或他離開、過世就會出問題）。'
+            en: 'States that in one member''s name the gift and the contract become his own and cannot stand for everyone (or that his leaving or death causes trouble).'
+        - id: steps
+          points: 1
+          text:
+            zh-tw: '寫出設置部落會議，並經中央原住民族主管機關核定；兩步缺一不給分。'
+            en: 'States that the tribe sets up a tribal assembly and is approved by the central competent authority for indigenous peoples; missing either step earns no point.'
+    model:
+      zh-tw: '聚會所屬部落全體，族人個人名義辦理會變成他個人的，不能代表全體；部落設部落會議，經中央原住民族主管機關核定，成為公法人。'
+      en: 'The hall belongs to the whole tribe; in one member''s name the gift and contract become his own and cannot speak for all. The tribe sets up a tribal assembly and is approved by the central indigenous authority.'

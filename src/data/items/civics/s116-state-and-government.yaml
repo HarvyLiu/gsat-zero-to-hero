@@ -1,0 +1,181 @@
+# Practice items for civics/s116-state-and-government (116 sprint: 公Bd-Ⅴ-1 sovereignty in the constitutional
+# texts, 公Be-Ⅴ-1 democratic systems of government compared with Taiwan's, 公Be-Ⅴ-2 central and local government).
+# All original. Statute wording in stems and explanations is copied from research/civics-statutes-2026-12-02.md.
+# Settings differ from the worked examples: q-turn asks only for the denominator of the amendment decision; the
+# worked count (113 given) is the minimum yes votes for an amendment (3/4 of 3/4); q2 counts signatures and votes
+# for a no-confidence vote in an invented country B with 130 members (1/3 and 1/2 of all members). The TryIt
+# classifies country B from two features; q3 judges general statements about the three systems. The TryIt on
+# Art. 111 sorts two matters by their nature; q5 asks who settles a dispute. q7 (emergency decree) has no worked
+# example. q-territory and q6 are reading questions on the quoted texts, with no position on sovereignty.
+# Computed key (q2) is recomputed by harness/checks/m_civics_s116_state_and_government.py; conceptual keys have
+# an explain that refutes every other option; q7 is a written item with a rubric self-check.
+chapter: civics/s116-state-and-government
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Bd-V-1]
+    text:
+      zh-tw:
+        stem: '依現行的憲法增修條文，修憲案在立法院要過提議、出席、決議三關，每一關都是「四分之幾」。決議那一關的四分之三，是以誰的人數計算？'
+        options: ['出席的立法委員', '全體立法委員', '連署提議修憲的立法委員', '自由地區的選舉人']
+        hint: '決議是在會議上由哪些人表決的？'
+        explain: '增修條文第12條寫「出席委員四分之三之決議」，決議以出席的委員計算，所以是 (1)。(2) 錯：以全體立法委員計算的是提議（四分之一）和出席（四分之三），決議那一關的分母換成出席的委員。(3) 錯：條文沒有以提議的委員為分母。(4) 錯：選舉人總額是最後複決那一步的分母，不是立法院決議的分母。'
+      en:
+        stem: 'Under the current Additional Articles of the Constitution, an amendment must clear three gates in the Legislative Yuan: proposing, attending and deciding, each "so many quarters". At the deciding gate, three quarters of whom?'
+        options: ['The legislators present', 'All legislators', 'The legislators who proposed the amendment', 'The electors in the free area']
+        hint: 'Who votes on the decision at the meeting?'
+        explain: 'Article 12 of the Additional Articles says "three quarters of the legislators present", so the decision counts those present: (1). (2) is wrong: all legislators are the base for proposing (one quarter) and attending (three quarters); at the deciding gate the base changes to those present. (3) is wrong: the article never uses the proposers as a base. (4) is wrong: all electors are the base for the final referendum, not for the Legislative Yuan''s decision.'
+    answer: 0
+
+  - id: q-territory@1
+    type: single
+    origin: original
+    codes: [civ:Bd-V-1]
+    text:
+      zh-tw:
+        stem: '憲法第4條規定，領土「非經國民大會之決議，不得變更之」；增修條文第1條第1項則寫明不適用憲法第4條。依現行的增修條文，要變更領土，最後由誰決定？'
+        options: ['仍由國民大會決議', '由立法院提出領土變更案，公告半年後由自由地區選舉人投票複決', '由總統經行政院會議之決議宣告', '由大法官組成的憲法法庭判決']
+        hint: '增修條文第1條第1項提到哪一個機關「提出」，又由哪一群人「投票複決」？'
+        explain: '增修條文第1條第1項：立法院提出領土變更案，經公告半年，由自由地區選舉人投票複決；第4條第5項定了提出的門檻，並要求有效同意票過選舉人總額之半數。所以是 (2)。(1) 錯：第1條第1項寫明不適用憲法第4條，國民大會決議的規定已不適用。(3) 錯：條文沒有讓總統決定領土變更；「經行政院會議之決議」是緊急命令的寫法（第2條第3項）。(4) 錯：第5條第4項規定憲法法庭審理的是總統、副總統之彈劾及政黨違憲之解散；變更領土的程序是提出與複決。'
+      en:
+        stem: 'Constitution Article 4 says the territory "shall not be altered except by a resolution of the National Assembly"; Article 1(1) of the Additional Articles says Article 4 shall not apply. Under the current Additional Articles, who makes the final decision to alter the territory?'
+        options: ['Still the National Assembly, by resolution', 'The Legislative Yuan puts forward a proposal, and after half a year''s announcement the electors in the free area vote on it in a referendum', 'The president declares it, by resolution of the Executive Yuan Council', 'The Constitutional Court formed by the Grand Justices, by judgment']
+        hint: 'In Article 1(1) of the Additional Articles, which body "puts forward" the proposal, and which group "votes on it in a referendum"?'
+        explain: 'Article 1(1) of the Additional Articles: the Legislative Yuan puts forward a proposal to alter the territory, and after half a year''s announcement the electors in the free area vote on it in a referendum; Article 4(5) sets the bars for the proposal and requires valid yes votes above half of all electors. So the answer is (2). (1) is wrong: Article 1(1) says Article 4 of the Constitution shall not apply, so the National Assembly rule no longer applies. (3) is wrong: no article lets the president decide a change of territory; "by resolution of the Executive Yuan Council" is the wording for emergency decrees (Article 2(3)). (4) is wrong: under Article 5(4) the Constitutional Court hears the impeachment of the president and vice president and the dissolution of unconstitutional parties; altering the territory goes by proposal and referendum.'
+    answer: 1
+
+  - id: q1@1
+    type: multi
+    origin: original
+    codes: [civ:Bd-V-1, civ:Be-V-1]
+    text:
+      zh-tw:
+        stem: '關於現行修改憲法的程序（增修條文第12條），下列敘述哪些正確？（多選）'
+        options: ['修憲案由立法院的立法委員提議，不是由總統提出', '立法院的決議，要全體立法委員的四分之三贊成', '修憲案提出後要公告半年，才由自由地區選舉人投票複決', '複決時，只要同意票多於不同意票，修憲案就通過', '第12條寫明，修憲不適用憲法第174條的規定']
+        hint: '逐句對照第12條：決議的分母是誰？複決的門檻以誰計算？'
+        explain: '(1) 正確：第12條由「立法院立法委員四分之一之提議」開始。(3) 正確：「於公告半年後，經中華民國自由地區選舉人投票複決」。(5) 正確：條文最後寫「不適用憲法第一百七十四條之規定」。(2) 錯：決議是「出席委員四分之三」，分母是出席的委員，不是全體立法委員。(4) 錯：複決要「有效同意票過選舉人總額之半數」，同意票多於不同意票並不夠。答案是 (1)(3)(5)。'
+      en:
+        stem: 'Which statements about the current procedure for amending the Constitution (Additional Articles, Art. 12) are correct? (multiple answers)'
+        options: ['An amendment is proposed by legislators of the Legislative Yuan, not by the president', 'The Legislative Yuan''s decision needs the votes of three quarters of all legislators', 'After it is put forward, the amendment is announced for half a year, then voted on by the electors in the free area in a referendum', 'In the referendum, the amendment passes as long as yes votes outnumber no votes', 'Article 12 says Article 174 of the Constitution does not apply to amendments']
+        hint: 'Check each statement against Article 12: whose number is the denominator for the decision? Against whom is the referendum bar counted?'
+        explain: '(1) is correct: Article 12 starts with "the proposal of one quarter of the legislators of the Legislative Yuan". (3) is correct: "after being announced for half a year, it is put to a referendum of the electors in the free area". (5) is correct: the article ends "Article 174 of the Constitution shall not apply". (2) is wrong: the decision is by "three quarters of the legislators present", so the denominator is those present, not all legislators. (4) is wrong: the referendum needs "valid yes votes exceeding half of all electors"; more yes than no votes is not enough. The answer is (1)(3)(5).'
+    answer: [0, 2, 4]
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [civ:Be-V-1]
+    verify: m_civics_s116_state_and_government:sg_no_confidence
+    text:
+      zh-tw:
+        stem: '示意情境：乙國國會議員總額為130人（題目給定），全部在職。乙國憲法規定，國會對總理提出不信任案，須經「議員總額三分之一以上連署」；不信任案須經「議員總額二分之一以上贊成」才通過。至少要幾人連署？至少要幾人贊成？'
+        options: ['連署44人，贊成65人', '連署43人，贊成65人', '連署33人，贊成65人', '連署44人，贊成98人']
+        hint: '「以上」包括剛好等於；人數要是整數，算出來有小數時要怎麼取？'
+        explain: '連署：$130\times\frac{1}{3}\approx43.33$，人數要是整數且不得少於這個數，所以至少44人。贊成：$130\times\frac{1}{2}=65$，剛好是整數，「以上」包括剛好等於，所以至少65人。所以是 (1)。(2) 錯：43人少於總額的三分之一，是捨去小數的錯誤。(3) 錯：33人約是總額的四分之一，不是三分之一。(4) 錯：98人約是總額的四分之三；這個不信任案只要總額的二分之一以上。'
+      en:
+        stem: 'Illustrative scenario: country B''s parliament has 130 members (given), all in office. B''s constitution says a no-confidence vote against the premier needs "the signatures of at least one third of all members", and passes only with "at least one half of all members" in favour. What are the fewest signatures, and the fewest yes votes?'
+        options: ['44 signatures, 65 yes votes', '43 signatures, 65 yes votes', '33 signatures, 65 yes votes', '44 signatures, 98 yes votes']
+        hint: '"At least" includes exactly equal; a number of people must be whole, so what do you do with a fraction?'
+        explain: 'Signatures: $130\times\frac{1}{3}\approx43.33$, and a whole number of people may not fall below it, so at least 44. Yes votes: $130\times\frac{1}{2}=65$, a whole number already, and "at least" includes exactly equal, so at least 65. The answer is (1). (2) is wrong: 43 falls below one third of all members; that rounds down. (3) is wrong: 33 is about a quarter of all members, not a third. (4) is wrong: 98 is about three quarters of all members; this no-confidence vote needs only half of all members.'
+    answer: 0
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [civ:Be-V-1]
+    text:
+      zh-tw:
+        stem: '關於教科書常比較的三種民主政府體制，下列敘述何者正確？'
+        options: ['總統制下，國會可以用不信任案讓總統提前去職', '內閣制下，行政首長來自國會多數，國會可以用不信任案讓內閣去職', '半總統制下，總理由國會直接選出，總統沒有任命總理的權力', '只要一國的總統由人民選出，它就是總統制']
+        hint: '用兩種箭頭檢查每一句：行政首長由誰產生？國會能不能用不信任案讓他去職？'
+        explain: '內閣制的行政首長來自國會多數，國會能以不信任案讓內閣去職，所以是 (2)。(1) 錯：總統制的國會不能以不信任案讓總統去職，總統任期固定。(3) 錯：半總統制是由民選的總統任命總理。(4) 錯：半總統制也有民選的總統；只看誰產生總統不夠，還要看國會能不能讓行政首長去職。'
+      en:
+        stem: 'Which statement about the three democratic systems that textbooks often compare is correct?'
+        options: ['In a presidential system, parliament can remove the president early by a no-confidence vote', 'In a parliamentary system, the head of government comes from the parliamentary majority, and parliament can remove the cabinet by a no-confidence vote', 'In a semi-presidential system, parliament elects the premier directly and the president has no power to appoint one', 'Any country whose president is elected by the people has a presidential system']
+        hint: 'Test each statement with the two arrows: who produces the head of government, and can parliament remove them by a no-confidence vote?'
+        explain: 'In a parliamentary system the head of government comes from the parliamentary majority, and parliament can remove the cabinet by a no-confidence vote, so the answer is (2). (1) is wrong: in a presidential system parliament cannot remove the president by a no-confidence vote; the term is fixed. (3) is wrong: in a semi-presidential system the elected president appoints the premier. (4) is wrong: semi-presidential systems also have elected presidents; who produces the president is not enough, you must also ask whether parliament can remove the head of government.'
+    answer: 1
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [civ:Be-V-1]
+    text:
+      zh-tw:
+        stem: '依現行的憲法增修條文，下列關於我國中央政府的敘述哪些正確？（多選）'
+        options: ['總統可以在任何時候主動解散立法院', '總統發布緊急命令，須經行政院會議之決議，並在規定期限內提交立法院追認', '不信任案通過後，行政院院長應提出辭職，並得同時呈請總統解散立法院', '大法官由總統提名，經立法院同意任命', '監察院可以對行政院院長提出不信任案']
+        hint: '解散立法院之前必須先發生什麼？不信任案是哪一個機關的工具？'
+        explain: '(2) 正確：第2條第3項，緊急命令經行政院會議之決議發布，須在期限內提交立法院追認。(3) 正確：第3條第2項第3款。(4) 正確：第5條第1項。(1) 錯：第2條第5項規定，總統只能在立法院通過不信任案後才得宣告解散立法院，戒嚴或緊急命令生效期間也不得解散。(5) 錯：不信任案是立法院的工具（第3條）；監察院行使的是彈劾、糾舉及審計權（第7條）。答案是 (2)(3)(4)。'
+      en:
+        stem: 'Under the current Additional Articles of the Constitution, which statements about Taiwan''s central government are correct? (multiple answers)'
+        options: ['The president may dissolve the Legislative Yuan on their own initiative at any time', 'An emergency decree is issued by resolution of the Executive Yuan Council and must go to the Legislative Yuan for ratification within the set period', 'After a no-confidence vote passes, the premier must resign and may at the same time ask the president to dissolve the Legislative Yuan', 'Grand Justices are nominated by the president and appointed with the consent of the Legislative Yuan', 'The Control Yuan can bring a no-confidence vote against the premier']
+        hint: 'What must happen before the Legislative Yuan can be dissolved? Whose tool is the no-confidence vote?'
+        explain: '(2) is correct: under Article 2(3) an emergency decree is issued by resolution of the Executive Yuan Council and must go to the Legislative Yuan for ratification within the set period. (3) is correct: Article 3(2)(3). (4) is correct: Article 5(1). (1) is wrong: under Article 2(5) the president may declare the Legislative Yuan dissolved only after it passes a no-confidence vote, and never while martial law or an emergency decree is in effect. (5) is wrong: the no-confidence vote is the Legislative Yuan''s tool (Article 3); the Control Yuan exercises the powers of impeachment, censure and audit (Article 7). The answer is (2)(3)(4).'
+    answer: [1, 2, 3]
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [civ:Be-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：出現了一件憲法沒有列舉的新事務。中央認為它有全國一致的性質，某縣認為它只有一縣的性質，雙方發生爭議。依憲法第111條，這項爭議由誰解決？'
+        options: ['立法院', '行政院', '該縣的縣議會', '總統']
+        hint: '第111條的最後一句怎麼寫？'
+        explain: '憲法第111條最後一句：「遇有爭議時，由立法院解決之。」所以是 (1)。(2)(3)(4) 都錯：第111條指定的是立法院，不是行政院、縣議會或總統。'
+      en:
+        stem: 'Illustrative scenario: a new matter arises that the Constitution does not list. The central government says it is national in nature; a county says it is only of a county nature, and they dispute it. Under Constitution Article 111, who settles the dispute?'
+        options: ['The Legislative Yuan', 'The Executive Yuan', 'That county''s council', 'The president']
+        hint: 'What does the last sentence of Article 111 say?'
+        explain: 'The last sentence of Constitution Article 111: "Any dispute shall be settled by the Legislative Yuan." So the answer is (1). (2), (3) and (4) are wrong: Article 111 names the Legislative Yuan, not the Executive Yuan, a county council or the president.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [civ:Bd-V-1]
+    text:
+      zh-tw:
+        stem: '關於司法院釋字第328號解釋的解釋文，下列敘述何者正確？'
+        options: ['它列出了憲法第4條「固有之疆域」的具體範圍', '它認為固有疆域範圍之界定為重大之政治問題，不應由行使司法權之釋憲機關予以解釋', '它宣告憲法第4條違憲，因此失去效力', '它認為領土範圍應由行政院以命令界定']
+        hint: '解釋文最後一句說，範圍的界定是什麼性質的問題？由誰解釋？'
+        explain: '解釋文說：「其所稱固有疆域範圍之界定，為重大之政治問題，不應由行使司法權之釋憲機關予以解釋。」所以是 (2)。(1) 錯：解釋文沒有列出範圍，反而說憲法第4條「不採列舉方式」。(3) 錯：解釋文沒有宣告第4條違憲，只說它的概括規定「有其政治上及歷史上之理由」。(4) 錯：解釋文沒有指定由行政院或任何機關以命令界定。'
+      en:
+        stem: 'Which statement about the holding of Judicial Yuan Interpretation No. 328 is correct?'
+        options: ['It lists the extent of the "inherent boundaries" of Constitution Article 4', 'It holds that defining the extent of the inherent boundaries is a major political question, which should not be interpreted by the constitutional interpretation body that exercises judicial power', 'It declares Constitution Article 4 unconstitutional and therefore void', 'It holds that the Executive Yuan should define the territory by order']
+        hint: 'In the last sentence of the holding, what kind of question is defining the extent, and who should not interpret it?'
+        explain: 'The holding says: "Defining the extent of the inherent boundaries is a major political question, which should not be interpreted by the constitutional interpretation body that exercises judicial power." So the answer is (2). (1) is wrong: the holding lists no extent; it says Article 4 "does not use a list". (3) is wrong: the holding does not declare Article 4 unconstitutional; it says its general wording has "political and historical reasons". (4) is wrong: the holding does not give the Executive Yuan, or any body, the task of defining the territory by order.'
+    answer: 1
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [civ:Be-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：發生重大天然災害，總統經行政院會議之決議，發布緊急命令。題目給定：增修條文規定，緊急命令須於發布命令後十日內提交立法院追認。（1）如果立法院不同意，這道緊急命令會怎樣？（2）立法院的追認，體現了本章的哪一個原則？請說明理由。（共40字以內）（非選擇題，3分）'
+        explain: '先讀條文的後果：增修條文第2條第3項規定，立法院不同意時，「該緊急命令立即失效」。再說原則：緊急命令是總統的權力，卻要由另一個機關立法院追認，不同意就失效，這是不同機關互相制衡，也就是權力分立。理由要寫出「另一個機關可以讓它失效」這一點，只寫原則名稱不夠。'
+      en:
+        stem: 'Illustrative scenario: after a major natural disaster, the president issues an emergency decree by resolution of the Executive Yuan Council. Given: the Additional Articles require an emergency decree to be submitted to the Legislative Yuan for ratification within ten days of issue. (1) If the Legislative Yuan does not agree, what happens to the decree? (2) Which principle from this chapter does the Legislative Yuan''s ratification show? Give your reason. (In 40 Chinese characters, or about 30 English words, in all.) (Written item, 3 points.)'
+        explain: 'First read the consequence in the text: under Article 2(3) of the Additional Articles, if the Legislative Yuan does not agree, "the emergency decree immediately becomes void". Then the principle: the emergency decree is the president''s power, yet another body, the Legislative Yuan, must ratify it, and without agreement it is void; different bodies checking one another is separation of powers. The reason must say that another body can make the decree void; naming the principle alone is not enough.'
+    rubric:
+      criteria:
+        - id: effect
+          points: 1
+          text:
+            zh-tw: '寫出立法院不同意時，緊急命令立即失效。'
+            en: 'States that if the Legislative Yuan does not agree, the emergency decree immediately becomes void.'
+        - id: principle
+          points: 1
+          text:
+            zh-tw: '寫出權力分立（或制衡）。'
+            en: 'Names separation of powers (or checks and balances).'
+        - id: reason
+          points: 1
+          text:
+            zh-tw: '說明理由：總統的命令要由另一個機關（立法院）追認，立法院可以讓它失效，是機關之間的制衡；只寫原則名稱沒有理由，不給這1分。'
+            en: 'Gives the reason: the president''s decree must be ratified by another body (the Legislative Yuan), which can make it void, so one body checks another; naming the principle without this reason earns no point here.'
+    model:
+      zh-tw: '立法院不同意時，緊急命令立即失效；立法院制衡總統的命令權，體現權力分立。'
+      en: 'If the Legislative Yuan disagrees, the decree is void at once; the legislature checking the president''s decree power shows separation of powers.'
