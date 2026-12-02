@@ -16,6 +16,7 @@ const RESEARCH = fileURLToPath(new URL('../../research/verified-2026-11-15.json'
  */
 const ADDENDA: Record<string, string> = {
   '2026-12-02': fileURLToPath(new URL('../../research/civics-statutes-2026-12-02.md', import.meta.url)),
+  '2026-12-03': fileURLToPath(new URL('../../research/civics-statutes-2026-12-03.md', import.meta.url)),
 };
 const addendumText = (date: string): string => readFileSync(ADDENDA[date], 'utf8');
 

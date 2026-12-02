@@ -1,0 +1,212 @@
+# Practice items for civics/s116-civil-rights (116 sprint: 公Bj-Ⅴ-1, Bj-Ⅴ-2, Bj-Ⅴ-3, Bj-Ⅴ-4:
+# freedom of contract and its limits in consumer and labour contracts; the property-right features of ownership;
+# property between spouses under the statutory regime; the order of heirs, statutory shares and the reserved
+# portion, including the pre-amendment Civil Code Art. 1223 that applies on exam day, 116-01-24).
+# All original; every setting is illustrative (示意). Statute wording in stems is given as 題目給定.
+# Settings and question structures differ from the worked examples:
+# - q-turn is the opening turn (a gym contract waiving the review period, Art. 11-1 II).
+# - q1 is a door-to-door water-purifier sale (the Perspective is an online desk lamp seen from two sides; the
+#   TryIt only places the two articles on a timeline).
+# - q2 tests statements on Labour Standards Act Art. 1 (the Perspective weighs employer and worker; the
+#   proportionality Perspective checks the consumer review period).
+# - q3 asks which act is NOT within ownership of farmland (the Perspective is a vacant lot used for storage; the
+#   StudentAsks is a phone bought under a sales contract).
+# - q4 sorts which assets enter the remainder (salary savings, a car, an inheritance, distress compensation, a
+#   pre-marital flat), with no claim amount (the TryIt computes a claim from given remainders).
+# - q5 has the spouse with fourth-order heirs only, two grandparents (the Predict is spouse + three children; the
+#   bar figure is spouse + parents; the Art. 1144 Perspective works spouse + one or five children).
+# - q6 compares a sibling's reserved portion under the pre-amendment and amended Art. 1223 (the Perspective
+#   computes a spouse's and son's reserved portions under a will to a foundation).
+# - q7 tests statements on the amendment; q8 (written) applies one proportionality test to a labour-contract
+#   penalty clause in an invented country.
+# Computed keys (q5, q6) are checked in harness/checks/m_civics_s116_civil_rights.py with exact Fractions.
+# Conceptual keys (q-turn, q-homemaker, q1, q2, q3, q4, q7) have an explain that refutes every other option.
+# q1's stem gives the sale type (題目給定), so its key rests only on the Art. 19 wording.
+chapter: civics/s116-civil-rights
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Bj-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：小晴要加入一家健身房，櫃臺拿出一份印好的會員契約，請她當場簽名。契約最後一條寫著：「消費者同意放棄審閱期間。」小晴也簽了。這一條算不算數？'
+        options: ['不算數：企業經營者用定型化契約條款讓消費者拋棄審閱的權利，這一條無效', '算數：小晴自己簽了名，這是契約自由', '算數，只要櫃臺事先口頭說明過這一條', '不算數，而且整份會員契約都因此無效']
+        hint: '這份契約是誰擬好的？如果簽了名就算數，業者會怎麼做？'
+        explain: '健身房事先印好、用來和許多會員訂約的契約，是定型化契約。消費者保護法第11-1條第1項要求訂約前給消費者審閱的合理期間，第2項規定用定型化契約條款讓消費者拋棄這項權利的，無效，所以是 (1)。(2) 錯：契約自由的前提是雙方大致對等；定型化契約由業者擬定，法律因此限制業者，簽了名也不能讓這一條有效。(3) 錯：第2項沒有「說明過就有效」的例外，口頭說明也取代不了審閱的時間。(4) 錯：第2項說無效的是讓消費者拋棄審閱權利的條款，沒有說整份契約都無效。'
+      en:
+        stem: 'Illustrative scenario: Ching is joining a gym. The front desk hands her a printed membership contract to sign on the spot. Its last clause says: "The consumer agrees to waive the review period." Ching signs. Does that clause count?'
+        options: ['No: a standard-form term by which a business makes the consumer waive the right to review is void', 'Yes: Ching signed it herself, and that is freedom of contract', 'Yes, as long as the front desk explained the clause aloud first', 'No, and the whole membership contract is void as a result']
+        hint: 'Who drafted this contract? If signing made it count, what would businesses do?'
+        explain: 'A contract the gym prints in advance to use with many members is a standard-form contract. Consumer Protection Act Art. 11-1, para. 1 requires a reasonable period for the consumer to review it before signing, and para. 2 says a standard-form term making the consumer waive that right is void, so the answer is (1). (2) is wrong: freedom of contract assumes two roughly equal sides; the business drafts a standard-form contract, so the law limits the business, and a signature cannot make this clause count. (3) is wrong: para. 2 has no "valid if explained" exception, and a spoken explanation is no substitute for time to review. (4) is wrong: para. 2 makes void the term that waives the right to review, not the whole contract.'
+    answer: 0
+
+  - id: q-homemaker@1
+    type: single
+    origin: original
+    codes: [civ:Bj-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：阿哲和小芳結婚十年，沒有另外約定財產制。阿哲在外工作，小芳辭職在家照顧孩子、處理家務，婚後的存款都在阿哲名下。如果兩人離婚，小芳能不能分到阿哲婚後存下的財產？'
+        options: ['能：兩人婚後剩餘財產的差額，原則上平均分配', '不能：錢是誰賺的，就只屬於誰', '能，而且兩人婚前的財產也要一起平分', '只有小芳能證明自己也有薪水收入時，才能分到']
+        hint: '存款登記在誰名下，和它是不是兩個人一起累積的，是同一件事嗎？'
+        explain: '兩人沒有另訂財產制，依民法第1005條適用法定財產制。第1030-1條第1項規定，法定財產制關係消滅時，各自的婚後財產扣除婚姻中的債務後，雙方剩餘財產的差額平均分配，所以是 (1)：存款在阿哲名下，小芳仍可以請求差額的一半。(2) 錯：法律把婚後財產看成兩人一起累積的，登記在誰名下，不影響差額的分配。(3) 錯：第1017條第1項規定婚前財產由各自所有，分配只算婚後財產。(4) 錯：條文沒有要求有薪水收入；只有一方對婚姻生活沒有貢獻或協力等情形，法院才可以依第2項調整或免除分配額。'
+      en:
+        stem: 'Illustrative scenario: Che and Fang have been married ten years and agreed no other property regime. Che works outside the home; Fang quit her job to look after the children and the household, and all their savings from the marriage are in Che''s name. If they divorce, can Fang get a share of what Che saved during the marriage?'
+        options: ['Yes: as a rule, the difference between their remaining post-marital property is divided equally', 'No: money belongs only to whoever earned it', 'Yes, and their pre-marital property is split equally too', 'Only if Fang can prove she also had a salary']
+        hint: 'Is the name the savings are registered in the same thing as whether the two built them up together?'
+        explain: 'With no other regime agreed, Civil Code Art. 1005 applies the statutory regime. Art. 1030-1, para. 1 says that when the statutory regime ends, each spouse''s post-marital property less marriage debts is compared and the difference is divided equally, so the answer is (1): the savings are in Che''s name, but Fang can still claim half the difference. (2) is wrong: the law treats post-marital property as built up by both, and whose name it is in does not change the division. (3) is wrong: Art. 1017, para. 1 keeps pre-marital property each spouse''s own, and the division counts only post-marital property. (4) is wrong: the article asks for no salary; only where a spouse made no contribution or cooperation to married life, or the like, may the court adjust or waive the share under para. 2.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [civ:Bj-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：推銷員到阿芬家推銷淨水器（題目給定：這是消費者保護法所稱的訪問交易），阿芬當場簽約，第二天收到並裝好。用了五天，阿芬覺得不需要，想解除契約。依消費者保護法有關訪問交易的規定，下列敘述何者正確？'
+        options: ['可以在收到後七日內，以退回商品或書面通知解除契約，不必說明理由，也不必負擔費用', '不可以：阿芬已經簽約，契約自由就要自己負責', '可以，但必須說明淨水器有瑕疵', '可以，但要付業者安裝費和用了五天的使用費']
+        hint: '題目給定這是訪問交易。條文對期間、理由和費用怎麼說？'
+        explain: '題目給定這是訪問交易。消費者保護法第19條第1項讓訪問交易的消費者，在收受商品後七日內，以退回商品或書面通知解除契約，無須說明理由，也無須負擔任何費用或對價。阿芬收到後第五天，還在七日內，所以是 (1)。(2) 錯：這條規定正是限制業者的締約自由，給消費者收到商品後一段解除的期間，簽了約也能解除。(3) 錯：條文寫明「無須說明理由」，不必有瑕疵。(4) 錯：條文寫明無須「負擔任何費用或對價」。另外，但書的「合理例外情事」只寫給通訊交易，不是訪問交易。'
+      en:
+        stem: 'Illustrative scenario: a salesperson visits Fen''s home to sell a water purifier (given: this is a door-to-door sale in the Consumer Protection Act''s sense). Fen signs on the spot, and it is delivered and installed the next day. After five days of use, Fen decides she does not need it and wants to rescind the contract. Under the Consumer Protection Act''s rule on door-to-door sales, which statement is correct?'
+        options: ['She may rescind within seven days of receipt, by returning it or by written notice, with no reason and no cost', 'No: Fen signed, and freedom of contract makes her responsible', 'Yes, but she must show the purifier is faulty', 'Yes, but she must pay the installation fee and five days'' use']
+        hint: 'The stem gives this as a door-to-door sale. What does the article say about the period, reasons and costs?'
+        explain: 'The stem gives this as a door-to-door sale. Consumer Protection Act Art. 19, para. 1 lets a consumer in a door-to-door sale rescind within seven days of receiving the goods, by returning them or by written notice, without giving a reason or bearing any cost or consideration. Fen is on day five after receipt, inside the seven days, so the answer is (1). (2) is wrong: this rule exists precisely to limit the business''s freedom to contract, giving consumers a period after receipt in which signing does not stop them rescinding. (3) is wrong: the article says "without giving any reason", so no fault is needed. (4) is wrong: the article says without bearing "any cost or consideration". Also, the proviso on "a reasonable exception" is written for distance sales, not door-to-door sales.'
+    answer: 0
+
+  - id: q2@1
+    type: multi
+    origin: original
+    codes: [civ:Bj-V-1]
+    text:
+      zh-tw:
+        stem: '關於勞動契約與勞動基準法第1條，下列敘述哪些正確？（多選）'
+        options: ['雇主與勞工所訂的勞動條件，不得低於勞動基準法所定的最低標準', '勞工自願簽名同意，就可以約定低於最低標準的勞動條件', '勞動基準法沒有規定的事項，適用其他法律的規定', '最低標準保護的，是議價能力比較弱的勞方', '只要一項規定限制了契約自由，它就一定不合理']
+        hint: '第1條有兩項：一項說這部法律為什麼制定、沒規定的怎麼辦，另一項說約定的底線。'
+        explain: '(1) 是第1條第2項的內容。(3) 是第1條第1項後段「本法未規定者，適用其他法律之規定」。(4) 很需要工作的人，很難拒絕不好的條件；最低標準保護的正是議價能力比較弱的勞方，限制的是比較強的資方。(2) 錯：第2項規定勞動條件不得低於最低標準，雙方都簽了名也一樣；最低標準正是為了比較弱、難以拒絕的一方。(5) 錯：限制合不合理，要用比例原則逐關檢查（適當性、必要性、衡量性），不能因為有限制就說不合理。答案是 (1)(3)(4)。'
+      en:
+        stem: 'Which statements about labour contracts and Labour Standards Act Art. 1 are correct? (multiple answers)'
+        options: ['Working conditions agreed between employer and worker may not fall below the Act''s minimum standards', 'If the worker signs willingly, conditions below the minimum standards can be agreed', 'Matters the Act does not regulate are governed by other laws', 'The minimum standards protect the worker side, which has weaker bargaining power', 'Any rule that limits freedom of contract is necessarily unreasonable']
+        hint: 'Art. 1 has two paragraphs: one says why the Act exists and what happens where it is silent, the other sets the floor for agreements.'
+        explain: '(1) is para. 2 of Art. 1. (3) is the end of para. 1: "matters it does not regulate are governed by other laws". (4) someone who badly needs a job can hardly refuse poor terms; the minimum standards protect exactly this weaker worker side, and limit the stronger employer side. (2) is wrong: para. 2 says working conditions may not fall below the minimum standards, even when both sides sign; the minimum standards exist for the weaker side, who can hardly refuse. (5) is wrong: whether a limit is reasonable is checked gate by gate with proportionality (suitability, necessity, balance), not decided just because there is a limit. The answer is (1)(3)(4).'
+    answer: [0, 2, 3]
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [civ:Bj-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：阿蓮在鄉下有一塊農地。依本章對所有權的說明，下列哪一項不是阿蓮依所有權可以做的事？'
+        options: ['把農地出租給別人，收取租金', '要求在地上任意傾倒廢土的人停止', '把農地賣給別人', '因為地是自己的，可以不受任何法令限制地使用']
+        hint: '所有人可以做哪幾類事？這些事有沒有一個共同的範圍？'
+        explain: '所有人在法令限制的範圍內，可以使用、收益、處分自己的東西，並排除別人的干涉，所以 (4) 不是：所有權再強，也要受法令限制；限制財產權要有法律的依據、符合憲法第23條所列的目的，而且必要。(1) 是收益：出租收取租金。(2) 是排除干涉：所有權對每一個人都有效，倒廢土的人沒和阿蓮訂約，也不能妨害。(3) 是處分：賣掉。'
+      en:
+        stem: 'Illustrative scenario: Lien owns a piece of farmland in the countryside. Going by this chapter''s account of ownership, which of these is NOT something Lien may do as owner?'
+        options: ['Rent the farmland to someone and collect rent', 'Demand that people dumping soil on it stop', 'Sell the farmland', 'Use it free of any legal limits, since the land is hers']
+        hint: 'What kinds of thing may an owner do? Do they all share one boundary?'
+        explain: 'Within the limits of law, an owner may use a thing, take its fruits, dispose of it and exclude others'' interference, so (4) is the one she may not do: however strong, ownership is bound by legal limits, and limiting property rights needs a basis in law, a purpose listed in Constitution Art. 23 and necessity. (1) is taking fruits: renting out for rent. (2) is excluding interference: ownership holds against everyone, so people who never contracted with Lien still may not obstruct it. (3) is disposing: selling.'
+    answer: 3
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [civ:Bj-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：阿傑與小雯婚後沒有另訂財產制，現在離婚。依民法有關法定財產制的規定，計算雙方剩餘財產的差額時，下列哪些阿傑的財產要列入計算？（多選）'
+        options: ['婚後用薪水存下的存款', '婚後繼承父親的房屋', '婚後因車禍獲得的慰撫金', '結婚前買下的公寓', '婚後用薪水買的汽車']
+        hint: '先分婚前、婚後；再看第1030-1條第1項的但書排除了哪兩種婚後財產。'
+        explain: '列入計算的是現存的婚後財產，但書排除的除外（第1030-1條第1項）。(1) 婚後用薪水存下的存款、(5) 婚後用薪水買的汽車，都是婚後財產，也不屬於但書排除的財產，所以要列入。(2) 錯：因繼承取得的財產，但書第一款明文不列入。(3) 錯：慰撫金，但書第二款明文不列入。(4) 錯：依第1017條第1項，婚前財產由各自所有，分配只算婚後財產。答案是 (1)(5)。'
+      en:
+        stem: 'Illustrative scenario: Jie and Wen married without choosing another property regime and are now divorcing. Under the Civil Code''s statutory-regime rules, which of Jie''s assets count when the difference between the two remainders is worked out? (multiple answers)'
+        options: ['Savings from his salary during the marriage', 'A house inherited from his father during the marriage', 'Compensation for emotional distress after a car accident during the marriage', 'A flat he bought before the marriage', 'A car bought with his salary during the marriage']
+        hint: 'First sort pre-marital from post-marital; then see which two kinds of post-marital property the proviso of Art. 1030-1, para. 1 leaves out.'
+        explain: 'What counts is existing post-marital property, apart from what the proviso leaves out (Art. 1030-1, para. 1). (1) savings from salary during the marriage and (5) a car bought with salary during the marriage are post-marital property and not of a kind the proviso excludes, so they count. (2) is wrong: property acquired by inheritance is expressly left out by item 1 of the proviso. (3) is wrong: compensation for emotional distress is expressly left out by item 2. (4) is wrong: under Art. 1017, para. 1, pre-marital property stays each spouse''s own, and the division counts only post-marital property. The answer is (1)(5).'
+    answer: [0, 4]
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [civ:Bj-V-4]
+    verify: m_civics_s116_civil_rights:cr_spouse_grandparents
+    text:
+      zh-tw:
+        stem: '示意情境：阿倫過世，沒有遺囑，留下配偶、祖父和祖母；阿倫沒有子女，父母都已過世，也沒有兄弟姊妹。遺產900萬元（示意數據）。依民法第1138條與第1144條，配偶和祖母各分得多少？'
+        options: ['配偶600萬元；祖母150萬元', '配偶450萬元；祖母225萬元', '配偶300萬元；祖母300萬元', '配偶900萬元；祖母不繼承']
+        hint: '先從第一順序往下找，看輪到哪一個順序；配偶和那一個順序一起繼承時，第1144條是哪一款？'
+        explain: '沒有子女、父母都已過世、也沒有兄弟姊妹，第一到第三順序都沒有人，輪到第四順序的祖父和祖母。配偶和第四順序一起繼承，依第1144條第3款，應繼分是遺產三分之二，$900\times\frac{2}{3}=600$ 萬元；祖父母平分剩下的300萬元，各150萬元。所以是 (1)。(2) 錯：二分之一是配偶和第二或第三順序一起繼承時的規則。(3) 錯：和他繼承人平均，是配偶和第一順序一起繼承時的規則。(4) 錯：遺產全部歸配偶，是第一到第四順序都沒有繼承人的情形；這裡有祖父母。'
+      en:
+        stem: 'Illustrative scenario: Lun dies without a will, leaving a spouse, a grandfather and a grandmother; he has no children, both his parents have died, and he has no brothers or sisters. The estate is 9 million 元 (illustrative data). Under Civil Code Arts. 1138 and 1144, how much do the spouse and the grandmother each receive?'
+        options: ['Spouse 6 million 元; grandmother 1.5 million 元', 'Spouse 4.5 million 元; grandmother 2.25 million 元', 'Spouse 3 million 元; grandmother 3 million 元', 'Spouse 9 million 元; grandmother inherits nothing']
+        hint: 'Work down from the first order to see which order is reached. Inheriting with that order, which item of Art. 1144 gives the spouse''s share?'
+        explain: 'With no children, both parents dead and no brothers or sisters, the first three orders are empty, so it passes to the fourth order, the grandfather and grandmother. Inheriting with the fourth order, the spouse''s share under Art. 1144, item 3 is two thirds of the estate, $9\times\frac{2}{3}=6$ million 元; the grandparents split the remaining 3 million 元, 1.5 million 元 each. So the answer is (1). (2) is wrong: one half is the rule with the second or third order. (3) is wrong: sharing equally with the other heirs is the rule with the first order. (4) is wrong: the whole estate goes to the spouse only when there are no heirs of the first to fourth orders; here there are grandparents.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [civ:Bj-V-4]
+    verify: m_civics_s116_civil_rights:cr_sibling_reserved
+    text:
+      zh-tw:
+        stem: '示意情境：阿威未婚，沒有子女，父母都已過世，有三個姊姊。他的遺囑把遺產900萬元全部留給朋友（示意數據）。題目給定：修正前民法第1223條規定兄弟姊妹之特留分為其應繼分三分之一；修正公布的條文刪除了兄弟姊妹的特留分，自公布六個月後施行。依考試當天（116-01-24）適用的規定，每個姊姊的特留分是多少？若阿威在修正條文施行以後才過世呢？'
+        options: ['考試當天100萬元；施行以後沒有特留分', '考試當天100萬元；施行以後仍是100萬元', '考試當天150萬元；施行以後沒有特留分', '考試當天沒有特留分；施行以後也沒有特留分']
+        hint: '先算每個姊姊的應繼分，再看考試當天有效的是哪一個版本的條文。'
+        explain: '阿威沒有配偶，三個姊姊是第三順序，平分遺產，應繼分各 $900\div3=300$ 萬元。考試當天新條文還沒有施行，適用修正前的第1223條：特留分是應繼分的三分之一，$300\times\frac{1}{3}=100$ 萬元。修正條文施行以後，兄弟姊妹不再有特留分，遺囑可以全部留給朋友。所以是 (1)。(2) 錯：修正條文刪除了兄弟姊妹的特留分。(3) 錯：150萬元用了二分之一，那是直系血親卑親屬、父母、配偶的比例。(4) 錯：修正條文自公布六個月後才施行，考試當天仍適用修正前的條文。'
+      en:
+        stem: 'Illustrative scenario: Wei is unmarried with no children; both his parents have died, and he has three older sisters. His will leaves his whole estate of 9 million 元 to a friend (illustrative data). Given: the pre-amendment Civil Code Art. 1223 sets a sibling''s reserved portion at one third of their statutory share; the amended text removes siblings'' reserved portion and takes effect six months after promulgation. Under the rule that applies on exam day (2027-01-24), what is each sister''s reserved portion? And if Wei died after the amended text took effect?'
+        options: ['Exam day 1 million 元; after it takes effect, none', 'Exam day 1 million 元; after it takes effect, still 1 million 元', 'Exam day 1.5 million 元; after it takes effect, none', 'Exam day none; after it takes effect, none either']
+        hint: 'First work out each sister''s statutory share, then ask which version of the article is in force on exam day.'
+        explain: 'Wei has no spouse, so the three sisters, in the third order, split the estate: a statutory share of $9\div3=3$ million 元 each. On exam day the amendment is not yet in force, so the pre-amendment Art. 1223 applies: the reserved portion is one third of the statutory share, $3\times\frac{1}{3}=1$ million 元. Once the amendment is in force, siblings have no reserved portion, and the will may leave everything to the friend. So the answer is (1). (2) is wrong: the amended text removes siblings'' reserved portion. (3) is wrong: 1.5 million uses one half, the fraction for lineal descendants, parents and the spouse. (4) is wrong: the amendment takes effect six months after promulgation, so on exam day the pre-amendment article still applies.'
+    answer: 0
+
+  - id: q7@1
+    type: multi
+    origin: original
+    codes: [civ:Bj-V-4]
+    text:
+      zh-tw:
+        stem: '關於民法特留分規定的這次修正，下列敘述哪些正確？（多選）'
+        options: ['修正條文刪除了兄弟姊妹的特留分', '修正條文自公布六個月後施行，116學測考試當天尚未施行', '修正以後，兄弟姊妹不再是法定的繼承人', '修正以後，配偶的特留分由應繼分的二分之一改為三分之一', '祖父母的特留分，修正前後都是其應繼分的三分之一']
+        hint: '這次修正的是哪一條？繼承的順序和應繼分寫在哪幾條？'
+        explain: '(1) 修正後的第1223條只列配偶、直系血親卑親屬、父母和祖父母，刪除了兄弟姊妹。(2) 沿革記載「自公布六個月後施行」，不論怎麼計算都在116-01-24考試日之後。(5) 修正前第5款和修正後第4款，祖父母都是應繼分的三分之一。(3) 錯：只修正了第1223條的特留分；第1138條的繼承順序沒有改，兄弟姊妹仍是第三順序的繼承人，沒有遺囑時照樣依應繼分繼承。(4) 錯：配偶的特留分修正前後都是應繼分的二分之一。答案是 (1)(2)(5)。'
+      en:
+        stem: 'Which statements about this amendment to the Civil Code''s reserved-portion rule are correct? (multiple answers)'
+        options: ['The amended text removes siblings'' reserved portion', 'The amendment takes effect six months after promulgation, so it is not yet in force on the day of the 116 GSAT', 'After the amendment, brothers and sisters are no longer statutory heirs', 'After the amendment, the spouse''s reserved portion changes from one half to one third of the statutory share', 'Grandparents'' reserved portion is one third of their statutory share both before and after the amendment']
+        hint: 'Which article was amended? Which articles hold the order of heirs and the statutory shares?'
+        explain: '(1) the amended Art. 1223 lists only the spouse, lineal descendants, parents and grandparents, removing brothers and sisters. (2) the amendment history records that it takes effect "six months after promulgation", which, however counted, falls after the exam on 2027-01-24. (5) under item 5 of the old text and item 4 of the new one, grandparents get one third of their statutory share. (3) is wrong: only the reserved portion in Art. 1223 was amended; the order of heirs in Art. 1138 did not change, so siblings are still third-order heirs and inherit their statutory share when there is no will. (4) is wrong: the spouse''s reserved portion is one half of the statutory share both before and after. The answer is (1)(2)(5).'
+    answer: [0, 1, 4]
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [civ:Bj-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：乙國新制定一項法律，禁止雇主在勞動契約中約定「勞工提前離職，須支付雇主相當於一年薪資的違約金」（題目給定）。有人批評這項法律限制了契約自由。請說明為什麼勞動契約中資方的締約自由要受限制，並任選比例原則中的一項檢驗，說明這項限制為什麼可以通過該項檢驗（共60字以內）。（非選擇題，3分）'
+        explain: '先說為什麼限制資方：勞工需要工作，議價能力比較弱，很難拒絕雇主擬好的不利條款，所以法律保護比較弱的一方。再選一項檢驗並套用到這個情境，例如適當性：禁止高額違約金，確實能保障勞工離職、換工作的自由，有助於達成目的；或衡量性：雇主失去的是約定高額違約金的自由，勞工保有換工作的自由，兩者沒有顯失均衡。只寫出檢驗的名稱、沒有套用到違約金的情境，只能得一部分的分數。'
+      en:
+        stem: 'Illustrative scenario: country B passes a new law forbidding employers to write into labour contracts that "a worker who leaves early must pay the employer a penalty equal to one year''s wages" (given). Critics say the law limits freedom of contract. Explain why the employer side''s freedom to contract is limited in labour contracts, and choose one test of the proportionality principle to explain why this limit can pass that test (in 60 Chinese characters, or about 45 English words, in all). (Written item, 3 points.)'
+        explain: 'First, why limit the employer: a worker needs the job and has weaker bargaining power, so can hardly refuse unfavourable terms the employer has drafted, and the law protects the weaker side. Then choose one test and apply it to this scenario, for example suitability: banning heavy penalties really does protect workers'' freedom to leave and change jobs, so it serves the purpose; or balance: the employer loses only the freedom to set a heavy penalty, while workers keep the freedom to change jobs, and the two are not clearly out of balance. Naming a test without applying it to the penalty clause earns only part of the marks.'
+    rubric:
+      criteria:
+        - id: inequality
+          points: 1
+          text:
+            zh-tw: '寫出勞工議價能力較弱（需要工作、難以拒絕資方擬定的不利條款），所以要限制資方、保護較弱的一方。'
+            en: 'States that the worker has weaker bargaining power (needs the job, can hardly refuse unfavourable terms the employer drafts), so the employer is limited to protect the weaker side.'
+        - id: test
+          points: 1
+          text:
+            zh-tw: '正確寫出比例原則的一項檢驗（適當性、必要性或衡量性）及其意思。'
+            en: 'Correctly names one test of proportionality (suitability, necessity or balance) and what it asks.'
+        - id: apply
+          points: 1
+          text:
+            zh-tw: '把該項檢驗套用到禁止違約金的情境，說明為什麼通過（例如：確實能保障勞工離職的自由）；只寫名稱沒有套用，不給這1分。'
+            en: 'Applies that test to the penalty ban and says why it passes (for example, it really does protect the worker''s freedom to leave); naming the test without applying it earns no mark here.'
+    model:
+      zh-tw: '勞工需要工作，議價力弱，難拒絕不利條款。適當性：禁止高額違約金，確能保障勞工離職的自由，有助達成目的。'
+      en: 'Workers need jobs and bargain weakly, so they can hardly refuse unfair terms. Suitability: banning heavy penalties really protects their freedom to leave, so the ban serves its purpose.'

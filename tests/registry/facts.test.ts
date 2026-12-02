@@ -50,6 +50,12 @@ describe('facts.json', () => {
         'civics.president-term',
         'civics.constitutional-amendment-procedure',
         'civics.referendum-pass-threshold',
+        // TS-3, TS-6, TS-8 and TS-11, added for 公民 batch 2 (2026-12-03)
+        'civics.candidacy-age',
+        'civics.election-residence',
+        'civics.referendum-timing',
+        'civics.criminal-responsibility-ages',
+        'civics.sibling-reserved-portion',
         'exam.gsat-116-dates',
         'exam.multi-select-scoring',
         'exam.level-scale',
@@ -80,7 +86,8 @@ describe('facts.json', () => {
 
   it('sets the review dates by family: exam rules after the sitting, law before the 117 brochure, wages after the yearly review', () => {
     for (const f of FACTS.values()) {
-      const expected = f.id.startsWith('exam.') ? '2027-01-25' : f.id.startsWith('civics.min-wage') ? '2027-10-31' : '2027-08-01';
+      // the siblings' reserved portion ends when the 115-08-17 amendment of 民法§1223 takes effect (six months after promulgation; owner 2026-12-03)
+      const expected = f.id.startsWith('exam.') ? '2027-01-25' : f.id.startsWith('civics.min-wage') ? '2027-10-31' : f.id === 'civics.sibling-reserved-portion' ? '2027-02-01' : '2027-08-01';
       expect([f.id, f.reviewBy]).toEqual([f.id, expected]);
     }
   });
@@ -110,8 +117,11 @@ describe('factValueOn', () => {
   it('marks the validFrom dates the research only bounds from below', () => {
     const lowerBound = [...FACTS.values()].filter((f) => f.versions.some(validFromIsLowerBound)).map((f) => f.id);
     expect(lowerBound.sort()).toEqual([
+      'civics.candidacy-age',
       'civics.constitutional-amendment-procedure',
       'civics.control-yuan-members',
+      'civics.criminal-responsibility-ages',
+      'civics.election-residence',
       'civics.emergency-decree-ratification',
       'civics.grand-justice-term',
       'civics.grand-justices',
@@ -124,6 +134,8 @@ describe('factValueOn', () => {
       'civics.president-term',
       'civics.referendum-age',
       'civics.referendum-pass-threshold',
+      'civics.referendum-timing',
+      'civics.sibling-reserved-portion',
       'civics.voting-age',
       'exam.calculators',
       'exam.five-standards',

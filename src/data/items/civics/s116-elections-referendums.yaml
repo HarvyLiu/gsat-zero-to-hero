@@ -1,0 +1,206 @@
+# Practice items for civics/s116-elections-referendums (116 sprint: 公Cc-Ⅴ-1, Cc-Ⅴ-2: the right to vote and to
+# stand, electoral systems, referendums (age, voting day, passing threshold, compared with an amendment
+# referendum) and channels of participation besides elections, incl. a referendum vs an online poll).
+# All original; every setting is illustrative (示意). Statute bounds that a computed item needs are 題目給定 in the stem.
+# Settings and structures differ from the worked examples (in this chapter and in the batch-1 chapters
+# citizenship-legal-capacity and state-and-government): q1 is four statements on the voting and candidacy rules
+# (the turn is one person who moved; the Perspective is one elector running in another city); q2 is a table of four
+# people and a township-head race (the TryIt matches ages to a staircase); q3 is a threshold cutting a small party out
+# of 8 list seats (the Predict is 10 one-seat districts; the Perspective shares 10 seats with no threshold);
+# q4 asks for the smallest passing yes vote given the no votes (the turn and TryIt judge whole cases through the two
+# gates; the Perspective is a tiny turnout); q5 is four statements comparing a referendum with an amendment
+# referendum (the figure places one case on a scale); q6 is five statements on Art. 7 and Art. 23 (the TryIt is an
+# election inside and outside the window); q7 is an influencer's poll on a bus route (the Perspective is abstract;
+# the TryIt only sorts channels); q8 is a written item on a market redevelopment.
+# Computed keys (q-threshold, q2, q3, q4) are recomputed in harness/checks/m_civics_s116_elections_referendums.py.
+# Conceptual keys (q-turn, q1, q5, q6, q7) have an explain that refutes every other option; q8 has a rubric.
+chapter: civics/s116-elections-referendums
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Cc-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：小真已經年滿選舉權的年齡，一直住在甲市；上個月她搬到乙市，下個月乙市要選市議員。她能在乙市投這一票嗎？'
+        options: ['不能，她在乙市繼續居住的時間還不夠，還不是乙市的選舉人', '能，只要年滿選舉權的年齡，在哪裡都能投', '能，只要成年，就能在現在住的地方投票', '不能，要年滿被選舉權的年齡才能投票']
+        hint: '有選舉權，是不是就能在每一個選舉區投票？要成為某個選舉區的選舉人，還要什麼條件？'
+        explain: '選罷法第15條第1項規定，有選舉權的人要在該選舉區「繼續居住四個月以上」，才是該選舉區的選舉人。小真上個月才搬到乙市，到投票時只住了一兩個月，還不是乙市的選舉人，所以是 (1)。(2) 錯：選舉權只決定有沒有資格投票；在哪一個選舉區投，還要看居住的期間。(3) 錯：成年年齡寫在民法，和選舉權的年齡不同；而且就算有選舉權，也要符合居住的期間。(4) 錯：被選舉權是登記參選的資格，不是投票的資格；投票看的是選舉權。'
+      en:
+        stem: 'Illustrative scenario: Chen is already old enough to have the right to vote and has always lived in city A. Last month she moved to city B, and next month city B elects its city council. Can she cast that vote in city B?'
+        options: ['No; she has not lived in city B continuously for long enough, so she is not yet its elector', 'Yes; anyone old enough to have the right to vote can vote anywhere', 'Yes; any adult can vote where they live now', 'No; you must be old enough to stand for election before you can vote']
+        hint: 'Does the right to vote let you vote in every electoral district? What else does it take to be an elector of a district?'
+        explain: 'Under Article 15(1) of the Public Officials Election and Recall Act, a person with the right to vote must have "lived continuously in an electoral district for four months or more" to be its elector. Chen moved to city B last month and will have lived there only a month or two by polling day, so she is not yet its elector; the answer is (1). (2) is wrong: the right to vote decides only whether you may vote; which district you vote in also depends on how long you have lived there. (3) is wrong: the age of majority is set in the Civil Code and differs from the voting age; and even with the right to vote, the residence period must be met. (4) is wrong: the right to stand is the right to register as a candidate, not to vote; voting depends on the right to vote.'
+    answer: 0
+
+  - id: q-threshold@1
+    type: single
+    origin: original
+    codes: [civ:Cc-V-2]
+    verify: m_civics_s116_elections_referendums:er_threshold
+    text:
+      zh-tw:
+        stem: '示意數據：某個全國性公民投票案，投票權人總額1,200萬人，有500萬人投票，同意280萬票、不同意220萬票。依公民投票法第29條，這一案通過了嗎？'
+        options: ['通過，因為同意票多於不同意票', '不通過，因為同意票未達投票權人總額的四分之一', '不通過，因為投票的人不到投票權人總額的一半', '通過，因為同意票超過投票人數的一半']
+        hint: '同意多於不同意，是通過的唯一條件嗎？同意票還要和哪一個總數比？'
+        explain: '第29條要同時過兩關：有效同意票多於不同意票，而且有效同意票達投票權人總額四分之一以上。280萬多於220萬，第一關過了；但1,200萬的四分之一是300萬，280萬不到，第二關沒過，所以不通過，是 (2)。(1) 錯：只過了第一關。(3) 錯：第29條沒有規定投票的人數要過半，看的是同意票有沒有達到總額的四分之一。(4) 錯：同意票是以投票權人總額計算，不是以投票人數的一半計算。'
+      en:
+        stem: 'Illustrative data: in a national referendum case there are 12 million people entitled to vote. 5 million vote: 2.8 million yes, 2.2 million no. Under Article 29 of the Referendum Act, does the case pass?'
+        options: ['Yes, because there are more yes votes than no votes', 'No, because the yes votes fall short of a quarter of all those entitled to vote', 'No, because fewer than half of those entitled to vote took part', 'Yes, because yes votes are more than half of those who voted']
+        hint: 'Is more yes than no the only condition for passing? Which total must the yes votes also be compared with?'
+        explain: 'Article 29 needs two gates at once: valid yes votes outnumber no votes, and valid yes votes reach at least a quarter of all those entitled to vote. 2.8 million beats 2.2 million, so the first gate is cleared; but a quarter of 12 million is 3 million, and 2.8 million is short of it, so the second gate fails and the case does not pass: (2). (1) is wrong: only the first gate is cleared. (3) is wrong: Article 29 sets no turnout of more than half; what counts is whether yes votes reach a quarter of the total. (4) is wrong: yes votes are measured against all those entitled to vote, not half of those who voted.'
+    answer: 1
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [civ:Cc-V-1]
+    text:
+      zh-tw:
+        stem: '關於選舉權與被選舉權，下列敘述何者正確？'
+        options: ['只要已經成年，就有選舉權', '要在選舉區繼續居住一定期間以上，才是該選舉區的選舉人', '立法委員候選人和直轄市長候選人的年齡下限相同', '被選舉權的年齡下限比選舉權低']
+        hint: '想一想選罷法第14條、第15條第1項和第24條第1項各規定了什麼。'
+        explain: '選罷法第15條第1項規定，有選舉權的人在該選舉區繼續居住一定期間（四個月）以上，才是該選舉區的選舉人，所以是 (2)。(1) 錯：成年年齡寫在民法，選舉權年齡寫在選罷法第14條和憲法第130條，兩者不同，成年不等於有選舉權。(3) 錯：第24條第1項的但書把直轄市長、縣（市）長候選人的年齡下限提高，高於一般候選人。(4) 錯：第24條第1項的「年滿二十三歲」高於第14條的「年滿二十歲」，被選舉權的年齡下限比較高。'
+      en:
+        stem: 'Which statement about the right to vote and the right to stand is correct?'
+        options: ['Every adult has the right to vote', 'You are an elector of a district only after living there continuously for a set period', 'Candidates for the Legislative Yuan and for mayor of a special municipality have the same minimum age', 'The minimum age to stand is lower than the minimum age to vote']
+        hint: 'Think about what Articles 14, 15(1) and 24(1) of the Public Officials Election and Recall Act each set.'
+        explain: 'Article 15(1) of the Public Officials Election and Recall Act makes a person with the right to vote an elector of a district only after living there continuously for a set period (four months) or more, so the answer is (2). (1) is wrong: the age of majority is in the Civil Code and the voting age in Article 14 of that Act and Article 130 of the Constitution; they differ, and being an adult does not mean having the right to vote. (3) is wrong: the proviso of Article 24(1) raises the minimum age for mayors of special municipalities and county (city) heads above that of most candidates. (4) is wrong: "the age of twenty-three" in Article 24(1) is higher than "the age of twenty" in Article 14, so the minimum age to stand is higher.'
+    answer: 1
+
+  - id: q2@1
+    type: multi
+    origin: original
+    codes: [civ:Cc-V-1]
+    verify: m_civics_s116_elections_referendums:er_eligibility
+    text:
+      zh-tw:
+        stem: '示意情境：某鄉將舉行鄉長選舉。題目給定：年滿20歲、在該選舉區繼續居住4個月以上的國民，是這次選舉的選舉人；鄉長候選人須是該選舉區的選舉人，且年滿26歲。下表是四位國民的年齡（歲）和在該鄉繼續居住的月數，其他條件都符合。$$\begin{array}{c|c|c}\text{人}&\text{年齡}&\text{居住月數}\\ \hline \text{甲}&19&120\\ \text{乙}&22&3\\ \text{丙}&25&72\\ \text{丁}&30&5\end{array}$$下列敘述哪些正確？（多選）'
+        options: ['甲可以在這次選舉投票', '乙可以在這次選舉投票', '丙可以投票，但不能登記為鄉長候選人', '丁可以登記為鄉長候選人', '四人之中只有一人可以投票']
+        hint: '每個人分兩步檢查：先看是不是選舉人（年齡和居住都要夠），再看能不能參選（還要符合候選人的年齡）。'
+        explain: '選舉人要年滿20歲且繼續居住4個月以上；鄉長候選人還要年滿26歲。甲19歲，不到20歲，不能投票，(1) 錯。乙22歲，但只住了3個月，不是選舉人，(2) 錯。丙25歲、住了72個月，是選舉人，但不到26歲，不能登記為鄉長候選人，(3) 對。丁30歲、住了5個月，是選舉人，也年滿26歲，可以登記，(4) 對。可以投票的有丙和丁兩人，(5) 錯。答案是 (3)(4)。'
+      en:
+        stem: 'Illustrative scenario: a township will elect its township head. Given: nationals aged at least 20 who have lived in the district continuously for at least 4 months are its electors; a candidate for township head must be an elector of the district and at least 26. The table gives four nationals'' ages and the months they have lived in the township without a break; they meet every other condition. $$\begin{array}{c|c|c}\text{who}&\text{age}&\text{months}\\ \hline \text{A}&19&120\\ \text{B}&22&3\\ \text{C}&25&72\\ \text{D}&30&5\end{array}$$ Which statements are correct? (multiple answers)'
+        options: ['A can vote in this election', 'B can vote in this election', 'C can vote but cannot register as a candidate for township head', 'D can register as a candidate for township head', 'Only one of the four can vote']
+        hint: 'Check each person in two steps: first, are they an elector (both age and residence)? Then, can they stand (the candidate''s age too)?'
+        explain: 'Electors must be at least 20 and have lived in the district continuously for at least 4 months; a township-head candidate must also be at least 26. A is 19, under 20, so cannot vote: (1) is wrong. B is 22 but has lived there only 3 months, so is not an elector: (2) is wrong. C is 25 and has lived there 72 months, so is an elector, but is under 26 and cannot register as a township-head candidate: (3) is right. D is 30 and has lived there 5 months, so is an elector, and is at least 26, so can register: (4) is right. Two people, C and D, can vote, so (5) is wrong. The answer is (3)(4).'
+    answer: [2, 3]
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [civ:Cc-V-1]
+    verify: m_civics_s116_elections_referendums:er_party_seats
+    text:
+      zh-tw:
+        stem: '示意情境：乙國議會另有7席依政黨得票比率分配。題目給定：政黨得票率須達5%以上，才能分配這些席次；席次依各黨得票占「達門檻各黨得票總和」的比率分配，這次的結果剛好都是整數。各黨得票率是甲黨42%、乙黨28%、丙黨14%、丁黨14%、戊黨2%。下列敘述哪些正確？（多選）'
+        options: ['戊黨分不到席次', '甲黨分得3席', '甲黨的席次比率高於它的得票率', '丙黨分得的席次比丁黨多', '各黨的席次比率都等於它的得票率']
+        hint: '先刪掉沒有達到門檻的政黨，再把剩下各黨的得票加起來，看每一黨占多少。'
+        explain: '戊黨2%不到5%，分不到席次，(1) 對。達門檻各黨的得票總和是 $42+28+14+14=98$（%），甲黨分得 $7\times\frac{42}{98}=3$ 席，(2) 對。甲黨的席次比率是 $\frac37\approx42.9\%$，高於得票率42%，(3) 對：沒有過門檻的票被排除後，過門檻的政黨分到的比率都變高。丙黨和丁黨得票一樣，各分得 $7\times\frac{14}{98}=1$ 席，(4) 錯。戊黨有2%的得票卻沒有席次，其他政黨的席次比率也都高於得票率，(5) 錯。答案是 (1)(2)(3)。'
+      en:
+        stem: 'Illustrative scenario: country B''s parliament fills another 7 seats by party vote share. Given: a party needs at least 5% of the vote to share in these seats, and they are shared by each party''s share of the combined vote of the parties above the threshold; this time every result is a whole number. Vote shares: party A 42%, party B 28%, party C 14%, party D 14%, party E 2%. Which statements are correct? (multiple answers)'
+        options: ['Party E gets no seats', 'Party A gets 3 seats', 'Party A''s share of seats is higher than its share of the vote', 'Party C gets more seats than party D', 'Every party''s share of seats equals its share of the vote']
+        hint: 'First strike out the parties below the threshold, then add up the remaining parties'' votes and see what share each has.'
+        explain: 'Party E''s 2% is under 5%, so it gets no seats: (1) is right. The parties above the threshold have $42+28+14+14=98$ (%) between them, so party A gets $7\times\frac{42}{98}=3$ seats: (2) is right. Party A''s seat share is $\frac37\approx42.9\%$, above its 42% of the vote: (3) is right; once the votes below the threshold are left out, every party above it gets a larger share. Parties C and D have the same vote and get $7\times\frac{14}{98}=1$ seat each: (4) is wrong. Party E has 2% of the vote but no seat, and every other party''s seat share is above its vote share: (5) is wrong. The answer is (1)(2)(3).'
+    answer: [0, 1, 2]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [civ:Cc-V-2]
+    verify: m_civics_s116_elections_referendums:er_min_yes
+    text:
+      zh-tw:
+        stem: '示意情境：丁國的公民投票，採用和我國公民投票法第29條相同的通過規定。某案的投票權人總額為16,000,000人，開票後不同意票為4,500,000票。同意票至少要有多少票，這一案才會通過？'
+        options: ['4,000,000票', '4,500,000票', '4,500,001票', '8,000,001票']
+        hint: '第29條有兩個條件，兩個都要滿足：一個和不同意票比，一個和投票權人總額比。'
+        explain: '第一個條件：同意票要多於不同意票，至少4,500,001票。第二個條件：同意票要達投票權人總額的四分之一以上，$16{,}000{,}000\times\frac14=4{,}000{,}000$ 票。兩個都要滿足，取較大的4,500,001票，是 (3)。(1) 錯：4,000,000票達到四分之一，卻少於不同意票。(2) 錯：和不同意票一樣多，不是「多於」，第29條第2項說未多於不同意票就不通過。(4) 錯：過總額半數是修憲複決的門檻（增修條文第12條），不是一般公民投票的。'
+      en:
+        stem: 'Illustrative scenario: country D''s referendums use the same passing rule as Article 29 of Taiwan''s Referendum Act. In one case 16,000,000 people are entitled to vote, and the count shows 4,500,000 no votes. At least how many yes votes does the case need to pass?'
+        options: ['4,000,000 votes', '4,500,000 votes', '4,500,001 votes', '8,000,001 votes']
+        hint: 'Article 29 has two conditions and both must hold: one compares with the no votes, the other with all those entitled to vote.'
+        explain: 'First condition: yes votes must outnumber no votes, so at least 4,500,001. Second: yes votes must reach at least a quarter of all those entitled to vote, $16{,}000{,}000\times\frac14=4{,}000{,}000$. Both must hold, so take the larger, 4,500,001: (3). (1) is wrong: 4,000,000 reaches a quarter but is fewer than the no votes. (2) is wrong: as many as the no votes is not "more than", and Article 29(2) says a case fails if yes does not outnumber no. (4) is wrong: more than half of the total is the bar for a constitutional-amendment referendum (Additional Articles, Art. 12), not for an ordinary referendum.'
+    answer: 2
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [civ:Cc-V-2]
+    text:
+      zh-tw:
+        stem: '關於一般的公民投票和修憲的複決，下列敘述何者正確？'
+        options: ['兩者都只要有效同意票多於不同意票，就通過', '修憲複決的同意票門檻比一般公民投票低', '兩者的同意票門檻，都以全體有投票資格的人數計算，而不是以投票的人數計算', '修憲案由選舉人連署提出，再交付複決']
+        hint: '比較公民投票法第29條和增修條文第12條：同意票要和哪一個數比？誰提出修憲案？'
+        explain: '公民投票法第29條要同意票達「投票權人總額」四分之一以上，增修條文第12條要有效同意票過「選舉人總額」之半數：兩者都以全體有投票資格的人計算，所以是 (3)。(1) 錯：兩者除了比較同意與不同意，都還要達到以總額計算的門檻。(2) 錯：修憲要過總額的一半，比一般公投的四分之一高。(4) 錯：修憲案由立法院立法委員提議、決議提出，再交由選舉人複決，不是由選舉人連署提出。'
+      en:
+        stem: 'Which statement about an ordinary referendum and a constitutional-amendment referendum is correct?'
+        options: ['Both pass as long as valid yes votes outnumber no votes', 'An amendment referendum has a lower bar for yes votes than an ordinary referendum', 'Both bars for yes votes are measured against everyone entitled to vote, not against the number who voted', 'An amendment is proposed by electors'' signatures and then put to a referendum']
+        hint: 'Compare Article 29 of the Referendum Act with Article 12 of the Additional Articles: what are the yes votes compared with, and who proposes an amendment?'
+        explain: 'Article 29 of the Referendum Act needs yes votes of at least a quarter of "all those entitled to vote", and Article 12 of the Additional Articles needs valid yes votes above half of "all electors": both are measured against everyone entitled to vote, so the answer is (3). (1) is wrong: besides comparing yes with no, both need a bar measured against the total. (2) is wrong: an amendment needs more than half of the total, higher than an ordinary referendum''s quarter. (4) is wrong: an amendment is proposed and resolved by the legislators of the Legislative Yuan and then put to the electors in a referendum, not proposed by electors'' signatures.'
+    answer: 2
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [civ:Cc-V-2]
+    text:
+      zh-tw:
+        stem: '關於我國的公民投票，下列敘述哪些正確？（多選）'
+        options: ['公民投票日為應放假日', '年滿公民投票權的年齡、但還沒有選舉權的國民，不能參加公民投票', '公告成立後的法定期間內有全國性選舉時，公民投票應與該選舉同日舉行', '受監護宣告的人也有公民投票權', '公民投票只能在每年固定的日期舉行']
+        hint: '對照公民投票法第7條和第23條的文字。'
+        explain: '(1) 對：第23條第2項規定公民投票日為應放假日。(3) 對：第23條第1項規定，公告成立後三個月起至六個月內舉行，該期間內有全國性選舉時，應與該選舉同日舉行。(2) 錯：公民投票權看第7條的年齡，和選舉權的年齡不同；有公民投票權、還沒有選舉權的人，仍可以參加公民投票。(4) 錯：第7條限於「未受監護宣告者」。(5) 錯：投票日依公告成立的時間決定，沒有每年固定的日期；較舊資料寫的固定投票日已經過時。答案是 (1)(3)。'
+      en:
+        stem: 'Which statements about referendums in Taiwan are correct? (multiple answers)'
+        options: ['Referendum day is a day off', 'A national old enough for the referendum vote but not yet for the election vote cannot vote in a referendum', 'If a national election falls within the legal period after a case is announced, the referendum is held on the same day as that election', 'A person under guardianship also has the right to vote in referendums', 'Referendums can be held only on a fixed date each year']
+        hint: 'Compare the wording of Articles 7 and 23 of the Referendum Act.'
+        explain: '(1) is right: Article 23(2) makes referendum day a day off. (3) is right: Article 23(1) sets the vote between three and six months after the case is announced as established, on the same day as any national election in that period. (2) is wrong: the referendum vote follows the age in Article 7, which differs from the election age; someone who has the referendum vote but not yet the election vote can still vote in a referendum. (4) is wrong: Article 7 covers only those "not under guardianship". (5) is wrong: the day depends on when the case is announced, not a fixed date each year; older materials that give a fixed day are out of date. The answer is (1)(3).'
+    answer: [0, 2]
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [civ:Cc-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：一位網紅在社群平台發起投票，問網友是否支持某縣開闢一條新的公車路線。數萬人參加，多數投「支持」。下列敘述何者最適當？'
+        options: ['縣政府必須依這個投票結果開闢路線', '參加的人是自己選擇參加的網友，結果未必能代表全體縣民的意見', '參加的人數夠多，效力就和公民投票相同', '只要參加的人都年滿公民投票權的年齡，結果就有法律效力']
+        hint: '這個投票依哪一部法律進行？誰來投、怎麼算，是誰定的？'
+        explain: '網路民調的參加者是自己選擇上網投票的人，會不會上網、有沒有看到訊息都影響誰來投，結果未必代表全體縣民，所以是 (2)。(1) 錯：網路民調的規則由辦的人自訂，沒有法律效力，不能拘束縣政府。(3) 錯：公民投票的效力來自公民投票法對投票資格、投票日和通過門檻的規定，不是來自人數多寡。(4) 錯：就算參加者的年齡符合，這個投票也不是依公民投票法舉行，仍然沒有法律效力。'
+      en:
+        stem: 'Illustrative scenario: an influencer runs a vote on a social-media platform, asking users whether they support a new bus route in a county. Tens of thousands take part, and most vote "support". Which statement is most appropriate?'
+        options: ['The county government must open the route according to the result', 'The participants are users who chose to take part, so the result may not represent the views of all the county''s residents', 'With enough participants, it has the same force as a referendum', 'As long as every participant is old enough for the referendum vote, the result has legal force']
+        hint: 'Under which law is this vote held? Who decided who votes and how it is counted?'
+        explain: 'An online poll counts people who chose to go online and vote; whether people use the internet and saw the poll affect who takes part, so the result may not represent all the county''s residents: (2). (1) is wrong: an online poll''s rules are set by its organiser, it has no legal force, and it cannot bind the county government. (3) is wrong: a referendum''s force comes from the Referendum Act''s rules on who may vote, voting day and the passing bar, not from how many take part. (4) is wrong: even if every participant is old enough, the vote is not held under the Referendum Act, so it still has no legal force.'
+    answer: 1
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [civ:Cc-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某市計畫拆除一座老市場，改建為停車場；部分攤商和附近居民反對，下次市長選舉還要等兩年。請舉出兩種選舉以外的參與管道，並說明它們如何影響市政府的決定（共40字以內）。（非選擇題，3分）'
+        explain: '先舉出兩種不同的管道，例如向市政府陳情、參加公聽會發言、投書媒體、聯絡議員、集會遊行或組成團體倡議。每一種都要說明怎麼影響：讓市政府在決定前聽到反對的理由。最後點出和選舉、公投的差別：這些管道不直接決定結果，決定權仍在市政府，但能影響它怎麼決定。'
+      en:
+        stem: 'Illustrative scenario: a city plans to demolish an old market and build a car park; some stallholders and nearby residents object, and the next mayoral election is two years away. Name two channels of participation besides elections and explain how they influence the city government''s decision (in 40 Chinese characters, or about 30 English words, in all). (Written item, 3 points.)'
+        explain: 'First name two different channels, such as appealing to the city government, speaking at a public hearing, writing to the media, contacting council members, holding an assembly or forming an advocacy group. For each, explain how it influences the decision: the city hears the objections before it decides. Finally, show how they differ from elections and referendums: these channels do not decide the result directly; the city government still decides, but they shape how it decides.'
+    rubric:
+      criteria:
+        - id: channel-1
+          points: 1
+          text:
+            zh-tw: '寫出一種選舉以外的管道，並說明它如何影響市政府（如陳情讓市府知道反對的理由）；只寫管道名稱、沒有說明影響，不給這1分。'
+            en: 'Names one channel besides elections and explains how it influences the city government (for example, an appeal tells the city the reasons for objecting); naming the channel without the influence earns no mark here.'
+        - id: channel-2
+          points: 1
+          text:
+            zh-tw: '寫出第二種不同的管道，同樣說明它如何影響市政府。'
+            en: 'Names a second, different channel and likewise explains how it influences the city government.'
+        - id: not-binding
+          points: 1
+          text:
+            zh-tw: '指出這些管道不像選舉、公投那樣直接決定結果，而是在市政府決定前影響它的考量。'
+            en: 'States that, unlike elections and referendums, these channels do not decide the result directly, but influence what the city government weighs before it decides.'
+    model:
+      zh-tw: '向市府陳情、參加公聽會，讓市府聽到反對理由；兩者不直接決定，但能影響市府考量。'
+      en: 'Appeal to the city and speak at a public hearing, so it hears the objections; neither decides directly, but both shape what the city weighs.'
