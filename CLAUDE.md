@@ -6,6 +6,8 @@ Teaching style: docs/teaching-style.md (binding pacing targets and the model cha
 
 English spelling: British, with -ise (organise, ionise, oxidise, neutralisation), -our (colour, vapour) and -re (centre, metre, litre). This is what most existing lessons already use. Code identifiers and component props (color=, center:) stay as they are, and glossary NAER locators keep NAER's own spelling.
 
+公民 en convention (owner, 2026-12-03): the statute terms 自由地區, 臺灣地區 and 大陸地區 are written lower case in prose ("the free area", "the Taiwan area", "the mainland area"); capitals appear only inside a statute's English name (the Act Governing Relations between the People of the Taiwan Area and the Mainland Area).
+
 Units in 地理 (owner, 2026-11-30): millimetres are written mm in both locales, never 毫米 or 公釐. In zh, a number takes a space before mm (300 mm), and mm next to Han takes none (單位mm, 雨量（mm）).
 
 ## Cost rules (owner, 2026-11-21)
