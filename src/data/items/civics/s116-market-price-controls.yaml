@@ -1,0 +1,192 @@
+# Practice items for civics/s116-market-price-controls (116 sprint: 公Ce-Ⅴ-1~4: how the market price is set,
+# the market mechanism and resource allocation, economic efficiency, and why price controls reduce it; the
+# minimum wage only as a price-floor example).
+# All original, only modelled on the 111-115 papers; invented numbers are labelled 示意 / illustrative in the stem.
+# Worked examples in the chapter and how each item differs from the closest one (setting AND question structure):
+# - q-turn (pudding stall) and q-floor (the bubble-tea market) are the chapter's own prediction pauses.
+# - q1 strawberries at a farmers' market, four price rows with no exact equilibrium row: find the price interval
+#   from the sign change of excess demand (the worked table and Fig. 1 have an exact equilibrium row to read off).
+# - q2 sweet potatoes, a DEMAND rise from a preference change, with a right-direction-wrong-reason option (the
+#   worked shift is a SUPPLY fall from a typhoon; the chapter states the demand case in one sentence only).
+# - q3 second-hand bicycles, a discrete market under a ceiling: the loss of total surplus (the worked discrete
+#   example is study guides at equilibrium with no control; the worked ceiling is a continuous triangle).
+# - q4 statements about ceilings, floors and the minimum wage (multi); no worked item has this structure.
+# - q5 electric fans in a heatwave: order four events after a demand rise (the schematic asks which way each
+#   arrow moves a shortage; nothing in the chapter orders events).
+# - q6 statements about efficiency (the Perspective computes splits at three prices; q6 asks for the concept).
+# - q7 written: a holiday room-rate ceiling for guesthouses (the worked ceiling is bubble tea with a Predict and
+#   an area; q7 asks for the effect and the reason in words).
+# Computed keys (q-floor, q1, q3) are recomputed by harness/checks/m_civics_s116_market_price_controls.py;
+# conceptual keys (q-turn, q2, q4, q5, q6) have an explain that refutes every other option; q7 has a rubric.
+chapter: civics/s116-market-price-controls
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Ce-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：市集裡一攤手作布丁，每個40元，每天下午兩點就賣完，後面還有人排隊買不到。老闆想少一點排隊、也不想剩貨，下一週最可能怎麼調整價格？'
+        options: ['降價，吸引更多人來買', '漲價，因為在這個價格，想買的量多於做出來的量', '維持原價，因為價格只由成本決定，和排隊無關', '漲價，因為排隊的人多，表示布丁的需求線往左移']
+        hint: '在這個價格，想買的量和做出來的量，哪一個比較多？'
+        explain: '在40元，想買的量多於做出來的量，是超額需求，價格有往上走的壓力；漲價後想買的人少一些、老闆願意多做一些，差距縮小。(1) 錯：已經有人買不到，降價只會讓想買的更多、隊伍更長。(3) 錯：市場價格由需求和供給一起決定，買不到的人排隊，正是價格低於均衡的訊號。(4) 錯：方向對，理由錯：需求線往左移表示需求減少，會讓價格下降；這裡是價格低於均衡造成的超額需求。'
+      en:
+        stem: 'Illustrative scenario: a market stall sells handmade puddings at 40 元 each. Every day they sell out by two in the afternoon, and people in the queue still go without. The owner wants a shorter queue but no leftovers. How is the price most likely to change next week?'
+        options: ['Cut it, to draw more buyers', 'Raise it, because at this price more is wanted than is made', 'Keep it, because a price is set by cost alone and has nothing to do with queues', 'Raise it, because a long queue means the demand line for puddings has shifted left']
+        hint: 'At this price, which is larger: the quantity people want, or the quantity made?'
+        explain: 'At 40 元 more is wanted than is made: an excess demand, which pushes the price up. After a rise, fewer people want one and the owner is willing to make more, so the gap shrinks. (1) is wrong: some already go without, and a cut would only make more people want one and the queue longer. (3) is wrong: the market price is set by demand and supply together, and a queue of people going without is the sign that the price is below equilibrium. (4) is wrong: right direction, wrong reason. A leftward shift of demand means demand falls, which would lower the price; here the excess demand comes from a price below equilibrium.'
+    answer: 1
+
+  - id: q-floor@1
+    type: single
+    origin: original
+    codes: [civ:Ce-V-4]
+    verify: m_civics_s116_market_price_controls:mpc_floor_binding
+    text:
+      zh-tw:
+        stem: '示意數據：某手搖飲市場的均衡價格是每杯50元，均衡數量是每天60杯。如果政府規定每杯不得低於40元，市場會怎樣？'
+        options: ['出現超額供給，有些飲料賣不出去', '沒有影響，市場仍以每杯50元成交60杯', '出現短缺，因為價格被限制住了', '成交量減少，產生無謂損失']
+        hint: '市場本來的價格，有沒有違反這條規定？'
+        explain: '價格下限要高於均衡價格才綁得住。市場價格50元本來就不低於40元，規定碰不到它，所以仍以50元成交60杯。(1) 錯：下限高於均衡價格時才會出現賣不掉的過剩。(3) 錯：短缺是綁得住的價格上限造成的；價格下限不會讓想買的多於賣的。(4) 錯：成交量沒有變，沒有交易被擋掉，所以沒有無謂損失。'
+      en:
+        stem: 'Illustrative data: in a bubble-tea market the equilibrium price is 50 元 a cup and the equilibrium quantity 60 cups a day. If government rules that a cup may not sell for less than 40 元, what happens to the market?'
+        options: ['Excess supply appears, and some tea goes unsold', 'Nothing: the market still trades 60 cups at 50 元 a cup', 'A shortage appears, because the price is restricted', 'The quantity traded falls, causing a deadweight loss']
+        hint: 'Does the market''s existing price break this rule?'
+        explain: 'A price floor binds only if it is above the equilibrium price. The market price of 50 元 is already not below 40 元, so the rule never touches it and 60 cups are still traded at 50 元. (1) is wrong: unsold goods appear only when the floor is above the equilibrium price. (3) is wrong: a shortage comes from a ceiling that binds; a floor never makes buyers want more than is sold. (4) is wrong: the quantity traded does not change, no trade is blocked, so there is no deadweight loss.'
+    answer: 1
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [civ:Ce-V-1]
+    verify: m_civics_s116_market_price_controls:mpc_interval
+    text:
+      zh-tw:
+        stem: '示意數據：某週末農夫市集的草莓（價格單位元／盒，數量單位盒），在四個價格下的需求量和供給量如下表。這個市場的均衡價格落在哪個範圍？$$\begin{array}{c|c|c}\text{價格}&\text{需求量}&\text{供給量}\\ \hline 100&260&120\\ 120&220&160\\ 140&180&200\\ 160&140&240\end{array}$$'
+        options: ['100元到120元之間', '120元到140元之間', '140元到160元之間', '160元以上']
+        hint: '每一列先比較需求量和供給量：哪一列起，供給量變得比需求量多？'
+        explain: '在120元，需求量220盒多於供給量160盒，是超額需求，價格還要往上；在140元，供給量200盒多於需求量180盒，是超額供給，價格還要往下。所以需求量等於供給量的價格在120元和140元之間。(1) 錯：在100元和120元都是超額需求，均衡價格比它們高。(3) 錯：在140元和160元都是超額供給，均衡價格比它們低。(4) 錯：160元時供給量比需求量多100盒，價格只會往下調。'
+      en:
+        stem: 'Illustrative data: the table gives the quantities of strawberries demanded ($Q_d$) and supplied ($Q_s$) at a weekend farmers'' market at four prices ($P$, in 元 per box; quantities in boxes). In which range does the equilibrium price lie? $$\begin{array}{c|c|c}P&Q_d&Q_s\\ \hline 100&260&120\\ 120&220&160\\ 140&180&200\\ 160&140&240\end{array}$$'
+        options: ['Between 100 and 120 元', 'Between 120 and 140 元', 'Between 140 and 160 元', 'Above 160 元']
+        hint: 'In each row, compare quantity demanded with quantity supplied: from which row does supply become larger?'
+        explain: 'At 120 元, 220 boxes are demanded but only 160 supplied: an excess demand, so the price must rise further. At 140 元, 200 boxes are supplied but only 180 demanded: an excess supply, so the price must fall. The price where the two are equal therefore lies between 120 and 140 元. (1) is wrong: there is excess demand at both 100 and 120 元, so equilibrium is above them. (3) is wrong: there is excess supply at both 140 and 160 元, so equilibrium is below them. (4) is wrong: at 160 元, 100 more boxes are supplied than demanded, so the price can only fall.'
+    answer: 1
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [civ:Ce-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：某電視節目介紹地瓜有益健康，許多人變得更想吃地瓜（偏好改變，其他條件不變）。地瓜市場的均衡價格和均衡數量會怎樣變化？'
+        options: ['價格上升、數量增加，因為需求增加，需求線右移', '價格上升、數量減少，因為供給減少，供給線左移', '價格上升、數量增加，因為價格上升使供給增加，供給線右移', '價格下降、數量增加，因為需求增加，買的人變多']
+        hint: '改變的是價格以外的哪一個因素？它移動的是哪一條線？'
+        explain: '偏好改變是價格以外的因素，使需求增加、需求線右移。在舊價格出現超額需求，價格上升，賣方沿著供給線多供給，所以均衡價格上升、均衡數量增加。(2) 錯：節目改變的是買方的偏好，不是賣方的成本，供給線沒有移動。(3) 錯：方向對，理由錯：價格上升只讓供給量沿著供給線增加，供給線本身沒有移動。(4) 錯：需求增加在舊價格造成超額需求，價格會上升，不是下降。'
+      en:
+        stem: 'Illustrative scenario: a TV programme says sweet potatoes are good for your health, and many people now want to eat more of them (a change in preferences, other things unchanged). How do the equilibrium price and equilibrium quantity of sweet potatoes change?'
+        options: ['Price up, quantity up, because demand rises and the demand line shifts right', 'Price up, quantity down, because supply falls and the supply line shifts left', 'Price up, quantity up, because the higher price raises supply and the supply line shifts right', 'Price down, quantity up, because demand rises and more people buy']
+        hint: 'Which factor other than price changed? Which line does it move?'
+        explain: 'A change in preferences is a factor other than price: demand rises and the demand line shifts right. At the old price there is excess demand, so the price rises and sellers supply more along the supply line: the equilibrium price rises and the equilibrium quantity rises. (2) is wrong: the programme changes buyers'' preferences, not sellers'' costs, so the supply line does not move. (3) is wrong: right direction, wrong reason. A higher price only raises the quantity supplied along the supply line; the line itself does not move. (4) is wrong: a rise in demand causes excess demand at the old price, so the price rises, not falls.'
+    answer: 0
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [civ:Ce-V-3, civ:Ce-V-4]
+    verify: m_civics_s116_market_price_controls:mpc_discrete_ceiling
+    text:
+      zh-tw:
+        stem: '示意數據：某校二手腳踏車市集有四位買方，願付價格分別是5,000、4,200、3,400、2,600元；四位賣方，願售價格分別是1,800、2,800、3,800、4,600元；每人最多買或賣一台。主辦單位規定每台成交價不得超過2,500元，並假設車子賣給願付價格最高的買方。和沒有這項規定時相比，總剩餘（消費者剩餘加生產者剩餘）減少多少元？'
+        options: ['0元', '1,400元', '2,400元', '3,200元']
+        hint: '先找出沒有規定時成交幾台、總剩餘多少；再看在2,500元，願意賣的有幾位。'
+        explain: '沒有規定時，依願付價格由高到低、願售價格由低到高配對：5,000對1,800、4,200對2,800都划算，第三組3,400低於3,800不划算，所以成交2台，總剩餘 $(5000-1800)+(4200-2800)=3200+1400=4600$ 元。上限2,500元時，願售價格不高於2,500元的賣方只有1位，只成交1台，賣給願付5,000元的買方，總剩餘 $5000-1800=3200$ 元，減少1,400元，這是無謂損失。(1) 錯：上限低於均衡價格，綁得住，擋掉了一筆划算的交易。(3) 錯：2,400元是 $4200-1800$，把第二位買方和第一位賣方配成一筆，不是消失的那筆交易。(4) 錯：3,200元是上限之下仍保留的總剩餘，不是減少的部分。'
+      en:
+        stem: 'Illustrative data: a school''s second-hand bicycle fair has four buyers, with willingness to pay of 5,000, 4,200, 3,400 and 2,600 元, and four sellers, with willingness to sell of 1,800, 2,800, 3,800 and 4,600 元; each buys or sells at most one bicycle. The organisers rule that no bicycle may sell for more than 2,500 元, and bicycles are assumed to go to the buyers with the highest willingness to pay. Compared with no rule, by how much does total surplus (consumer plus producer surplus) fall?'
+        options: ['0 元', '1,400 元', '2,400 元', '3,200 元']
+        hint: 'First find how many bicycles are sold without the rule and the total surplus; then see how many sellers are willing to sell at 2,500 元.'
+        explain: 'Without the rule, pair willingness to pay from high to low with willingness to sell from low to high: 5,000 with 1,800 and 4,200 with 2,800 are worth it, but the third pair, 3,400 against 3,800, is not. So 2 bicycles are sold, with total surplus $(5000-1800)+(4200-2800)=3200+1400=4600$ 元. With the 2,500 元 ceiling only 1 seller has a willingness to sell of at most 2,500 元, so 1 bicycle is sold, to the buyer willing to pay 5,000 元, with total surplus $5000-1800=3200$ 元: a fall of 1,400 元, the deadweight loss. (1) is wrong: the ceiling is below equilibrium, so it binds and blocks a trade worth making. (3) is wrong: 2,400 元 is $4200-1800$, pairing the second buyer with the first seller, not the trade that disappears. (4) is wrong: 3,200 元 is the total surplus that remains under the ceiling, not the fall.'
+    answer: 1
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [civ:Ce-V-4]
+    text:
+      zh-tw:
+        stem: '關於價格管制，下列敘述哪些正確？（多選）'
+        options: ['價格上限低於均衡價格時，會出現短缺，可能出現排隊或黑市', '價格上限高於均衡價格時，市場會出現超額供給', '最低工資可以看成勞動價格的下限', '價格上限會讓每一位消費者都受益', '綁得住的價格下限，使成交量等於需求量，小於均衡數量']
+        hint: '上限和下限各要訂在均衡價格的哪一邊才綁得住？綁住以後，成交量看短的哪一邊？'
+        explain: '(1) 上限低於均衡價格時綁得住，需求量大於供給量，出現短缺，買不到的人排隊，有人私下多付錢形成黑市。(3) 工資是勞動的價格，最低工資規定工資不得低於某個數額，是勞動價格的下限。(5) 下限高於均衡價格時，買方只買需求量那麼多，成交量等於需求量，小於均衡數量。(2) 錯：上限高於均衡價格時碰不到市場價格，沒有影響；超額供給是綁得住的價格下限造成的。(4) 錯：買到的人少付錢，但有些人因為短缺根本買不到，不是每一位消費者都受益。答案是 (1)(3)(5)。'
+      en:
+        stem: 'Which of these statements about price controls are correct? (multiple answers)'
+        options: ['A price ceiling below the equilibrium price causes a shortage, and queues or a black market may appear', 'A price ceiling above the equilibrium price causes excess supply', 'The minimum wage can be seen as a floor on the price of labour', 'A price ceiling benefits every consumer', 'A price floor that binds makes the quantity traded equal the quantity demanded, below the equilibrium quantity']
+        hint: 'On which side of the equilibrium price must a ceiling, and a floor, be set to bind? Once it binds, which smaller side sets the quantity traded?'
+        explain: '(1) A ceiling below the equilibrium price binds: quantity demanded exceeds quantity supplied, there is a shortage, those who can''t buy queue, and some secretly pay more, forming a black market. (3) A wage is the price of labour, and the minimum wage says wages may not be below a set amount: a floor on the price of labour. (5) With a floor above the equilibrium price, buyers buy only the quantity demanded, so the quantity traded equals the quantity demanded, below the equilibrium quantity. (2) is wrong: a ceiling above the equilibrium price never touches the market price and has no effect; excess supply comes from a floor that binds. (4) is wrong: those who buy pay less, but because of the shortage some cannot buy at all, so not every consumer benefits. The answer is (1)(3)(5).'
+    answer: [0, 2, 4]
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [civ:Ce-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某年夏天特別熱，電風扇的需求增加（其他條件不變）。下列事件依市場機能發生的先後，排列正確的是哪一項？甲、廠商增加電風扇的產量；乙、在原來的價格出現超額需求；丙、電風扇的價格上升；丁、達到新的均衡。'
+        options: ['乙丙甲丁', '丙乙甲丁', '甲乙丙丁', '乙甲丁丙']
+        hint: '需求增加以後，在舊價格先發生什麼事？價格為什麼會動？廠商什麼時候願意多生產？'
+        explain: '需求增加，在原來的價格想買的多於賣的，先出現超額需求（乙）；超額需求推高價格（丙）；價格上升，廠商沿著供給線願意多生產（甲）；需求量和供給量再度相等，達到新的均衡（丁）。(2) 錯：價格上升是超額需求推動的，不會發生在超額需求之前。(3) 錯：在原來的價格，廠商沒有理由多生產；是價格上升後，供給量才增加。(4) 錯：價格還沒上升，廠商不會多生產，也不會先達到均衡再漲價。'
+      en:
+        stem: 'Illustrative scenario: one summer is unusually hot, and demand for electric fans rises (other things unchanged). Which order of these events follows the market mechanism? A, firms make more fans; B, excess demand appears at the old price; C, the price of fans rises; D, a new equilibrium is reached.'
+        options: ['B, C, A, D', 'C, B, A, D', 'A, B, C, D', 'B, A, D, C']
+        hint: 'After demand rises, what happens first at the old price? Why does the price move? When are firms willing to make more?'
+        explain: 'Demand rises, so at the old price more is wanted than is sold: excess demand comes first (B). Excess demand pushes the price up (C). At the higher price firms are willing to make more, along the supply line (A). Quantity demanded and quantity supplied match again at a new equilibrium (D). (2) is wrong: the price rise is driven by the excess demand, so it cannot come before it. (3) is wrong: at the old price firms have no reason to make more; the quantity supplied rises only after the price does. (4) is wrong: firms do not make more before the price rises, and the market does not reach equilibrium before the price moves.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [civ:Ce-V-3]
+    text:
+      zh-tw:
+        stem: '關於市場機能與經濟效率，下列敘述何者正確？'
+        options: ['在均衡數量，成交的每一單位，願付價格都不低於願售價格，總剩餘最大', '經濟效率表示買方和賣方分到的剩餘一樣多', '成交量越多越有效率，所以多賣超過均衡數量的單位，總剩餘還會增加', '消費者剩餘是消費者交易後存起來的現金']
+        hint: '總剩餘的大小由什麼決定？分給誰又由什麼決定？'
+        explain: '均衡數量剛好做完所有願付價格不低於願售價格的交易，每一筆都讓雙方得到剩餘，總剩餘最大，這就是經濟效率。(2) 錯：效率說的是總剩餘最大，不是分得一樣多；價格改變只改變怎麼分，不改變總量。(3) 錯：超過均衡數量的單位，願付價格低於願售價格，做了反而讓總剩餘減少。(4) 錯：消費者剩餘是願付價格減實際付的價格，衡量交易有多划算，不是收到的現金。'
+      en:
+        stem: 'Which statement about the market mechanism and economic efficiency is correct?'
+        options: ['At the equilibrium quantity every unit traded has a willingness to pay at least its willingness to sell, and total surplus is largest', 'Economic efficiency means buyers and sellers get equal surplus', 'The more is traded the more efficient, so selling units beyond the equilibrium quantity still raises total surplus', 'Consumer surplus is cash consumers save after trading']
+        hint: 'What decides the size of total surplus? What decides who gets it?'
+        explain: 'The equilibrium quantity makes exactly the trades whose willingness to pay is at least the willingness to sell; each gives both sides surplus, so total surplus is largest: economic efficiency. (2) is wrong: efficiency means the largest total, not an equal split; a change in price changes only the split, not the total. (3) is wrong: beyond the equilibrium quantity, willingness to pay is below willingness to sell, so those trades lower total surplus. (4) is wrong: consumer surplus is willingness to pay minus the price paid, a measure of how good the deal is, not cash received.'
+    answer: 0
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [civ:Ce-V-4]
+    text:
+      zh-tw:
+        stem: '示意情境：甲市規定連假期間，觀光區民宿每晚房價不得超過1,500元；沒有這項規定時，連假的均衡房價是每晚2,400元（題目給定）。請說明這項規定會使民宿市場出現什麼現象，並說明它為什麼會降低經濟效率（共50字以內）。（非選擇題，3分）'
+        explain: '先判斷上限綁不綁得住：1,500元低於均衡價格2,400元，綁得住。再說現象：想住的房間多於民宿願意提供的，出現短缺，成交量只剩供給量。最後說效率：有些房客的願付價格高於民宿的願售價格，本來雙方都划算的交易沒有做成，總剩餘減少，就是無謂損失。只寫「價格太低不公平」，沒有說到交易沒做成、總剩餘減少，不能得效率那1分。'
+      en:
+        stem: 'Illustrative scenario: city A rules that during a long holiday weekend, guesthouses in its tourist area may not charge more than 1,500 元 a night; without the rule, the holiday equilibrium rate would be 2,400 元 a night (given). Explain what this rule makes happen in the guesthouse market, and why it lowers economic efficiency (50 Chinese characters, or about 40 English words, in all). (Written item, 3 points.)'
+        explain: 'First decide whether the ceiling binds: 1,500 元 is below the equilibrium price of 2,400 元, so it does. Then the effect: more rooms are wanted than guesthouses will offer, a shortage, and the quantity traded falls to the quantity supplied. Last, efficiency: some guests are willing to pay more than some guesthouses are willing to accept, but those trades, worth it to both sides, are not made, so total surplus falls: a deadweight loss. Writing only "the price is unfairly low", without the blocked trades and the fall in total surplus, earns no efficiency mark.'
+    rubric:
+      criteria:
+        - id: binds
+          points: 1
+          text:
+            zh-tw: '指出上限低於均衡價格，綁得住，想住的房間多於民宿願意提供的，出現短缺（可提到排隊、私下加價或黑市）。'
+            en: 'States that the ceiling is below the equilibrium price and binds, so more rooms are wanted than offered: a shortage (queues, secret extra payments or a black market may be mentioned).'
+        - id: quantity
+          points: 1
+          text:
+            zh-tw: '指出成交量減少，只剩民宿願意提供的數量（供給量），小於均衡數量。'
+            en: 'States that the quantity traded falls to what guesthouses are willing to offer (the quantity supplied), below the equilibrium quantity.'
+        - id: efficiency
+          points: 1
+          text:
+            zh-tw: '說明有些願付價格高於願售價格、雙方都划算的交易沒有做成，總剩餘減少（無謂損失）；只說價格不公平，不給這1分。'
+            en: 'Explains that some trades with a willingness to pay above the willingness to sell, worth it to both sides, are not made, so total surplus falls (a deadweight loss); saying only that the price is unfair earns no mark here.'
+    model:
+      zh-tw: '上限低於均衡價，想住的房多於願租的，出現短缺；成交量減少，願付價高於願售價的交易沒做成，總剩餘減少。'
+      en: 'The ceiling is below equilibrium, so a shortage appears and fewer rooms are let; trades whose willingness to pay exceeds willingness to sell go unmade, so total surplus falls.'

@@ -1,0 +1,273 @@
+---
+title: Competition and external costs
+description: A review of how one firm raising its price differs in effect from all firms raising prices together, why government cares about collusive price rises and what the Fair Trade Act provides, and how external costs affect daily life and the ways government can deal with them.
+goals:
+  - Compare one firm raising its price with all firms raising prices together
+  - Use economic efficiency and Fair Trade Act Arts. 14 and 15 to explain why government cares about collusive price rises
+  - Explain how external costs affect daily life, and the ways government deals with them
+aha: An efficient market rests on two conditions — firms really compete, and the costs of a trade are borne by those who make the decision. Collusion removes the first; external costs break the second. Government's remedies try to restore both.
+minutes: 25
+status: reviewed
+lastVerified: 2026-12-03
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter, "[The market mechanism and price controls](/en/civics/s116-market-price-controls/)", showed that a competitive market reaches equilibrium, and that price controls reduce efficiency. This chapter takes another angle: how firms in a market set prices, and who bears the costs of a trade.
+S: Do we start with the firms?
+T: Yes, with a guess; a wrong one costs nothing. An illustrative scenario: four breakfast shops on one street sell much the same soy milk, all at 20 $\text{元}$. If only shop A raises its price to 25 $\text{元}$ and the other three stay put, what is most likely to happen?
+>> turn: q-turn
+S: I thought everyone needs soy milk in the morning, so shop A wouldn't lose many customers. But there's soy milk at 20 $\text{元}$ next door, a few steps away.
+T: Right, customers walk next door. And if all four raise together? This chapter starts from the difference between those two cases.
+```
+
+This 116 sprint review is for students who studied required civics (<Zh>必修公民與社會</Zh>) in school. Figures are schematic; letters stand for no real firm or person; "illustrative data" is made up.
+
+## One firm raising its price, and all of them together
+
+The curriculum item asks: <Zh>「單一廠商漲價與所有廠商聯合漲價之效果有何不同？」</Zh> "How does the effect of a single firm raising its price differ from that of all firms jointly raising prices?" (<Zh>公Cf-Ⅴ-1</Zh>; our translation)
+
+To a buyer, the four shops' soy milk are close substitutes; switching costs only a few steps. Textbooks commonly put it this way: **when a single firm raises its price alone, buyers switch to other firms and its sales fall sharply**; **when all firms raise prices together, buyers have nowhere to switch, so the market price rises and the quantity traded falls**, much as if the market had only one firm (what textbooks call a monopoly, <Zh>獨占</Zh>).
+
+<Graph desc="Illustrative data, bar chart, in cups sold per day. Three groups of bars from left to right are before, A alone raises and all four raise; in each group the left, blue bar is shop A and the right, green bar is the whole market. Before: shop A 100 cups, whole market 400. A alone raises: shop A 40, whole market 400. All four raise: shop A 75, whole market 300. A key sits at the top." x={[-1.2, 12.4]} y={[-2.4, 11.4]} height={280} axes={false} equal={false}
+  polygons={[{ points: [[0.8, 0], [1.8, 0], [1.8, 2], [0.8, 2]], color: 'blue' }, { points: [[2, 0], [3, 0], [3, 8], [2, 8]], color: 'green' }, { points: [[4.8, 0], [5.8, 0], [5.8, 0.8], [4.8, 0.8]], color: 'blue' }, { points: [[6, 0], [7, 0], [7, 8], [6, 8]], color: 'green' }, { points: [[8.8, 0], [9.8, 0], [9.8, 1.5], [8.8, 1.5]], color: 'blue' }, { points: [[10, 0], [11, 0], [11, 6], [10, 6]], color: 'green' }, { points: [[0.2, 10.2], [0.6, 10.2], [0.6, 10.6], [0.2, 10.6]], color: 'blue' }, { points: [[3.4, 10.2], [3.8, 10.2], [3.8, 10.6], [3.4, 10.6]], color: 'green' }]}
+  segments={[{ from: [0.3, 0], to: [11.6, 0] }]}
+  labels={[{ at: [0.85, 2.2], text: '100' }, { at: [2.05, 8.2], text: '400' }, { at: [4.95, 1.0], text: '40' }, { at: [6.05, 8.2], text: '400' }, { at: [8.95, 1.7], text: '75' }, { at: [10.05, 6.2], text: '300' }, { at: [0.9, -1.1], text: 'Before' }, { at: [4.6, -1.1], text: 'A alone' }, { at: [8.6, -1.1], text: 'All four' }, { at: [0.8, 10.1], text: 'Shop A' }, { at: [4.0, 10.1], text: 'Market' }, { at: [6.6, 10.1], text: 'illustrative' }, { at: [7.6, 9.0], text: 'unit: cups' }]} />
+
+Read the chart: when only A raises its price, how many fewer cups do shop A and the whole market sell? And when all four raise?
+
+A alone: shop A drops from 100 cups to 40, while the whole market stays at 400; the 60 lost customers simply went to other shops. All four: shop A sells 75, and the whole market falls from 400 to 300; those 100 cups did not change shops: some people bought less or none.
+
+When all four raise together, the price in the whole market goes from 20 <Zh>元</Zh> to 25 <Zh>元</Zh>, so we read the whole market's <Term t="civics.demand-curve">demand curve</Term>: as the price rises, quantity demanded falls along it.
+
+<Graph desc="Illustrative data: the market demand curve for soy milk on this street. The horizontal axis is quantity in hundreds of cups, 0 to 8; the vertical axis is price in 元, 0 to 40. A blue straight line falls from a price of 40 元 at quantity 0 to a price of 0 at 8 hundred cups. Two red points sit on it: 20 元 at 4 hundred cups, and 25 元 at 3 hundred cups, each joined to both axes by dashed lines." x={[0, 8.4]} y={[-2.5, 46]} height={260}
+  functions={[{ expr: '40-5*x', color: 'blue', domain: [0, 8] }]}
+  points={[{ at: [4, 20], color: 'red' }, { at: [3, 25], color: 'red' }]}
+  segments={[{ from: [0, 20], to: [4, 20], dashed: true }, { from: [4, 0], to: [4, 20], dashed: true }, { from: [0, 25], to: [3, 25], dashed: true }, { from: [3, 0], to: [3, 25], dashed: true }]}
+  labels={[{ at: [0.65, 42.5], text: 'price (元)' }, { at: [4.4, 2.2], text: 'quantity (100s)' }, { at: [5.6, 13], text: 'demand', color: 'blue' }, { at: [4.6, 37], text: 'illustrative' }]} />
+
+Read the graph: on the blue demand curve, find the two red points at 20 <Zh>元</Zh> and 25 <Zh>元</Zh>. What is the quantity at each? Why can't the case of shop A raising alone be read from this curve?
+
+At 20 <Zh>元</Zh> it is 4 hundred cups, at 25 <Zh>元</Zh> 3 hundred: exactly the 400 and 300 cups of the chart above. When A raises alone, the other three still charge 20 <Zh>元</Zh>; buyers just switch shops, and the whole market's quantity does not move along this curve. What changes is one shop's sales.
+
+<Perspective title="From the buyers' side, and from the firms'">
+
+- **From the buyers' side**: the key is whether there is another shop. When A raises alone, buyers have three shops at 20 <Zh>元</Zh> to go to; when all four raise, the cheapest cup costs 25 <Zh>元</Zh>, so they pay up, drink less or go without.
+- **From the firms' side**: when A raises alone, it loses $\frac{60}{100}=\frac{3}{5}$ of its customers; when all four raise, each loses only $\frac{25}{100}=\frac{1}{4}$, while charging 5 <Zh>元</Zh> more a cup.
+
+So raising a price alone is risky for a firm, while raising together may pay (each shop makes 25 fewer cups, and saves the materials and labour for them): competing firms have an <Term t="civics.incentive">incentive</Term> to agree to raise together. What buyers lose is exactly the option to switch.
+
+</Perspective>
+
+<StudentAsks q="If all four raise together, can't buyers just stop buying?">
+
+They can, and that is why the whole market sells 100 fewer cups: some drink at home, some buy one cup fewer. But buyers of 300 cups still think it worth paying 25 <Zh>元</Zh>. So a collusive price rise does not leave buyers with no choice at all; it removes "switch shops", leaving only "pay more" or "buy less".
+
+</StudentAsks>
+
+## Why government cares about collusive price rises
+
+The curriculum asks: <Zh>「為什麼政府需要關心廠商的聯合漲價？」</Zh> "Why does government need to care about firms jointly raising prices?" (<Zh>公Cf-Ⅴ-2</Zh>; our translation)
+
+Last chapter: in a competitive market at equilibrium, <Term t="civics.consumer-surplus">consumer surplus</Term> plus <Term t="civics.producer-surplus">producer surplus</Term> is largest, and that is <Term t="civics.economic-efficiency">economic efficiency</Term>. A collusive price rise lifts the price above equilibrium and cuts the quantity traded, so some trades in which the buyer's willingness to pay exceeds the firm's willingness to sell no longer happen.
+
+<Graph desc="Illustrative data: the market for a good. The horizontal axis is quantity in ten-thousands of units, 0 to 10; the vertical axis is price in hundreds of 元, 0 to 10. A blue demand curve falls from a price of 10 to quantity 10; a green supply curve rises from the origin. They cross at 5 ten-thousand units and 5 hundred 元. The firms jointly set the price at 7 hundred 元, and quantity falls to 3 ten-thousand units. A red rectangle between prices 5 and 7 and quantities 0 and 3 is marked A; an orange triangle between quantities 3 and 5, between the demand and supply curves, is marked B." x={[0, 10.5]} y={[-0.8, 11.8]} height={280}
+  functions={[{ expr: '10-x', color: 'blue', domain: [0, 10] }, { expr: 'x', color: 'green', domain: [0, 10] }]}
+  polygons={[{ points: [[0, 5], [3, 5], [3, 7], [0, 7]], color: 'red' }, { points: [[3, 7], [5, 5], [3, 3]], color: 'amber' }]}
+  segments={[{ from: [3, 0], to: [3, 7], dashed: true }, { from: [5, 0], to: [5, 5], dashed: true }]}
+  labels={[{ at: [1.2, 5.6], text: 'A' }, { at: [3.3, 4.6], text: 'B' }, { at: [1.1, 11.0], text: 'price (100 元)' }, { at: [5.6, 0.2], text: 'quantity (10k)' }, { at: [7.6, 3.0], text: 'demand', color: 'blue' }, { at: [7.4, 6.0], text: 'supply', color: 'green' }, { at: [6.8, 10.6], text: 'illustrative' }]} />
+
+Read the graph: under competition the price is 5 hundred <Zh>元</Zh> and the quantity 5 ten-thousand units; after collusion, 7 hundred <Zh>元</Zh> and 3 ten-thousand units. How big are the red rectangle A and the orange triangle B? Which is extra money paid to the firms by those still buying, and which goes to no one?
+
+$$
+\begin{aligned}
+A&=(7-5)\times 3=6\\
+B&=\tfrac{1}{2}\times(5-3)\times(7-3)=4
+\end{aligned}
+$$
+
+The unit is hundreds of <Zh>元</Zh> times ten-thousands of units, that is millions of <Zh>元</Zh>. A is 6 million <Zh>元</Zh>: those still buying pay 2 hundred <Zh>元</Zh> more per unit, and this moves from consumer surplus to the firms. B is 4 million <Zh>元</Zh> (a triangle's area is $\frac{1}{2}\times$ base $\times$ height): from the 3rd to the 5th ten-thousand units, buyers' willingness to pay exceeds firms' willingness to sell, so these trades would have happened and benefited both sides; now they don't. This loss that goes to no one is last chapter's deadweight loss (<Zh>無謂損失</Zh>).
+
+So a collusive price rise makes buyers pay more, and costs society B as a whole. Taiwan handles this through the Fair Trade Act (<Zh>公平交易法</Zh>), which calls such conduct <Term t="civics.collusion">concerted action</Term>, often called collusion:
+
+> <Zh>「本法所稱聯合行為，指具競爭關係之同一產銷階段事業，以契約、協議或其他方式之合意，共同決定商品或服務之價格、數量、技術、產品、設備、交易對象、交易地區或其他相互約束事業活動之行為，而足以影響生產、商品交易或服務供需之市場功能者。」</Zh>
+>
+> <Zh>「前項所稱其他方式之合意，指契約、協議以外之意思聯絡，不問有無法律拘束力，事實上可導致共同行為者。」</Zh>
+>
+> "In this Act, concerted action means conduct by competing enterprises at the same stage of production and sale that, by agreement through a contract, an accord or other means, jointly decide the price, quantity, technology, products, equipment, trading counterparts, trading areas of goods or services, or other conduct that mutually restricts their business activities, where this is enough to affect the market function of production, the trade in goods or the supply and demand of services."
+>
+> "Agreement by other means in the preceding paragraph means a meeting of minds other than a contract or accord, whether or not legally binding, that can in fact lead to joint conduct." (our translation)
+>
+> — Fair Trade Act, Art. 14(1)–(2) ([Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0150002&flno=14); last amended 2017-06-14; checked 2026-12-03)
+
+Taken apart: enterprises that compete at the same stage of production and sale; an agreement, where even a meeting of minds that is not legally binding counts; jointly deciding price, quantity and the like; enough to affect the market function. Art. 14(4) adds that a trade association restricting its members' business by its charter or a resolution is also concerted action. Art. 15(1) opens with "enterprises may not engage in concerted action". Textbooks commonly explain that the law is enforced by the Fair Trade Commission (<Zh>公平交易委員會</Zh>).
+
+<Graph desc="Schematic, five boxes from top to bottom joined in order by arrows: competitors, agreement, jointly set price, affects market, concerted action. To the right of the bottom box, concerted action, an arrow points to another box labelled Art. 15 exemption." x={[-0.3, 12.2]} y={[-0.4, 9.6]} height={300} axes={false} equal={false}
+  polygons={[{ points: [[0.5, 8], [7.5, 8], [7.5, 9], [0.5, 9]], color: 'blue' }, { points: [[0.5, 6], [7.5, 6], [7.5, 7], [0.5, 7]], color: 'blue' }, { points: [[0.5, 4], [7.5, 4], [7.5, 5], [0.5, 5]], color: 'blue' }, { points: [[0.5, 2], [7.5, 2], [7.5, 3], [0.5, 3]], color: 'blue' }, { points: [[0.5, 0], [7.5, 0], [7.5, 1], [0.5, 1]], color: 'amber' }, { points: [[8.1, 0], [12.0, 0], [12.0, 1], [8.1, 1]], color: 'green' }]}
+  vectors={[{ tail: [4, 8], tip: [4, 7], color: 'ink' }, { tail: [4, 6], tip: [4, 5], color: 'ink' }, { tail: [4, 4], tip: [4, 3], color: 'ink' }, { tail: [4, 2], tip: [4, 1], color: 'ink' }, { tail: [7.5, 0.5], tip: [8.1, 0.5], color: 'ink' }]}
+  labels={[{ at: [0.8, 8.25], text: 'Competitors' }, { at: [0.8, 6.25], text: 'Agreement' }, { at: [0.8, 4.25], text: 'Jointly set price' }, { at: [0.8, 2.25], text: 'Affects market' }, { at: [0.8, 0.25], text: 'Concerted action' }, { at: [8.25, 0.25], text: 'Art.15 exc.' }, { at: [8.0, 8.3], text: 'schematic' }]} />
+
+<TryIt>
+
+Check the boxes from top to bottom (and, for a trade association, Art. 14(4)). Which of these three illustrative scenarios are concerted action under Art. 14? (1) Four cram schools in the same district agree orally in a group chat to raise next term's fees together, signing nothing. (2) A flour mill and a bakery agree on the price of flour. (3) A local trade association resolves at a meeting that members may not sell their goods below a certain price.
+
+</TryIt>
+
+Suggested answer: (1) Yes: an oral understanding is still an agreement, and paragraph 2 says it counts whether or not legally binding; four schools raising fees together in one district are also enough to affect that district's market function, so all four boxes pass. (2) No: a flour mill and a bakery are not at the same stage of production and sale and do not compete, so the case fails the first box. (3) Yes: Art. 14(4) counts a trade association's resolution too.
+
+<Perspective title="Judging the law by its text, and by its purpose">
+
+Going by the text alone, competitors doing anything "together" seems to come under concerted action. But Art. 15 goes on:
+
+> <Zh>「事業不得為聯合行為。但有下列情形之一，而有益於整體經濟與公共利益，經申請主管機關許可者，不在此限：……二、為提高技術、改良品質、降低成本或增進效率，而共同研究開發商品、服務或市場。……」</Zh>
+>
+> "Enterprises may not engage in concerted action. This does not apply where one of the following holds, the conduct benefits the economy as a whole and the public interest, and the competent authority has granted permission on application: …… 2. joint research and development of goods, services or markets to raise technology, improve quality, lower costs or increase efficiency. ……" (our translation)
+>
+> — Fair Trade Act, Art. 15(1) ([Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0150002&flno=15); last amended 2017-06-14; checked 2026-12-03)
+
+An illustrative scenario: two small, competing food factories want to develop a new freshness-keeping package together.
+
+1. **Text**: they are competitors agreeing on joint conduct, so this may be concerted action.
+2. **Purpose**: the law protects the market function. Joint research that raises technology or lowers costs may also help buyers, so item 2 lists it as a possible exception.
+3. **Conditions**: it must benefit the economy as a whole and the public interest, and the firms must apply and be granted permission by the competent authority; believing it beneficial is not enough.
+
+The text tells you what is covered; the purpose tells you why there are exceptions.
+
+</Perspective>
+
+<StudentAsks q="Isn't raising prices a firm's own freedom? Why does government get to step in?">
+
+When one firm sets its own price, buyers can switch, and competition keeps it in check, like shop A in the first section. The Fair Trade Act targets the agreement between competitors, which removes buyers' option to switch. So the law looks not at how high a price is, but at whether competitors agreed.
+
+</StudentAsks>
+
+## External costs: people outside the trade pay
+
+The curriculum asks: <Zh>「外部成本如何影響我們的日常生活？」</Zh> "How do external costs affect our daily lives?" (<Zh>公Cg-Ⅴ-1</Zh>; our translation)
+
+```dialogue
+T: An illustrative scenario: a paper mill upstream discharges waste water into the river, and fish farmers downstream get poorer harvests. The price of paper counts only what the mill itself pays for materials, wages and power. Left alone, how does the amount of paper the market produces compare with the efficient amount once every cost is counted?
+>> turn: q-external
+S: I thought the market finds the efficient amount by itself; isn't that what last chapter said? But the fish farmers' losses aren't in the price.
+T: Right. Last chapter's efficiency assumed the costs all fall on buyers and sellers. Here part falls on people outside the trade; the mill doesn't see it, so it produces too much.
+```
+
+Textbooks commonly call such a cost, borne by third parties outside the trade, an <Term t="civics.external-cost">external cost</Term>. What the mill pays itself is the private cost (<Zh>私人成本</Zh>), and the two together make the <Term t="civics.social-cost">social cost</Term>:
+
+$$
+\begin{aligned}
+\text{social cost}&=\text{private cost}\\
+&\quad+\text{external cost}
+\end{aligned}
+$$
+
+Last chapter: the willingness to sell on the <Term t="civics.supply-curve">supply curve</Term> reflects the firm's own cost of producing that unit. The graph below adds an external cost of 2 thousand <Zh>元</Zh> a tonne to draw a social-cost line.
+
+<Graph desc="Illustrative data: the market for paper. The horizontal axis is quantity in ten-thousands of tonnes, 0 to 11; the vertical axis is price in thousands of 元, 0 to 13. A blue demand curve falls from 12. A green supply curve, the private cost, rises from the origin. A red social-cost line runs parallel to the green one, 2 thousand 元 higher. The green line meets demand at point E: 6 ten-thousand tonnes, 6 thousand 元. The red line meets demand at point S: 5 ten-thousand tonnes, 7 thousand 元." x={[0, 11]} y={[-0.8, 13.6]} height={340}
+  functions={[{ expr: '12-x', color: 'blue', domain: [0, 11] }, { expr: 'x', color: 'green', domain: [0, 10.5] }, { expr: 'x+2', color: 'red', domain: [0, 9.5] }]}
+  points={[{ at: [6, 6], color: 'green' }, { at: [5, 7], color: 'red' }]}
+  labels={[{ at: [6.3, 4.6], text: 'E' }, { at: [5.0, 7.6], text: 'S' }, { at: [1.4, 12.8], text: 'price (1000 元)' }, { at: [5.0, 0.3], text: 'quantity (10k t)' }, { at: [0.8, 8.2], text: 'demand', color: 'blue' }, { at: [7.8, 6.4], text: 'private', color: 'green' }, { at: [2.4, 6.6], text: 'social', color: 'red' }, { at: [6.4, 12.2], text: 'illustrative' }]} />
+
+Read the graph: the green line meets demand at E, and the red line meets demand at S. Where does the market settle by itself? How much is produced at each point?
+
+The market settles at E: the mill counts only its own cost and produces 6 ten-thousand tonnes at 6 thousand <Zh>元</Zh> a tonne. Counting the external cost, the efficient point is S: 5 ten-thousand tonnes at 7 thousand <Zh>元</Zh>. From the 5th to the 6th ten-thousand tonnes, the demand curve lies below the red line: buyers' willingness to pay is less than the social cost of producing it. So **with an external cost, the market produces more than the efficient amount**.
+
+<Perspective title="From the two sides of the trade, and from the third party downstream">
+
+Count unit by unit, at the 6th ten-thousand tonnes, where the market stops:
+
+- **The buyer**: willing to pay 6 thousand <Zh>元</Zh>, pays 6 thousand, and finds it worth it.
+- **The mill**: its cost is 6 thousand <Zh>元</Zh>, it receives 6 thousand, and is willing to sell.
+- **The fish farmers downstream**: took no part in the trade, yet bear a loss of 2 thousand <Zh>元</Zh> a tonne.
+
+Neither side of the trade loses out, but counting the third party, this unit's social cost is $6+2=8$ thousand <Zh>元</Zh>, above the buyer's willingness to pay of 6 thousand. That is how external costs affect daily life: you neither bought nor sold, yet you paid part of the cost of someone else's trade.
+
+</Perspective>
+
+<StudentAsks q="Is an external cost always pollution?">
+
+Not always. Whenever someone outside a trade bears part of its cost, that is an external cost: a party upstairs late at night that keeps you awake, smoke from a roadside barbecue drifting into your home. Pollution is just one kind.
+
+</StudentAsks>
+
+<TryIt>
+
+Find an external cost in your own life: who are the two sides of the trade? Who is the third party that took no part, yet bears a cost?
+
+</TryIt>
+
+## How government deals with external costs
+
+The curriculum asks: <Zh>「政府如何解決外部成本的問題？」</Zh> "How does government solve the problem of external costs?" (<Zh>公Cg-Ⅴ-2</Zh>; our translation)
+
+<Predict id="tax-price" answer={7} unit="thousand">
+<p slot="prompt">Back to the paper mill (illustrative data): government taxes the mill 2 thousand <Zh>元</Zh> on each tonne of paper it produces. Without the tax, paper sells at 6 thousand <Zh>元</Zh> a tonne. After the tax, how many thousand <Zh>元</Zh> a tonne do buyers pay?</p>
+
+7 thousand <Zh>元</Zh>, not $6+2=8$ thousand. The tax adds 2 thousand <Zh>元</Zh> to the mill's cost of every tonne, so the whole supply curve moves up by 2 thousand; but as soon as the price rises, buyers buy less, and the new crossing is at 5 ten-thousand tonnes and 7 thousand <Zh>元</Zh>. Buyers pay 1 thousand <Zh>元</Zh> more a tonne and the mill absorbs the other 1 thousand: it receives 7 thousand a tonne, pays 2 thousand in tax and keeps 5 thousand.
+
+</Predict>
+
+The problem is that the mill, which makes the decision, does not bear the external cost. Textbooks commonly describe the remedy as "internalising" the external cost: bringing it back to whoever makes the decision. The tools textbooks commonly list are:
+
+- **Regulation**: setting emission standards, or banning certain practices.
+- **Taxes or fees**: paying for each unit produced or emitted.
+- **Tradable emission permits**: government sets a total amount of emissions and issues permits that firms may buy and sell among themselves, so the permit price is set by trading between firms; a firm that emits less can sell its spare permits.
+- **Defining property rights and bargaining**: making clear who holds a right (for example, the right to use clean river water), so the two sides can bargain over compensation.
+
+How big should the tax be? Exactly the external cost per tonne: 2 thousand <Zh>元</Zh>. Then for each extra tonne the mill pays its private cost plus 2 thousand, which is the social cost.
+
+<Graph equal={false} desc="Illustrative data: a tax on paper. The horizontal axis is quantity in ten-thousands of tonnes, 0 to 11; the vertical axis is price in thousands of 元, 0 to 13. A blue demand curve falls from 12. The green line is supply before the tax, rising from the origin. The red line is supply after the tax, 2 thousand 元 above the green line; two orange arrows point up from the green line to the red line. The green line meets demand at 6 ten-thousand tonnes and 6 thousand 元; the red line meets demand at 5 ten-thousand tonnes and 7 thousand 元." x={[0, 11]} y={[-0.8, 13.6]} height={340}
+  functions={[{ expr: '12-x', color: 'blue', domain: [0, 11] }, { expr: 'x', color: 'green', domain: [0, 10.5] }, { expr: 'x+2', color: 'red', domain: [0, 9.5] }]}
+  vectors={[{ tail: [2, 2], tip: [2, 4], color: 'amber' }, { tail: [8, 8], tip: [8, 10], color: 'amber' }]}
+  points={[{ at: [6, 6], color: 'green' }, { at: [5, 7], color: 'red' }]}
+  segments={[{ from: [0, 7], to: [5, 7], dashed: true }, { from: [5, 0], to: [5, 7], dashed: true }]}
+  labels={[{ at: [1.4, 12.8], text: 'price (1000 元)' }, { at: [5.0, 0.3], text: 'quantity (10k t)' }, { at: [0.8, 8.2], text: 'demand', color: 'blue' }, { at: [7.8, 6.4], text: 'before', color: 'green' }, { at: [5.4, 10.6], text: 'after tax', color: 'red' }, { at: [0.6, 5.0], text: 'tax 2' }, { at: [6.4, 12.2], text: 'illustrative' }]} />
+
+Read the graph: which colour is the supply curve after the tax? Which way has it moved? Which line from the last section does it lie on? What is the new quantity?
+
+The supply curve after the tax is the red line: each tonne costs 2 thousand <Zh>元</Zh> more, so the whole line moves up (that is, to the left) and lies exactly on the last section's social-cost line. The new crossing is at 5 ten-thousand tonnes and 7 thousand <Zh>元</Zh>, the efficient point S from the last section. The tax makes the mill's cost equal the social cost, so it cuts output to the efficient amount by itself.
+
+<Graph desc="Schematic: four boxes, two by two. Top left is regulation, with standard or ban beneath; top right is tax or fee, with pay per unit beneath; bottom left is permits, with cap then trade beneath; bottom right is property rights, with assign then bargain beneath." x={[-0.3, 12.0]} y={[-0.4, 6.8]} height={240} axes={false} equal={false}
+  polygons={[{ points: [[0.2, 3.4], [5.4, 3.4], [5.4, 5.8], [0.2, 5.8]], color: 'blue' }, { points: [[5.8, 3.4], [11, 3.4], [11, 5.8], [5.8, 5.8]], color: 'green' }, { points: [[0.2, 0.4], [5.4, 0.4], [5.4, 2.8], [0.2, 2.8]], color: 'amber' }, { points: [[5.8, 0.4], [11, 0.4], [11, 2.8], [5.8, 2.8]], color: 'red' }]}
+  labels={[{ at: [0.6, 4.8], text: 'Regulation' }, { at: [0.6, 3.8], text: 'standard or ban' }, { at: [6.2, 4.8], text: 'Tax or fee' }, { at: [6.2, 3.8], text: 'pay per unit' }, { at: [0.6, 1.8], text: 'Permits' }, { at: [0.6, 0.8], text: 'cap, then trade' }, { at: [6.2, 1.8], text: 'Property rights' }, { at: [6.2, 0.8], text: 'assign, bargain' }, { at: [7.8, 6.0], text: 'schematic' }]} />
+
+<TryIt>
+
+Put these four illustrative scenarios into the four boxes: (1) a city requires restaurants to pass cooking fumes through treatment equipment before release; (2) a town charges each household by the amount of rubbish it throws away; (3) a country sets a total for factory emissions, issues permits, and lets factories trade them; (4) the water rights of a stream are assigned to farmers downstream, so a factory upstream that wants to discharge water must first agree compensation with them.
+
+</TryIt>
+
+Suggested answer: (1) regulation; (2) a tax or fee; (3) tradable emission permits; (4) defining property rights and bargaining. Each makes whoever creates the external cost count it when deciding.
+
+<Perspective title="One goal, three means">
+
+The goal each time is to stop the paper mill at 5 ten-thousand tonnes. Same illustrative scenario: an external cost of 2 thousand <Zh>元</Zh> a tonne.
+
+1. **Regulation**: government directly caps output at 5 ten-thousand tonnes, or sets a standard for treating waste water. Government must first work out the efficient amount, or know the mill's situation.
+2. **Tax**: government charges 2 thousand <Zh>元</Zh> a tonne and leaves the output to the mill, which compares willingness to pay with "cost plus tax" and stops at 5 ten-thousand tonnes by itself. What government must know is the external cost per tonne.
+3. **Defining property rights**: if the fish farmers downstream hold the right to clean river water, the mill must pay them at least 2 thousand <Zh>元</Zh> for each tonne of paper it produces, so the cost again comes back to the mill.
+
+The three differ in who decides the quantity, and in what government needs to know.
+
+</Perspective>
+
+<StudentAsks q="After the tax, the mill still discharges waste water. Isn't that just paying to pollute?">
+
+The aim of the tax is not to make the external cost zero, but to make whoever decides bear it. Discharging no waste water at all might mean producing no paper at all; yet for the first 5 ten-thousand tonnes, buyers' willingness to pay exceeds the social cost, so producing them is worth it to society as a whole. After the tax the downstream loss is still there; the mill has simply counted it in its decision.
+
+</StudentAsks>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8']} />
+
+```dialogue
+S: Let me sum up. When one firm raises its price alone, buyers switch shops and its sales fall sharply; when all firms raise together, buyers have nowhere to switch, so the price rises and the quantity traded falls.
+T: Why does government step in?
+S: A collusive price rise makes buyers pay more, and wipes out trades that would have happened, a deadweight loss. Fair Trade Act Art. 14 defines concerted action, and an oral understanding or a trade association's resolution counts; Art. 15 bans it, with exceptions that benefit the economy as a whole and the public interest and have permission on application.
+T: And external costs?
+S: Costs borne by people outside the trade. Social cost is private cost plus external cost; left alone, the market produces too much. Government can regulate, tax or charge fees, issue tradable emission permits, or define property rights so the two sides bargain.
+T: Good. Next chapter, "[National income and labour participation](/en/civics/s116-national-income-labour/)", we go from one market to a whole country: how much it produces in a year, and how that is measured.
+```

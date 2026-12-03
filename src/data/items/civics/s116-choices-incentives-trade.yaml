@@ -1,0 +1,207 @@
+# Practice items for civics/s116-choices-incentives-trade (116 sprint: 公Bl-Ⅴ-1, Bm-Ⅴ-1, Bm-Ⅴ-2, Bn-Ⅴ-1, Bn-Ⅴ-2:
+# the resources of firms and governments and opportunity cost, prices and policy as incentives, specialisation,
+# comparative advantage and what decides whether a country imports or exports a good).
+# All original; every setting is illustrative (示意). Frameworks are the owner-accepted textbook ones (2026-12-03).
+# No crop choice (113 Q49) and no fish trade (115 Q6) appear in any item.
+# Settings and structures differ from the worked examples: q1 judges statements on resources (the TryIt sorts a
+# bakery's resources into four cells); q2 is a print shop's press: which single change to an alternative makes
+# the chosen job no longer worth it (the turn and the bar figure find a given choice's opportunity cost; q2 asks
+# how the opportunity cost moves when one alternative rises or disappears, with a sum trap); q3 infers the price
+# change from two observed responses (the text and the TryIt go from a price change to the responses); q4 picks
+# the one positive incentive among four measures (the figure reads one negative charge); q5 gives HOURS per unit
+# for shoes and hats (the turn and tables give OUTPUT per day for backpacks and umbrellas); q6 infers prices from an
+# observed trade direction (the figure and TryIt go from prices to direction); q7 judges statements on what
+# specialisation does; q8 (written) refutes a "tax money costs nothing" claim about a city subsidy (the StudentAsks
+# is a shop's own upper floor). Computed keys (q-turn, q-advantage, q2, q5) are recomputed by
+# harness/checks/m_civics_s116_choices_incentives_trade.py; conceptual keys (q1, q3, q4, q6, q7) have an explain
+# that refutes every other option.
+chapter: civics/s116-choices-incentives-trade
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Bl-V-1]
+    verify: m_civics_s116_choices_incentives_trade:ct_opportunity_cost
+    text:
+      zh-tw:
+        stem: '示意情境：一家麵包店星期六下午，烤箱只空出一段時間，有三種用法：烤麵包來賣，扣掉材料可以賺3000元；接蛋糕訂單，扣掉材料可以賺2500元；把烤箱借給烘焙教室，可以收2000元。三種只能選一種。老闆選了烤麵包，這個選擇的成本是多少？'
+        options: ['0元', '2000元', '2500元', '4500元']
+        hint: '三種只能選一種。就算不烤麵包，老闆能改做的是什麼？'
+        explain: '選了烤麵包，放棄的是蛋糕訂單和出借烤箱；但三種只能選一種，不烤麵包也只能從另外兩種裡挑一種，所以成本是放棄的選項中價值最高的那一個：蛋糕的2500元，這就是機會成本。(1) 錯：烤箱是自己的、沒有付錢，不代表沒有放棄其他用法。(2) 錯：2000元是放棄的選項中價值較低的那一個。(4) 錯：4500元把兩個放棄的選項加起來，可是兩者不可能同時得到。'
+      en:
+        stem: 'Illustrative scenario: on a Saturday afternoon a bakery''s oven is free for just one slot, with three possible uses: bake bread to sell, earning 3000 元 after ingredients; bake a cake order, earning 2500 元 after ingredients; or lend the oven to a baking class for a fee of 2000 元. Only one can be chosen. The owner chooses bread. What does that choice cost?'
+        options: ['0 元', '2000 元', '2500 元', '4500 元']
+        hint: 'Only one use can be chosen. Without the bread, what could the owner have done instead?'
+        explain: 'Choosing bread gives up the cake order and lending the oven; but only one use can be chosen, so without the bread the owner could have picked only one of the other two. The cost is the highest-valued option given up, the cake at 2500 元: that is the opportunity cost. (1) is wrong: owning the oven and paying nothing does not mean no other use was given up. (2) is wrong: 2000 元 is the lower-valued of the options given up. (4) is wrong: 4500 元 adds the two options given up, but they could never both be had.'
+    answer: 2
+
+  - id: q-advantage@1
+    type: single
+    origin: original
+    codes: [civ:Bn-V-1, civ:Bn-V-2]
+    verify: m_civics_s116_choices_incentives_trade:ct_advantage
+    text:
+      zh-tw:
+        stem: '示意數據：甲、乙兩國都只生產背包和雨傘，下表是每個工作天能做出的數量。$$\begin{array}{c|c|c}\text{國}&\text{背包}&\text{雨傘}\\ \hline \text{甲}&5&10\\ \text{乙}&1&3\end{array}$$甲國兩樣都做得比乙國多。如果兩國要分工，乙國應該專做哪一樣？'
+        options: ['背包', '雨傘', '兩樣都不做，全部向甲國買', '兩樣都照舊，各做一半']
+        hint: '乙國做1個背包的那一天，本來可以做幾把雨傘？甲國呢？'
+        explain: '乙國做1個背包要放棄3把雨傘，甲國只放棄2把；反過來，乙國做1把雨傘只放棄三分之一個背包，甲國要放棄二分之一個。乙國做雨傘的機會成本比較低，在雨傘有比較利益，所以專做雨傘。(1) 錯：乙國做背包放棄得比甲國多。(3) 錯：兩樣都做得比較少是沒有絕對利益，但乙國在雨傘仍有比較利益，分工後總產量會變多。(4) 錯：照舊各做一半就沒有分工，得不到分工增加的產量。'
+      en:
+        stem: 'Illustrative data: countries A and B make only backpacks and umbrellas. The table gives how many each makes in one working day (bag = backpacks, umb = umbrellas). $$\begin{array}{c|c|c}&\text{bag}&\text{umb}\\ \hline \text{A}&5&10\\ \text{B}&1&3\end{array}$$A makes more of both goods than B. If the two countries specialise, which good should B concentrate on?'
+        options: ['Backpacks', 'Umbrellas', 'Neither; buy everything from A', 'Both, half each as before']
+        hint: 'The day B spends on 1 backpack could have made how many umbrellas? And for A?'
+        explain: 'For 1 backpack B gives up 3 umbrellas, A only 2; the other way round, for 1 umbrella B gives up only a third of a backpack, A a half. B has the lower opportunity cost in umbrellas, its comparative advantage, so it concentrates on umbrellas. (1) is wrong: B gives up more than A to make a backpack. (3) is wrong: making less of both means no absolute advantage, but B still has comparative advantage in umbrellas, and specialising raises total output. (4) is wrong: carrying on half and half is no specialisation, so it misses the extra output.'
+    answer: 1
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [civ:Bl-V-1]
+    text:
+      zh-tw:
+        stem: '關於廠商與政府的資源，下列哪一個敘述正確？'
+        options: ['政府的資源主要是稅收，透過預算分配到各種用途', '工廠裡的機器設備，屬於生產要素中的土地', '政府的錢來自人民繳稅，所以政府的選擇沒有機會成本', '廠商只要選賺最多錢的用途，就沒有機會成本']
+        hint: '機器是哪一種生產要素？錢用在這裡，還能不能用在別的地方？'
+        explain: '教科書常說，政府的資源主要是稅收，透過預算分配到各種用途，所以(1)正確。(2) 錯：機器設備是用來生產的工具，屬於資本；土地指店面、廠房用地等自然資源。(3) 錯：稅收用在一個用途，就不能用在其他用途，放棄的用途中價值最高的那一個就是機會成本。(4) 錯：選了賺最多的用途，仍然放棄了次好的用途，機會成本是那一個的價值；選得對，只是收益大於機會成本。'
+      en:
+        stem: 'Which statement about the resources of firms and governments is correct?'
+        options: ['A government''s resources are mainly tax revenue, allocated to its uses through the budget', 'A factory''s machines and equipment are the factor of production called land', 'A government''s money comes from taxpayers, so its choices have no opportunity cost', 'If a firm picks the use that earns the most, it has no opportunity cost']
+        hint: 'Which factor of production is a machine? Can money used here also be used elsewhere?'
+        explain: 'Textbooks commonly say a government''s resources are mainly tax revenue, allocated through the budget, so (1) is correct. (2) is wrong: machines and equipment are tools used to produce, so they are capital; land means natural resources such as the site of a shop or plant. (3) is wrong: tax revenue used for one purpose cannot be used for another, and the highest-valued use given up is the opportunity cost. (4) is wrong: picking the best-earning use still gives up the next-best one, whose value is the opportunity cost; choosing well only means the benefit is larger than that cost.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [civ:Bl-V-1]
+    verify: m_civics_s116_choices_incentives_trade:ct_print_job
+    text:
+      zh-tw:
+        stem: '示意情境：某印刷廠下星期一只有一台印刷機有空，只能接一筆工作：印海報，收入30000元；印傳單，收入16000元；印名片，收入9000元（都已扣掉紙張和油墨）。印刷廠選了印海報。如果其他條件不變，只發生下列哪一個變化，印海報就不再值得（收入低於它的機會成本）？'
+        options: ['名片的收入提高到15000元', '名片的收入提高到28000元', '傳單的收入提高到32000元', '傳單的訂單取消']
+        hint: '每個變化發生後，放棄的工作中收入最高的是哪一筆？它比印海報的收入高嗎？'
+        explain: '機會成本是放棄的工作中收入最高的那一筆。現在是傳單的16000元，低於印海報的30000元，所以印海報值得。傳單提高到32000元後，機會成本變成32000元，高於30000元，印海報就不再值得，所以(3)正確。(1) 錯：名片提高到15000元後，傳單和名片加起來31000元，但兩筆工作不可能同時接，機會成本仍是傳單的16000元。(2) 錯：名片提高到28000元，機會成本變成28000元，仍低於30000元。(4) 錯：傳單取消後，放棄的只剩名片的9000元，機會成本反而變低，印海報更值得。'
+      en:
+        stem: 'Illustrative scenario: next Monday a print shop has one press free and can take only one job: posters, earning 30000 元; flyers, earning 16000 元; or business cards, earning 9000 元 (all after paper and ink). The shop chooses posters. Other things unchanged, which single change would make posters no longer worth it (earning less than their opportunity cost)?'
+        options: ['The card job rises to 15000 元', 'The card job rises to 28000 元', 'The flyer job rises to 32000 元', 'The flyer job is cancelled']
+        hint: 'After each change, which job given up earns the most? Does it earn more than the posters?'
+        explain: 'The opportunity cost is the highest-earning job given up. Now it is the flyers at 16000 元, below the posters'' 30000 元, so posters are worth it. If the flyers rise to 32000 元, the opportunity cost becomes 32000 元, above 30000 元, and posters are no longer worth it: (3) is correct. (1) is wrong: with the cards at 15000 元, flyers and cards add up to 31000 元, but the two jobs could never both be taken, so the opportunity cost is still the flyers'' 16000 元. (2) is wrong: with the cards at 28000 元, the opportunity cost becomes 28000 元, still below 30000 元. (4) is wrong: with the flyers cancelled, only the cards'' 9000 元 is given up, so the opportunity cost falls and posters are even more worth it.'
+    answer: 2
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [civ:Bm-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：某年冬天，市面上的羽絨外套同時出現兩個現象：許多服飾店增加羽絨外套的進貨；有些消費者改買較便宜的刷毛外套。下列哪一個變化，最能同時解釋這兩個現象？'
+        options: ['羽絨外套的價格上漲', '羽絨外套的價格下跌', '羽絨外套的價格不變，兩個現象互不相關', '買方和賣方的反應方向相反，所以不可能由同一個價格變化造成']
+        hint: '價格變高時，對賣方和買方各是正向還是負向誘因？'
+        explain: '價格上漲對賣方是正向誘因，服飾店更願意多進貨來賣；對買方是負向誘因，有些人改買較便宜的替代品。所以(1)能同時解釋兩個現象。(2) 錯：價格下跌對賣方是負向誘因，服飾店會減少進貨，不會增加。(3) 錯：兩個現象正好是同一個價格變化給買賣雙方的誘因，不需要另找原因。(4) 錯：同一個價格變化，對賣方和買方的誘因方向本來就相反，反應相反正是價格上漲的結果。'
+      en:
+        stem: 'Illustrative scenario: one winter, two things happen at once with down jackets: many clothes shops stock more of them, and some shoppers switch to cheaper fleece jackets. Which change best explains both at once?'
+        options: ['The price of down jackets rose', 'The price of down jackets fell', 'The price stayed the same, and the two things are unrelated', 'Buyers and sellers responded in opposite directions, so one price change cannot explain both']
+        hint: 'When a price rises, is it a positive or a negative incentive for sellers, and for buyers?'
+        explain: 'A price rise is a positive incentive for sellers, so shops are keener to stock more to sell; for buyers it is a negative incentive, so some switch to a cheaper substitute. So (1) explains both. (2) is wrong: a price fall is a negative incentive for sellers, so shops would stock less, not more. (3) is wrong: the two things are exactly the incentives one price change gives buyers and sellers, so no other cause is needed. (4) is wrong: one price change always points buyers and sellers in opposite directions, and opposite responses are just what a price rise produces.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [civ:Bm-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某市考慮四種措施。哪一種是用正向誘因來改變人民的行為？'
+        options: ['在海灘亂丟垃圾，處以罰款', '對耗油較多的汽車課較高的稅', '民眾購買節能家電，可以申請補助', '塑膠袋改成要另外付費']
+        hint: '正向誘因給的是好處，負向誘因加的是代價。'
+        explain: '補助是給民眾好處，讓人更想買節能家電，是正向誘因，所以(3)正確。(1) 錯：罰款是懲罰，讓人不想亂丟垃圾，是負向誘因。(2) 錯：課稅提高耗油汽車的代價，是負向誘因。(4) 錯：另外付費讓多用一個塑膠袋要多花錢，是負向誘因。'
+      en:
+        stem: 'Illustrative scenario: a city considers four measures. Which one uses a positive incentive to change people''s behaviour?'
+        options: ['Fining people who drop litter on the beach', 'Taxing fuel-hungry cars more heavily', 'Letting people claim a subsidy when they buy energy-saving appliances', 'Charging separately for plastic bags']
+        hint: 'A positive incentive gives a benefit; a negative incentive adds a cost.'
+        explain: 'A subsidy gives people a benefit that makes them keener to buy energy-saving appliances: a positive incentive, so (3) is correct. (1) is wrong: a fine is a penalty that makes people not want to drop litter, a negative incentive. (2) is wrong: a tax raises the cost of fuel-hungry cars, a negative incentive. (4) is wrong: a separate charge makes each extra plastic bag cost money, a negative incentive.'
+    answer: 2
+
+  - id: q5@1
+    type: multi
+    origin: original
+    codes: [civ:Bn-V-1, civ:Bn-V-2]
+    verify: m_civics_s116_choices_incentives_trade:ct_hours_table
+    text:
+      zh-tw:
+        stem: '示意數據：丙、丁兩國都只生產鞋子和帽子，下表是各做1個所需的工作時數。$$\begin{array}{c|c|c}\text{國}&\text{鞋（時）}&\text{帽（時）}\\ \hline \text{丙}&4&2\\ \text{丁}&9&3\end{array}$$下列敘述哪些正確？（多選）'
+        options: ['丙國做兩樣都有絕對利益', '丙國做1雙鞋的機會成本是2頂帽子', '丁國做1頂帽子的機會成本是3雙鞋', '丁國在帽子有比較利益', '丙國在兩樣都有比較利益']
+        hint: '時數越少越有效率。做1雙鞋的時間，可以做幾頂帽子？'
+        explain: '丙國做鞋4小時、帽2小時，都比丁國的9小時、3小時少，兩樣都有絕對利益，(1)正確。丙國做1雙鞋的4小時可做2頂帽子，(2)正確。丁國做1頂帽子的3小時只能做三分之一雙鞋，丙國要放棄二分之一雙，丁國做帽子的機會成本較低，(4)正確。(3) 錯：丁國做1頂帽子的機會成本是三分之一雙鞋，不是3雙；3是做1雙鞋要放棄的帽子數。(5) 錯：比較利益只能各有一樣：丙國在鞋子（1雙放棄2頂，丁國放棄3頂），丁國在帽子。'
+      en:
+        stem: 'Illustrative data: countries C and D make only shoes and hats. The table gives the working hours each needs to make one. $$\begin{array}{c|c|c}&\text{shoe}&\text{hat}\\ \hline \text{C}&4&2\\ \text{D}&9&3\end{array}$$Which statements are correct? (multiple answers)'
+        options: ['C has absolute advantage in both goods', 'C''s opportunity cost of 1 pair of shoes is 2 hats', 'D''s opportunity cost of 1 hat is 3 pairs of shoes', 'D has comparative advantage in hats', 'C has comparative advantage in both goods']
+        hint: 'Fewer hours means more efficient. The time for 1 pair of shoes could make how many hats?'
+        explain: 'C needs 4 hours for shoes and 2 for a hat, fewer than D''s 9 and 3, so it has absolute advantage in both: (1) is correct. C''s 4 hours for a pair of shoes could make 2 hats: (2) is correct. D''s 3 hours for a hat could make only a third of a pair of shoes, while C gives up half a pair, so D has the lower opportunity cost in hats: (4) is correct. (3) is wrong: D''s opportunity cost of 1 hat is a third of a pair of shoes, not 3 pairs; 3 is the hats given up for 1 pair of shoes. (5) is wrong: each side has comparative advantage in only one good: C in shoes (2 hats per pair against D''s 3) and D in hats.'
+    answer: [0, 1, 3]
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [civ:Bn-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：開放貿易後，戊國出口茶具、進口布料。依教科書常用的價格比較，關於開放貿易以前，下列哪一個推論最合理？'
+        options: ['戊國茶具的國內價格低於世界價格，布料的國內價格高於世界價格', '戊國茶具的國內價格高於世界價格，布料的國內價格低於世界價格', '戊國兩樣商品的國內價格都低於世界價格', '戊國做茶具的速度，一定比其他國家都快']
+        hint: '國內價格比世界低，賣方會想賣到哪裡？國內價格比世界高，買方會想向哪裡買？'
+        explain: '國內價格低於世界價格的商品，國內賣方想賣到國外，所以會出口；國內價格高於世界價格的，國內買方想向國外買，所以會進口。戊國出口茶具、進口布料，所以(1)最合理。(2) 錯：方向剛好相反，國內比世界貴的東西不會出口。(3) 錯：兩樣都比世界便宜，兩樣都會出口，不會進口布料。(4) 錯：做得快是絕對利益；決定進出口的是價格的比較，背後是比較利益，不必比每個國家都快。'
+      en:
+        stem: 'Illustrative scenario: once trade opens, country E exports tea sets and imports cloth. Using the price comparison textbooks commonly use, which inference about the time before trade opened is most reasonable?'
+        options: ['E''s domestic price of tea sets was below the world price, and of cloth above it', 'E''s domestic price of tea sets was above the world price, and of cloth below it', 'E''s domestic prices of both goods were below the world price', 'E must make tea sets faster than every other country']
+        hint: 'If the domestic price is below the world price, where do sellers want to sell? If above, where do buyers want to buy?'
+        explain: 'When a good''s domestic price is below the world price, domestic sellers want to sell abroad, so it is exported; when the domestic price is above the world price, domestic buyers want to buy abroad, so it is imported. E exports tea sets and imports cloth, so (1) is most reasonable. (2) is wrong: the directions are reversed; a good dearer at home than in the world is not exported. (3) is wrong: if both were cheaper than the world, both would be exported and cloth would not be imported. (4) is wrong: making faster is absolute advantage; what decides trade is the price comparison, with comparative advantage behind it, so E need not be fastest.'
+    answer: 0
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [civ:Bn-V-1]
+    text:
+      zh-tw:
+        stem: '關於專業分工的影響，下列哪一個敘述正確？'
+        options: ['只有兩樣都做得比較多的一方，才能從分工得到好處', '依比較利益分工，總產量可能增加，再透過交換讓雙方分享', '分工以後，各方就不再需要和別人交換', '每一方都應該專做自己做得比別人多的那一樣']
+        hint: '分工看的是誰做得多，還是誰放棄得少？分工以後，沒做的東西從哪裡來？'
+        explain: '依比較利益分工，各方做自己機會成本較低的一樣，總產量可能增加，再透過交換分享，所以(2)正確。(1) 錯：兩樣都比較差的一方，仍有比較利益，也能從分工得到好處。(3) 錯：分工以後，各方不再自己做某些東西，要靠交換取得，反而更依賴彼此。(4) 錯：做得比別人多是絕對利益；一方可能兩樣都做得比較多，分工要看機會成本。'
+      en:
+        stem: 'Which statement about what specialisation does is correct?'
+        options: ['Only the side that makes more of both goods gains from specialising', 'Specialising by comparative advantage can raise total output, shared by both sides through exchange', 'After specialising, the sides no longer need to exchange with others', 'Each side should concentrate on the good it makes more of than others']
+        hint: 'Does specialisation follow who makes more, or who gives up less? After specialising, where do the goods a side no longer makes come from?'
+        explain: 'Specialising by comparative advantage, each side makes the good with its lower opportunity cost, so total output can rise and be shared through exchange: (2) is correct. (1) is wrong: the side that is worse at both still has a comparative advantage and can gain too. (3) is wrong: after specialising, each side no longer makes some goods and must get them by exchange, so they depend on each other more. (4) is wrong: making more than others is absolute advantage; one side may make more of both, so specialisation follows opportunity cost.'
+    answer: 1
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [civ:Bl-V-1, civ:Bm-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某市把原本要整修老舊公園的經費，改用來補助市民購買電動機車。有人說：「補助的錢是大家繳的稅，不是市政府自己的錢，所以這個政策沒有成本。」請指出這個說法錯在哪裡，並說明補助對市民形成哪一種誘因、可能改變什麼行為（共50字以內）。（非選擇題，3分）'
+        explain: '先用機會成本反駁：稅收是有限的資源，用在補助就不能用在公園，放棄的整修公園的價值就是這個政策的機會成本；沒有付出市政府自己的錢，不代表沒有放棄任何東西。再說誘因：補助給買電動機車的人好處，是正向誘因，讓市民更願意改買電動機車。'
+      en:
+        stem: 'Illustrative scenario: a city moves money meant for repairing an old park into a subsidy for residents who buy electric scooters. Someone says: "The subsidy is paid from everyone''s taxes, not the city government''s own money, so the policy costs nothing." Point out what is wrong with this claim, and explain which kind of incentive the subsidy gives residents and what behaviour it may change (in 50 Chinese characters, or about 40 English words, in all). (Written item, 3 points.)'
+        explain: 'First answer with opportunity cost: tax revenue is a limited resource, and money used for the subsidy cannot be used for the park, so the value of the park repairs given up is the policy''s opportunity cost; paying none of the city''s own money does not mean nothing was given up. Then the incentive: the subsidy gives people who buy electric scooters a benefit, a positive incentive, so residents are keener to switch to electric scooters.'
+    rubric:
+      criteria:
+        - id: opportunity-cost
+          points: 1
+          text:
+            zh-tw: '指出經費用在補助就不能用在公園，放棄的整修公園就是機會成本；只說「有成本」而沒有說明放棄了什麼，不給這1分。'
+            en: 'States that money used for the subsidy cannot be used for the park, so the park repairs given up are the opportunity cost; saying only "it has a cost" without what was given up earns no mark here.'
+        - id: positive-incentive
+          points: 1
+          text:
+            zh-tw: '指出補助是正向誘因（給予好處）；寫成負向誘因不給分。'
+            en: 'States that the subsidy is a positive incentive (it gives a benefit); calling it a negative incentive earns no mark.'
+        - id: behaviour
+          points: 1
+          text:
+            zh-tw: '說明可能改變的行為：市民更願意購買電動機車。'
+            en: 'States the behaviour it may change: residents become keener to buy electric scooters.'
+    model:
+      zh-tw: '經費用於補助就不能修公園，修公園的效益就是機會成本；補助是正向誘因，使市民更願買電動機車。'
+      en: 'Money spent on the subsidy cannot repair the park, and those repairs are its opportunity cost; the subsidy is a positive incentive, making residents keener to buy electric scooters.'

@@ -1,0 +1,226 @@
+# Practice items for civics/s116-national-income-labour (116 sprint: 公Bq-Ⅴ-1, Bq-Ⅴ-2, Bq-Ⅴ-3, Cd-Ⅴ-1, Cd-Ⅴ-2:
+# measuring GDP, GNI and national income and how they relate; what GDP misses; labour participation; individual
+# labour rights and the three collective labour rights; the Minimum Wage Act).
+# All original; every setting is illustrative (示意). No minimum-wage amount is typed (TS-13). 基本工資 appears only
+# in q-wage, the turn that refutes the slice's misconception (TS-14), as the setup of Art. 18.
+# Settings and question structures differ from the worked examples: q1 is a production chain WITH AN IMPORTED input
+# (furniture from foreign timber), solved by value added or by C minus M (the bread Predict is all domestic; the TryIt
+# names which part of the definition excludes four cases). q2 solves for the missing imports; the Perspective computes
+# GDP from all five parts. q3 computes GNI from two factor-income flows with a negative net; the figure adds a given
+# positive net and goes on to NI. q4 asks which further data would test a claim about most people's income after GDP
+# rises (distribution; the figure reads two countries' income shares, the Perspective is overtime and pollution).
+# q5 finds the change in the labour force from a change in the rate; the TryIt compares two districts' rates. q6
+# judges statements on the two kinds of rights; the figure task sorts two concrete cases into columns, and the
+# Perspective compares two routes for one problem. q7 judges statements on Arts. 4, 9, 10, 13 and 14; the figure task
+# applies Arts. 13-14 to one date. q-wage is Art. 18 (the old basic-wage provisions). q8 (written) is a safety dispute
+# that runs through all three collective rights up to industrial action (the figure task is shift rules agreed by
+# bargaining; the Perspective is unpaid overtime).
+# Computed keys (q1, q2, q3, q5) are checked in harness/checks/m_civics_s116_national_income_labour.py; conceptual
+# keys have an explain that refutes every other option; q8 is a written item with a rubric self-check.
+chapter: civics/s116-national-income-labour
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Bq-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：甲家原本每個月付錢請家事服務員來打掃、煮飯；後來改由家人自己做，做的事一模一樣。只看這件事，甲國這一年的國內生產毛額會怎樣？'
+        options: ['減少，因為家人自己做的家務沒有市場交易，不計入', '不變，因為做的事一模一樣', '增加，因為家人多花了時間工作', '無法判斷，因為家務不屬於任何國家的生產']
+        hint: '國內生產毛額算的是什麼的價值？家人自己做的家務，有價格嗎？'
+        explain: '國內生產毛額算的是最終商品與勞務的市場價值。付錢請人打掃、煮飯是市場交易，計入；家人自己做，沒有市場交易，不計入。所以只看這件事，國內生產毛額減少，是 (1)。(2) 錯：做的事一樣，但有沒有市場價格不一樣，國內生產毛額只算有市場價格的生產。(3) 錯：家人多花的時間沒有市場價格，不會使它增加。(4) 錯：結果可以判斷；請人做的那一部分原本計入甲國，現在不見了。'
+      en:
+        stem: 'Illustrative scenario: family A used to pay a domestic helper every month to clean and cook. Now the family does exactly the same work itself. Looking only at this, what happens to country A''s gross domestic product this year?'
+        options: ['It falls, because housework the family does itself has no market sale and is not counted', 'It stays the same, because exactly the same work is done', 'It rises, because the family spends more time working', 'It cannot be told, because housework is no country''s production']
+        hint: 'What does gross domestic product put a value on? Does housework the family does itself have a price?'
+        explain: 'Gross domestic product is the market value of final goods and services. Paying someone to clean and cook is a market sale and counts; when the family does it there is no sale, so it does not. Looking only at this, gross domestic product falls: (1). (2) is wrong: the work is the same, but whether it has a market price is not, and gross domestic product counts only production with a market price. (3) is wrong: the family''s extra time has no market price, so it cannot raise the figure. (4) is wrong: the result can be told; the paid part used to count in A and is now gone.'
+    answer: 0
+
+  - id: q-abroad@1
+    type: single
+    origin: original
+    codes: [civ:Bq-V-1, civ:Bq-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：乙國的公司在甲國設廠、雇用甲國的員工，把今年的利潤全部匯回乙國。這筆利潤算進甲國今年的國內生產毛額嗎？算進甲國的國民所得毛額嗎？'
+        options: ['算進甲國的國內生產毛額，不算進甲國的國民所得毛額', '兩者都算進', '兩者都不算進', '不算進甲國的國內生產毛額，只算進甲國的國民所得毛額']
+        hint: '國內生產毛額看生產的地點，國民所得毛額看賺到所得的是誰。'
+        explain: '利潤是在甲國的工廠生產出來的，國內生產毛額看地點，所以算進甲國的國內生產毛額；賺到它的是乙國的公司，是外國人從甲國賺得的要素所得，國民所得毛額要把它扣掉，所以不算進甲國的國民所得毛額，是 (1)。(2) 錯：國民所得毛額只算本國國民賺到的所得。(3) 錯：錢匯走了，生產仍是在甲國發生的。(4) 錯：剛好相反，地點在甲國，賺的人是乙國的公司。'
+      en:
+        stem: 'Illustrative scenario: a company from country B runs a factory in country A with A''s workers, and sends all this year''s profit back to B. Does that profit count in A''s gross domestic product this year? In A''s gross national income?'
+        options: ['In A''s gross domestic product, but not in A''s gross national income', 'In both', 'In neither', 'Not in A''s gross domestic product, only in A''s gross national income']
+        hint: 'Gross domestic product goes by where production happens; gross national income by who earns the income.'
+        explain: 'The profit was produced in A''s factory, and gross domestic product goes by place, so it counts in A''s gross domestic product. But B''s company earned it: it is factor income foreigners earn in A, which gross national income takes away, so it is not in A''s gross national income: (1). (2) is wrong: gross national income counts only what nationals earn. (3) is wrong: the money left, but the production still happened in A. (4) is the wrong way round: the place is A, and the earner is B''s company.'
+    answer: 0
+
+  - id: q-wage@1
+    type: single
+    origin: original
+    codes: [civ:Cd-V-2]
+    text:
+      zh-tw:
+        stem: '最低工資依最低工資法公告實施以前，依勞動基準法公告的是「基本工資」；有些法規的條文裡現在還寫著這個詞。依最低工資法，這些關於基本工資的規定現在怎麼辦？'
+        options: ['適用最低工資法關於最低工資的規定', '仍照基本工資計算，和最低工資並存', '全部失效，這些規定不再有工資底線', '由勞資雙方自己選擇用基本工資或最低工資']
+        hint: '同一件事，法律會留下兩條底線嗎？'
+        explain: '最低工資法第18條規定，本法施行後，其他法規關於基本工資的規定，適用本法最低工資的規定，所以是 (1)；法律用語是最低工資，「基本工資仍是法律用語」並不正確。(2) 錯：第18條把這些規定接到最低工資上，不是讓兩種工資並存。(3) 錯：這些規定沒有失效，而是改適用最低工資的規定。(4) 錯：條文直接規定適用最低工資，不是讓勞資雙方選擇。'
+      en:
+        stem: 'Before minimum wages were announced under the Minimum Wage Act, what was announced under the Labour Standards Act was the "basic wage" (基本工資), and some laws still use the term in their articles. Under the Minimum Wage Act, what happens to those basic-wage provisions now?'
+        options: ['They apply the Act''s provisions on the minimum wage', 'They still use the basic wage, alongside the minimum wage', 'They are void and set no wage floor at all', 'Labour and management choose which of the two to use']
+        hint: 'Would the law leave two floors for the same thing?'
+        explain: 'Article 18 of the Minimum Wage Act says that after the Act takes effect, provisions of other laws and regulations on the basic wage apply the Act''s provisions on the minimum wage: (1). The legal term is minimum wage, so "the basic wage is still the legal term" is not right. (2) is wrong: Article 18 connects those provisions to the minimum wage; the two do not run side by side. (3) is wrong: the provisions are not void; they now apply the minimum wage provisions. (4) is wrong: the article itself says the minimum wage provisions apply; it leaves no choice to labour and management.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [civ:Bq-V-2]
+    verify: m_civics_s116_national_income_labour:nil_import_chain
+    text:
+      zh-tw:
+        stem: '示意數據（單位：萬元）：今年甲國的家具廠從乙國進口木材，花了40；家具廠把木材做成桌子，以100賣給甲國的家具行；家具行再以150賣給甲國的消費者。這些交易使甲國今年的國內生產毛額增加多少萬元？'
+        options: ['110', '150', '250', '290']
+        hint: '只算甲國國內新增的價值。木材是在哪一國生產的？'
+        explain: '只算甲國國內新增的價值：家具廠的附加價值是 $100-40=60$，家具行是 $150-100=50$，合計110；木材在乙國生產，不算進甲國。用支出面看也一樣：消費者付的150計入民間消費，進口的40要扣掉，$150-40=110$，是 (1)。(2) 錯：150是最終商品的售價，其中40是在乙國生產的木材，要扣掉。(3) 錯：250把家具行買桌子的100（中間財的交易）也加進來，重複計算。(4) 錯：290把三筆交易全部相加，重複計算，還算進了乙國的生產。'
+      en:
+        stem: 'Illustrative data (unit: 10,000 元): this year a furniture maker in country A imports timber from country B for 40; it makes the timber into tables and sells them to a furniture shop in A for 100; the shop sells them to consumers in A for 150. By how much do these sales raise A''s gross domestic product this year, in 10,000 元?'
+        options: ['110', '150', '250', '290']
+        hint: 'Count only the value added within A. Where was the timber produced?'
+        explain: 'Count only the value added within A: the furniture maker adds $100-40=60$ and the shop $150-100=50$, 110 in all; the timber was produced in B and does not count in A. The expenditure approach agrees: the consumers'' 150 counts as household consumption, and the imported 40 is subtracted, $150-40=110$: (1). (2) is wrong: 150 is the final price, but 40 of it is timber produced in B, which must come off. (3) is wrong: 250 also adds the shop''s 100 purchase of tables, a sale of intermediate goods, and so double counts. (4) is wrong: 290 adds all three sales, double counting and also counting B''s production.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [civ:Bq-V-2]
+    verify: m_civics_s116_national_income_labour:nil_imports
+    text:
+      zh-tw:
+        stem: '示意數據（單位：億元）：乙國某年的民間消費為300、投資為90、政府支出為80、出口為150，國內生產毛額為500。乙國這一年的進口是多少億元？'
+        options: ['120', '620', '30', '1,120']
+        hint: '用支出面：國內生產毛額 = C + I + G + X − M，把已知的數代進去，解出 M。'
+        explain: '支出面：$500=300+90+80+150-M$，$M=620-500=120$，是 (1)。(2) 620 是 C+I+G+X，忘了國內生產毛額已經扣掉進口。(3) 30 是 500−300−90−80，漏了出口。(4) 1,120 是把國內生產毛額也加進去，方向錯了。'
+      en:
+        stem: 'Illustrative data (unit: 100 million 元): in one year country B''s household consumption is 300, investment 90, government spending 80, exports 150, and its gross domestic product 500. What are B''s imports that year, in 100 million 元?'
+        options: ['120', '620', '30', '1,120']
+        hint: 'Use the expenditure approach: GDP = C + I + G + X − M. Put in what you know and solve for M.'
+        explain: 'Expenditure approach: $500=300+90+80+150-M$, so $M=620-500=120$: (1). (2) 620 is C+I+G+X, forgetting that GDP has already had imports taken away. (3) 30 is 500−300−90−80, leaving out exports. (4) 1,120 adds GDP on as well, the wrong way round.'
+    answer: 0
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [civ:Bq-V-1, civ:Bq-V-3]
+    verify: m_civics_s116_national_income_labour:nil_gni
+    text:
+      zh-tw:
+        stem: '示意數據（單位：億元）：丙國某年的國內生產毛額為800；丙國國民在國外賺得的要素所得為30，外國人在丙國賺得的要素所得為50。丙國這一年的國民所得毛額是多少億元？'
+        options: ['780', '820', '830', '880']
+        hint: '國民所得毛額 = 國內生產毛額 + 國外要素所得淨額；淨額是「本國國民從國外賺得的」減去「外國人從本國賺得的」。'
+        explain: '國外要素所得淨額 $=30-50=-20$，國民所得毛額 $=800+(-20)=780$，是 (1)。(2) 820 把方向弄反了，算成 $50-30$。(3) 830 只加了本國國民從國外賺得的30，沒有扣掉外國人賺走的50。(4) 880 把兩筆都加上去。'
+      en:
+        stem: 'Illustrative data (unit: 100 million 元): in one year country C''s gross domestic product is 800; C''s nationals earn factor income of 30 abroad, and foreigners earn factor income of 50 in C. What is C''s gross national income that year, in 100 million 元?'
+        options: ['780', '820', '830', '880']
+        hint: 'GNI = GDP + net factor income from abroad; the net figure is what nationals earn abroad minus what foreigners earn at home.'
+        explain: 'Net factor income from abroad is $30-50=-20$, so GNI $=800+(-20)=780$: (1). (2) 820 takes the net the wrong way round, as $50-30$. (3) 830 adds the 30 nationals earn abroad but does not take away the 50 foreigners earn in C. (4) 880 adds both.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [civ:Bq-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：己國今年的國內生產毛額比去年增加，人口沒有變。有人說：「所以己國大多數人的所得都增加了。」要判斷這句話對不對，最需要再查哪一項資料？'
+        options: ['各所得群分到的所得占全國所得的比例', '民間消費、投資和政府支出各是多少', '今年的出口和進口各是多少', '國內生產毛額是用生產面還是支出面算的']
+        hint: '國內生產毛額告訴你總數。大多數人過得怎樣，還要知道什麼？'
+        explain: '國內生產毛額只告訴你總數，不告訴你怎麼分：總數增加，增加的部分可能大多落在少數人手上。要判斷大多數人的所得有沒有增加，要看各所得群分到的比例，所以是 (1)。(2) 錯：民間消費、投資和政府支出說的是誰買走了最終商品，不是誰拿到了所得。(3) 錯：進出口說的是和外國的買賣，也看不出所得怎麼分。(4) 錯：三種算法算出的總數相同，換一種算法，仍看不出所得怎麼分。'
+      en:
+        stem: 'Illustrative scenario: country F''s gross domestic product is higher this year than last, and its population is unchanged. Someone says: "So most people in F earn more." To judge this claim, which further data do you most need?'
+        options: ['Each income group''s share of the country''s income', 'Household consumption, investment and government spending', 'This year''s exports and imports', 'Whether GDP was counted by production or by spending']
+        hint: 'GDP gives you the total. What else do you need to know how most people are doing?'
+        explain: 'GDP gives the total, not how it is shared: when the total rises, most of the rise may go to a few. To judge whether most people earn more, look at each income group''s share: (1). (2) is wrong: consumption, investment and government spending say who bought the final goods, not who received the income. (3) is wrong: exports and imports are trade with other countries and say nothing about how income is shared. (4) is wrong: the three approaches give the same total, so switching approach still shows nothing about how income is shared.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [civ:Cd-V-1]
+    verify: m_civics_s116_national_income_labour:nil_participation
+    text:
+      zh-tw:
+        stem: '示意數據：庚國15歲以上民間人口為2,000萬人，一年後人數不變；勞動力參與率由58%升為60%。勞動力增加了多少萬人？'
+        options: ['40', '20', '1,200', '1,160']
+        hint: '勞動力 = 勞動力參與率 × 15歲以上民間人口。先算前後兩年的勞動力，再相減。'
+        explain: '前一年的勞動力是 $2000\times 58\%=1160$ 萬人，後一年是 $2000\times 60\%=1200$ 萬人，增加 $1200-1160=40$ 萬人，是 (1)。(2) 20 只用了一半的變化（1個百分點）。(3) 1,200 是後一年的勞動力，不是增加的人數。(4) 1,160 是前一年的勞動力。'
+      en:
+        stem: 'Illustrative data: country G''s civilian population aged 15 and over is 20 million and is the same a year later; the labour force participation rate rises from 58% to 60%. By how many people does the labour force grow?'
+        options: ['400,000', '200,000', '12,000,000', '11,600,000']
+        hint: 'Labour force = participation rate × civilian population aged 15 and over. Work out both years'' labour force, then subtract.'
+        explain: 'The first year''s labour force is $20\text{ million}\times 58\%=11.6$ million and the next year''s $20\text{ million}\times 60\%=12$ million, so it grows by 400,000: (1). (2) 200,000 uses only half the change (1 percentage point). (3) 12,000,000 is the second year''s labour force, not the growth. (4) 11,600,000 is the first year''s labour force.'
+    answer: 0
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: [civ:Cd-V-2]
+    text:
+      zh-tw:
+        stem: '關於個別勞動權益與集體勞動三權，下列敘述哪些正確？（多選）'
+        options: ['集體勞動三權是團結權、協商權和爭議權', '勞工組織工會，屬於個別勞動權益', '集體勞動權讓勞工透過工會和雇主協商，縮小雙方談判力量的落差', '勞動基準法定了最低標準，勞資就不能約定比它更好的條件', '工資、工時、休假和職業安全，是教科書常舉的個別勞動權益']
+        hint: '個別勞動權益是每一位勞工自己的勞動條件；集體勞動三權是勞工聯合起來的權利。最低標準是底線還是上限？'
+        explain: '(1) 正確：教科書常列團結權、協商權、爭議權。(3) 正確：一位勞工單獨和雇主談力量不對等，聯合起來由工會協商，雙方才比較接近。(5) 正確：這是教科書常舉的個別勞動權益。(2) 錯：組織、加入工會是團結權，屬於集體勞動三權。(4) 錯：勞動基準法第1條第2項說勞動條件「不得低於」最低標準，最低標準是底線，沒有說不能更好。答案是 (1)(3)(5)。'
+      en:
+        stem: 'Which statements about individual labour rights and the three collective labour rights are correct? (multiple answers)'
+        options: ['The three collective labour rights are the rights to organise, to bargain collectively and to take industrial action', 'Workers forming a union is an individual labour right', 'Collective labour rights let workers bargain with the employer through a union, narrowing the gap in bargaining power', 'Since the Labour Standards Act sets minimum standards, employer and workers may not agree better terms', 'Wages, hours, leave and workplace safety are the individual labour rights textbooks commonly list']
+        hint: 'Individual labour rights are each worker''s own conditions; the three collective rights are rights workers exercise together. Is a minimum standard a floor or a ceiling?'
+        explain: '(1) is correct: textbooks commonly list the rights to organise, to bargain collectively and to take industrial action. (3) is correct: one worker alone is no equal match for an employer; bargaining together through a union brings the sides closer. (5) is correct: these are the individual labour rights textbooks commonly list. (2) is wrong: forming or joining a union is the right to organise, one of the three collective rights. (4) is wrong: Article 1(2) of the Labour Standards Act says conditions "may not fall below" the minimum standards; the standard is a floor, and nothing says terms cannot be better. The answer is (1)(3)(5).'
+    answer: [0, 2, 4]
+
+  - id: q7@1
+    type: multi
+    origin: original
+    codes: [civ:Cd-V-2]
+    text:
+      zh-tw:
+        stem: '關於最低工資法的規定，下列敘述哪些正確？（多選）'
+        options: ['最低工資分為每月最低工資和每小時最低工資', '最低工資的數額，每年由立法院修改法律決定', '最低工資審議會每年第三季開會', '最低工資的審議，應參採消費者物價指數年增率', '經行政院核定的最低工資，一律自公告的隔天起實施']
+        hint: '回想第4條（兩種）、第9條（參採什麼）、第10條（何時開會）、第13條和第14條（核定和實施日期）。'
+        explain: '(1) 正確：第4條。(3) 正確：第10條規定審議會每年第三季開會。(4) 正確：第9條第1項規定審議應參採消費者物價指數年增率。(2) 錯：數額由最低工資審議會審議，勞動部報請行政院核定後公告實施（第13條），不是由立法院修法。(5) 錯：第14條規定，除了審議會認為有必要另定實施日期並經行政院核定，自次年1月1日實施。答案是 (1)(3)(4)。'
+      en:
+        stem: 'Which statements about the Minimum Wage Act are correct? (multiple answers)'
+        options: ['The minimum wage is divided into a monthly and an hourly minimum wage', 'Each year the Legislative Yuan amends a law to set the minimum wage', 'The minimum wage review council meets in the third quarter of each year', 'The review must draw on the year-on-year change in the consumer price index', 'A minimum wage approved by the Executive Yuan always applies from the day after it is announced']
+        hint: 'Recall Art. 4 (two kinds), Art. 9 (what the review draws on), Art. 10 (when the council meets), and Arts. 13 and 14 (approval and start date).'
+        explain: '(1) is correct: Article 4. (3) is correct: Article 10 has the council meet in the third quarter of each year. (4) is correct: Article 9(1) says the review shall draw on the year-on-year change in the consumer price index. (2) is wrong: the review council reviews the amount, and the Ministry of Labor submits it to the Executive Yuan for approval and then announces it (Art. 13); the legislature does not amend a law. (5) is wrong: under Article 14 it applies from 1 January of the following year, unless the council finds another date necessary and the Executive Yuan approves it. The answer is (1)(3)(4).'
+    answer: [0, 2, 3]
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [civ:Cd-V-1, civ:Cd-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某工廠的員工認為機台缺少安全防護，各自向主管反映都沒有改善；後來員工組成工會，和公司協商多次仍談不攏，工會依法決定集體採取爭議行為。請指出這個過程用到了集體勞動三權中的哪幾權，並說明政府為什麼要用法律保障這些權利（共50字以內）。（非選擇題，3分）'
+        explain: '先對應三權：組成工會是團結權；由工會和公司協商是協商權；談不攏、集體採取爭議行為是爭議權。再說為什麼要保障：一位員工單獨和公司談，力量不對等，公司可以另外找人，員工卻很難說走就走；勞工聯合起來，雙方才比較接近。法律保障這些權利，勞工才能在比較平等的條件下參與勞動市場，這就是課綱說的「平等的市場勞動參與」。'
+      en:
+        stem: 'Illustrative scenario: factory workers think the machines lack safety guards; each complains to a supervisor, and nothing improves. They then form a union, which bargains with the company many times without agreement, and the union decides, as the law allows, to take industrial action together. Name which of the three collective labour rights this process uses, and explain why government protects these rights by law (in 50 Chinese characters, or about 40 English words, in all). (Written item, 3 points.)'
+        explain: 'First match the three rights: forming the union is the right to organise; the union bargaining with the company is the right to bargain collectively; taking action together when talks fail is the right to take industrial action. Then why protect them: one worker bargaining alone is no equal match for the company, which can hire someone else while the worker can hardly walk away; workers acting together bring the sides closer. Protecting these rights by law lets workers take part in the labour market on more equal terms, the curriculum''s "equal participation in the labour market".'
+    rubric:
+      criteria:
+        - id: three-rights
+          points: 1
+          text:
+            zh-tw: '寫出組成工會（團結權）、和公司協商（協商權）、集體採取爭議行為（爭議權）三者；少一項不給這1分。'
+            en: 'Names all three: forming the union (the right to organise), bargaining with the company (the right to bargain collectively) and taking action together (the right to take industrial action); missing one earns no mark here.'
+        - id: unequal
+          points: 1
+          text:
+            zh-tw: '寫出一位員工單獨和公司談，談判力量不對等。'
+            en: 'States that one worker bargaining alone has unequal bargaining power against the company.'
+        - id: law
+          points: 1
+          text:
+            zh-tw: '說明法律保障這些權利，勞工才能在比較平等的條件下參與勞動市場；只寫「法律有規定」而沒有說明平等參與，不給這1分。'
+            en: 'Explains that protecting these rights by law lets workers take part in the labour market on more equal terms; writing only "the law says so" without equal participation earns no mark here.'
+    model:
+      zh-tw: '組工會是團結權，協商是協商權，集體爭議是爭議權；單獨談力量不對等，有法律保障才能平等參與勞動市場。'
+      en: 'Forming a union is organising, the talks are bargaining, and acting together is industrial action; one worker alone is outmatched, so the law protects these rights to let workers take part on equal terms.'

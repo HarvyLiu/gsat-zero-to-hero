@@ -1,0 +1,318 @@
+---
+title: Supply and demand
+description: A review of willingness to pay and the market demand curve, willingness to sell and the market supply curve, and, when something happens, when a whole curve shifts and when we only move along it.
+goals:
+  - Build the market demand curve from willingness to pay and the market supply curve from willingness to sell
+  - Decide whether an event shifts the demand curve or moves along it
+  - Decide whether an event shifts the supply curve or moves along it, and name what shifts each curve
+aha: A demand curve lines up what each unit is worth to buyers; a supply curve lines up what sellers give up to make each extra unit. A market curve adds everyone's quantities at each price.
+minutes: 30
+status: reviewed
+lastVerified: 2026-12-03
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter, "[Allocating resources, incentives, and trade and specialisation](/en/civics/s116-choices-incentives-trade/)", showed that a price is an [[civics.incentive|incentive]]: when something gets dearer, people choose again. This chapter takes "people" apart: what buyers think, how sellers reckon, and what it all adds up to.
+S: When something gets dearer, fewer people buy it. I know that much.
+T: Then a guess; a wrong one costs nothing. An illustrative scenario: the breakfast shop on the corner raises the price of its egg pancakes, nothing else changes, and it sells fewer each day. Which description fits best?
+>> turn: q-turn
+S: I was going to pick "demand fell". But the only thing that changed was the pancakes' own price.
+T: That is exactly what this chapter sorts out. In economics, "demand" is a whole curve: how much buyers want at each price. When the pancakes' own price rises, we move to another point on the same curve. That is a fall in quantity demanded; demand itself has not changed. First, where does the curve come from? From each person's [[civics.willingness-to-pay|willingness to pay]].
+```
+
+This is a 116 sprint review for students who studied required civics (<Zh>必修公民與社會</Zh>) in school. Every number in this chapter is "illustrative data", made up to explain an idea, not real data; A, B and C are imaginary people or shops. In every figure, price is on the vertical axis and quantity on the horizontal axis.
+
+## Willingness to pay: what one unit is worth
+
+The curriculum's <Zh>公Bo-Ⅴ-1</Zh> asks <Zh>「消費者對某單位產品的願付價格是如何決定的？」</Zh> ("How is a consumer's willingness to pay for one unit of a product determined?", our translation).
+
+<Term t="civics.willingness-to-pay">Willingness to pay</Term> is the most a buyer will pay for one particular unit of a good. Textbooks commonly say it is set by the benefit that unit brings the buyer.
+
+Illustrative data: An is thirsty after a run. The 1st bottle of sports drink is the most useful to him, and he would pay at most 40 <Zh>元</Zh> for it; the 2nd is still good, worth 25 <Zh>元</Zh>; the 3rd is just a bonus, worth 10 <Zh>元</Zh>. For the same person and the same good, **willingness to pay usually falls with each extra unit**, which textbooks commonly call diminishing marginal benefit (<Zh>邊際效益遞減</Zh>).
+
+<Graph desc="Illustrative data: An's willingness to pay. The horizontal axis is the bottle number and the vertical axis is the price in 元. Three blue bars: 1st bottle 40 元, 2nd 25 元, 3rd 10 元, each lower than the one before. An orange dashed line runs across at a price of 20 元, labelled price 20 元." x={[-0.3, 5.8]} y={[-5, 68]} height={240} equal={false}
+  polygons={[{ points: [[0.6, 0], [1.4, 0], [1.4, 40], [0.6, 40]], color: 'blue' }, { points: [[1.6, 0], [2.4, 0], [2.4, 25], [1.6, 25]], color: 'blue' }, { points: [[2.6, 0], [3.4, 0], [3.4, 10], [2.6, 10]], color: 'blue' }]}
+  segments={[{ from: [0, 20], to: [5.6, 20], color: 'amber', dashed: true }]}
+  labels={[{ at: [0.45, 61.5], text: 'Price (元)' }, { at: [3.6, 21.5], text: 'price 20 元', color: 'amber' }, { at: [2.8, 50], text: 'illustrative' }, { at: [4.1, 3], text: 'Bottle' }]} />
+
+<TryIt>
+
+At 20 <Zh>元</Zh> a bottle, how many bottles does An buy? And at 8 <Zh>元</Zh>? Compare the height of each bar with the orange dashed line.
+
+</TryIt>
+
+Suggested answer: a bottle is worth buying only when its willingness to pay is at least the price. At 20 <Zh>元</Zh>, the bars for the 1st bottle (40 <Zh>元</Zh>) and the 2nd (25 <Zh>元</Zh>) rise above the dashed line and the 3rd (10 <Zh>元</Zh>) does not: he buys 2. At 8 <Zh>元</Zh> all three bars are above the price: he buys 3. When the price falls, he buys more.
+
+<StudentAsks q="Is willingness to pay the same as the price on the shelf?">
+
+No. The seller sets the shelf price; willingness to pay is in the buyer's head, and it differs for each bottle. Comparing the two decides whether to buy: if this bottle's willingness to pay is at least the shelf price, buy it.
+
+</StudentAsks>
+
+<Perspective title="Willingness to pay as what you give up">
+
+Last chapter's <Term t="civics.opportunity-cost">opportunity cost</Term> works here too. Paying 20 <Zh>元</Zh> for a bottle costs whatever else those 20 <Zh>元</Zh> could have bought. So "at most 40 <Zh>元</Zh> for the 1st bottle" also reads: for the 1st bottle, An will give up at most 40 <Zh>元</Zh> worth of other things.
+
+Work it this way: at a price of 30 <Zh>元</Zh>, the 1st bottle brings a benefit worth 40 <Zh>元</Zh> for giving up only 30 <Zh>元</Zh> of other things, so it is worth it; the 2nd brings only 25 <Zh>元</Zh> of benefit for giving up 30, so it is not. He buys 1, the same result as comparing bars with the price. One view looks at what you get, the other at what you give up; the answer is the same.
+
+</Perspective>
+
+## The market demand curve: add everyone's quantities at each price
+
+The curriculum's <Zh>公Bo-Ⅴ-2</Zh> asks <Zh>「某產品的市場需求線是如何決定的？」</Zh> ("How is the market demand curve for a product determined?", our translation).
+
+Illustrative data: a café on a small street has only three regulars a week, A, B and C. The table gives each one's willingness to pay (<Zh>元</Zh>) for a 1st, 2nd and 3rd coffee each week:
+
+| Cup | A | B | C |
+|---|---|---|---|
+| 1st | 80 | 70 | 50 |
+| 2nd | 60 | 40 | 30 |
+| 3rd | 30 | 20 | 10 |
+
+<Predict id="market-demand-25" answer={7} unit="cups">
+<p slot="prompt">At a price of 25 <Zh>元</Zh> per cup, how many cups do the three of them buy in total this week?</p>
+
+Count one person at a time: a cup is bought only when its willingness to pay is at least 25.
+
+- A: 80, 60 and 30 are all at least 25, so 3 cups.
+- B: 70 and 40 qualify, 20 does not, so 2 cups.
+- C: 50 and 30 qualify, 10 does not, so 2 cups.
+
+In total $3+2+2=7$ cups.
+
+</Predict>
+
+Count again at a few other prices and you get the street's market demand schedule for coffee:
+
+| Price (<Zh>元</Zh>) | Market quantity (cups) |
+|---|---|
+| 65 | 2 |
+| 45 | 4 |
+| 25 | 7 |
+| 15 | 8 |
+
+Plot the four points and join them, and you have the market <Term t="civics.demand-curve">demand curve</Term>. You read it like a junior-high coordinate graph (recap: [Lines](/en/math/s116-lines/)): each point is a pair of quantity and price; to the right means more quantity, upward means a higher price.
+
+<Graph desc="Illustrative data: the market demand curve for coffee. The horizontal axis is quantity in cups, 0 to 11; the vertical axis is price in 元, 0 to 90. Four blue points: 2 cups at 65 元; 4 cups at 45 元; 7 cups at 25 元; 8 cups at 15 元. Blue segments join the points in order, sloping down from upper left to lower right." x={[-0.5, 11.5]} y={[-6, 99]} height={260}
+  segments={[{ from: [2, 65], to: [4, 45], color: 'blue' }, { from: [4, 45], to: [7, 25], color: 'blue' }, { from: [7, 25], to: [8, 15], color: 'blue' }]}
+  points={[{ at: [2, 65], color: 'blue' }, { at: [4, 45], color: 'blue' }, { at: [7, 25], color: 'blue' }, { at: [8, 15], color: 'blue' }]}
+  labels={[{ at: [1.2, 91], text: 'Price (元)' }, { at: [3.2, 62], text: 'market demand', color: 'blue' }, { at: [6.2, 80], text: 'illustrative' }, { at: [8.6, 4], text: 'Cups' }]} />
+
+Read the graph: at 45 <Zh>元</Zh>, what is the market quantity demanded? When the price falls from 65 to 15 <Zh>元</Zh>, what happens to it?
+
+At 45 <Zh>元</Zh> it is 4 cups. As the price falls from 65 to 15 <Zh>元</Zh>, quantity demanded rises from 2 to 8 cups: the curve slopes down from upper left to lower right. Other things unchanged, the higher the price, the smaller the quantity demanded; textbooks commonly call this the law of demand (<Zh>需求法則</Zh>). It follows from the last section: the lower the price, the more cups have a willingness to pay at least as high as the price.
+
+<Perspective title="Add quantities, not prices">
+
+Suppose you add the three people's willingness to pay for a 1st cup: $80+70+50=200$ <Zh>元</Zh>, as if "the market would pay 200 for one cup". That means nothing: nobody pays 200 for one coffee.
+
+The right sum fixes a price first, counts how many cups each person buys, then adds the cups. At 45 <Zh>元</Zh>: A buys 2 (80, 60), B buys 1 (70), C buys 1 (50), 4 cups in all, which is one point on the graph. On the graph, that means adding each person's quantity sideways at one height, that is, at one price.
+
+</Perspective>
+
+## A change in demand vs a change in quantity demanded
+
+The curriculum's <Zh>公Bo-Ⅴ-3</Zh> asks <Zh>「需求的變動與需求量的變動有什麼不同？」</Zh> ("How does a change in demand differ from a change in quantity demanded?", our translation).
+
+A demand curve shows the quantity demanded at each price **with other things unchanged**. So there are two cases:
+
+- The good's **own price** changes: we move along the same demand curve. This is a change in quantity demanded (<Zh>需求量的變動</Zh>). The egg pancakes in the opening are this case.
+- **Another factor** besides the price changes: the quantity demanded changes at every price, and the whole curve shifts. This is a <Term t="civics.change-in-demand">change in demand</Term>. A shift to the right is an increase in demand; a shift to the left is a decrease.
+
+So the sentence "a price rise decreases demand and shifts the demand curve left" is wrong: a price rise only decreases the quantity demanded, and the demand curve does not move.
+
+Illustrative data: a new office building opens near a lunch-box shop, and more people come to buy lunch boxes. In the graph, blue is the original demand curve and red is the demand curve after the building opens.
+
+<Graph desc="Illustrative data: demand curves for lunch boxes. The horizontal axis is quantity in servings, 0 to 170; the vertical axis is price in 元, 0 to 120. The blue straight line is the original demand curve, falling from 100 元 at quantity 0 to price 0 at 100 servings. The red straight line is the new demand curve, parallel to the blue one and 40 servings to its right. Point A is on the blue line at 60 元 and 40 servings; point B is also on the blue line, at 40 元 and 60 servings; point C is on the red line at 60 元 and 80 servings. An orange dashed line joins A and C at the height of 60 元." x={[-4, 176]} y={[-7, 130]} height={240}
+  functions={[{ expr: '100-x', color: 'blue', domain: [0, 100] }, { expr: '140-x', color: 'red', domain: [40, 120] }]}
+  segments={[{ from: [40, 60], to: [80, 60], color: 'amber', dashed: true }]}
+  points={[{ at: [40, 60], color: 'blue' }, { at: [60, 40], color: 'blue' }, { at: [80, 60], color: 'red' }]}
+  labels={[{ at: [20, 121], text: 'Price (元)' }, { at: [42, 63], text: 'A' }, { at: [62, 43], text: 'B' }, { at: [82, 63], text: 'C' }, { at: [20, 14], text: 'old demand', color: 'blue' }, { at: [113, 42], text: 'new demand', color: 'red' }, { at: [98, 110], text: 'illustrative' }, { at: [122, 5], text: 'Servings' }]} />
+
+Read the graph: from A to B, what changed? From A to C, what changed?
+
+A to B: the lunch box's own price fell from 60 to 40 <Zh>元</Zh>; along the blue original curve, quantity rose from 40 to 60 servings, an increase in quantity demanded. A to C: the price is still 60 <Zh>元</Zh>, but there are more buyers, and quantity goes from 40 to 80 servings; the whole curve is replaced by the red new one, an increase in demand.
+
+Textbooks commonly list several factors that shift the demand curve:
+
+- **Income**: when income rises, demand for most goods rises; these are normal goods (<Zh>正常財</Zh>). For some goods demand falls when income rises; these are inferior goods (<Zh>劣等財</Zh>).
+- **Prices of related goods**: if a substitute (<Zh>替代品</Zh>: goods that can replace each other, such as coffee and tea) gets dearer, demand for this good rises; if a complement (<Zh>互補品</Zh>: goods used together, such as printers and ink cartridges) gets dearer, demand for this good falls.
+- **Preferences**: when people like the good more, demand rises.
+- **Expectations**: if people expect the price to rise later, demand rises now.
+- **Number of buyers**: more buyers, more demand, as with the office building above.
+
+<StudentAsks q="When income rises, does demand always rise?">
+
+Not always. An illustrative scenario: when Kai earns more from his part-time job, he eats less instant noodles and eats out more. For Kai, instant noodles are an inferior good: the rise in income decreases his demand for them, and their demand curve shifts left; restaurant meals are a normal good, and his demand for them rises. To decide, look at what the person in the scenario does after the income change.
+
+</StudentAsks>
+
+<Perspective title="In a table: shifting the curve means swapping the whole column">
+
+Here is the graph as a table (illustrative data):
+
+| Price (<Zh>元</Zh>) | Before (servings) | After opening (servings) |
+|---|---|---|
+| 80 | 20 | 60 |
+| 60 | 40 | 80 |
+| 40 | 60 | 100 |
+
+A change in quantity demanded moves to another row **within one column**: in the original column, for example, the price falls from 60 to 40 <Zh>元</Zh> and the quantity goes from 40 to 60 servings. A change in demand **swaps the whole column**: 40 more servings at every price.
+
+So "more were sold" alone does not tell you which it is. First ask: did the price change, or did the quantity change at the same price?
+
+</Perspective>
+
+## Willingness to sell: what one more unit costs the seller
+
+The curriculum's <Zh>公Bo-Ⅴ-4</Zh> asks <Zh>「廠商某單位產出之願售價格如何決定？」</Zh> ("How is a firm's willingness to sell one unit of output determined?", our translation).
+
+<Term t="civics.willingness-to-sell">Willingness to sell</Term> is the lowest price a seller will accept for one particular unit of a good. Textbooks commonly say it equals the opportunity cost of producing that unit, also called the marginal cost (<Zh>邊際成本</Zh>), and that it usually rises unit by unit.
+
+Illustrative data: at weekends De picks strawberries on his family's farm to sell. He picks the 1st box in his free time, so his willingness to sell is 150 <Zh>元</Zh>; the 2nd box, 200 <Zh>元</Zh>; for the 3rd he must drop his afternoon tutoring session, so 300 <Zh>元</Zh>; for the 4th he must also hire help, so 450 <Zh>元</Zh>.
+
+<Graph desc="Illustrative data: De's willingness to sell. The horizontal axis is the box number and the vertical axis is the price in 元. Four green bars: 1st box 150 元, 2nd 200 元, 3rd 300 元, 4th 450 元, each higher than the one before. An orange dashed line runs across at 250 元, labelled price 250 元." x={[-0.3, 7]} y={[-25, 545]} height={260} equal={false}
+  polygons={[{ points: [[0.6, 0], [1.4, 0], [1.4, 150], [0.6, 150]], color: 'green' }, { points: [[1.6, 0], [2.4, 0], [2.4, 200], [1.6, 200]], color: 'green' }, { points: [[2.6, 0], [3.4, 0], [3.4, 300], [2.6, 300]], color: 'green' }, { points: [[3.6, 0], [4.4, 0], [4.4, 450], [3.6, 450]], color: 'green' }]}
+  segments={[{ from: [0, 250], to: [6.8, 250], color: 'amber', dashed: true }]}
+  labels={[{ at: [0.8, 505], text: 'Price (元)' }, { at: [4.6, 262], text: 'price 250 元', color: 'amber' }, { at: [0.8, 400], text: 'illustrative' }, { at: [4.7, 20], text: 'Box' }]} />
+
+Read the graph: at 250 <Zh>元</Zh> a box, how many boxes does De sell? And at 350 <Zh>元</Zh>?
+
+A box is worth selling only when the price is at least its willingness to sell. At 250 <Zh>元</Zh>, the bars for the 1st box (150) and the 2nd (200) are below the dashed line, so they are worth selling; the 3rd (300) is above it, so it is not: he sells 2. At 350 <Zh>元</Zh> the 3rd box joins: he sells 3. When the price rises, he is willing to sell more.
+
+<Perspective title="Buyers look at the benefit, sellers at what they give up">
+
+Willingness to pay and willingness to sell mirror each other:
+
+| | Willingness to pay (buyer) | Willingness to sell (seller) |
+|---|---|---|
+| Meaning | the most they will pay | the least they will accept |
+| Set by | the unit's benefit | the unit's opportunity cost |
+| One more unit | usually lower | usually higher |
+| Trade when | at least the price | the price is at least it |
+
+Work out De's 3rd box: instead of picking it he could teach his tutoring session and earn 300 <Zh>元</Zh>. At 250 <Zh>元</Zh> a box, picking it means giving up 300 to get 250 back, 50 less; at 350 <Zh>元</Zh> a box, it beats tutoring by 50. So 300 <Zh>元</Zh> is exactly the lowest price he will accept.
+
+</Perspective>
+
+<StudentAsks q="If willingness to sell is the cost, doesn't De earn nothing?">
+
+Willingness to sell is the lowest acceptable price, not the actual price: at 250 <Zh>元</Zh> a box, the 1st box brings in 100 more than that and the 2nd 50 more. And since it counts opportunity cost, it already includes the tutoring income he gives up: selling at exactly that price leaves him no worse off than tutoring.
+
+</StudentAsks>
+
+## The market supply curve: add every seller's quantities at each price
+
+The curriculum's <Zh>公Bo-Ⅴ-5</Zh> asks <Zh>「某產品的市場供給線是如何決定的？」</Zh> ("How is the market supply curve for a product determined?", our translation).
+
+The method mirrors demand: fix a price, count how many units each seller will sell, then add. Illustrative data: on the same weekend there are only three strawberry farms on the hill, and A is De. The table gives each box's willingness to sell (<Zh>元</Zh>); "—" means that farm has no such box:
+
+| Box | A | B | C |
+|---|---|---|---|
+| 1st | 150 | 180 | 220 |
+| 2nd | 200 | 260 | 340 |
+| 3rd | 300 | 380 | — |
+| 4th | 450 | — | — |
+
+Count at four prices: 2 boxes at 190 <Zh>元</Zh>, 5 at 270, 7 at 350 and 8 at 400. Plotted, that is the market <Term t="civics.supply-curve">supply curve</Term>.
+
+<Graph desc="Illustrative data: the market supply curve for strawberries. The horizontal axis is quantity in boxes, 0 to 11; the vertical axis is price in 元, 0 to 450. Four green points: 2 boxes at 190 元; 5 boxes at 270 元; 7 boxes at 350 元; 8 boxes at 400 元. Green segments join the points in order, sloping up from lower left to upper right." x={[-0.5, 11.5]} y={[-20, 485]} height={260}
+  segments={[{ from: [2, 190], to: [5, 270], color: 'green' }, { from: [5, 270], to: [7, 350], color: 'green' }, { from: [7, 350], to: [8, 400], color: 'green' }]}
+  points={[{ at: [2, 190], color: 'green' }, { at: [5, 270], color: 'green' }, { at: [7, 350], color: 'green' }, { at: [8, 400], color: 'green' }]}
+  labels={[{ at: [1.2, 452], text: 'Price (元)' }, { at: [5.4, 230], text: 'market supply', color: 'green' }, { at: [6.2, 110], text: 'illustrative' }, { at: [8.4, 15], text: 'Boxes' }]} />
+
+Read the graph: when the price rises from 190 to 350 <Zh>元</Zh>, what happens to the market quantity supplied? Which way does the curve slope?
+
+It rises from 2 boxes to 7. The curve slopes up from lower left to upper right: other things unchanged, the higher the price, the larger the quantity supplied, because more boxes have a willingness to sell no higher than the price.
+
+<Perspective title="Two sources of a larger quantity supplied">
+
+Look at why the market quantity supplied rises from another angle. When the price rises, there are two sources: sellers already selling sell a few more units, and sellers who were not selling start to.
+
+Check the table: as the price rises from 190 to 270 <Zh>元</Zh>, A sells 1 more box (the 200 one) and B sells 1 more (the 260 one): that is the first source. C sold nothing before and now sells its 220 box: that is the second. In total $2+1+1+1=5$ boxes.
+
+</Perspective>
+
+## A change in supply vs a change in quantity supplied
+
+```dialogue
+T: On the demand side we split changes into two kinds. Now the sellers, and another guess. An illustrative scenario: the soybeans used to make tofu pudding get dearer, and nothing else changes. What happens to the supply of tofu pudding?
+>> turn: q-supply
+S: Dearer soybeans are not dearer tofu pudding, so it isn't a move along the curve. With dearer soybeans, every bowl means giving up more to make it, so at the same price the shops are willing to sell less.
+T: Right. That is a decrease in supply: the whole supply curve shifts left.
+```
+
+The curriculum's <Zh>公Bo-Ⅴ-6</Zh> asks <Zh>「供給的變動與供給量的變動有什麼不同？」</Zh> ("How does a change in supply differ from a change in quantity supplied?", our translation). The answer mirrors the demand side:
+
+- The good's own price changes: we move along the same supply curve. This is a change in quantity supplied (<Zh>供給量的變動</Zh>).
+- Another factor besides the price changes: the whole curve shifts. This is a <Term t="civics.change-in-supply">change in supply</Term>. A shift to the right is an increase in supply; a shift to the left is a decrease.
+
+Textbooks commonly list these supply factors:
+
+- **Production costs**: if raw materials, wages and so on get dearer, supply decreases.
+- **Technology**: better technology lowers the cost per unit, so supply increases.
+- **Expectations**: if sellers expect the price to rise later, they may sell less now, so supply decreases.
+- **Number of sellers**: more sellers, more supply.
+
+Illustrative data: in the graph, green is a city's supply curve for tofu pudding before soybeans got dearer, and red is the curve after.
+
+<Graph desc="Illustrative data: supply curves for tofu pudding. The horizontal axis is quantity in bowls, 0 to 100; the vertical axis is price in 元, 0 to 130. The green straight line is the original supply curve, starting at 20 元 at quantity 0 and rising 1 元 for each extra bowl. The red straight line is the new supply curve, starting at 60 元 at quantity 0, parallel to the green line and 40 元 above it. Point D is on the green line at 80 元 and 60 bowls; point E is on the red line at 80 元 and 20 bowls; an orange dashed line joins E and D at the height of 80 元. A blue dashed line at 40 bowls runs from 60 元 on the green line to 100 元 on the red line." x={[-5, 105]} y={[-7, 140]} height={240}
+  functions={[{ expr: '20+x', color: 'green', domain: [0, 90] }, { expr: '60+x', color: 'red', domain: [0, 50] }]}
+  segments={[{ from: [20, 80], to: [60, 80], color: 'amber', dashed: true }, { from: [40, 60], to: [40, 100], color: 'blue', dashed: true }]}
+  points={[{ at: [60, 80], color: 'green' }, { at: [20, 80], color: 'red' }]}
+  labels={[{ at: [12, 129], text: 'Price (元)' }, { at: [63, 70], text: 'D' }, { at: [23, 70], text: 'E' }, { at: [68, 55], text: 'old supply', color: 'green' }, { at: [12, 108], text: 'new supply', color: 'red' }, { at: [62, 25], text: 'illustrative' }, { at: [84, 5], text: 'Bowls' }]} />
+
+<TryIt>
+
+At 80 <Zh>元</Zh> a bowl, how many bowls are on the green and on the red supply curve? How many fewer?
+
+</TryIt>
+
+Suggested answer: 60 bowls on the green curve (point D), only 20 on the red one (point E): 40 fewer at the same price. That is a decrease in supply.
+
+<Perspective title="A shift left is also a shift up">
+
+The same graph can be read vertically. Take the 40th bowl, where the blue dashed line is: on the green curve its willingness to sell is 60 <Zh>元</Zh>; on the red curve it becomes 100 <Zh>元</Zh>. Dearer soybeans add 40 <Zh>元</Zh> to the opportunity cost of every bowl, so every unit's willingness to sell rises by 40 and the whole curve moves up by 40.
+
+Left and up are two readings of one change. Read across: at the same price, less is sold. Read up: the same quantity needs a higher price. So when costs rise, the supply curve "moving up" is not an increase in supply; it is a decrease.
+
+</Perspective>
+
+Finally, the two kinds of change in one schematic diagram:
+
+<Graph desc="Schematic: deciding which kind of change it is. The top box reads what changed, with two arrows going down from it. The left box reads own price, pointing down to a box reading move along; the right box reads other factor, pointing down to a box reading shift." x={[0, 12]} y={[0, 10]} height={260} axes={false} equal={false}
+  polygons={[{ points: [[3.6, 7.6], [8.4, 7.6], [8.4, 9.4], [3.6, 9.4]], color: 'amber' }, { points: [[0.4, 4.2], [5.2, 4.2], [5.2, 6.0], [0.4, 6.0]], color: 'blue' }, { points: [[6.8, 4.2], [11.6, 4.2], [11.6, 6.0], [6.8, 6.0]], color: 'red' }, { points: [[0.4, 0.6], [5.2, 0.6], [5.2, 2.4], [0.4, 2.4]], color: 'blue' }, { points: [[6.8, 0.6], [11.6, 0.6], [11.6, 2.4], [6.8, 2.4]], color: 'red' }]}
+  vectors={[{ tail: [5.0, 7.6], tip: [2.8, 6.0], color: 'ink' }, { tail: [7.0, 7.6], tip: [9.2, 6.0], color: 'ink' }, { tail: [2.8, 4.2], tip: [2.8, 2.4], color: 'ink' }, { tail: [9.2, 4.2], tip: [9.2, 2.4], color: 'ink' }]}
+  labels={[{ at: [4.2, 8.2], text: 'What changed' }, { at: [1.45, 4.8], text: 'Own price' }, { at: [7.4, 4.8], text: 'Other factor' }, { at: [1.3, 1.2], text: 'Move along' }, { at: [8.45, 1.2], text: 'Shift' }, { at: [9.0, 8.6], text: 'schematic' }]} />
+
+Use the diagram to walk the egg pancakes from the opening and the tofu pudding just now through it: which path does each take?
+
+Egg pancakes: what changed is the pancakes' own price, so the left path, a move along the curve: a fall in quantity demanded. Tofu pudding: what changed is the price of soybeans, a factor other than the pudding's own price, so the right path, a shift of the whole curve: a decrease in supply.
+
+<StudentAsks q="When the price rises, quantity demanded falls and quantity supplied rises. So where does the price end up?">
+
+You only see that once both curves are on one graph, which is next chapter's topic. For now, remember: when the good's own price changes, neither the demand curve nor the supply curve moves; each just goes to another point on its own curve.
+
+</StudentAsks>
+
+<Perspective later title="Putting demand and supply together" needs="How the market price is set (next chapter, The market mechanism and price controls)" href="/en/civics/s116-market-price-controls/">
+
+Draw one market's demand curve and supply curve on the same graph and they cross. At the price where they cross, the quantity buyers want is exactly the quantity sellers want to sell. Next chapter starts from there.
+
+</Perspective>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8']} />
+
+```dialogue
+S: Let me sum up. Willingness to pay comes from the benefit of a unit and usually falls unit by unit; willingness to sell comes from the unit's opportunity cost and usually rises unit by unit.
+T: And the market curves?
+S: Fix a price and add up how much each person wants to buy: that's market demand. Add up how much each seller wants to sell: that's market supply. You add quantities, not prices.
+T: And the two kinds of change?
+S: If the good's own price changes, it's a move along the curve, a change in quantity demanded or supplied. If something else changes, the whole curve shifts, and only that is a change in demand or supply. When costs rise, the supply curve shifts left, which is also up, and supply decreases.
+T: Good. Next chapter, "[The market mechanism and price controls](/en/civics/s116-market-price-controls/)", puts the two curves together to see how the market price is set, and what happens when the government controls prices.
+```

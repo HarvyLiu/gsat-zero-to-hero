@@ -1,0 +1,313 @@
+---
+title: The market mechanism and price controls
+description: A review of how the market price is set, how the market mechanism allocates resources, what economic efficiency means, and how price ceilings and price floors let us analyse government price controls; the minimum wage is an example of a price floor.
+goals:
+  - Find the market price from demand and supply, and explain how the market mechanism allocates resources
+  - Use consumer surplus and producer surplus to explain economic efficiency
+  - Use price ceilings and price floors to analyse how price controls affect economic efficiency
+aha: Where the demand and supply lines meet is the price and quantity at which buyers and sellers are both willing to trade; there, every trade that is worth it to both sides gets made.
+minutes: 30
+status: reviewed
+lastVerified: 2026-12-03
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter, "[Supply and demand](/en/civics/s116-supply-demand/)", drew the demand line and the supply line separately: demand adds up buyers' willingness to pay, supply adds up sellers' willingness to sell. This chapter puts both lines in one picture and asks: where does the price settle?
+S: Doesn't the seller just decide the price?
+T: The seller writes the tag, but the market answers. First a guess; a wrong one costs nothing. An illustrative scenario: a market stall sells handmade puddings at 40 $\text{元}$ each. Every day they sell out by two in the afternoon, and people in the queue still go without. The owner wants a shorter queue but no leftovers. How is the price most likely to change next week?
+>> turn: q-turn
+S: I wanted to cut the price to draw more people, but some already go without; a cut would only make the queue longer. It should go up a little: fewer people will want one, and the owner will be willing to make more.
+T: Right. At 40 $\text{元}$ more is wanted than is made, so the price is pushed up until the two sides match. That is [[civics.equilibrium|equilibrium]]. This chapter finds the equilibrium first, then looks at how prices allocate resources and what "efficient" means, and last at what happens when government controls a price.
+```
+
+This 116 sprint review is for students who studied required civics (<Zh>必修公民與社會</Zh>) in school. Figures are schematic; numbers marked "illustrative data" are invented, and the stalls, goods and towns are imaginary.
+
+The curriculum writes these four learning-content items as questions:
+
+> <Zh>「市場價格如何決定？」（公Ce-Ⅴ-1）「市場機能如何影響資源分配？」（公Ce-Ⅴ-2）「為什麼經由市場機能可以達到經濟效率？」（公Ce-Ⅴ-3）「為什麼政府的價格管制會降低經濟效率？」（公Ce-Ⅴ-4）</Zh>
+>
+> "How is the market price determined?" "How does the market mechanism affect the allocation of resources?" "Why can economic efficiency be reached through the market mechanism?" "Why do government price controls reduce economic efficiency?" (our translation)
+>
+> — Curriculum guidelines, social studies, civics learning content <Zh>公Ce-Ⅴ-1</Zh> to <Zh>公Ce-Ⅴ-4</Zh> (National Academy for Educational Research, PDF p. 38; checked 2026-12-03)
+
+## How the market price is set: equilibrium
+
+First a recap of straight-line graphs from junior-high maths: each point is (quantity, price). Find a price on the vertical axis, go across to the line, then read the quantity straight below. The demand line slopes down to the right (the lower the price, the larger the quantity demanded); the supply line slopes up to the right (the higher the price, the larger the quantity supplied).
+
+Illustrative data: the daily quantities of bubble tea demanded and supplied in a small town.
+
+| Price per cup (<Zh>元</Zh>) | Quantity demanded (cups) | Quantity supplied (cups) |
+|---|---|---|
+| 30 | 90 | 30 |
+| 40 | 75 | 45 |
+| 50 | 60 | 60 |
+| 60 | 45 | 75 |
+| 70 | 30 | 90 |
+
+<Graph desc="Illustrative data: daily demand and supply of bubble tea in a small town. The horizontal axis is quantity in cups, 0 to 100; the vertical axis is the price per cup in 元, 0 to 100. The blue straight line is demand, running from top left to bottom right: at 90 元 the quantity demanded is 0, and at 30 元 it is 90 cups. The green straight line is supply, running from bottom left to top right: at 10 元 the quantity supplied is 0, and at 70 元 it is 90 cups. The lines cross at point E, with dashed lines from E to both axes." x={[0, 105]} y={[-6, 108]} height={280}
+  functions={[{ expr: '90-2*x/3', color: 'blue', domain: [0, 100] }, { expr: '10+2*x/3', color: 'green', domain: [0, 100] }]}
+  points={[{ at: [60, 50], color: 'ink' }]}
+  segments={[{ from: [0, 50], to: [60, 50], dashed: true }, { from: [60, 0], to: [60, 50], dashed: true }]}
+  labels={[{ at: [58, 55], text: 'E' }, { at: [12, 88], text: 'demand', color: 'blue' }, { at: [82, 54], text: 'supply', color: 'green' }, { at: [11, 98], text: 'price (元)' }, { at: [78, 3], text: 'quantity' }, { at: [62, 99], text: 'illustrative' }]} />
+
+Read the graph: the blue demand line and the green supply line cross at point E. What are the price and quantity at E? Which row of the table is it?
+
+E is (60 cups, 50 <Zh>元</Zh>), exactly the row where quantity demanded and quantity supplied are both 60 cups. Textbooks commonly say that when quantity demanded equals quantity supplied, the market is in <Term t="civics.equilibrium">equilibrium</Term>; the price there is the equilibrium price and the quantity is the equilibrium quantity.
+
+<StudentAsks q="Does equilibrium mean everyone gets to buy?">
+
+No. Equilibrium means that *at this price* everyone who wants to buy can buy, and everyone who wants to sell can sell. People whose willingness to pay is below 50 <Zh>元</Zh> don't buy, and shops whose willingness to sell is above 50 <Zh>元</Zh> don't sell. They make no trade, but nobody "wants to buy and can't".
+
+</StudentAsks>
+
+<Perspective title="Finding equilibrium with equations">
+
+The two lines can also be written as equations. From the table, each 10 <Zh>元</Zh> rise in price cuts quantity demanded by 15 cups and adds 15 cups to quantity supplied, so quantity demanded is $135-1.5P$ and quantity supplied is $1.5P-15$ ($P$ is the price per cup). Set them equal:
+
+$$
+\begin{aligned}
+135-1.5P&=1.5P-15\\
+3P&=150\\
+P&=50
+\end{aligned}
+$$
+
+Substituting back, quantity demanded is $135-75=60$ cups. Three methods give the same answer: the table's matching row, the graph's crossing point, and the solution of the equation.
+
+</Perspective>
+
+## The market mechanism: how prices allocate resources
+
+What if the price is not 50 <Zh>元</Zh>? The graph below draws two dashed lines on the same market: A at 60 <Zh>元</Zh> and B at 40 <Zh>元</Zh>.
+
+<Graph desc="Illustrative data: the same bubble-tea market. The blue straight line is demand and the green straight line is supply; they cross at 60 cups and 50 元. Two horizontal dashed lines are added: A at a price of 60 元 meets the demand line at 45 cups and the supply line at 75 cups; B at 40 元 meets the supply line at 45 cups and the demand line at 75 cups. All four meeting points are marked with dots." x={[0, 105]} y={[-6, 108]} height={280}
+  functions={[{ expr: '90-2*x/3', color: 'blue', domain: [0, 100] }, { expr: '10+2*x/3', color: 'green', domain: [0, 100] }]}
+  points={[{ at: [45, 60], color: 'ink' }, { at: [75, 60], color: 'ink' }, { at: [45, 40], color: 'ink' }, { at: [75, 40], color: 'ink' }]}
+  segments={[{ from: [0, 60], to: [100, 60], dashed: true }, { from: [0, 40], to: [100, 40], dashed: true }]}
+  labels={[{ at: [95, 61], text: 'A' }, { at: [95, 41], text: 'B' }, { at: [12, 88], text: 'demand', color: 'blue' }, { at: [78, 80], text: 'supply', color: 'green' }, { at: [11, 98], text: 'price (元)' }, { at: [78, 3], text: 'quantity' }, { at: [62, 99], text: 'illustrative' }]} />
+
+<TryIt>
+
+On each dashed line, A and B, read off the quantity demanded and the quantity supplied. On which line do buyers want more than sellers offer? By how many cups? Which way will the price move next?
+
+</TryIt>
+
+Suggested answer: on B (40 <Zh>元</Zh>), quantity demanded is 75 cups and quantity supplied 45: 30 more cups are wanted than offered, an **excess demand** (shortage). Some buyers will pay more, so the price rises. On A (60 <Zh>元</Zh>), quantity supplied is 75 and quantity demanded 45: 30 cups go unsold, an **excess supply**, so shops cut prices. Both adjust to 50 <Zh>元</Zh>, where the gap disappears.
+
+Textbooks commonly put it this way: excess demand pushes the price up, and excess supply pushes it down. Nobody gives an order; the price adjusts by itself and at the same time decides who buys (those whose willingness to pay is at least the price), who produces (those whose willingness to sell is at most the price) and how much. This is the <Term t="civics.market-mechanism">market mechanism</Term>. The price works like a signal that steers scarce resources, such as labour, materials and equipment, to where buyers value them most.
+
+<Graph desc="Schematic: an orange box at the top centre reads price rises. Two arrows lead down from it: the left one to a blue box reading buyers buy less, the right one to a green box reading sellers make more. The top-left corner reads schematic." x={[0, 12]} y={[0, 6]} height={200} axes={false} equal={false}
+  polygons={[{ points: [[3.5, 4], [8.5, 4], [8.5, 5.6], [3.5, 5.6]], color: 'amber' }, { points: [[0.2, 0.4], [5.2, 0.4], [5.2, 2], [0.2, 2]], color: 'blue' }, { points: [[6.8, 0.4], [11.8, 0.4], [11.8, 2], [6.8, 2]], color: 'green' }]}
+  vectors={[{ tail: [4.6, 4], tip: [2.7, 2], color: 'ink' }, { tail: [7.4, 4], tip: [9.3, 2], color: 'ink' }]}
+  labels={[{ at: [4.35, 4.55], text: 'price rises' }, { at: [1.5, 0.95], text: 'buy less' }, { at: [7.95, 0.95], text: 'make more' }, { at: [0.2, 5.2], text: 'schematic' }]} />
+
+Read the diagram: in a shortage the price rises. Does each of the two arrows shrink the shortage or widen it? Why does the price finally stop at equilibrium?
+
+Both shrink it: buyers buy less, so quantity demanded falls; sellers make more, so quantity supplied rises. When the gap reaches 0, nothing pushes the price up any further.
+
+<StudentAsks q="When the price rises, doesn't demand fall? Doesn't the demand line shift left?">
+
+These two must be kept apart. A change in the good's **own price** is a movement along the same demand line, a change in quantity demanded. Only a change in something other than the price (income, preferences, the prices of related goods and so on) moves the whole line, a change in demand. In the earlier graph with dashed lines A and B, when the price rises from 40 to 50 <Zh>元</Zh>, the demand line stays put; quantity demanded moves along it from 75 to 60 cups.
+
+</StudentAsks>
+
+When a line really does move, the equilibrium moves too. Illustrative data: a typhoon damages the tea harvest, so at every price shops supply 30 fewer cups (supply falls, and the supply line shifts left).
+
+<Graph desc="Illustrative data: the blue straight line is demand. The green straight line is the original supply, meeting demand at point E (60 cups, 50 元). The red straight line is supply after the harvest damage, above and to the left of the green line, 30 cups less at every price; it meets demand at point E′ (45 cups, 60 元). Dashed lines run from E and E′ to both axes." x={[0, 105]} y={[-6, 108]} height={280}
+  functions={[{ expr: '90-2*x/3', color: 'blue', domain: [0, 100] }, { expr: '10+2*x/3', color: 'green', domain: [0, 100] }, { expr: '30+2*x/3', color: 'red', domain: [0, 100] }]}
+  points={[{ at: [60, 50], color: 'ink' }, { at: [45, 60], color: 'ink' }]}
+  segments={[{ from: [0, 50], to: [60, 50], dashed: true }, { from: [60, 0], to: [60, 50], dashed: true }, { from: [0, 60], to: [45, 60], dashed: true }, { from: [45, 0], to: [45, 60], dashed: true }]}
+  labels={[{ at: [58, 55], text: 'E' }, { at: [43, 65], text: 'E′' }, { at: [12, 88], text: 'demand', color: 'blue' }, { at: [82, 54], text: 'supply', color: 'green' }, { at: [56, 84], text: 'reduced', color: 'red' }, { at: [11, 98], text: 'price (元)' }, { at: [78, 3], text: 'quantity' }, { at: [62, 99], text: 'illustrative' }]} />
+
+Read the graph: at the old price of 50 <Zh>元</Zh>, how many cups does the red new supply line give? Where is the new equilibrium E′?
+
+At 50 <Zh>元</Zh> the new quantity supplied is only 30 cups while quantity demanded is still 60, an excess demand of 30 cups, so the price rises until E′ (45 cups, 60 <Zh>元</Zh>). When supply falls, the equilibrium price rises and the equilibrium quantity falls. A rise in demand follows the same reasoning: excess demand at the old price, so the price rises and more is traded. Items 64–65 of the 115 GSAT are a joint geography–civics item set whose context is military conflict and a blockade cutting oil supply and pushing up oil prices, with a chart ([CEEC notes on the 115 GSAT social studies paper](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0Q105359543716106563&sid=0Q105616965176736879)).
+
+<Perspective title="Without prices: queues or a lottery">
+
+Junior-high civics taught other ways to share out something scarce. Suppose the shops insist on a price below equilibrium, so more is wanted than is made:
+
+- **First come, first served**: whoever queues longest gets one. They need not be the ones who want it most, and time spent queuing is a cost too.
+- **A lottery**: the lucky get one, whatever they want.
+- **Price**: let the price rise to equilibrium, and those with the highest willingness to pay get one; but someone with less money may not afford it, however much they want it.
+
+So allocating by price puts goods in the hands of those who value them most, but it does not promise fairness. Price controls are where the two pull against each other.
+
+</Perspective>
+
+CEEC lists item 31 of the 114 GSAT as a civics item on the market mechanism and labour supply and demand, with a score rate of 59% ([CEEC notes on the 114 GSAT social studies paper](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0P099488587163884959&sid=0P118337032135785307)); sample item 5 of the exam specification is coded to both <Zh>公Bm-Ⅴ-1</Zh> (incentives) and <Zh>公Ce-Ⅴ-2</Zh> ([GSAT social studies exam specification](https://www.ceec.edu.tw/files/file_pool/1/0J305554304528923536/111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%B5%B7%E9%81%A9%E7%94%A8%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%80%83%E7%A7%91%E8%80%83%E8%A9%A6%E8%AA%AA%E6%98%8E%28%E5%AE%9A%E7%A8%BF%29-1101.pdf)).
+
+## Economic efficiency: the largest total surplus
+
+How much does a trade do for each side? Textbooks commonly count it like this:
+
+- <Term t="civics.consumer-surplus">consumer surplus</Term> = willingness to pay − the price actually paid;
+- <Term t="civics.producer-surplus">producer surplus</Term> = the price actually received − willingness to sell.
+
+Illustrative data: a school's second-hand study-guide fair has five buyers and five sellers, each buying or selling at most one book, and the market price is 190 <Zh>元</Zh>.
+
+| Order | Buyer's willingness to pay (<Zh>元</Zh>) | Seller's willingness to sell (<Zh>元</Zh>) |
+|---|---|---|
+| 1 | 300 | 80 |
+| 2 | 250 | 130 |
+| 3 | 200 | 180 |
+| 4 | 150 | 230 |
+| 5 | 100 | 280 |
+
+<TryIt>
+
+At 190 <Zh>元</Zh>, how many books are sold? Work out the total of consumer surplus and producer surplus. If the fourth buyer and the fourth seller were made to trade as well, what would happen to the total?
+
+</TryIt>
+
+Suggested answer: 3 buyers have a willingness to pay of at least 190 <Zh>元</Zh>, and 3 sellers have a willingness to sell of at most 190 <Zh>元</Zh>, so 3 books are sold. Consumer surplus is $110+60+10=180$ <Zh>元</Zh> and producer surplus is also $110+60+10=180$ <Zh>元</Zh>, a total of 360 <Zh>元</Zh>. For the fourth pair, the willingness to pay of 150 <Zh>元</Zh> is below the willingness to sell of 230 <Zh>元</Zh>, so forcing that trade would cut the total by 80 <Zh>元</Zh>.
+
+Put the same idea on the bubble-tea graph and surplus becomes an area. From junior-high maths, the area of a triangle is $\frac{1}{2}\times$ base $\times$ height.
+
+<Graph desc="Illustrative data: the bubble-tea market. The blue straight line is demand and the green straight line is supply, crossing at point E (60 cups, 50 元). A blue triangle above the 50 元 level, below the demand line and from 0 to 60 cups is labelled consumer surplus; a green triangle below 50 元 and above the supply line is labelled producer surplus." x={[0, 105]} y={[-6, 108]} height={280} equal={false}
+  functions={[{ expr: '90-2*x/3', color: 'blue', domain: [0, 100] }, { expr: '10+2*x/3', color: 'green', domain: [0, 100] }]}
+  polygons={[{ points: [[0, 50], [0, 90], [60, 50]], color: 'blue' }, { points: [[0, 50], [0, 10], [60, 50]], color: 'green' }]}
+  points={[{ at: [60, 50], color: 'ink' }]}
+  labels={[{ at: [58, 55], text: 'E' }, { at: [10, 60], text: 'consumer' }, { at: [10, 52], text: 'surplus' }, { at: [10, 40], text: 'producer' }, { at: [10, 32], text: 'surplus' }, { at: [12, 88], text: 'demand', color: 'blue' }, { at: [82, 54], text: 'supply', color: 'green' }, { at: [11, 98], text: 'price (元)' }, { at: [78, 3], text: 'quantity' }, { at: [62, 99], text: 'illustrative' }]} />
+
+Read the graph: what are the base and height of each triangle? Work out their areas.
+
+Both triangles have a base of 60 cups. The blue one's height is $90-50=40$ <Zh>元</Zh>, so its area is $\frac{1}{2}\times60\times40=1200$ <Zh>元</Zh>; the green one's height is $50-10=40$ <Zh>元</Zh>, so its area is also 1200 <Zh>元</Zh>. Total surplus is 2400 <Zh>元</Zh>.
+
+Why is equilibrium best? Left of 60 cups, every cup's willingness to pay (blue line) is above its willingness to sell (green line), so trading it helps both sides; right of 60, blue is below green, so trading would lose. The equilibrium quantity makes exactly the trades worth making, so total surplus is largest. Textbooks commonly say that the market mechanism reaches <Term t="civics.economic-efficiency">economic efficiency</Term>.
+
+<StudentAsks q="Is consumer surplus money the buyer actually receives and saves?">
+
+No. It is "what you were willing to pay" minus "what you paid": how good a deal the trade is for the buyer. Willing to pay 300 <Zh>元</Zh> but paying 190, you receive no 110 <Zh>元</Zh> in cash; you get a book worth 300 <Zh>元</Zh> to you for 190.
+
+</StudentAsks>
+
+<Perspective title="The total and who gets it are two different things">
+
+Back to the study-guide fair. Change the price from 190 <Zh>元</Zh> to 185 or 195; the same 3 books are still sold:
+
+| Price (<Zh>元</Zh>) | Consumer surplus (<Zh>元</Zh>) | Producer surplus (<Zh>元</Zh>) |
+|---|---|---|
+| 185 | $115+65+15=195$ | $105+55+5=165$ |
+| 190 | 180 | 180 |
+| 195 | $105+55+5=165$ | $115+65+15=195$ |
+
+Every row adds up to 360 <Zh>元</Zh>. The price only decides how the total is split between buyers and sellers; it does not change the total, which is set by which trades are made. So "efficient" means the pie is as large as it can be, not that it is split most fairly.
+
+</Perspective>
+
+## Price controls: price ceilings
+
+Sometimes government rules that a price may not go above, or below, some figure. This is a <Term t="civics.price-control">price control</Term>. A rule that the price may not go above a figure is a <Term t="civics.price-ceiling">price ceiling</Term>.
+
+<Predict id="ceiling-cs" answer={1575} unit="元">
+<p slot="prompt">Illustrative data: government rules that the bubble tea above may not sell for more than 40 <Zh>元</Zh> a cup, and the cups are assumed to go to the buyers with the highest willingness to pay. What does consumer surplus become, in <Zh>元</Zh>? (With no ceiling it is 1200 <Zh>元</Zh>.)</p>
+
+At 40 <Zh>元</Zh>, quantity demanded is 75 cups but quantity supplied only 45. Shops are willing to make only 45 cups, and however many people want one, no more can be bought, so 45 cups are traded: the smaller side sets the quantity traded. Consumer surplus on these 45 cups is the area above 40 <Zh>元</Zh>, below the demand line and from 0 to 45 cups; the 45th cup's willingness to pay is 60 <Zh>元</Zh>, so the area splits into a rectangle and a triangle:
+
+$$
+\begin{aligned}
+&45\times(60-40)=900\\
+&\tfrac{1}{2}\times45\times(90-60)=675\\
+&900+675=1575
+\end{aligned}
+$$
+
+That is more than the 1200 <Zh>元</Zh> with no ceiling: those who buy really do gain. But that is not the whole story; next, see who loses what.
+
+</Predict>
+
+<Graph desc="Illustrative data: the bubble-tea market with a price ceiling. The blue straight line is demand and the green straight line is supply. A horizontal dashed line at 40 元, labelled ceiling, meets the supply line at 45 cups and the demand line at 75 cups. Between 45 and 60 cups, the demand line, the supply line and the 45-cup position enclose an orange triangle with corners at (45 cups, 60 元), (45 cups, 40 元) and (60 cups, 50 元)." x={[0, 105]} y={[-6, 108]} height={280} equal={false}
+  functions={[{ expr: '90-2*x/3', color: 'blue', domain: [0, 100] }, { expr: '10+2*x/3', color: 'green', domain: [0, 100] }]}
+  polygons={[{ points: [[45, 40], [45, 60], [60, 50]], color: 'amber' }]}
+  points={[{ at: [45, 40], color: 'ink' }, { at: [75, 40], color: 'ink' }]}
+  segments={[{ from: [0, 40], to: [100, 40], dashed: true }]}
+  labels={[{ at: [80, 42], text: 'ceiling' }, { at: [12, 88], text: 'demand', color: 'blue' }, { at: [82, 54], text: 'supply', color: 'green' }, { at: [11, 98], text: 'price (元)' }, { at: [78, 3], text: 'quantity' }, { at: [62, 99], text: 'illustrative' }]} />
+
+<TryIt>
+
+The orange triangle stands for cups 45 to 60. For these 15 cups, is the blue demand line above or below the green supply line? Work out the triangle's area.
+
+</TryIt>
+
+Suggested answer: above. For these 15 cups the willingness to pay is higher than the willingness to sell, so trading them would have helped both sides, but the ceiling stopped it. The triangle's base is $60-45=15$ cups and its height $60-40=20$ <Zh>元</Zh>, so its area is $\frac{1}{2}\times15\times20=150$ <Zh>元</Zh>. Total surplus falls from 2400 to 2250 <Zh>元</Zh>. Textbooks commonly call this surplus that vanishes because trades are not made a **deadweight loss** (<Zh>無謂損失</Zh>). This answers the question of <Zh>公Ce-Ⅴ-4</Zh>, why government price controls reduce economic efficiency: they block trades that are worth making.
+
+A shortage brings other effects too: those who can't buy queue, and some will secretly pay more, which creates a black market.
+
+<Perspective title="Whom a ceiling helps, and whom it doesn't">
+
+"A ceiling protects consumers" is only half right. The prediction worked out that when the 45 cups all go to the buyers with the highest willingness to pay, consumer surplus rises from 1200 to 1575 <Zh>元</Zh>. Set the three kinds of surplus side by side:
+
+| | No ceiling | Ceiling at 40 <Zh>元</Zh> |
+|---|---|---|
+| Consumer surplus (<Zh>元</Zh>) | 1200 | 1575 |
+| Producer surplus (<Zh>元</Zh>) | 1200 | 675 |
+| Total surplus (<Zh>元</Zh>) | 2400 | 2250 |
+
+Those who buy pay 10 <Zh>元</Zh> less a cup, so consumer surplus rises, while producer surplus falls sharply. But another 30 cups of demand go unmet. If the cups go to those who queue longest rather than those who want them most, the loss is larger still. So a price control may aim to help some people fairly, at the cost of lower efficiency overall; the curriculum asks you to explain that cost.
+
+</Perspective>
+
+## Price floors and the minimum wage
+
+A rule that the price may not go below a figure is a <Term t="civics.price-floor">price floor</Term>.
+
+```dialogue
+T: Illustrative data: the same bubble-tea market, with equilibrium at 50 $\text{元}$ a cup and 60 cups a day. What if government rules the other way, that a cup may not sell for less than 40 $\text{元}$? What happens to the market?
+>> turn: q-floor
+S: My first thought was that some tea won't sell. But the market is already at 50 $\text{元}$, above 40, so the rule never touches it.
+T: Right. A control works only if it "binds": textbooks commonly say a ceiling changes the market only if it is below the equilibrium price, and a floor only if it is above it. A ceiling set at 60 $\text{元}$ would do nothing either.
+S: So a floor would have to be set at 60 to make a difference.
+```
+
+<Graph desc="Illustrative data: the bubble-tea market with a price floor. The blue straight line is demand and the green straight line is supply. A horizontal dashed line at 60 元, labelled floor, meets the demand line at 45 cups and the supply line at 75 cups. Between 45 and 60 cups there is an orange triangle with corners at (45 cups, 60 元), (45 cups, 40 元) and (60 cups, 50 元)." x={[0, 105]} y={[-6, 108]} height={280} equal={false}
+  functions={[{ expr: '90-2*x/3', color: 'blue', domain: [0, 100] }, { expr: '10+2*x/3', color: 'green', domain: [0, 100] }]}
+  polygons={[{ points: [[45, 40], [45, 60], [60, 50]], color: 'amber' }]}
+  points={[{ at: [45, 60], color: 'ink' }, { at: [75, 60], color: 'ink' }]}
+  segments={[{ from: [0, 60], to: [100, 60], dashed: true }]}
+  labels={[{ at: [86, 52], text: 'floor' }, { at: [12, 88], text: 'demand', color: 'blue' }, { at: [78, 80], text: 'supply', color: 'green' }, { at: [11, 98], text: 'price (元)' }, { at: [78, 3], text: 'quantity' }, { at: [62, 99], text: 'illustrative' }]} />
+
+Read the graph: with a floor at 60 <Zh>元</Zh>, what are quantity demanded and quantity supplied? Which side sets the quantity traded? Is the orange triangle the same as in the ceiling graph?
+
+Quantity demanded is 45 cups and quantity supplied 75, so 30 cups go unsold (excess supply). Buyers buy only 45 cups, so 45 are traded: this time the quantity demanded sets it. The orange triangle is exactly the same as in the ceiling graph: cups 45 to 60 are again not traded, and the deadweight loss is again 150 <Zh>元</Zh>. A ceiling causes a shortage, a floor unsold goods; both cut the quantity traded below the equilibrium quantity.
+
+A wage is the price of labour, so the minimum wage can be seen as a floor on the price of labour:
+
+> <Zh>「勞工與雇主雙方議定之工資，不得低於最低工資；其議定之工資低於最低工資者，以本法所定之最低工資為其工資數額。」</Zh>
+>
+> "The wage agreed between a worker and an employer shall not be lower than the minimum wage; where the agreed wage is lower than the minimum wage, the minimum wage set by this Act shall be the amount of the wage." (our translation)
+>
+> — Minimum Wage Act, Art. 5 ([Ministry of Labor laws database](https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL102659&flno=5); enacted 2023-12-27; checked 2026-12-03)
+
+The monthly minimum wage is <Fact id="civics.min-wage-monthly" />, and the hourly minimum wage is <Fact id="civics.min-wage-hourly" />. The amounts from 2027 were reviewed by the Minimum Wage Review Council (<Zh>最低工資審議會</Zh>) on 2026-09-24 and announced by the Ministry of Labor (<Zh>勞動部</Zh>) on 2026-10-16. The rest of the Minimum Wage Act waits for the chapter "[National income and labour participation](/en/civics/s116-national-income-labour/)".
+
+<Perspective title="Judged by the law's text, and by its purpose">
+
+- **By its text**: Article 5 says an agreed wage may not be lower than the minimum wage, and a lower one becomes the minimum wage. Read literally, that sets a floor on the price of labour, the same kind of rule as the bubble-tea price floor above.
+- **By its purpose**: Article 1(1) of the Minimum Wage Act says:
+
+> <Zh>「為確保勞工合理之最低工資，提高勞工及其家庭之生活水準，促進勞資和諧，特制定本法。」</Zh>
+>
+> "This Act is enacted to ensure workers a reasonable minimum wage, raise the standard of living of workers and their families, and promote harmony between labour and management." (our translation)
+>
+> — Minimum Wage Act, Art. 1(1) ([Ministry of Labor laws database](https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL102659&flno=1); enacted 2023-12-27; checked 2026-12-03)
+
+The text tells you it is a price floor; the purpose is the living standards of workers and their families and harmony between labour and management, not efficiency. This chapter worked out surplus and deadweight loss in the bubble-tea market; whether and how that analysis carries over to the labour market is advanced elective content (<Zh>公Fb-Ⅴ-3</Zh>), not on the GSAT, so this chapter leaves it out.
+
+</Perspective>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7']} />
+
+```dialogue
+S: Let me sum up. Equilibrium is where quantity demanded equals quantity supplied. Below it there is excess demand and the price rises; above it there is excess supply and the price falls.
+T: And how are resources shared out?
+S: The price adjusts by itself and decides who buys, who produces and how much: that is the market mechanism. When a line moves, the equilibrium moves: if supply falls, the price rises and the quantity falls.
+T: And efficiency?
+S: Consumer surplus plus producer surplus is largest at equilibrium; the price changes only how it is split, not the total. A ceiling binds only below equilibrium and a floor only above; when they bind, they block trades worth making and cause a deadweight loss. The minimum wage is a floor on the price of labour.
+T: Good. Next chapter, "[Competition and external costs](/en/civics/s116-competition-externalities/)", looks at what goes wrong when firms raise prices together, and when a trade affects people outside it.
+```

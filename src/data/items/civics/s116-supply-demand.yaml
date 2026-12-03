@@ -1,0 +1,211 @@
+# Practice items for civics/s116-supply-demand (116 sprint: 公Bo-Ⅴ-1~6: willingness to pay and the market demand
+# curve, change in demand vs change in quantity demanded, willingness to sell and the market supply curve, change in
+# supply vs change in quantity supplied).
+# All original, only modelled on the 111-115 papers; invented numbers are labelled 示意 / illustrative in the stem.
+# Worked examples in the chapter and how each item differs in setting AND question structure:
+# - figure 1 (sports drinks: given each unit's willingness to pay and a price, how many are bought) vs q1 (manga
+#   volumes: given how many are bought at two prices, what can be said about willingness to pay; reversed);
+# - the Predict and the 'add quantities' Perspective (coffee: three buyers' willingness to pay -> market quantity at
+#   one price) vs q2 (rice balls: two buyers' quantity schedules -> the CHANGE in market quantity between two prices);
+# - figure 3 and its table (lunch boxes: read A->B vs A->C on a graph) vs q3 (fresh milk: pick which events shift
+#   demand right, multi) and q4 (frozen dumplings, GIVEN as inferior: income rises AND its own price falls at once;
+#   sort each event into shift vs movement, multi; the StudentAsks infers normal vs inferior from behaviour);
+# - figure 4 and the mirror Perspective (strawberries: price -> how many boxes sold) vs q5 (handmade soap: the
+#   lowest price at which the 3rd bar is sold; reversed);
+# - figure 5 and its Perspective (strawberry farms: market quantity at several prices) vs q6 (grilled-corn stalls: a
+#   new seller joins at a fixed price -> new market quantity AND which kind of change);
+# - q-supply and figure 6 (tofu pudding: a cost rise -> which shift) vs q7 (phone cases: pick the one event that is
+#   a move ALONG the supply curve) and q8 (written: correct a sentence about eggs that calls a price-driven move a
+#   change in supply). q-turn (egg pancakes, own price, demand side) is the opening prediction.
+# Computed keys (q1, q2, q5, q6) are recomputed by harness/checks/m_civics_s116_supply_demand.py; conceptual keys
+# (q-turn, q-supply, q3, q4, q7) have an explain that refutes every other option; q8 is a written item with a rubric.
+chapter: civics/s116-supply-demand
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Bo-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：巷口的早餐店把蛋餅漲價，除此之外什麼都沒變，每天賣出的蛋餅變少了。這件事最適合怎麼描述？'
+        options: ['蛋餅的需求減少，需求線向左移', '蛋餅的需求量減少，在同一條需求線上移動', '蛋餅的供給減少，供給線向左移', '蛋餅的需求增加，因為漲價代表大家更想買']
+        hint: '變的是蛋餅本身的價格，還是價格以外的因素？'
+        explain: '變的只有蛋餅本身的價格，所以是沿著同一條需求線，移到價格較高、數量較少的點：需求量減少，需求沒有變。(1) 錯：需求線左移要由價格以外的因素造成（如所得、相關商品的價格、偏好、預期、買方人數），而且是每個價格下都買得較少；本身漲價不會移動需求線。(3) 錯：題目說除了價格什麼都沒變，店家的成本、技術、預期和賣方人數都沒變，供給線不會移動；賣得少是因為買方在較高的價格下想買的較少。(4) 錯：漲價後賣出的變少，是需求量減少；價格本身不是讓需求增加的因素。'
+      en:
+        stem: 'Illustrative scenario: the breakfast shop on the corner raises the price of its egg pancakes, nothing else changes, and it sells fewer each day. Which description fits best?'
+        options: ['Demand for pancakes fell; the demand curve shifted left', 'Quantity demanded fell; a move along the same demand curve', 'Supply of pancakes fell; the supply curve shifted left', 'Demand rose, since a higher price means people want them more']
+        hint: 'Did the pancakes'' own price change, or a factor other than the price?'
+        explain: 'Only the pancakes'' own price changed, so we move along the same demand curve to a point with a higher price and a smaller quantity: quantity demanded fell, and demand did not change. (1) is wrong: a leftward shift of demand needs a factor other than the price (such as income, prices of related goods, preferences, expectations or the number of buyers), and means less is bought at every price; the good''s own price rising does not shift the demand curve. (3) is wrong: the stem says nothing changed except the price, so the shop''s costs, technology, expectations and the number of sellers are unchanged and the supply curve does not move; fewer are sold because buyers want fewer at the higher price. (4) is wrong: fewer sold after the rise is a fall in quantity demanded; the price itself is not a factor that raises demand.'
+    answer: 1
+
+  - id: q-supply@1
+    type: single
+    origin: original
+    codes: [civ:Bo-V-6]
+    text:
+      zh-tw:
+        stem: '示意情境：做豆花要用的黃豆漲價了，其他條件沒有改變。豆花的供給會怎樣？'
+        options: ['供給減少，整條供給線向左移', '供給量減少，在同一條供給線上移動', '供給不變，因為豆花本身的價格沒有變', '供給增加，因為店家想把豆花賣得更貴']
+        hint: '黃豆是豆花的原料。黃豆漲價，是豆花本身的價格變了，還是其他因素變了？'
+        explain: '黃豆是原料，黃豆漲價使每一碗豆花的生產成本（機會成本）提高，每一單位的願售價格都上升；同一個價格下，店家願意賣的量變少：供給減少，整條供給線左移（也就是上移）。(2) 錯：沿著供給線移動，要由豆花本身的價格變動造成；這裡變的是原料的價格。(3) 錯：本身價格沒變，只說明不是沿線移動；成本這個其他因素變了，整條線仍會移動。(4) 錯：成本上升使同一價格下願意賣的量變少，是供給減少；線往上移不是供給增加。'
+      en:
+        stem: 'Illustrative scenario: the soybeans used to make tofu pudding get dearer, and nothing else changes. What happens to the supply of tofu pudding?'
+        options: ['Supply falls; the whole supply curve shifts left', 'Quantity supplied falls; a move along the same supply curve', 'Supply is unchanged, since the pudding''s own price is unchanged', 'Supply rises, since shops want to sell the pudding dearer']
+        hint: 'Soybeans are the raw material. Did the pudding''s own price change, or another factor?'
+        explain: 'Soybeans are the raw material, so dearer soybeans raise the production cost (opportunity cost) of every bowl and every unit''s willingness to sell; at the same price, shops are willing to sell less: supply falls, and the whole supply curve shifts left (that is, up). (2) is wrong: a move along the supply curve comes from a change in the pudding''s own price, but here the raw material''s price changed. (3) is wrong: an unchanged own price only shows it is not a move along the curve; cost, another factor, changed, so the whole curve still moves. (4) is wrong: higher costs mean less is offered at the same price, a decrease in supply; the curve moving up is not an increase in supply.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [civ:Bo-V-1]
+    verify: m_civics_s116_supply_demand:sd_wtp_bounds
+    text:
+      zh-tw:
+        stem: '示意數據：小芸在書展買同一套漫畫的單行本，每本售價相同。每本150元時，她會買2本；每本100元時，她會買3本。她只在某一本的願付價格不低於售價時才買那一本，而且願付價格一本比一本低。下列關於她願付價格的敘述，何者正確？'
+        options: ['第3本的願付價格不低於100元，但低於150元', '第3本的願付價格高於第2本', '第2本的願付價格低於150元', '第1本的願付價格正好是150元']
+        hint: '150元時買2本，代表哪幾本的願付價格不低於150元？100元時多買的是第幾本？'
+        explain: '150元時她買2本，所以第1、2本的願付價格都不低於150元，第3本低於150元；100元時她買3本，所以第3本不低於100元。第3本的願付價格因此不低於100元、低於150元。(2) 錯：題目說願付價格一本比一本低，第3本不會高於第2本。(3) 錯：150元時她買了第2本，第2本的願付價格不低於150元。(4) 錯：只能知道第1本不低於150元，不能確定正好是150元。'
+      en:
+        stem: 'Illustrative data: at a book fair, Yun buys volumes of one manga series, all at the same price. At 150 元 a volume she would buy 2; at 100 元 a volume she would buy 3. She buys a volume only when her willingness to pay for it is at least the price, and her willingness to pay falls volume by volume. Which statement about her willingness to pay is correct?'
+        options: ['3rd volume: at least 100 元 but below 150 元', '3rd volume: higher than the 2nd', '2nd volume: below 150 元', '1st volume: exactly 150 元']
+        hint: 'Buying 2 at 150 元 means which volumes have a willingness to pay of at least 150? Which volume is the extra one at 100 元?'
+        explain: 'At 150 元 she buys 2, so the 1st and 2nd volumes are worth at least 150 to her and the 3rd is worth less than 150; at 100 元 she buys 3, so the 3rd is worth at least 100. Her willingness to pay for the 3rd is therefore at least 100 and below 150. (2) is wrong: the stem says it falls volume by volume, so the 3rd cannot be above the 2nd. (3) is wrong: she buys the 2nd at 150, so it is worth at least 150. (4) is wrong: we only know the 1st is worth at least 150, not that it is exactly 150.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [civ:Bo-V-2]
+    verify: m_civics_s116_supply_demand:sd_market_demand_change
+    text:
+      zh-tw:
+        stem: '示意數據：某校福利社的飯糰，只有甲、乙兩位學生會買。下表是兩人在不同價格下每週的需求量（價格單位為元，數量單位為個）。飯糰的價格由30元降到10元時，市場需求量增加多少個？$$\begin{array}{c|c|c}\text{價格}&\text{甲}&\text{乙}\\ \hline 30&1&0\\ 20&2&2\\ 10&4&3\end{array}$$'
+        options: ['3個', '4個', '6個', '7個']
+        hint: '市場需求量是在同一個價格下，把每個人的需求量相加。先算30元和10元時的市場需求量，再相減。'
+        explain: '30元時市場需求量是 $1+0=1$ 個，10元時是 $4+3=7$ 個，增加 $7-1=6$ 個。(1) 錯：3個只算了甲的增加（$4-1$），沒有加上乙的增加。(2) 錯：4個是10元時甲一個人的需求量。(4) 錯：7個是10元時的市場需求量，不是增加的量。'
+      en:
+        stem: 'Illustrative data: only two students, A and B, buy rice balls at a school shop. The table gives each one''s weekly quantity demanded at different prices (prices in 元, quantities in rice balls). When the price falls from 30 元 to 10 元, by how many does the market quantity demanded rise?$$\begin{array}{c|c|c}\text{Price}&\text{A}&\text{B}\\ \hline 30&1&0\\ 20&2&2\\ 10&4&3\end{array}$$'
+        options: ['3', '4', '6', '7']
+        hint: 'Market quantity demanded adds everyone''s quantity at the same price. Find it at 30 元 and at 10 元, then subtract.'
+        explain: 'At 30 元 the market quantity is $1+0=1$; at 10 元 it is $4+3=7$; the rise is $7-1=6$. (1) is wrong: 3 counts only A''s rise ($4-1$) and leaves out B''s. (2) is wrong: 4 is A''s own quantity at 10 元. (4) is wrong: 7 is the market quantity at 10 元, not the rise.'
+    answer: 2
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [civ:Bo-V-3]
+    text:
+      zh-tw:
+        stem: '下列哪些事件會使某城市「鮮奶」的需求線向右移（需求增加）？（多選）'
+        options: ['鮮奶本身降價', '可以代替鮮奶的豆漿漲價', '常和鮮奶搭配著吃的麥片漲價', '一則營養報導使大家更喜歡喝鮮奶', '大家預期下個月鮮奶會降價']
+        hint: '先排除鮮奶本身的價格；其他事件，再看是讓每個價格下想買的鮮奶變多還是變少。'
+        explain: '(2) 對：豆漿是替代品，替代品漲價，有人改喝鮮奶，鮮奶的需求增加。(4) 對：偏好提高，每個價格下想買的都變多，需求增加。(1) 錯：鮮奶本身降價是沿著需求線移動，需求量增加，需求線不動。(3) 錯：麥片是互補品，互補品漲價，搭配吃的鮮奶也買得較少，需求減少、需求線左移。(5) 錯：預期將來會降價，大家會等一等再買，現在的需求減少，需求線左移。'
+      en:
+        stem: 'Which events shift a city''s demand curve for fresh milk to the right (an increase in demand)? (multiple answers)'
+        options: ['Fresh milk itself gets cheaper', 'Soy milk, which can replace fresh milk, gets dearer', 'Cereal, often eaten with fresh milk, gets dearer', 'A nutrition report makes people like fresh milk more', 'People expect fresh milk to get cheaper next month']
+        hint: 'First set aside fresh milk''s own price; for the other events, ask whether people want more or less milk at each price.'
+        explain: '(2) is right: soy milk is a substitute, so when it gets dearer some people switch to fresh milk and demand rises. (4) is right: stronger preferences mean more is wanted at every price, so demand rises. (1) is wrong: milk''s own price falling is a move along the demand curve, a rise in quantity demanded; the curve does not move. (3) is wrong: cereal is a complement, so when it gets dearer people buy less of the milk they eat with it; demand falls and the curve shifts left. (5) is wrong: if people expect a lower price later, they wait to buy, so demand now falls and the curve shifts left.'
+    answer: [1, 3]
+
+  - id: q4@1
+    type: multi
+    origin: original
+    codes: [civ:Bo-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：對小傑來說，冷凍水餃是劣等財。他換到時薪較高的打工，所得增加；同一段時間，冷凍水餃本身也降價了。關於他對冷凍水餃的需求，下列敘述哪些正確？（多選）'
+        options: ['所得增加使他的需求減少，需求線左移', '降價使他的需求量增加，是沿著需求線移動', '所得增加使他的需求量減少，是沿著需求線移動', '降價使他的需求線右移', '只看他最後買得比以前多或少，就能判斷需求線有沒有移動']
+        hint: '兩件事各改變了什麼：所得是價格以外的因素，降價是商品本身的價格。'
+        explain: '(1) 正確：所得是價格以外的因素；冷凍水餃是他的劣等財，所得增加使他的需求減少，整條需求線左移。(2) 正確：降價是冷凍水餃本身的價格變動，沿著需求線移到價格較低、數量較多的點，是需求量增加。答案是 (1)(2)。(3) 錯：所得不是商品本身的價格，它移動的是整條線，是需求的變動，不是需求量的變動。(4) 錯：商品本身的價格變動不會移動需求線，只是在線上換一個點。(5) 錯：兩件事對買的數量方向相反，最後買多或買少，看不出線有沒有移動；要先問變的是價格，還是價格以外的因素。'
+      en:
+        stem: 'Illustrative scenario: for Jie, frozen dumplings are an inferior good. He moves to a better-paid part-time job, so his income rises; over the same period the price of frozen dumplings themselves falls. Which statements about his demand for frozen dumplings are correct? (multiple answers)'
+        options: ['Higher income lowers his demand: the curve shifts left', 'The lower price raises his quantity demanded: a move along the curve', 'Higher income lowers his quantity demanded: a move along the curve', 'The lower price shifts his demand curve right', 'Whether he ends up buying more or less shows whether the curve moved']
+        hint: 'What did each event change? Income is a factor other than price; the price cut is the good''s own price.'
+        explain: '(1) is correct: income is a factor other than price; frozen dumplings are an inferior good for him, so higher income lowers his demand and the whole demand curve shifts left. (2) is correct: the price cut is a change in the dumplings'' own price, a move along the demand curve to a lower price and a larger quantity, an increase in quantity demanded. The answer is (1)(2). (3) is wrong: income is not the good''s own price; it moves the whole curve, a change in demand, not in quantity demanded. (4) is wrong: a change in the good''s own price never shifts the demand curve; it only moves to another point on it. (5) is wrong: the two events push the quantity bought in opposite directions, so the final amount cannot show whether the curve moved; first ask whether the price changed or a factor other than the price.'
+    answer: [0, 1]
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [civ:Bo-V-4]
+    verify: m_civics_s116_supply_demand:sd_wts_min_price
+    text:
+      zh-tw:
+        stem: '示意數據：小禾週末在家做手工皂來賣。她做第1塊到第4塊的願售價格依序是120元、160元、230元、320元。每塊的售價至少要多少元，她才願意賣出第3塊？'
+        options: ['160元', '230元', '320元', '510元']
+        hint: '願售價格是賣方最低能接受的價格。第3塊的願售價格是多少？'
+        explain: '願售價格是賣方為某一單位最低能接受的價格。第3塊的願售價格是230元，所以售價至少230元，她才會賣第3塊（這時第1、2塊的願售價格更低，也會賣）。(1) 錯：160元是第2塊的願售價格，這個售價只夠讓她賣2塊。(3) 錯：320元是第4塊的願售價格；230元就足以讓她賣第3塊。(4) 錯：510元是前3塊願售價格的總和，不是每一塊的售價。'
+      en:
+        stem: 'Illustrative data: at weekends Ho makes handmade soap at home to sell. Her willingness to sell for the 1st to 4th bars is 120 元, 160 元, 230 元 and 320 元. What is the lowest price per bar at which she is willing to sell a 3rd bar?'
+        options: ['160 元', '230 元', '320 元', '510 元']
+        hint: 'Willingness to sell is the lowest price a seller will accept. What is it for the 3rd bar?'
+        explain: 'Willingness to sell is the lowest price a seller will accept for a unit. For the 3rd bar it is 230 元, so the price must be at least 230 元 for her to sell a 3rd bar (the 1st and 2nd, with lower willingness to sell, are sold too). (1) is wrong: 160 元 is the 2nd bar''s willingness to sell, enough for only 2 bars. (3) is wrong: 320 元 is the 4th bar''s; 230 元 is already enough for the 3rd. (4) is wrong: 510 元 is the total for the first 3 bars, not a price per bar.'
+    answer: 1
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [civ:Bo-V-5, civ:Bo-V-6]
+    verify: m_civics_s116_supply_demand:sd_new_seller
+    text:
+      zh-tw:
+        stem: '示意數據：某夜市的烤玉米原本只有甲、乙兩攤，下表是兩攤在不同價格下每晚的供給量（價格單位為元，數量單位為支）。後來丙攤加入，丙攤在價格50元時每晚願意賣3支。價格50元時，丙攤加入後的市場供給量是多少？這個變化屬於哪一種？$$\begin{array}{c|c|c}\text{價格}&\text{甲}&\text{乙}\\ \hline 30&1&2\\ 50&3&5\\ 70&5&6\end{array}$$'
+        options: ['11支，供給增加', '11支，供給量增加', '8支，供給增加', '8支，供給量增加']
+        hint: '同一個價格下，把每一攤的供給量相加。變的是價格，還是賣方人數？'
+        explain: '價格50元時，甲3支、乙5支，丙加入後再加3支：$3+5+3=11$ 支。價格沒有變，變的是賣方人數這個其他因素，每個價格下都可能賣得更多，是供給增加（供給線右移）。(2) 錯：數量對，但供給量的變動要由烤玉米本身的價格變動造成，這裡價格一直是50元。(3) 錯：8支是丙攤加入前甲、乙兩攤的合計。(4) 錯：數量和種類都不對。'
+      en:
+        stem: 'Illustrative data: a night market had only two grilled-corn stalls, A and B. The table gives each stall''s nightly quantity supplied at different prices (prices in 元, quantities in cobs). Then stall C joins, willing to sell 3 cobs a night at 50 元. At 50 元, what is the market quantity supplied after C joins, and what kind of change is it?$$\begin{array}{c|c|c}\text{Price}&\text{A}&\text{B}\\ \hline 30&1&2\\ 50&3&5\\ 70&5&6\end{array}$$'
+        options: ['11, supply rises', '11, quantity supplied rises', '8, supply rises', '8, quantity supplied rises']
+        hint: 'Add every stall''s quantity at the same price. Did the price change, or the number of sellers?'
+        explain: 'At 50 元, A sells 3 and B sells 5, and C adds 3: $3+5+3=11$. The price did not change; the number of sellers, another factor, did, so more can be sold at each price: supply rises (the supply curve shifts right). (2) is wrong: the number is right, but a change in quantity supplied comes from a change in the corn''s own price, and here the price stays at 50 元. (3) is wrong: 8 is the total of A and B before C joins. (4) is wrong in both the number and the kind of change.'
+    answer: 0
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [civ:Bo-V-6]
+    text:
+      zh-tw:
+        stem: '下列哪一個事件，會使「手機殼」在同一條供給線上移動（供給量的變動），而不是使供給線移動？'
+        options: ['做手機殼的塑膠原料漲價', '工廠引進新機器，每個手機殼的成本降低', '又有兩家工廠開始生產手機殼', '手機殼本身的市場價格上漲']
+        hint: '在同一條線上移動，只能由商品本身的價格造成。'
+        explain: '手機殼本身的價格上漲，是沿著同一條供給線往右上移動，供給量增加，線本身不動。(1) 錯：原料漲價是生產成本上升，整條供給線左移，供給減少。(2) 錯：技術進步、成本降低，整條供給線右移，供給增加。(3) 錯：賣方人數增加，整條供給線右移，供給增加。'
+      en:
+        stem: 'Which event moves the market for phone cases along the same supply curve (a change in quantity supplied), rather than shifting the curve?'
+        options: ['The plastic for making phone cases gets dearer', 'A factory installs new machines that lower the cost per case', 'Two more factories start making phone cases', 'The market price of phone cases themselves rises']
+        hint: 'Only the good''s own price moves you along the same curve.'
+        explain: 'A rise in the price of phone cases themselves is a move up and to the right along the same supply curve: quantity supplied rises, and the curve itself stays put. (1) is wrong: dearer raw material raises production costs, shifting the whole supply curve left, a decrease in supply. (2) is wrong: better technology lowers costs, shifting the whole curve right, an increase in supply. (3) is wrong: more sellers shift the whole curve right, an increase in supply.'
+    answer: 3
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [civ:Bo-V-6]
+    text:
+      zh-tw:
+        stem: '示意情境：某篇網路文章寫道：「雞蛋的價格上漲，所以雞蛋的供給增加了。」請指出這句話哪裡用詞不正確，寫出正確的說法，並說明理由（50字以內）。（非選擇題，3分）'
+        explain: '先指出錯在「供給」：應該是「供給量」增加。理由是變動的是雞蛋本身的價格，價格上漲時，賣方沿著同一條供給線往右上移動，願意賣得較多。最後說明「供給增加」是什麼：要由價格以外的因素（如生產成本下降、技術進步、賣方人數增加）使整條供給線右移。'
+      en:
+        stem: 'Illustrative scenario: an online article says: "The price of eggs rose, so the supply of eggs increased." Point out which term is used wrongly, give the correct statement, and explain why (in 50 Chinese characters, or about 40 English words). (Written item, 3 points.)'
+        explain: 'First say the error is "supply": it should be "quantity supplied" that increased. The reason: what changed is the price of eggs themselves, and when it rises sellers move up along the same supply curve and offer more. Finally say what an increase in supply would be: a factor other than the price (such as lower production costs, better technology or more sellers) shifting the whole supply curve right.'
+    rubric:
+      criteria:
+        - id: term
+          points: 1
+          text:
+            zh-tw: '指出應是「供給量」增加，而不是「供給」增加。'
+            en: 'States that it is the quantity supplied, not supply, that increased.'
+        - id: own-price
+          points: 1
+          text:
+            zh-tw: '說明理由：變動的是雞蛋本身的價格，是沿著同一條供給線移動；只寫「用詞錯了」而沒有理由，不給這1分。'
+            en: 'Gives the reason: the change is in the price of eggs themselves, a move along the same supply curve; saying only that the term is wrong, with no reason, earns no mark here.'
+        - id: shift
+          points: 1
+          text:
+            zh-tw: '說明「供給的變動」要由價格以外的因素（如成本、技術、賣方人數、預期）造成，使整條供給線移動。'
+            en: 'Explains that a change in supply needs a factor other than the price (such as costs, technology, the number of sellers or expectations), which shifts the whole supply curve.'
+    model:
+      zh-tw: '應為供給量增加：雞蛋本身漲價是沿著供給線移動；成本、技術等其他因素改變，才使整條線移動。'
+      en: 'It should say quantity supplied rose: the egg price itself changed, a move along the supply curve; only other factors, such as costs or technology, shift the whole curve.'

@@ -1,0 +1,255 @@
+---
+title: Allocating resources, incentives, and trade and specialisation
+description: A review of what resources firms and governments have and how they decide how to use them, how prices and government policy change incentives, and what specialisation does and what decides whether a country imports or exports a good.
+goals:
+  - Use opportunity cost to explain how firms and governments allocate limited resources
+  - Explain how prices and government policy change incentives and behaviour
+  - Explain what specialisation does, and what decides whether a country imports or exports a good
+aha: Every economic question starts from "resources are limited, so we must choose". Prices and policy change what a choice costs, and behaviour changes with them; specialisation and trade let the same limited resources make more.
+minutes: 30
+status: reviewed
+lastVerified: 2026-12-03
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter, "[Elections and referendums](/en/civics/s116-elections-referendums/)", looked at making public decisions with votes. This chapter moves from politics to economics: resources are limited, so firms and governments must choose.
+S: Then choose. Just pick the best one.
+T: Then a guess first; a wrong one costs nothing. Illustrative scenario: on a Saturday afternoon a bakery's oven is free for just one slot, with three possible uses. Bake bread to sell, earning 3000 $\text{元}$ after ingredients; bake a cake order, earning 2500 $\text{元}$ after ingredients; or lend the oven to a baking class for a fee of 2000 $\text{元}$. Only one can be chosen. The owner chooses bread. What does that choice cost?
+>> turn: q-turn
+S: I was going to add up the two given up: 4500. But only one use can be chosen; even without the bread, the owner could have picked only one of the other two, and the better one is the cake at 2500.
+T: Right. That is [[civics.opportunity-cost|opportunity cost]]: the highest-valued option given up when you make a choice. First we look at what resources firms and governments have and how they decide what to use them for; then how prices and policy change [[civics.incentive|incentives]]; and last, specialisation and trade: why a country exports some goods and imports others.
+```
+
+This is a 116 sprint review for you, having studied required civics and society (<Zh>必修公民與社會</Zh>) in school. Every figure in this chapter is schematic; countries A, B and so on are not real countries, and "illustrative data" are numbers made up to explain an idea. Wording marked "textbooks commonly…" is a summary common in senior-high textbooks, not the curriculum's own words.
+
+## The resources of firms and governments
+
+The curriculum's <Zh>公Bl-Ⅴ-1</Zh> asks <Zh>「廠商與政府有什麼資源？如何決定資源的用途？」</Zh> ("What resources do firms and governments have? How do they decide what to use them for?", our translation).
+
+Textbooks commonly call the resources a firm produces with **factors of production** (<Zh>生產要素</Zh>), in four kinds: land (natural resources such as the site of a shop or plant), labour (the employees' work), capital (machines, equipment and other tools used to produce) and entrepreneurship (<Zh>企業家精神</Zh>: deciding what to make and how, and bearing the risk). A government's resources, textbooks commonly say, are mainly tax revenue, allocated to its uses through the budget. Both are limited: what is used here cannot be used there.
+
+<Graph desc="Schematic: at the top left, a blue firm box split into four cells, land, labour, capital and enterprise; at the top right, a green government box holding an arrow from taxes to budget. An arrow from each box points down to an orange box in the middle reading decide uses." x={[0, 12]} y={[0, 7.2]} height={230} axes={false} equal={false}
+  polygons={[{ points: [[0.2, 3.6], [5.8, 3.6], [5.8, 6.8], [0.2, 6.8]], color: 'blue' }, { points: [[6.2, 3.6], [11.8, 3.6], [11.8, 6.8], [6.2, 6.8]], color: 'green' }, { points: [[3.4, 0.4], [8.6, 0.4], [8.6, 1.8], [3.4, 1.8]], color: 'amber' }]}
+  vectors={[{ tail: [3.0, 3.6], tip: [4.6, 1.8], color: 'ink' }, { tail: [9.0, 3.6], tip: [7.4, 1.8], color: 'ink' }, { tail: [8.2, 4.75], tip: [9.1, 4.75], color: 'ink' }]}
+  labels={[{ at: [0.5, 6.0], text: 'Firm' }, { at: [0.5, 5.0], text: 'Land' }, { at: [3.0, 5.0], text: 'Labour' }, { at: [0.4, 4.0], text: 'Capital' }, { at: [3.0, 4.0], text: 'Enterprise' }, { at: [6.5, 6.0], text: 'Government' }, { at: [6.4, 4.5], text: 'Taxes' }, { at: [9.3, 4.5], text: 'Budget' }, { at: [4.3, 0.85], text: 'Decide uses' }, { at: [0.3, 0.6], text: 'Schematic' }]} />
+
+<TryIt>
+
+Put the opening bakery's resources into the four cells of the firm box: (1) the oven; (2) the land the shop stands on; (3) the bakers' work; (4) the owner deciding to launch a new flavour and bearing the risk that it won't sell.
+
+</TryIt>
+
+Suggested answer: (1) capital; (2) land; (3) labour; (4) entrepreneurship.
+
+How should resources be used? Textbooks commonly compare by opportunity cost, the highest-valued option given up: is the benefit of this use larger than the best of the options given up? The graph below draws the opening's three uses as bars (illustrative data).
+
+<Graph desc="Illustrative data: what the bakery's oven earns in three uses, in units of 100 元. The blue bar is bread, 30; the two orange bars are the cake order, 25, and lending to the baking class, 20. The vertical axis is marked 10, 20 and 30." x={[-1.6, 10.4]} y={[-6, 38]} height={240} axes={false} equal={false}
+  polygons={[{ points: [[1, 0], [2.8, 0], [2.8, 30], [1, 30]], color: 'blue' }, { points: [[4.2, 0], [6, 0], [6, 25], [4.2, 25]], color: 'amber' }, { points: [[7.4, 0], [9.2, 0], [9.2, 20], [7.4, 20]], color: 'amber' }]}
+  segments={[{ from: [0, 0], to: [10, 0] }, { from: [0, 0], to: [0, 33] }, { from: [-0.2, 10], to: [0, 10] }, { from: [-0.2, 20], to: [0, 20] }, { from: [-0.2, 30], to: [0, 30] }]}
+  labels={[{ at: [-1.4, 9], text: '10' }, { at: [-1.4, 19], text: '20' }, { at: [-1.4, 29], text: '30' }, { at: [0.2, 34.5], text: '100 元' }, { at: [1.1, -4.5], text: 'Bread' }, { at: [4.45, -4.5], text: 'Cake' }, { at: [7.4, -4.5], text: 'Lend out' }, { at: [6.0, 34.5], text: 'Illustrative' }]} />
+
+Read the graph: the owner chose bread. Which two bars were given up? What is the opportunity cost in <Zh>元</Zh>? Why is the choice worth making?
+
+The two orange bars were given up, and the higher is the cake at 25 hundred, so the opportunity cost is 2500 <Zh>元</Zh>. Bread earns 3000 <Zh>元</Zh>, more than 2500, so the choice is worth it. Written item 49 of the 113 GSAT (3 points) tested opportunity cost through a choice of crops ([113 GSAT social studies written items: answers and scoring guide](https://www.ceec.edu.tw/files/file_pool/1/0O050640624185538684/06-113%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%80%83%E7%A7%91%E9%9D%9E%E9%81%B8%E6%93%87%E9%A1%8C%E5%8F%83%E8%80%83%E7%AD%94%E6%A1%88%E8%88%87%E8%A9%95%E5%88%86%E5%8E%9F%E5%89%87.pdf)); it is an idea you met in junior high.
+
+<Perspective title="Opportunity cost seen from a government budget">
+
+Illustrative scenario: a county has a budget that covers only one project: a childcare centre, a sports centre, or repairs to old school buildings. The county chooses the sports centre.
+
+The opportunity cost works as at the bakery: it is the highest-valued of the other two options, not the two added together. What differs is how "value" is measured. The bakery counts the money it earns; a government counts the benefit to residents, such as how many families need childcare or how unsafe the school buildings are. These are hard to turn straight into money, so they are compared through data and public discussion.
+
+So when comparing, a firm's choice can mostly be compared in money directly; for a government's choice, first ask "how much do people need the use given up?", then judge whether the choice is worth it.
+
+</Perspective>
+
+<StudentAsks q="If no money is paid, is there no cost?">
+
+There still is. Illustrative scenario: an owner uses the upper floor of their own shop as a storeroom and pays no rent. But let out, the floor would bring in 15000 <Zh>元</Zh> a month, and that is the best of its other uses; so the opportunity cost of the storeroom is 15000 <Zh>元</Zh> a month. Money not paid out does not mean nothing was given up. Your own time is the same: an owner who spends an afternoon queueing gives up whatever else that afternoon could have done.
+
+</StudentAsks>
+
+## Prices and incentives
+
+The curriculum's <Zh>公Bm-Ⅴ-1</Zh>: <Zh>「價格高低對誘因的影響。」</Zh> ("How high or low prices affect incentives.", our translation)
+
+An <Term t="civics.incentive">incentive</Term> is anything that makes people want, or not want, to do something. Textbooks commonly sort incentives into two kinds: a **positive incentive** is a benefit or reward that makes people keener to act, and a **negative incentive** is a cost or penalty that makes them less keen. Textbooks also commonly say that a price is itself an incentive.
+
+Illustrative scenario: before term starts, the price of second-hand study guides rises. For students holding old copies, a higher selling price is a positive incentive: more of them put their old books up for sale. For students who want to buy, a higher price is a negative incentive: some borrow from older students instead, or a few club together to share one copy. The same price change points sellers and buyers in opposite directions.
+
+<Graph desc="Schematic: an orange price-up box in the middle, with arrows to a blue buyers box on the left and a green sellers box on the right." x={[0, 12]} y={[0, 4.4]} height={170} axes={false} equal={false}
+  polygons={[{ points: [[4.2, 1.8], [7.8, 1.8], [7.8, 3.2], [4.2, 3.2]], color: 'amber' }, { points: [[0.2, 1.8], [3.2, 1.8], [3.2, 3.2], [0.2, 3.2]], color: 'blue' }, { points: [[8.8, 1.8], [11.8, 1.8], [11.8, 3.2], [8.8, 3.2]], color: 'green' }]}
+  vectors={[{ tail: [4.2, 2.5], tip: [3.2, 2.5], color: 'ink' }, { tail: [7.8, 2.5], tip: [8.8, 2.5], color: 'ink' }]}
+  labels={[{ at: [4.8, 2.25], text: 'Price up' }, { at: [0.9, 2.25], text: 'Buyers' }, { at: [9.5, 2.25], text: 'Sellers' }, { at: [0.3, 0.4], text: 'Schematic' }]} />
+
+<TryIt>
+
+Change the middle box to "price falls" and the good to fried chicken cutlets at a night market. Illustrative scenario: many new stalls open nearby and the price falls. Do buyers and sellers each get a positive or a negative incentive? What might each do?
+
+</TryIt>
+
+Suggested answer: for buyers a lower price is a positive incentive, so some buy more; for sellers a lower selling price is a negative incentive, so some stalls switch to selling something else, or sell less.
+
+<Perspective title="Allocating without prices: what queueing does">
+
+Illustrative scenario: a second-hand book stall sells every copy at 100 <Zh>元</Zh>, first come, first served. When the books are in demand, buyers compete with a different cost instead: time spent queueing. People with nothing else on that day can afford to queue; someone with a part-time job who queues for an hour gives up an hour's wages, the opportunity cost of queueing.
+
+On the sellers' side, the price does not rise however sought-after the books are, so people holding old copies get no incentive to bring more out to sell.
+
+Compare the two ways: allocating by price gives incentives to buyers and sellers at once, so more of a sought-after good is put up for sale; allocating by queue turns the cost into time, and sellers get no such incentive.
+
+</Perspective>
+
+Example 5 of the exam specification (<Zh>考試說明</Zh>) set <Zh>公Bm-Ⅴ-1</Zh> and <Zh>公Ce-Ⅴ-2</Zh> in one item ([GSAT social studies exam specification](https://www.ceec.edu.tw/files/file_pool/1/0J305554304528923536/111%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%B5%B7%E9%81%A9%E7%94%A8%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%80%83%E7%A7%91%E8%80%83%E8%A9%A6%E8%AA%AA%E6%98%8E%28%E5%AE%9A%E7%A8%BF%29-1101.pdf)).
+
+## Government policy and incentives
+
+The curriculum's <Zh>公Bm-Ⅴ-2</Zh>: <Zh>「政府政策如何影響誘因，進而改變人民行為？」</Zh> ("How does government policy affect incentives and thereby change people's behaviour?", our translation)
+
+A policy changes the benefit or the cost of doing something. Subsidies and rewards are positive incentives that make people keener; fines, taxes and charges are negative incentives that make them less keen.
+
+Illustrative scenario: city A used to charge each household a fixed monthly rubbish fee, the same however much it threw away. From month 7, every bag of rubbish must go out in a special bag bought in advance.
+
+<Graph desc="Illustrative data: the average number of rubbish bags each household in city A puts out per week. The horizontal axis is the month, 1 to 12; the vertical axis is the number of bags. The blue line stays at 8 bags in months 1 to 6; a dashed line between months 6 and 7 is labelled new fee; the line drops to 5 bags in month 7 and stays at 5." x={[0, 14]} y={[-0.8, 11.4]} height={300}
+  segments={[{ from: [1, 8], to: [6, 8], color: 'blue' }, { from: [6, 8], to: [7, 5], color: 'blue' }, { from: [7, 5], to: [12, 5], color: 'blue' }, { from: [6.5, 0], to: [6.5, 9.4], color: 'ink', dashed: true }]}
+  labels={[{ at: [1.2, 10.4], text: 'bags/week' }, { at: [6.7, 8.8], text: 'New fee' }, { at: [11.4, 0.4], text: 'Month' }, { at: [8.6, 10.4], text: 'Illustrative' }]} />
+
+Read the graph: how many bags does a household put out each week before and after the change? How many fewer? Which kind of incentive does the policy use?
+
+Eight bags before, five after: three fewer. After the change, every extra bag costs the price of a special bag. That is a negative incentive, and its cost falls on "the extra bag", so people throw away less and recycle more.
+
+<StudentAsks q="A subsidy is a positive incentive. So does paying one always make people do more?">
+
+Not always; it depends on whether the benefit is big enough. Illustrative scenario: a city pays 5 <Zh>元</Zh> for every kilogram of used batteries handed in for recycling. Someone with only a few batteries at home, half an hour by bus from the collection point, gets less from the trip than whatever else that half-hour could do (their opportunity cost), so they won't go just for the payment. Behaviour changes only when the benefit of acting is larger than its opportunity cost.
+
+</StudentAsks>
+
+<Perspective title="Judge a policy by its aim and by how people actually respond">
+
+The special-bag policy aims to make people throw away less and recycle more. But what it changes is that "each extra bag costs money", and people look for every way to pay less, so not every response serves the aim:
+
+- Throw away less and recycle more: serves the aim.
+- Press rubbish tighter to fit more in each bag: fewer bags, but not necessarily less rubbish.
+- Dump rubbish secretly by the roadside: works against the aim.
+
+So a policy's design must also foresee responses that miss its aim, for example by fining illegal dumping, which is another negative incentive. Judge a policy not only by what it wants but by the incentives it actually gives people.
+
+</Perspective>
+
+## What specialisation does
+
+The curriculum's <Zh>公Bn-Ⅴ-1</Zh>: <Zh>「專業分工的影響。」</Zh> ("The effects of specialisation.", our translation) From junior high: people move from self-sufficiency to exchange, and a voluntary trade happens only when both sides think it benefits them. <Term t="civics.specialisation">Specialisation</Term> means each side concentrates on some work and gets other things by exchange.
+
+Illustrative data: countries A and B make only backpacks and umbrellas. The table gives how many each makes in one working day; each country has 10 working days.
+
+| Country | Backpacks per day | Umbrellas per day |
+|---|---|---|
+| A | 5 | 10 |
+| B | 1 | 3 |
+
+```dialogue
+T: A makes more of both goods than B. Is it still worth B specialising with A? If they specialise, which good should B concentrate on?
+>> turn: q-advantage
+S: I was going to say B loses at both, so it should just buy everything from A. But with opportunity cost: the day B spends on 1 backpack could have made 3 umbrellas, while A gives up only 2 umbrellas per backpack.
+T: And the other way round, for umbrellas?
+S: For 1 umbrella, B gives up only a third of a backpack; A gives up a half. So B gives up less to make umbrellas, and should concentrate on umbrellas.
+```
+
+Textbooks commonly separate two kinds of "better". Making more with the same resources is **absolute advantage** (<Zh>絕對利益</Zh>); making a good at a lower opportunity cost than others is <Term t="civics.comparative-advantage">comparative advantage</Term>. A has absolute advantage in both goods, but each country has comparative advantage in only one: A in backpacks, B in umbrellas.
+
+| Country | Cost of 1 backpack | Cost of 1 umbrella |
+|---|---|---|
+| A | 2 umbrellas | half a backpack |
+| B | 3 umbrellas | a third of a backpack |
+
+If what you are given is "hours to make one" instead, fewer hours means more efficient, and the opportunity cost of 1 backpack is the backpack's hours divided by the umbrella's hours, in umbrellas.
+
+<Perspective title="Drawing each country's choices as a line">
+
+With its 10 working days, how can each country split its output between backpacks and umbrellas? Draw every combination as a line (illustrative data). A makes 100 umbrellas if it makes only umbrellas, or 50 backpacks if only backpacks; B makes 30 umbrellas or 10 backpacks.
+
+<Graph desc="Illustrative data: the horizontal axis is backpacks, 0 to 50; the vertical axis is umbrellas, 0 to 100. The blue line is country A, from 100 umbrellas on the vertical axis to 50 backpacks on the horizontal axis. The red line is country B, from 30 umbrellas to 10 backpacks, shorter and steeper than the blue line." x={[0, 62]} y={[-7, 116]} height={280}
+  functions={[{ expr: '100-2*x', color: 'blue', domain: [0, 50] }, { expr: '30-3*x', color: 'red', domain: [0, 10] }]}
+  labels={[{ at: [25, 60], text: 'Country A', color: 'blue' }, { at: [11, 14], text: 'Country B', color: 'red' }, { at: [12, 106], text: 'Umbrellas' }, { at: [52, 4], text: 'Bags' }, { at: [35, 96], text: 'Illustrative' }]} />
+
+Read the graph: along A's blue line, how many umbrellas fewer for each extra backpack? Along B's red line? Which line is steeper?
+
+Reading a line, from junior-high maths: move 1 step right and see how far the line drops; that is how steep it is. A loses 2 umbrellas per extra backpack, B loses 3, so B's red line is steeper. **The steeper the line, the more umbrellas an extra backpack costs**, so backpacks should be made by A, whose line is flatter.
+
+</Perspective>
+
+Totals show what specialisation does. Before specialising, each country spends 5 days on backpacks and 5 on umbrellas: A makes 25 backpacks and 50 umbrellas, B makes 5 backpacks and 15 umbrellas. After specialising, B spends all 10 days on umbrellas and makes 30; A spends 6 days on backpacks and 4 on umbrellas, making 30 backpacks and 40 umbrellas.
+
+<Graph desc="Illustrative data: two groups of bars compare the two countries' total output before and after specialising. Backpacks: orange 30 before, blue 30 after. Umbrellas: orange 65 before, blue 70 after. A legend sits at the top." x={[-1.6, 10.4]} y={[-16, 90]} height={250} axes={false} equal={false}
+  polygons={[{ points: [[0.8, 0], [2.2, 0], [2.2, 30], [0.8, 30]], color: 'amber' }, { points: [[2.4, 0], [3.8, 0], [3.8, 30], [2.4, 30]], color: 'blue' }, { points: [[5.8, 0], [7.2, 0], [7.2, 65], [5.8, 65]], color: 'amber' }, { points: [[7.4, 0], [8.8, 0], [8.8, 70], [7.4, 70]], color: 'blue' }, { points: [[3.4, 82], [3.9, 82], [3.9, 87], [3.4, 87]], color: 'amber' }, { points: [[6.6, 82], [7.1, 82], [7.1, 87], [6.6, 87]], color: 'blue' }]}
+  segments={[{ from: [0, 0], to: [10, 0] }, { from: [0, 0], to: [0, 75] }, { from: [-0.2, 20], to: [0, 20] }, { from: [-0.2, 40], to: [0, 40] }, { from: [-0.2, 60], to: [0, 60] }]}
+  labels={[{ at: [-1.4, 18], text: '20' }, { at: [-1.4, 38], text: '40' }, { at: [-1.4, 58], text: '60' }, { at: [0.2, 82], text: 'Total' }, { at: [4.0, 82], text: 'Before' }, { at: [7.2, 82], text: 'After' }, { at: [1.0, 32], text: '30' }, { at: [2.6, 32], text: '30' }, { at: [6.0, 67], text: '65' }, { at: [7.6, 72], text: '70' }, { at: [1.4, -7], text: 'Bags' }, { at: [6.0, -7], text: 'Umbrellas' }, { at: [6.0, -15.6], text: 'Illustrative' }]} />
+
+Read the graph: which total grew after specialising, and by how much? Did the other total shrink?
+
+Umbrellas rose from 65 to 70, five more; backpacks stayed at 30. Total output grew, and by exchanging, both countries can end up with more than before. That is what specialisation does: specialising by comparative advantage makes more from the same resources. But afterwards B no longer makes backpacks and must get them by exchange, so the two countries depend more on each other. Item 6 of the 115 GSAT used mackerel consumption as its context to test international trade and specialisation, with a score rate of 71% ([115 GSAT social studies item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0Q105359543716106563&sid=0Q105616965176736879)).
+
+<StudentAsks q="B is worse at both goods. Doesn't A lose out by specialising with it?">
+
+No. A moves time from umbrellas to backpacks: for every 2 umbrellas fewer it makes 1 more backpack, the good it gives up less to make. The 5 extra umbrellas in the total are the gain the two can share. Looking only at "who makes more" suggests A loses; looking at opportunity cost shows that when each makes the good it gives up less for, the total grows.
+
+</StudentAsks>
+
+## Does a country import or export?
+
+The curriculum's <Zh>公Bn-Ⅴ-2</Zh>: <Zh>「決定一國進出口某項商品的主要因素。」</Zh> ("The main factors that decide whether a country imports or exports a good.", our translation)
+
+Textbooks commonly compare prices: if, before trade opens, a good's domestic price in a country is below the world price, the country exports it once trade opens; if the domestic price is above the world price, it imports it. The reason is incentives: domestic sellers find they can sell abroad for more, so they want to sell abroad; domestic buyers find they can buy abroad for less, so they want to buy abroad.
+
+Illustrative data: the world price of a bicycle is 5000 <Zh>元</Zh>. Before trade opens, a bicycle costs 4000 <Zh>元</Zh> in country C and 6500 <Zh>元</Zh> in country D.
+
+<Graph desc="Illustrative data: the vertical axis is price in thousands of 元, marked 2, 4, 6 and 8. A dashed line at 5 thousand is labelled world price. The blue point is country C's domestic price, 4 thousand, below the dashed line; the red point is country D's domestic price, 6.5 thousand, above it." x={[-2.2, 10.4]} y={[-1.4, 9.2]} height={230} axes={false} equal={false}
+  segments={[{ from: [0, 0], to: [10, 0] }, { from: [0, 0], to: [0, 8.2] }, { from: [-0.2, 2], to: [0, 2] }, { from: [-0.2, 4], to: [0, 4] }, { from: [-0.2, 6], to: [0, 6] }, { from: [-0.2, 8], to: [0, 8] }, { from: [0, 5], to: [10, 5], dashed: true }]}
+  points={[{ at: [3, 4], color: 'blue' }, { at: [5, 6.5], color: 'red' }]}
+  labels={[{ at: [-1.0, 1.7], text: '2' }, { at: [-1.0, 3.7], text: '4' }, { at: [-1.0, 5.7], text: '6' }, { at: [-1.0, 7.7], text: '8' }, { at: [0.2, 8.5], text: '1000 元' }, { at: [3.3, 3.0], text: 'Country C', color: 'blue' }, { at: [5.3, 6.6], text: 'Country D', color: 'red' }, { at: [5.6, 5.15], text: 'World price' }, { at: [6.0, 0.4], text: 'Illustrative' }]} />
+
+Read the graph: once trade opens, does country C export or import bicycles? And country D?
+
+Blue C lies below the dashed line, cheaper at home than in the world, so C exports; red D lies above it, so D imports. Example 4 of the same exam specification is coded <Zh>公Bn-Ⅴ-2</Zh>.
+
+<TryIt>
+
+Illustrative data: if the world price of a bicycle rises to 7000 <Zh>元</Zh> while domestic prices in C and D stay the same, does each country export or import once trade opens?
+
+</TryIt>
+
+Suggested answer: C at 4000 <Zh>元</Zh> and D at 6500 <Zh>元</Zh> are both below 7000, so both export. The direction of trade is not fixed; it depends on comparing domestic and world prices.
+
+<Perspective title="Domestic prices seen through opportunity cost">
+
+Back to backpacks and umbrellas. Before trade, each country must make both goods itself. Suppose each country's domestic prices simply follow its opportunity costs (an illustrative assumption): in B, 1 umbrella trades for a third of a backpack; in A, for half a backpack.
+
+Suppose too that on the world market 1 umbrella fetches 0.4 of a backpack (illustrative data):
+
+- B: its own umbrella is worth only a third of a backpack at home, but 0.4 on the world market, which is higher, so B exports umbrellas.
+- A: making 1 umbrella costs it half a backpack, but buying one on the world market costs only 0.4, which is lower, so A imports umbrellas.
+
+So under this assumption, the two views say the same thing: the side with the lower opportunity cost also has the lower domestic price, and exports that good once trade opens.
+
+</Perspective>
+
+<StudentAsks q="Does a country export a good because it makes that good fastest?">
+
+Not necessarily. Making it fastest, or most, is absolute advantage; what decides specialisation and trade is comparative advantage and the price comparison. In the example above, B makes umbrellas more slowly than A (3 a day against 10), yet it is B that exports umbrellas, because B gives up less to make them.
+
+</StudentAsks>
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8']} />
+
+```dialogue
+S: Let me sum up. A firm's resources are the factors of production; a government's are mainly tax revenue, allocated through the budget. The opportunity cost of a use is the highest-valued option given up, not all of them added together; even when no money is paid, there can be an opportunity cost.
+T: And incentives?
+S: A price is itself an incentive: a price rise is a positive incentive for sellers and a negative one for buyers. Policy gives positive incentives with subsidies and negative ones with fines and charges; but the benefit has to be big enough, and you have to watch how people actually respond.
+T: And specialisation and trade?
+S: Specialisation follows comparative advantage, meaning whose opportunity cost is lower, not who makes more. Specialising by comparative advantage raises total output, but the sides depend more on exchange. If the domestic price before trade is below the world price, the country exports; if above, it imports.
+T: Well done. Next chapter, "[Supply and demand](/en/civics/s116-supply-demand/)", draws buyers' and sellers' responses to price as demand and supply, and shows how a market price forms.
+```

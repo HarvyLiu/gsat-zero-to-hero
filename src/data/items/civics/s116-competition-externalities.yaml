@@ -1,0 +1,209 @@
+# Practice items for civics/s116-competition-externalities (116 sprint: 公Cf-Ⅴ-1, Cf-Ⅴ-2, Cg-Ⅴ-1, Cg-Ⅴ-2:
+# one firm raising its price vs all firms raising together; why government cares about collusive price rises
+# (efficiency and the Fair Trade Act Arts. 14-15); external costs in daily life; how government deals with them).
+# All original; every setting is illustrative (示意). No statute is quoted in an item.
+# Settings and question structures differ from the worked examples:
+# - q-turn and q-external are the chapter's own pauses (breakfast shops; the paper mill).
+# - q1 is a single ferry company that is the only operator on its route raising its fare: decide which of the two
+#   worked cases it is closer to, by whether buyers can switch (the worked examples compare the two cases for
+#   breakfast shops; none applies the comparison to a firm with no rivals).
+# - q2 computes the change in the firms' total revenue for bicycle rentals (figure 3 computes the transfer
+#   rectangle and deadweight triangle on a graph; no worked example computes revenue).
+# - q3 asks for the reasons government cares, as statements (the TryIt classifies cases under Art. 14).
+# - q4 computes the total external cost residents bear near a chicken farm from a willingness-to-pay table (the
+#   Perspective compares one unit's social cost with willingness to pay; figure 5 reads two crossings).
+# - q5 asks what Art. 15 provides (the Perspective applies it to a joint-research case step by step).
+# - q6 contrasts what government fixes under a tax and under tradable permits (the TryIt sorts four cases into
+#   the four tools; the Perspective contrasts regulation, tax and property rights for the paper mill).
+# - q7 identifies external costs among everyday costs (the StudentAsks gives a party and a barbecue).
+# - q8 is a written item on a logistics warehouse's night lorries (no worked example uses noise from transport).
+# Computed keys (q2, q4) are rechecked by harness/checks/m_civics_s116_competition_externalities.py; the other
+# single/multi keys are conceptual and their explain refutes every other option; q8 has a rubric self-check.
+chapter: civics/s116-competition-externalities
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:Cf-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：一條街上有四家早餐店，豆漿差不多，價格都是20元。如果只有甲店把豆漿調到25元，其他三家不變，最可能發生什麼事？'
+        options: ['甲店的銷量大減，許多客人轉到其他三家', '甲店的銷量幾乎不變，因為大家早上都要喝豆漿', '四家店的銷量都一樣減少', '其他三家必須跟著漲價，否則違法']
+        hint: '對買方來說，換一家要付出什麼代價？'
+        explain: '四家的豆漿是很接近的替代品，換一家只是多走幾步；甲店單獨漲價，客人就轉向仍賣20元的其他三家，甲店的銷量大減，所以是 (1)。(2) 錯：買方需要豆漿，但不需要甲店的豆漿；有別家可買，就不必付25元。(3) 錯：其他三家價格沒變，反而接住了從甲店轉來的客人。(4) 錯：每家廠商可以自己決定價格，沒有法律要求別家跟著漲；約好一起漲反而可能構成聯合行為。'
+      en:
+        stem: 'Illustrative scenario: four breakfast shops on one street sell much the same soy milk, all at 20 元. If only shop A raises its price to 25 元 and the other three stay put, what is most likely to happen?'
+        options: ['Shop A''s sales fall sharply as many customers move to the other three', 'Shop A''s sales hardly change, because everyone needs soy milk in the morning', 'All four shops'' sales fall by the same amount', 'The other three must raise their prices too, or they break the law']
+        hint: 'What does it cost a buyer to switch shops?'
+        explain: 'The four shops'' soy milk are close substitutes, and switching costs only a few steps; when shop A raises its price alone, customers move to the other three, still at 20 元, and A''s sales fall sharply, so the answer is (1). (2) is wrong: buyers need soy milk, but not shop A''s; with other shops nearby, no one has to pay 25 元. (3) is wrong: the other three kept their prices and instead took the customers who left A. (4) is wrong: each firm may set its own price, and no law makes the others follow; agreeing to raise together could itself be concerted action.'
+    answer: 0
+
+  - id: q-external@1
+    type: single
+    origin: original
+    codes: [civ:Cg-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：上游有一家造紙廠，廢水排進河裡，下游養魚的人收成變差。紙的價格只算進工廠自己付的原料、工資、電費。不去管它，市場生產的紙，和把所有成本都算進去時有效率的數量相比，會怎樣？'
+        options: ['比有效率的數量多', '比有效率的數量少', '剛好等於有效率的數量', '市場會停止生產紙']
+        hint: '工廠決定生產多少時，看得到下游養魚的人的損失嗎？'
+        explain: '工廠只把自己付的成本算進去，下游的損失由交易以外的人承擔，沒有進入價格；對工廠來說生產顯得比實際便宜，它會生產到買方願付等於私人成本為止，超過有效率的數量，所以是 (1)。(2) 錯：少算了成本只會讓生產顯得更划算，不會讓工廠少生產。(3) 錯：市場只在所有成本都由買賣雙方承擔時才有效率，這裡有一部分成本落在第三者身上。(4) 錯：紙仍有買方願意付錢，工廠也仍願意賣，交易不會停止。'
+      en:
+        stem: 'Illustrative scenario: a paper mill upstream discharges waste water into the river, and fish farmers downstream get poorer harvests. The price of paper counts only what the mill itself pays for materials, wages and power. Left alone, how does the amount of paper the market produces compare with the efficient amount once every cost is counted?'
+        options: ['More than the efficient amount', 'Less than the efficient amount', 'Exactly the efficient amount', 'The market stops producing paper']
+        hint: 'When the mill decides how much to produce, does it see the fish farmers'' losses?'
+        explain: 'The mill counts only the costs it pays itself; the downstream losses fall on people outside the trade and never enter the price. To the mill, production looks cheaper than it really is, so it produces until buyers'' willingness to pay equals its private cost, beyond the efficient amount; the answer is (1). (2) is wrong: leaving a cost out makes production look more worthwhile, not less. (3) is wrong: a market is efficient only when every cost falls on buyers and sellers, and here part falls on a third party. (4) is wrong: buyers still want to pay for paper and the mill still wants to sell, so trade does not stop.'
+    answer: 0
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [civ:Cf-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：某離島到本島的航線，只有一家渡輪公司經營，沒有其他公司的船可以搭。這家公司把船票漲價。依本章比較「單一廠商漲價」和「所有廠商聯合漲價」的方式，下列敘述何者最合理？'
+        options: ['結果比較接近所有廠商一起漲價：乘客沒有別家可換，票價上升，整條航線的搭乘人次減少', '結果比較接近單一廠商漲價：乘客會大量轉搭其他公司的船', '只有一家公司漲價，所以整條航線的搭乘人次不會改變', '乘客沒有別家可換，所以搭乘人次完全不變']
+        hint: '決定結果的關鍵，是漲價的公司有幾家，還是乘客能不能換一家？'
+        explain: '關鍵是乘客能不能換一家。這條航線只有一家公司，乘客沒有別家可換，情況和所有廠商一起漲價相同：票價上升，沿著需求線，有些人少搭或不搭，整條航線的人次減少，教科書說這就像市場上只有一家廠商（獨占），所以是 (1)。(2) 錯：單一廠商漲價會流失乘客，是因為還有別家可換；這裡沒有其他公司。(3) 錯：只有一家公司漲價，但它就是整條航線，票價上升後人次會沿著需求線減少。(4) 錯：沒有別家可換，仍有人會少搭或不搭，人次會減少，不是完全不變。'
+      en:
+        stem: 'Illustrative scenario: on the route between an outlying island and the main island, only one ferry company operates; there is no other company''s boat to take. The company raises its fare. Using this chapter''s comparison of "one firm raising its price" with "all firms raising together", which statement is most reasonable?'
+        options: ['It is closer to all firms raising together: passengers cannot switch, the fare rises and trips on the route fall', 'It is closer to one firm raising alone: many passengers switch to other companies'' boats', 'Only one company raised its fare, so trips on the route do not change', 'Passengers cannot switch, so trips do not change at all']
+        hint: 'What decides the outcome: how many companies raise their fares, or whether passengers can switch?'
+        explain: 'What matters is whether passengers can switch. Only one company serves this route, so passengers cannot switch, as when all firms raise together: the fare rises and, along the demand curve, some travel less or not at all, so trips on the route fall; textbooks say this is like a market with only one firm (a monopoly). The answer is (1). (2) is wrong: a single firm raising its price loses passengers because others are there to switch to, and here there are none. (3) is wrong: only one company raised its fare, but it is the whole route, so trips fall along the demand curve once the fare rises. (4) is wrong: even with nowhere to switch, some travel less or not at all, so trips fall rather than staying the same.'
+    answer: 0
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [civ:Cf-V-1, civ:Cf-V-2]
+    verify: m_civics_s116_competition_externalities:ce_rental_revenue
+    text:
+      zh-tw:
+        stem: '示意數據：某觀光小鎮有四家單車出租店，彼此競爭時每輛每天租金200元，每天共租出500輛。四家約好一起把租金提高到250元後，每天共租出420輛。和原本相比，四家每天的租金總收入如何變化？'
+        options: ['多5000元', '多25000元', '少16000元', '不變']
+        hint: '總收入是租金乘以租出的輛數；聯合前後各算一次。'
+        explain: '聯合前 $200\times500=100000$ 元，聯合後 $250\times420=105000$ 元，多5000元，所以是 (1)。(2) 錯：$50\times500$ 假設租車的人一個都沒少，但漲價後只租出420輛。(3) 錯：只算了少租的80輛乘200元，漏了仍在租車的420輛每輛多付的50元（共21000元）。(4) 錯：收入變了。少租出80輛，收入卻增加，成本也可能因此減少：這就是廠商有誘因約好一起漲的原因；遊客多付了21000元，80輛的交易也消失了，這是政府要關心的事。'
+      en:
+        stem: 'Illustrative data: in a tourist town, four bicycle-rental shops compete, each charging 200 元 a bike per day, and together rent out 500 bikes a day. After the four agree to raise the rent together to 250 元, they rent out 420 bikes a day in all. Compared with before, how does the four shops'' total daily rental income change?'
+        options: ['Up by 5000 元', 'Up by 25000 元', 'Down by 16000 元', 'No change']
+        hint: 'Total income is the rent times the number of bikes rented; work it out before and after the agreement.'
+        explain: 'Before the agreement $200\times500=100000$ 元, after it $250\times420=105000$ 元, up by 5000 元; the answer is (1). (2) is wrong: $50\times500$ assumes no renter dropped out, but only 420 bikes are rented after the rise. (3) is wrong: it counts only the 80 fewer bikes at 200 元 and leaves out the 50 元 more paid on each of the 420 bikes still rented (21000 元 in all). (4) is wrong: the income changes. With 80 fewer bikes rented, income still rises, and costs may fall too: that is why firms have an incentive to agree to raise together. Tourists pay 21000 元 more and 80 rentals disappear, which is what government cares about.'
+    answer: 0
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [civ:Cf-V-2]
+    text:
+      zh-tw:
+        stem: '政府需要關心廠商的聯合漲價。下列哪些是合理的理由？（多選）'
+        options: ['聯合漲價拿走了買方轉向其他廠商的選項', '價格上升、成交量減少，一些本來對買賣雙方都有利的交易不再發生，造成無謂損失', '仍在購買的人多付的錢，從消費者剩餘移到廠商手上', '任何一家廠商漲價，都違反公平交易法', '聯合漲價會讓參與的廠商收入減少，政府要保護廠商']
+        hint: '比較競爭的均衡和聯合後的情況：誰多付了錢？哪些交易消失了？'
+        explain: '(1) 競爭時買方可以換一家，聯合以後沒有別家可換。(2) 價格抬到均衡之上，一些買方願付高於廠商願售的交易不再發生，社會少了這塊剩餘，就是無謂損失。(3) 仍在買的人每單位多付的錢，從消費者剩餘移到廠商手上。答案是 (1)(2)(3)。(4) 錯：一家廠商自己決定價格，買方可以換店，競爭會約束它；公平交易法管的是競爭者之間的合意。(5) 錯：聯合漲價正是因為參與的廠商可能得利才會發生，政府關心的是買方和整個社會的損失。'
+      en:
+        stem: 'Government needs to care about firms jointly raising prices. Which of these are sound reasons? (multiple answers)'
+        options: ['A collusive price rise removes buyers'' option to switch to other firms', 'The price rises and the quantity traded falls, so some trades that would benefit both sides no longer happen: a deadweight loss', 'The extra money paid by those still buying moves from consumer surplus to the firms', 'Any firm that raises its price breaks the Fair Trade Act', 'A collusive price rise cuts the colluding firms'' income, so government must protect them']
+        hint: 'Compare the competitive equilibrium with the case after collusion: who pays more, and which trades disappear?'
+        explain: '(1) Under competition buyers can switch; after collusion there is nowhere to switch. (2) With the price lifted above equilibrium, some trades where buyers'' willingness to pay exceeds firms'' willingness to sell no longer happen, and society loses that surplus: a deadweight loss. (3) The extra paid on each unit by those still buying moves from consumer surplus to the firms. The answer is (1)(2)(3). (4) is wrong: when one firm sets its own price, buyers can switch and competition keeps it in check; the Fair Trade Act targets agreements between competitors. (5) is wrong: collusion happens precisely because the colluding firms may gain; government cares about the losses to buyers and to society as a whole.'
+    answer: [0, 1, 2]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [civ:Cg-V-1]
+    verify: m_civics_s116_competition_externalities:ce_farm_external_total
+    text:
+      zh-tw:
+        stem: '示意數據：某養雞場每養1批雞，自己的成本都是30萬元；附近居民因臭味，每批承擔20萬元的外部成本。買方對第1到第5批雞的願付價格（萬元）如下表。若政府不處理，市場自行運作時，附近居民一共承擔多少外部成本？$$\begin{array}{c|c}\text{批次}&\text{願付價格}\\ \hline 1&80\\ 2&60\\ 3&45\\ 4&35\\ 5&25\end{array}$$'
+        options: ['40萬元', '60萬元', '80萬元', '100萬元']
+        hint: '市場自行運作時，養雞場比較的是願付價格和哪一種成本？先數出會養幾批。'
+        explain: '市場自行運作時，只比較願付價格和養雞場自己的成本30萬元：第1到第4批的願付（80、60、45、35萬元）都高於30萬元，會養；第5批只有25萬元，不會養。共養4批，居民承擔 $4\times20=80$ 萬元，所以是 (3)。(1) 錯：40萬元是只養願付高於社會成本 $30+20=50$ 萬元的2批，那是有效率的數量，市場不會自己停在那裡。(2) 錯：漏了第4批；它的願付35萬元仍高於私人成本30萬元。(4) 錯：第5批的願付25萬元低於私人成本，不會養。'
+      en:
+        stem: 'Illustrative data (amounts in units of 10,000 元): each batch of chickens costs a farm 30 to raise; the smell imposes an external cost of 20 per batch on nearby residents. Buyers'' willingness to pay (WTP) for batches 1 to 5 is in the table. If government does nothing and the market runs by itself, how much external cost do the residents bear in total? $$\begin{array}{c|c}\text{batch}&\text{WTP}\\ \hline 1&80\\ 2&60\\ 3&45\\ 4&35\\ 5&25\end{array}$$'
+        options: ['40', '60', '80', '100']
+        hint: 'When the market runs by itself, which cost does the farm compare with willingness to pay? First count how many batches it raises.'
+        explain: 'Left to itself, the market compares willingness to pay only with the farm''s own cost of 30: batches 1 to 4 (80, 60, 45, 35) are all above 30 and get raised; batch 5, at 25, does not. That is 4 batches, so residents bear $4\times20=80$; the answer is (3). (1) is wrong: 40 counts only the 2 batches whose willingness to pay exceeds the social cost of $30+20=50$; that is the efficient amount, and the market does not stop there by itself. (2) is wrong: it misses batch 4, whose willingness to pay of 35 is still above the private cost of 30. (4) is wrong: batch 5''s willingness to pay of 25 is below the private cost, so it is not raised.'
+    answer: 2
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [civ:Cf-V-2]
+    text:
+      zh-tw:
+        stem: '依公平交易法第15條第1項，關於聯合行為，下列敘述何者正確？'
+        options: ['事業不得為聯合行為；但符合法定情形、有益於整體經濟與公共利益，並經申請主管機關許可者，不在此限', '聯合行為一律禁止，沒有任何例外', '只要參與的事業自己認為有益於公共利益，不必申請就可以聯合', '只要沒有消費者提出檢舉，聯合行為就是合法的']
+        hint: '第15條的「但書」要滿足哪幾個條件？'
+        explain: '第15條第1項先說「事業不得為聯合行為」，再列出例外：要屬於法條列出的情形之一、有益於整體經濟與公共利益，而且經申請主管機關許可，所以是 (1)。(2) 錯：法條有「不在此限」的例外，例如為提高技術、降低成本而共同研究開發。(3) 錯：例外要經申請主管機關許可，不是事業自己覺得有益就可以。(4) 錯：法條禁止的是聯合行為本身，和有沒有人檢舉無關。'
+      en:
+        stem: 'Under Fair Trade Act Art. 15(1), which statement about concerted action is correct?'
+        options: ['Enterprises may not engage in it, except in the listed cases that benefit the economy as a whole and the public interest, with permission granted on application', 'It is banned in every case, with no exceptions', 'Firms may act together without applying, as long as they themselves believe it serves the public interest', 'It is lawful as long as no consumer files a complaint']
+        hint: 'Which conditions does the exception in Art. 15 require?'
+        explain: 'Art. 15(1) first says enterprises may not engage in concerted action, then sets out exceptions: the case must be one of those listed, benefit the economy as a whole and the public interest, and have permission granted by the competent authority on application; the answer is (1). (2) is wrong: the article has exceptions, such as joint research and development to raise technology or lower costs. (3) is wrong: an exception needs permission on application, not just the firms'' own belief that it helps. (4) is wrong: the article bans concerted action itself, whether or not anyone complains.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [civ:Cg-V-2]
+    text:
+      zh-tw:
+        stem: '政府處理工廠排放的外部成本時，比較「課稅」和「可交易的排放許可」兩種做法，下列敘述何者正確？'
+        options: ['課稅由政府訂每單位要付的金額，排放量由廠商自己決定；排放許可由政府訂總量，額度的價格由買賣決定', '兩種做法都由政府直接規定每家工廠的排放量', '在排放許可下，廠商減少排放沒有任何好處', '課稅以後外部成本就消失了，受影響的居民不再有損失']
+        hint: '兩種做法裡，政府各訂了什麼？哪一樣留給廠商或買賣去決定？'
+        explain: '課稅是政府訂每單位的稅額，廠商比較願付價格和成本加稅，自己決定排放多少；排放許可是政府訂總量、發給額度，額度在廠商之間買賣，價格由買賣決定，所以是 (1)。(2) 錯：直接規定排放量是管制；課稅和許可都讓廠商自己選。(3) 錯：少排放的廠商可以把多的額度賣掉，減少排放有好處。(4) 錯：課稅讓工廠在決定時承擔外部成本，但受影響的人的損失仍在，並沒有歸零。'
+      en:
+        stem: 'Comparing a tax with tradable emission permits as ways for government to deal with the external cost of factory emissions, which statement is correct?'
+        options: ['With a tax, government sets the amount per unit and firms decide how much to emit; with permits, government sets the total and trading sets the permit price', 'Under both, government directly sets each factory''s emissions', 'Under permits, a firm gains nothing by emitting less', 'Once taxed, the external cost disappears and affected residents lose nothing']
+        hint: 'What does government set in each case, and what is left to firms or to trading?'
+        explain: 'With a tax, government sets the tax per unit, and firms compare willingness to pay with cost plus tax to decide how much to emit; with permits, government sets a total and issues permits, which firms trade, so trading sets their price; the answer is (1). (2) is wrong: directly setting emissions is regulation; a tax and permits both leave the choice to firms. (3) is wrong: a firm that emits less can sell its spare permits, so emitting less pays. (4) is wrong: a tax makes the factory bear the external cost when deciding, but the affected people''s losses remain; they do not become zero.'
+    answer: 0
+
+  - id: q7@1
+    type: multi
+    origin: original
+    codes: [civ:Cg-V-1]
+    text:
+      zh-tw:
+        stem: '下列哪些屬於外部成本？（多選）'
+        options: ['社區旁的工地清晨施工，附近住戶被噪音吵醒', '小明買演唱會門票所付的票價', '夜市攤販的油煙飄進旁邊的住家', '一家餐廳每個月付給電力公司的電費', '工廠的煙塵讓附近居民的衣服常要重洗']
+        hint: '承擔這筆成本的人，有沒有參與那筆交易？'
+        explain: '外部成本是由交易以外的第三者承擔的成本。(1) 住戶沒有參與工地的工程，卻承擔噪音。(3) 住家沒有向攤販買東西，卻承擔油煙。(5) 居民沒有參與工廠的生產和買賣，卻承擔洗衣的成本。答案是 (1)(3)(5)。(2) 錯：票價由買票的小明自己付，是交易雙方之間的價格。(4) 錯：電費由餐廳自己付給電力公司，是它的私人成本。'
+      en:
+        stem: 'Which of these are external costs? (multiple answers)'
+        options: ['Early-morning work on a building site wakes nearby residents with noise', 'The price Ming pays for a concert ticket', 'Cooking fumes from night-market stalls drift into homes next door', 'A restaurant''s monthly electricity bill paid to the power company', 'Dust from a factory means nearby residents often have to rewash their clothes']
+        hint: 'Did the people who bear this cost take part in the trade?'
+        explain: 'An external cost is borne by third parties outside the trade. (1) The residents took no part in the building work, yet bear the noise. (3) The homes bought nothing from the stalls, yet bear the fumes. (5) The residents took no part in the factory''s production or sales, yet bear the cost of rewashing. The answer is (1)(3)(5). (2) is wrong: Ming, the buyer, pays the ticket price himself; it is the price between the two sides of the trade. (4) is wrong: the restaurant pays its own electricity bill to the power company; it is a private cost.'
+    answer: [0, 2, 4]
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [civ:Cg-V-1, civ:Cg-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某物流倉庫的貨車整夜進出，附近住戶常被吵醒，但倉庫和委託運貨的客戶都不必為此付錢。請用「外部成本」說明，為什麼倉庫夜間的貨車趟數會比有效率的數量多，並舉出一種政府可以採取的對策，說明它如何改變倉庫的決定（共70字以內）。（非選擇題，3分）'
+        explain: '先說外部成本：噪音的成本由住戶承擔，住戶沒有參與運貨的交易，這筆成本也沒有算進倉庫的成本。再說為什麼過多：倉庫只看自己的私人成本，社會成本比它考慮的高，所以夜間趟數會超過有效率的數量。最後是對策：例如對夜間每趟收費、限制夜間進出的時段，或界定住戶夜間安寧的權利、由倉庫協商補償；要說明對策如何讓倉庫在決定時把噪音的成本算進去，因而減少夜間趟數。'
+      en:
+        stem: 'Illustrative scenario: lorries go in and out of a logistics warehouse all night, often waking nearby residents, yet neither the warehouse nor the customers who ship goods pay anything for it. Use "external cost" to explain why the warehouse runs more night trips than is efficient, and name one measure government could take, explaining how it changes the warehouse''s decision (in 70 Chinese characters, or about 55 English words, in all). (Written item, 3 points.)'
+        explain: 'First the external cost: the residents bear the cost of the noise, though they take no part in the shipping trade, and this cost is not in the warehouse''s costs. Then why there are too many trips: the warehouse counts only its private cost, the social cost is higher than what it considers, so night trips exceed the efficient amount. Finally the measure: for example a fee on each night trip, a limit on night-time hours, or defining residents'' right to quiet at night so the warehouse bargains over compensation; explain how the measure makes the warehouse count the cost of the noise when deciding, so it cuts night trips.'
+    rubric:
+      criteria:
+        - id: external-cost
+          points: 1
+          text:
+            zh-tw: '寫出噪音的成本由沒有參與交易的住戶（第三者）承擔，沒有算進倉庫的成本。'
+            en: 'States that the cost of the noise is borne by residents (third parties) outside the trade, and is not in the warehouse''s costs.'
+        - id: too-many
+          points: 1
+          text:
+            zh-tw: '說明倉庫只看私人成本，社會成本較高，所以夜間趟數比有效率的數量多；只寫「趟數太多」而沒有說明原因，不給這1分。'
+            en: 'Explains that the warehouse counts only its private cost while the social cost is higher, so night trips exceed the efficient amount; writing only "too many trips" without the reason earns no mark here.'
+        - id: measure
+          points: 1
+          text:
+            zh-tw: '舉出一種對策（管制、課稅或收費、界定權利與協商等），並說明它讓倉庫把噪音成本算進決定而減少夜間趟數；只寫對策名稱而沒有說明，不給這1分。'
+            en: 'Names one measure (regulation, a tax or fee, defining rights and bargaining, etc.) and explains that it makes the warehouse count the noise cost in its decision, so night trips fall; naming a measure without the explanation earns no mark here.'
+    model:
+      zh-tw: '噪音由沒參與交易的住戶承擔，是外部成本；倉庫只算私人成本，社會成本較高，趟數過多。政府可對夜間每趟收費，使倉庫把噪音成本算進決定而減少趟數。'
+      en: 'Residents outside the shipping trade bear the noise, an external cost; the warehouse counts only its private cost, the social cost is higher, so it runs too many night trips. A fee per night trip makes it count the noise cost and cut trips.'

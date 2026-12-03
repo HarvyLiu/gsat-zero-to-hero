@@ -1,0 +1,330 @@
+---
+title: National income and labour participation
+description: A review of how national income and GDP are measured and how they relate, labour participation and social development, and individual labour rights, the three collective labour rights and what the Minimum Wage Act provides.
+goals:
+  - Explain how national income and GDP are measured and how they relate
+  - Explain why labour participation drives social development and a sustainable economy
+  - Tell individual labour rights from the three collective labour rights, and state what the Minimum Wage Act provides
+aha: This chapter's numbers and laws all turn on work. GDP measures how much a country produces, labour participation decides how many people take part in producing it, and labour law lets those who take part work on more equal terms.
+minutes: 30
+status: reviewed
+lastVerified: 2026-12-03
+verifiedAgainst:
+  - naer-social-guidelines
+  - ceec-spec-social
+---
+
+```dialogue
+T: Last chapter, "[Competition and external costs](/en/civics/s116-competition-externalities/)", looked at single markets. This chapter adds them together: how much a country produces in a year, whose income it becomes, and how its workers are protected.
+S: How do you add up a year's production?
+T: Start with a guess; a wrong one costs nothing. An illustrative scenario: family A used to pay a domestic helper every month to clean and cook. Now the family does exactly the same work itself. Looking only at this, what happens to country A's gross domestic product this year?
+>> turn: q-turn
+S: I thought the same work meant the same number. But when the family does it, nobody pays.
+T: Right. Gross domestic product counts only production with a market price: the same housework counts when someone is paid for it, and not when the family does it.
+```
+
+This 116 sprint review is for students who studied required civics (<Zh>必修公民與社會</Zh>) in school. Figures are schematic; letters stand for no real country or person; "illustrative data" is made up.
+
+## How GDP is measured
+
+The curriculum asks <Zh>「國內生產毛額如何衡量？」</Zh> ("How is gross domestic product measured?", <Zh>公Bq-Ⅴ-2</Zh>). Start with a loaf of bread.
+
+<Predict id="bread-gdp" prompt="Illustrative data, amounts in tens of thousands: this year a farmer in country A grows wheat and sells it to a flour mill for 30 (the farmer buys in no other materials); the mill grinds it into flour and sells it to a bakery for 50; the bakery bakes bread and sells it to consumers for 90. By how much do these three sales raise country A's gross domestic product this year?" answer={90} unit="× 10,000 元">
+
+Adding all three, $30+50+90=170$, counts the wheat three times: the flour's 50 contains the wheat's 30, and the bread's 90 contains the flour's 50. Goods used up in making other goods are **intermediate goods**; counting only the **final goods** sold to their users avoids double counting. The answer is 90.
+
+</Predict>
+
+The figure splits each seller's price (in 10,000 <Zh>元</Zh>): orange is what it bought from the stage before, blue is what it added itself, its **value added**.
+
+<Graph desc="Illustrative data, three bars, in 10,000 元. On the left, the farmer's bar is 30 high, all blue value added. In the middle, the flour mill's bar is 50 high: the lower 30 is orange, bought in, and the upper 20 is blue. On the right, the bakery's bar is 90 high: the lower 50 is orange and the upper 40 is blue. A legend sits on top." x={[-0.6, 11.4]} y={[-2, 11.4]} height={260} axes={false} equal={false}
+  polygons={[{ points: [[0.6, 0], [2.6, 0], [2.6, 3], [0.6, 3]], color: 'blue' }, { points: [[4.4, 0], [6.4, 0], [6.4, 3], [4.4, 3]], color: 'amber' }, { points: [[4.4, 3], [6.4, 3], [6.4, 5], [4.4, 5]], color: 'blue' }, { points: [[8.2, 0], [10.2, 0], [10.2, 5], [8.2, 5]], color: 'amber' }, { points: [[8.2, 5], [10.2, 5], [10.2, 9], [8.2, 9]], color: 'blue' }, { points: [[0.2, 10.2], [0.7, 10.2], [0.7, 10.7], [0.2, 10.7]], color: 'blue' }, { points: [[5.6, 10.2], [6.1, 10.2], [6.1, 10.7], [5.6, 10.7]], color: 'amber' }]}
+  segments={[{ from: [0, 0], to: [10.8, 0] }]}
+  labels={[{ at: [1.2, 1.1], text: '30' }, { at: [5.0, 1.1], text: '30' }, { at: [5.0, 3.5], text: '20' }, { at: [8.8, 2.1], text: '50' }, { at: [8.8, 6.6], text: '40' }, { at: [0.9, -1.3], text: 'farmer' }, { at: [4.7, -1.3], text: 'mill' }, { at: [8.3, -1.3], text: 'bakery' }, { at: [0.9, 10.1], text: 'value added' }, { at: [6.3, 10.1], text: 'bought in' }, { at: [0.2, 8.6], text: 'illustrative' }]} />
+
+Read the blue parts and add them up. Compare the total with the bread's price.
+
+30, 20 and 40 make 90, exactly the bread's price: adding the value added at every stage also avoids double counting.
+
+Textbooks commonly define <Term t="civics.gdp">gross domestic product (GDP)</Term> as **the market value of the final goods and services produced within a country in a period**. Each part of the definition rules something out.
+
+<Graph desc="Schematic: five boxes stacked on the left read, from top to bottom, this period, domestic, final, market value and produced; each has an arrow to the box on the right, counted, above which is written pass all 5." x={[-0.3, 12.4]} y={[-0.4, 7.2]} height={280} axes={false} equal={false}
+  polygons={[{ points: [[0, 5.8], [5.4, 5.8], [5.4, 6.8], [0, 6.8]], color: 'blue' }, { points: [[0, 4.5], [5.4, 4.5], [5.4, 5.5], [0, 5.5]], color: 'blue' }, { points: [[0, 3.2], [5.4, 3.2], [5.4, 4.2], [0, 4.2]], color: 'blue' }, { points: [[0, 1.9], [5.4, 1.9], [5.4, 2.9], [0, 2.9]], color: 'blue' }, { points: [[0, 0.6], [5.4, 0.6], [5.4, 1.6], [0, 1.6]], color: 'blue' }, { points: [[7.4, 2.8], [10.6, 2.8], [10.6, 4.6], [7.4, 4.6]], color: 'green' }]}
+  vectors={[{ tail: [5.4, 6.3], tip: [7.4, 4.3], color: 'blue' }, { tail: [5.4, 5.0], tip: [7.4, 4.0], color: 'blue' }, { tail: [5.4, 3.7], tip: [7.4, 3.7], color: 'blue' }, { tail: [5.4, 2.4], tip: [7.4, 3.4], color: 'blue' }, { tail: [5.4, 1.1], tip: [7.4, 3.1], color: 'blue' }]}
+  labels={[{ at: [0.3, 6.05], text: 'this period' }, { at: [0.3, 4.75], text: 'domestic' }, { at: [0.3, 3.45], text: 'final' }, { at: [0.3, 2.15], text: 'market value' }, { at: [0.3, 0.85], text: 'produced' }, { at: [7.8, 3.45], text: 'counted' }, { at: [7.2, 5.2], text: 'pass all 5' }, { at: [7.6, 0.6], text: 'schematic' }]} />
+
+<TryIt>
+
+None of these counts in country A's GDP this year. Which box stops each one? (1) Ming in A sells a friend the phone he bought three years ago; (2) the meals sold this year by a restaurant people from A run in country B; (3) a grant A's government pays low-income families this year; (4) tyres A's car plant buys this year and fits to new cars.
+
+</TryIt>
+
+Suggested answers: (1) this period: the phone was made, and counted, three years ago. (2) domestic: the restaurant produces in B, so it counts in B's GDP. (3) produced: the grant only moves money, with no good or service in return; it is a **transfer payment**. (4) final: the tyres are intermediate goods, already inside the cars' price. The opening housework is stopped by "market value": no sale, no price.
+
+<Perspective title="One total, three ways to count it">
+
+Textbooks commonly say GDP can be counted three ways, with the same total.
+
+- **Production approach**: add the value added at every stage, as with the bread.
+- **Expenditure approach**: add up who bought the final goods: household consumption (C), investment (I, such as firms buying new machines), government spending (G) and exports (X), minus imports (M). Illustrative data (in 100 million <Zh>元</Zh>): $C=600$, $I=200$, $G=150$, $X=300$, $M=250$.
+
+$$
+\begin{aligned}
+\text{GDP} &= C+I+G+X-M\\
+&= 600+200+150\\
+&\quad+300-250\\
+&= 1000
+\end{aligned}
+$$
+
+Imports are subtracted because part of C, I and G buys goods made abroad; exports are made at home, so they are added.
+
+- **Income approach**: the bread's 90 becomes the income of those who produced it, such as wages and profit. In this bread example, with no depreciation and no indirect tax, adding up wages, profit and other incomes also gives 90; in general the income approach must add depreciation and net indirect taxes to reach the same total (the next section takes these two away again when it goes from GNI to national income).
+
+"What was made", "who bought it" and "who got the money" describe one round of production.
+
+</Perspective>
+
+## From GDP to national income
+
+```dialogue
+T: Another guess. An illustrative scenario: a company from country B runs a factory in country A with A's workers, and sends all this year's profit back to B. Does that profit count in A's gross domestic product this year? In A's gross national income?
+>> turn: q-abroad
+S: I thought A counts none of it, since the money left. But the factory produces in A.
+T: Right. The profit was produced in A, so it is in A's gross domestic product; but B's company earned it, so it is income of B's nationals.
+```
+
+The other two curriculum items are <Zh>「國民所得如何衡量？」</Zh> ("How is national income measured?", <Zh>公Bq-Ⅴ-1</Zh>) and <Zh>「國民所得與國內生產毛額的關係。」</Zh> ("How national income and GDP relate.", <Zh>公Bq-Ⅴ-3</Zh>). Textbooks commonly take two steps.
+
+**Step one**: <Term t="civics.gni">gross national income (GNI)</Term> counts what a country's nationals earn, wherever they earn it:
+
+$$
+\begin{aligned}
+\text{GNI} &= \text{GDP}\\
+&\quad+\text{net factor income}\\
+&\qquad\text{from abroad}
+\end{aligned}
+$$
+
+Factor income is what supplying factors of production (land, labour, capital, entrepreneurship) earns, such as wages and profit; the net figure is what nationals earn abroad minus what foreigners earn at home.
+
+**Step two**: <Term t="civics.national-income">national income (NI)</Term> takes away two parts no factor earns:
+
+$$
+\begin{aligned}
+\text{NI} &= \text{GNI}-\text{depreciation}\\
+&\quad-\text{net indirect taxes}
+\end{aligned}
+$$
+
+Depreciation is the wear on machines and buildings, set aside to replace them; net indirect taxes are taxes built into prices, minus the government's subsidies to firms.
+
+<Graph desc="Illustrative data, in 100 million 元, three bars. On the left, blue GDP is 1,000 high; in the middle, green GNI is 1,040 high, with plus 40 marked between it and GDP; on the right, orange NI is 850 high, with minus 190 marked between it and GNI." x={[-0.6, 13.4]} y={[-2.2, 13.8]} height={280} axes={false} equal={false}
+  polygons={[{ points: [[0.6, 0], [3, 0], [3, 10], [0.6, 10]], color: 'blue' }, { points: [[5.2, 0], [7.6, 0], [7.6, 10.4], [5.2, 10.4]], color: 'green' }, { points: [[9.8, 0], [12.2, 0], [12.2, 8.5], [9.8, 8.5]], color: 'amber' }]}
+  segments={[{ from: [0, 0], to: [12.8, 0] }]}
+  labels={[{ at: [0.8, 10.2], text: '1,000' }, { at: [5.4, 10.6], text: '1,040' }, { at: [10.3, 8.7], text: '850' }, { at: [3.5, 10.9], text: '+40' }, { at: [7.9, 9.6], text: '−190' }, { at: [1.2, -1.3], text: 'GDP' }, { at: [5.8, -1.3], text: 'GNI' }, { at: [10.6, -1.3], text: 'NI' }, { at: [3.4, 12.6], text: 'illustrative' }]} />
+
+Read the figure (in 100 million <Zh>元</Zh>): how much bigger is GNI than GDP? How much smaller is NI than GNI, and which two items make the gap?
+
+Here net factor income from abroad is 40, depreciation 120 and net indirect taxes 70:
+
+$$
+\begin{aligned}
+\text{GNI}&=1000+40=1040\\
+\text{NI}&=1040-120-70=850
+\end{aligned}
+$$
+
+The 190 gap is depreciation plus net indirect taxes.
+
+<Perspective title="By place, and by people">
+
+GDP draws its line by **place**: everything produced at home counts, whoever produced it. GNI draws it by **people**: everything nationals earn counts, wherever they earn it.
+
+<Graph desc="Schematic: a two-by-two table. Column headings, left to right: at home, abroad. Row headings, top to bottom: nationals, foreigners. Nationals at home reads both; nationals abroad reads GNI only; foreigners at home reads GDP only; foreigners abroad reads neither." x={[-0.3, 12.6]} y={[-0.4, 6.6]} height={240} axes={false} equal={false}
+  polygons={[{ points: [[3.2, 2.6], [7.0, 2.6], [7.0, 4.6], [3.2, 4.6]], color: 'green' }, { points: [[7.2, 2.6], [11.0, 2.6], [11.0, 4.6], [7.2, 4.6]], color: 'blue' }, { points: [[3.2, 0.4], [7.0, 0.4], [7.0, 2.4], [3.2, 2.4]], color: 'amber' }, { points: [[7.2, 0.4], [11.0, 0.4], [11.0, 2.4], [7.2, 2.4]], color: 'ink' }]}
+  labels={[{ at: [3.9, 5.0], text: 'at home' }, { at: [8.0, 5.0], text: 'abroad' }, { at: [-0.2, 3.4], text: 'nationals' }, { at: [-0.2, 1.2], text: 'foreigners' }, { at: [3.5, 3.4], text: 'both' }, { at: [7.5, 3.4], text: 'GNI only' }, { at: [3.5, 1.2], text: 'GDP only' }, { at: [7.5, 1.2], text: 'neither' }, { at: [8.0, 5.9], text: 'schematic' }]} />
+
+Look: in which two cells do GDP and GNI differ? If many of country A's nationals work abroad and send their pay home, while foreigners earn little in A, which is bigger, GNI or GDP?
+
+Only in "nationals abroad" and "foreigners at home". If the first is bigger, net factor income from abroad is positive and A's GNI exceeds its GDP; if foreigners earn a lot in A and send the profit out, GNI can be smaller than GDP.
+
+</Perspective>
+
+<StudentAsks q="Depreciation isn't paid to anyone, so why subtract it?">
+
+Because it is paid to no one. It is set aside to replace worn machines and buildings so production can go on as before; no factor of production earns it. Leave it in, and the cost of keeping up production is mistaken for people's income.
+
+</StudentAsks>
+
+## What GDP cannot measure
+
+GDP is a useful total, but only a total. Illustrative data: countries A and B have the same GDP and the same population. Split each country's people into five equal groups by income; the figure shows each group's share of the country's income in per cent.
+
+<Graph desc="Illustrative data, bar chart. The horizontal axis is five groups by income, low to high, marked 1 to 5; the vertical axis is the share of the country's income in per cent, marked 0, 20 and 40. Each group has two bars, blue for country A and orange for country B. A's five groups are 18, 19, 20, 21 and 22; B's are 5, 10, 15, 25 and 45. The two bars of group 1 are labelled 18 and 5." x={[-2.4, 15.4]} y={[-3.2, 12.6]} height={300} axes={false} equal={false}
+  polygons={[{ points: [[0.4, 0], [1.5, 0], [1.5, 3.6], [0.4, 3.6]], color: 'blue' }, { points: [[3.4, 0], [4.5, 0], [4.5, 3.8], [3.4, 3.8]], color: 'blue' }, { points: [[6.4, 0], [7.5, 0], [7.5, 4.0], [6.4, 4.0]], color: 'blue' }, { points: [[9.4, 0], [10.5, 0], [10.5, 4.2], [9.4, 4.2]], color: 'blue' }, { points: [[12.4, 0], [13.5, 0], [13.5, 4.4], [12.4, 4.4]], color: 'blue' }, { points: [[1.6, 0], [2.7, 0], [2.7, 1], [1.6, 1]], color: 'amber' }, { points: [[4.6, 0], [5.7, 0], [5.7, 2], [4.6, 2]], color: 'amber' }, { points: [[7.6, 0], [8.7, 0], [8.7, 3], [7.6, 3]], color: 'amber' }, { points: [[10.6, 0], [11.7, 0], [11.7, 5], [10.6, 5]], color: 'amber' }, { points: [[13.6, 0], [14.7, 0], [14.7, 9], [13.6, 9]], color: 'amber' }, { points: [[0.4, 11.2], [0.9, 11.2], [0.9, 11.7], [0.4, 11.7]], color: 'blue' }, { points: [[6.4, 11.2], [6.9, 11.2], [6.9, 11.7], [6.4, 11.7]], color: 'amber' }]}
+  segments={[{ from: [0, 0], to: [14.9, 0] }, { from: [0, 0], to: [0, 9.6] }, { from: [-0.2, 4], to: [0, 4] }, { from: [-0.2, 8], to: [0, 8] }]}
+  labels={[{ at: [-1.0, -0.4], text: '0' }, { at: [-1.6, 3.6], text: '20' }, { at: [-1.6, 7.6], text: '40' }, { at: [-1.0, 9.8], text: '%' }, { at: [0.4, 3.8], text: '18' }, { at: [1.75, 1.2], text: '5' }, { at: [0.9, -1.1], text: '1' }, { at: [3.9, -1.1], text: '2' }, { at: [6.9, -1.1], text: '3' }, { at: [9.9, -1.1], text: '4' }, { at: [12.9, -1.1], text: '5' }, { at: [3.4, -2.6], text: 'income: low to high' }, { at: [1.1, 11.0], text: 'Country A' }, { at: [7.1, 11.0], text: 'Country B' }, { at: [4.2, 7.0], text: 'illustrative' }]} />
+
+Read the figure: what share of the country's income does group 1, the lowest, get in A and in B? The two GDPs are equal; do the lowest groups live equally well?
+
+18% in A, only 5% in B. GDP tells you the total, not how it is shared.
+
+<Perspective title="GDP measures production, not well-being">
+
+An illustrative scenario: country C's GDP is higher than last year because people worked more overtime and factories let out more waste water.
+
+- **Seen as production**: more goods and services were produced for the market, which GDP measures well.
+- **Seen as daily life**: the overtime came out of leisure, and GDP subtracts nothing for the dirtier rivers.
+
+Textbooks commonly say GDP misses four things: leisure, the environment, distribution and housework. So when you read "GDP rose", ask: what was given up for it, and who got it?
+
+</Perspective>
+
+## Why labour participation matters
+
+The curriculum asks <Zh>「為什麼勞動參與可以促成社會發展與經濟永續？」</Zh> ("Why can labour participation bring about social development and a sustainable economy?", <Zh>公Cd-Ⅴ-1</Zh>). Textbooks commonly use the <Term t="civics.labour-force-participation-rate">labour force participation rate</Term> to see how many people take part in the labour market:
+
+$$
+\begin{aligned}
+&\text{participation rate}\\
+&=\frac{\text{labour force}}{\text{civilian pop. aged 15+}}\times 100\%
+\end{aligned}
+$$
+
+A percentage is the part divided by the whole, times 100%. This chapter's items give the size of the labour force directly.
+
+<TryIt>
+
+Illustrative data: district A has a civilian population aged 15 and over of 500,000, with a labour force of 300,000; district B has 800,000, with a labour force of 440,000. Which district has the bigger labour force? Which has the higher participation rate?
+
+</TryIt>
+
+Suggested answer: B's labour force is bigger, but A's rate is $\frac{30}{50}=60\%$ and B's $\frac{44}{80}=55\%$. Head counts depend on population size; a rate compares districts of different sizes.
+
+Why does participation matter? Follow the arrows in the figure.
+
+<Graph desc="Schematic: four boxes joined in order by arrows. Top left, more workers, points to top right, more output; more output points to bottom right, income and tax; income and tax points to bottom left, services." x={[-0.3, 12.4]} y={[-0.4, 6.4]} height={230} axes={false} equal={false}
+  polygons={[{ points: [[0.2, 4.2], [5.2, 4.2], [5.2, 5.6], [0.2, 5.6]], color: 'green' }, { points: [[7.0, 4.2], [12.0, 4.2], [12.0, 5.6], [7.0, 5.6]], color: 'blue' }, { points: [[7.0, 0.4], [12.0, 0.4], [12.0, 1.8], [7.0, 1.8]], color: 'blue' }, { points: [[0.2, 0.4], [5.2, 0.4], [5.2, 1.8], [0.2, 1.8]], color: 'amber' }]}
+  vectors={[{ tail: [5.2, 4.9], tip: [7.0, 4.9], color: 'blue' }, { tail: [9.5, 4.2], tip: [9.5, 1.8], color: 'blue' }, { tail: [7.0, 1.1], tip: [5.2, 1.1], color: 'blue' }]}
+  labels={[{ at: [0.5, 4.65], text: 'more workers' }, { at: [7.3, 4.65], text: 'more output' }, { at: [7.3, 0.85], text: 'income, tax' }, { at: [0.5, 0.85], text: 'services' }, { at: [4.6, 2.8], text: 'schematic' }]} />
+
+Read the figure: if many people leave the labour market, which boxes are affected?
+
+All of them: less output, then less income and tax, then less money for public services and social security. Production lasts only if enough people take part; that is the worry behind a "sustainable economy".
+
+<Perspective title="Seen by the person, seen by society">
+
+An illustrative scenario: Ting finishes university and finds her first job.
+
+- **Seen by the person**: she has her own income for herself and her family, and work lets her use her abilities, work with others and earn recognition.
+- **Seen by society**: her work adds to output and her taxes support public services; the more people take part, the less society rests on a few.
+
+The law says so too: as the chapter "[Civil law: contracts, ownership, marital property and inheritance](/en/civics/s116-civil-rights/)" read, Article 1 of the Labour Standards Act (<Zh>勞動基準法</Zh>) names promoting social and economic development among its purposes.
+
+</Perspective>
+
+For practice: in the 115 GSAT social studies paper, items 41–42 are set in a delayed-retirement policy, and item 2 is set among East African AI data-labelling workers and is about global inequality and labour rights ([115 GSAT social studies paper](https://www.ceec.edu.tw/files/file_pool/1/0q054534130270752519/05-115%E5%AD%B8%E6%B8%AC%E7%A4%BE%E6%9C%83%E8%A9%A6%E5%8D%B7.pdf)), with a score rate of 71% ([115 GSAT social studies item features](https://www.ceec.edu.tw/xcepaper/cont?xsmsid=0J066588036013658199&qperoid=0Q105359543716106563&sid=0Q105616965176736879)).
+
+## Individual labour rights and the three collective labour rights
+
+The curriculum asks <Zh>「『個別勞動權益』和『集體勞動三權』的內涵為何？為什麼政府需透過個別與集體勞動法制相關規定來保障平等的市場勞動參與？」</Zh> ("What do 'individual labour rights' and 'the three collective labour rights' contain? Why must government use individual and collective labour law to protect equal participation in the labour market?", <Zh>公Cd-Ⅴ-2</Zh>; our translation)
+
+- <Term t="civics.individual-labour-rights">Individual labour rights</Term>: each worker's conditions with the employer. Textbooks commonly list wages, hours, leave and workplace safety, with minimum standards set by the Labour Standards Act. The minimum wage, under the Minimum Wage Act, is one too.
+- <Term t="civics.collective-labour-rights">The three collective labour rights</Term>: textbooks commonly list the rights to organise, to bargain collectively and to take industrial action. Workers form or join a union (organise); the union bargains with the employer over conditions (bargain); if that fails, workers take industrial action together to press the employer (take action). Textbooks commonly name the related laws as the Labour Union Act (<Zh>工會法</Zh>), the Collective Agreement Act (<Zh>團體協約法</Zh>) and the Act for Settlement of Labour-Management Disputes (<Zh>勞資爭議處理法</Zh>).
+
+Why collective rights? One worker alone is no equal match for an employer, who can hire someone else, while a person who badly needs the job can hardly walk away. Workers acting together bring the sides closer. Protecting these rights by law lets workers take part on more equal terms: the curriculum's "equal participation in the labour market".
+
+<Graph desc="Schematic, two columns. The left column is headed individual, listing pay and hours, leave and safety, and minimum wage. The right column is headed collective, listing organise, bargain and take action. Below, a box on the left reads one worker and a box on the right reads a union; each has an arrow to the employer box in the middle." x={[-0.3, 12.4]} y={[-0.4, 7.4]} height={280} axes={false} equal={false}
+  polygons={[{ points: [[0.2, 6.0], [5.8, 6.0], [5.8, 7.0], [0.2, 7.0]], color: 'blue' }, { points: [[6.6, 6.0], [12.2, 6.0], [12.2, 7.0], [6.6, 7.0]], color: 'green' }, { points: [[0.6, 0.4], [4.4, 0.4], [4.4, 1.4], [0.6, 1.4]], color: 'blue' }, { points: [[8.0, 0.4], [11.8, 0.4], [11.8, 1.4], [8.0, 1.4]], color: 'green' }, { points: [[4.8, 2.0], [7.6, 2.0], [7.6, 2.9], [4.8, 2.9]], color: 'amber' }]}
+  vectors={[{ tail: [4.0, 1.4], tip: [5.0, 2.0], color: 'blue' }, { tail: [8.4, 1.4], tip: [7.4, 2.0], color: 'green' }]}
+  labels={[{ at: [0.5, 6.25], text: 'individual' }, { at: [6.9, 6.25], text: 'collective' }, { at: [0.5, 5.0], text: 'pay, hours' }, { at: [0.5, 4.1], text: 'leave, safety' }, { at: [0.5, 3.2], text: 'minimum wage' }, { at: [7.3, 5.0], text: 'organise' }, { at: [7.3, 4.1], text: 'bargain' }, { at: [7.3, 3.2], text: 'take action' }, { at: [0.9, 0.65], text: 'one worker' }, { at: [8.3, 0.65], text: 'a union' }, { at: [4.95, 2.2], text: 'employer' }, { at: [8.6, 2.1], text: 'schematic' }]} />
+
+Use the figure: an employee gets the overtime pay the company owes him under the law: which column? A union agrees new shift rules with the company for all staff: which column, and which right?
+
+Overtime pay is one employee's own wages and hours: left. The shift rules are the right to bargain collectively, on the right, and apply to all staff.
+
+<Perspective title="One problem, solved alone or together">
+
+An illustrative scenario: supermarket staff are often told to stay after their shift to stack shelves, and the time is not counted as hours worked.
+
+- **The individual route**: each employee claims their own hours and pay under the Labour Standards Act, asking the authorities to inspect if needed. It protects "my" rights, but one person must step forward.
+- **The collective route**: staff form a union (organise), which agrees rules for everyone with the supermarket, such as putting the extra time on the rota and counting it as the law requires (bargain); if talks fail, they take industrial action together.
+
+The routes can go together: individual rights are the floor, and collective rights give workers the strength to bargain above it.
+
+</Perspective>
+
+<StudentAsks q="If the Labour Standards Act sets minimum standards, why do we still need unions?">
+
+Minimum standards are a floor, not everything. Article 1(2) of the Labour Standards Act says the working conditions an employer and workers agree may not fall below these minimum standards; it does not say they cannot be better. Pay, shifts and benefits above the floor are still bargained over, and many can win what one cannot.
+
+</StudentAsks>
+
+## The Minimum Wage Act
+
+Pay is at the heart of individual labour rights. The Minimum Wage Act (<Zh>最低工資法</Zh>) first divides the minimum wage into two kinds:
+
+> <Zh>「最低工資分為每月最低工資及每小時最低工資。」</Zh>
+>
+> "The minimum wage is divided into a monthly minimum wage and an hourly minimum wage." (our translation)
+>
+> — Minimum Wage Act, Art. 4 ([Ministry of Labor laws database](https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL102659&flno=4); enacted 2023-12-27; checked 2026-12-03)
+
+The monthly <Term t="civics.minimum-wage">minimum wage</Term> is now <Fact id="civics.min-wage-monthly" /> and the hourly minimum wage <Fact id="civics.min-wage-hourly" />; the figures shown follow the dates recorded in this course's data. The amounts from 2027 follow the Ministry of Labor's (<Zh>勞動部</Zh>) announcement of 2026-10-16 (after the review council's meeting of 2026-09-24); this course's sources hold no record of Executive Yuan approval, so this chapter does not say they were approved.
+
+<StudentAsks q="If I sign to accept an hourly wage below the minimum wage, does it count?">
+
+No. <Term t="civics.freedom-of-contract">Freedom of contract</Term> has limits: the chapter "[The market mechanism and price controls](/en/civics/s116-market-price-controls/)" quoted Article 5 of the Minimum Wage Act, under which an agreed wage below the minimum wage becomes the minimum wage, with no exception for "if the worker agrees". The Act covers workers to whom the Labour Standards Act applies (Art. 3).
+
+</StudentAsks>
+
+The review council (<Zh>最低工資審議會</Zh>) meets in the third quarter of each year (Art. 10). It must draw on the year-on-year change in the consumer price index, and may also draw on data that include national income and GDP (Art. 9): the first half of this chapter. Price changes themselves are elective content for the advanced subject tests (<Zh>分科</Zh>, <Zh>公Fa-Ⅴ</Zh>), left out here. Once the council passes a rate, the Ministry of Labor submits it to the <Term t="civics.executive-yuan">Executive Yuan</Term> for approval and announces it (Art. 13(1)); unless another date is approved, it applies from the next 1 January (Art. 14).
+
+<Graph desc="Schematic: four boxes from top to bottom joined by arrows: council review, approval (by the Executive Yuan), announcement (by the Ministry of Labor), next 1 January. Beside the first box is written 3rd quarter; the first arrow is labelled Art. 13 and the last arrow Art. 14." x={[-0.3, 12.4]} y={[-0.4, 8.6]} height={300} axes={false} equal={false}
+  polygons={[{ points: [[0.4, 7.0], [5.6, 7.0], [5.6, 8.0], [0.4, 8.0]], color: 'blue' }, { points: [[0.4, 4.8], [5.6, 4.8], [5.6, 5.8], [0.4, 5.8]], color: 'amber' }, { points: [[0.4, 2.6], [5.6, 2.6], [5.6, 3.6], [0.4, 3.6]], color: 'blue' }, { points: [[0.4, 0.4], [5.6, 0.4], [5.6, 1.4], [0.4, 1.4]], color: 'green' }]}
+  vectors={[{ tail: [3.0, 7.0], tip: [3.0, 5.8], color: 'blue' }, { tail: [3.0, 4.8], tip: [3.0, 3.6], color: 'blue' }, { tail: [3.0, 2.6], tip: [3.0, 1.4], color: 'blue' }]}
+  labels={[{ at: [0.7, 7.25], text: 'council review' }, { at: [0.7, 5.05], text: 'approval' }, { at: [0.7, 2.85], text: 'announcement' }, { at: [0.7, 0.65], text: 'next 1 Jan' }, { at: [6.0, 7.25], text: '3rd quarter' }, { at: [3.3, 6.2], text: 'Art. 13' }, { at: [3.3, 1.8], text: 'Art. 14' }, { at: [7.6, 0.6], text: 'schematic' }]} />
+
+Read the figure: the council passes a rate in September one year and sets no other start date. From what day, at the earliest, does the new rate apply? Which two steps must come first?
+
+From 1 January of the next year (Art. 14), not the day the council passes it. Before that, the Ministry of Labor must submit it to the Executive Yuan for approval and then announce it (Art. 13(1)).
+
+```dialogue
+T: Another guess. Before minimum wages were announced under the Minimum Wage Act, what was announced under the Labour Standards Act was the "basic wage" ($\text{基本工資}$), and some laws still use the term in their articles. What happens to those basic-wage provisions now?
+>> turn: q-wage
+S: I thought the basic wage and the minimum wage were two different sums, each counted separately. But one thing can't have two floors, can it?
+T: Right. Article 18 of the Minimum Wage Act connects them to the minimum wage:
+```
+
+> <Zh>「本法施行後，其他法規關於基本工資之規定，適用本法最低工資之規定。」</Zh>
+>
+> "After this Act takes effect, provisions of other laws and regulations on the basic wage shall apply the provisions of this Act on the minimum wage." (our translation)
+>
+> — Minimum Wage Act, Art. 18 ([Ministry of Labor laws database](https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL102659&flno=18); enacted 2023-12-27; checked 2026-12-03)
+
+So "the basic wage is still the legal term" is not right: the legal term is minimum wage (<Zh>最低工資</Zh>). Where another law's article says basic wage, Article 18 applies the minimum wage provisions. The chapter "[The market mechanism and price controls](/en/civics/s116-market-price-controls/)" uses the minimum wage as an example of a price floor; its effects on the labour market are elective content for the advanced subject tests (<Zh>公Fb-Ⅴ-3</Zh>), outside the GSAT's scope.
+
+<Perspective title="Seen by workers, seen by employers">
+
+- **Seen by workers**: it is a floor that no agreement can go below (Art. 5). Article 1(1) names ensuring workers a reasonable minimum wage and raising the standard of living of workers and their families among the Act's purposes.
+- **Seen by employers**: it is a labour cost, and the Ministry of Labor does not set it alone. The review council has equal numbers of labour and employer representatives, along with the Minister of Labor, representatives of the Ministry of Economic Affairs and the National Development Council, and academic experts (Art. 7); the review draws on data such as prices (Art. 9); and a new rate normally applies only from the next 1 January (Art. 14).
+
+Article 1(1) also names harmony between labour and management as a purpose.
+
+</Perspective>
+
+> **Context only, not tested knowledge**
+>
+> Under <Zh>公Cd-Ⅴ-2</Zh>, the curriculum's extended inquiry asks <Zh>「自主的勞動關係為什麼是重要的？如何發展自主的勞動關係？」</Zh> ("Why do autonomous labour relations matter? How can they be developed?", our translation). What does each approach offer: labour and management agreeing their own rules, or the law setting every rule? The exam specification says extended-inquiry prompts may be used only as an item's context; tested knowledge is limited to the coded learning content.
+
+## Check yourself
+
+<Quiz items={['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8']} />
+
+```dialogue
+S: Let me sum up. GDP is the market value of the final goods and services produced within a country in a period; intermediate goods, second-hand sales, housework and transfer payments don't count. You can count it by production, spending or income. GNI adds net factor income from abroad, and national income then takes away depreciation and net indirect taxes. GDP misses leisure, the environment, distribution and housework.
+T: And the labour half?
+S: The participation rate is the labour force divided by the civilian population aged 15 and over; the more people take part, the longer output, income and tax can last. Individual labour rights are each worker's pay, hours, leave and safety; the three collective rights are to organise, bargain and take action. Under the Minimum Wage Act, a wage agreed below the minimum wage becomes the minimum wage.
+T: Well done. Next is "Justice and social security": how society looks after people who need help, and what social assistance, social welfare and social insurance each are.
+```

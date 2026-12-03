@@ -11,14 +11,15 @@ import { buildRegistry, LICENCES, registryProblems, REGISTRY_DATA, SOURCES, type
 const RESEARCH = fileURLToPath(new URL('../../research/verified-2026-11-15.json', import.meta.url));
 
 /**
- * Owner-approved addenda to the frozen research: official pages fetched later, one dated file each.
+ * Owner-approved addenda to the frozen research: official pages fetched later, dated files (one or more per date).
  * Their URLs count as traced, and their sources may carry the addendum's own access date.
  */
-const ADDENDA: Record<string, string> = {
-  '2026-12-02': fileURLToPath(new URL('../../research/civics-statutes-2026-12-02.md', import.meta.url)),
-  '2026-12-03': fileURLToPath(new URL('../../research/civics-statutes-2026-12-03.md', import.meta.url)),
+const addendum = (name: string): string => fileURLToPath(new URL(`../../research/${name}`, import.meta.url));
+const ADDENDA: Record<string, string[]> = {
+  '2026-12-02': [addendum('civics-statutes-2026-12-02.md')],
+  '2026-12-03': [addendum('civics-statutes-2026-12-03.md'), addendum('civics-batch3-2026-12-03.md')],
 };
-const addendumText = (date: string): string => readFileSync(ADDENDA[date], 'utf8');
+const addendumText = (date: string): string => ADDENDA[date].map((f) => readFileSync(f, 'utf8')).join('\n');
 
 /** Every string value in the frozen research (plus the addenda), joined, so a URL can be looked up as a substring. */
 function researchText(): string {
