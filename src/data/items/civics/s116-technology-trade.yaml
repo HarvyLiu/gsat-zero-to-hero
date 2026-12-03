@@ -1,0 +1,221 @@
+# Practice items for civics/s116-technology-trade (116 sprint: 公De-Ⅴ-1~2 technology, participation inequality and
+# the ethical and legal problems of technology; 公Df-Ⅴ-1~3 trade liberalisation, who gains and loses, and the WTO).
+# All original, only modelled on the 111-115 papers; invented numbers are labelled 示意 / illustrative in the stem.
+# Keys rest on the 課綱 wording, the quoted 個人資料保護法§1 or the owner-accepted textbook frameworks (batch 4),
+# never on which policy is better (lesson 146).
+# Worked examples in the chapter and how each item differs in setting AND question structure:
+# - q-turn (neighbourhood chat group: which residents are shut out) is the opening prediction;
+# - q1 (county hearing moved online: judge five INFERENCES about cost, representativeness and the divide's layers)
+#   vs figure 1 (read two shares off a bar chart), the opportunity-cost Perspective (one person's cost, worked) and
+#   the gates TryIt (place three people at a gate): q1 asks which general claims follow, not who stops where;
+# - q2 (a councillor's proposal to ban all use of personal data: judge it against the text of §1) vs the §1 reading
+#   (school phone numbers: which use is closer to what §1 aims to prevent): q2 tests a claim about the purpose
+#   clause itself, not a use of data;
+# - q3 (hiring AI trained on past hires: judge five inferences, multi) vs figure 4 (street-cleaning loop: follow
+#   the arrows and say why the skew repeats) and its Perspective (where to intervene): new setting, and q3 asks
+#   which claims about cause, objectivity and objection are sound;
+# - q4 (rebut a claim that opening trade helps only foreigners: pick the reason the chapter teaches) vs the
+#   barrier TryIt (classify three rules) and the bicycle Perspective (two viewpoints on one tariff cut);
+# - q5 (chocolate, a TABLE, compute tariff REVENUE: 15 x 30 = 450) vs the Predict (apples, a GRAPH, imports after a
+#   tariff; its reveal works revenue 10 x 40 = 400) and the surplus Perspective (areas): new good, a table instead of
+#   a graph, different tariff, prices and result, so a remembered worked figure does not give the key; checked by
+#   harness/checks/m_civics_s116_technology_trade.py;
+# - q6 (a tariff RISE on steel: four people's claims, pick the one with the right direction AND the right reason,
+#   lesson 136) vs q-lose and the gain/loss list (apples opened: sort groups into gain or lose) and the Predict
+#   reveal (who gains under a tariff): q6 asks about reasons, not a sort, and one option names a right direction
+#   with a wrong reason;
+# - q7 (tea: pick the ONE policy that respects BOTH principles; the breaches are a tariff gap and a quota on one
+#   member (MFN) and an extra test after import (NT)) vs the MFN/NT Perspective (motorcycles: a tariff gap and an
+#   extra tax): q7 reverses the direction (find the compliant policy) and only one distractor is an NT case;
+# - q8 (written: imported electric scooters restricted to designated shops, a RULE not a tax; name the principle
+#   with a reason AND the WTO role that handles the complaint) vs the Perspective (motorcycles, an extra TAX; no
+#   written reason, no role) and figure 7 (roles only).
+# Computed key: q5. Conceptual keys (q-turn, q-lose, q1-q4, q6, q7) have an explain that refutes every other
+# option from the chapter's teaching; q8 is a written item with a rubric.
+chapter: civics/s116-technology-trade
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [civ:De-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：某里的里長把討論公共事務的地方，從每月一次的里民大會，改成通訊軟體的群組。發言的人比以前多了。下列哪一群人最可能反而被排除在討論之外？'
+        options: ['以前因為晚上加班，趕不上里民大會的里民', '沒有智慧型手機、也不熟手機操作的高齡里民', '搬到外縣市工作，但仍設籍在里內的里民', '負責建立和管理群組的里長']
+        hint: '改成群組後，參與要先過哪些關：有沒有設備，會不會用？'
+        explain: '要在群組裡討論，先要有智慧型手機（近用），還要會操作（技能）；兩關都過不了的人，連群組都進不去，所以 (2) 最可能被排除：這就是數位落差造成的參與不平等。(1) 錯：晚上加班的人原本到不了現場，改成隨時可以留言，參與的代價（機會成本）反而降低。(3) 錯：住在外地的人原本很難回來開會，群組讓他們不必到場也能參與。(4) 錯：里長建立和管理群組，正是能參與的人。'
+      en:
+        stem: 'Illustrative scenario: a neighbourhood chief moves residents'' discussion of public affairs from a monthly residents'' meeting to a group on a messaging app. More people speak than before. Which residents are most likely to be shut out of the discussion instead?'
+        options: ['Residents who missed meetings because they work overtime in the evenings', 'Older residents with no smartphone who are not used to one', 'Residents registered here who now work in another county', 'The neighbourhood chief, who set up and runs the group']
+        hint: 'After the move, which gates must people pass to take part: having a device, being able to use it?'
+        explain: 'To discuss in the group you first need a smartphone (access) and must be able to use it (skills); people who pass neither cannot even get into the group, so (2) are the most likely to be shut out: a participation inequality created by the digital divide. (1) is wrong: people working evenings could not reach the meeting, and posting at any time lowers the cost (opportunity cost) of taking part for them. (3) is wrong: residents working far away found it hard to come back for meetings; the group lets them take part without being there. (4) is wrong: the chief, who set up and runs the group, is exactly someone who can take part.'
+    answer: 1
+
+  - id: q-lose@1
+    type: single
+    origin: original
+    codes: [civ:Df-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：甲國原本不准進口蘋果。現在開放進口，而世界上的蘋果比甲國國內便宜。甲國的哪一群人最可能受損？'
+        options: ['甲國買蘋果的消費者', '甲國用蘋果做果汁的工廠', '甲國的蘋果果農和果園的工人', '出口蘋果到甲國的外國廠商']
+        hint: '開放後，甲國的蘋果價格往哪個方向變？誰是賣方，誰是買方？'
+        explain: '世界的蘋果比較便宜，開放後甲國的蘋果價格降到世界價格；國內果農要用較低的價格和進口蘋果競爭，賣得也較少，果農和果園的工人受損，所以是 (3)。(1) 錯：消費者用較低的價格買到更多蘋果，是得利的一方。(2) 錯：蘋果是果汁廠的原料，原料變便宜，果汁廠得利。(4) 錯：外國廠商多了甲國的市場，是得利的一方。'
+      en:
+        stem: 'Illustrative scenario: country A used to ban imports of apples. Now it opens to imports, and apples on the world market are cheaper than in A. Which group in country A is most likely to lose?'
+        options: ['Consumers who buy apples in A', 'Factories in A that make juice from apples', 'Apple farmers in A and their orchard workers', 'Foreign firms exporting apples to A']
+        hint: 'After opening, which way does A''s apple price move? Who are the sellers and who the buyers?'
+        explain: 'World apples are cheaper, so after opening A''s apple price falls to the world price; domestic farmers must compete with imports at a lower price and sell less, so the farmers and orchard workers lose: (3). (1) is wrong: consumers buy more apples at a lower price, so they gain. (2) is wrong: apples are the juice factory''s input, and a cheaper input means it gains. (4) is wrong: foreign firms gain A''s market, so they gain.'
+    answer: 2
+
+  - id: q1@1
+    type: multi
+    origin: original
+    codes: [civ:De-V-1]
+    text:
+      zh-tw:
+        stem: '示意情境：某縣政府把一場政策公聽會改成只在網路上直播，並且只開放線上留言。留言的人比過去到場的人多。下列推論哪些合理？（多選）'
+        options: ['白天上班、無法到場的縣民，參與的機會成本降低', '留言的人變多，所以留言一定更能代表全縣縣民的意見', '家中沒有網路的縣民，可能反而更難參與', '因為留言的門檻低，所有縣民參與的機會都一樣了', '會用手機、卻從不用它看公共事務訊息的縣民，卡在數位落差的「使用」這一層']
+        hint: '科技降低了誰的代價？數位落差的三層各是什麼？參與的人多，等於有代表性嗎？'
+        explain: '(1) 對：不必到場、隨時可以留言，放棄的時間變少，參與的機會成本降低。(3) 對：只能在網路上參與，沒有網路的人過不了「近用」這一關，反而更難參與。(5) 對：會用卻沒有用來取得公共資訊、參與公共事務，是「使用」這一層的落差。(2) 錯：本章的長條圖看過，發言的人變多，聲音卻可能集中在一群人身上；人數多不等於有代表性。(4) 錯：門檻只對進得來、會用的人降低；近用、技能、使用三層的落差都還在。'
+      en:
+        stem: 'Illustrative scenario: a county government moves a public hearing on a policy online only, streamed live, with comments accepted only online. More people comment than used to attend in person. Which inferences are reasonable? (multiple answers)'
+        options: ['For residents at work in the daytime, the opportunity cost of taking part falls', 'More comments mean they surely represent all residents better', 'Residents with no internet at home may find it harder to take part', 'With a low bar to commenting, every resident now has the same chance to take part', 'Residents who use phones but never for public affairs are stuck at the divide''s use layer']
+        hint: 'Whose cost does technology lower? What are the three layers of the digital divide? Does more people mean more representative?'
+        explain: '(1) is right: with no need to attend and comments at any time, less time is given up, so the opportunity cost of taking part falls. (3) is right: if taking part is online only, people with no internet fail the access gate and find it harder. (5) is right: able to use the technology but not using it to find public information or take part is the gap at the use layer. (2) is wrong: the chapter''s bar chart showed more people speaking while the voices came mostly from one group; more people does not mean more representative. (4) is wrong: the bar is lower only for those who can get in and use it; the gaps in access, skills and use remain.'
+    answer: [0, 2, 4]
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [civ:De-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某位市議員提出主張：「為了保護人格權，應該全面禁止任何機構利用個人資料。」只從個人資料保護法第1條的文字來看，下列評論何者最恰當？'
+        options: ['這個主張符合第1條，因為第1條唯一的目的是避免人格權受侵害', '這個主張和第1條的目的不完全一致，因為第1條也要促進個人資料的合理利用', '這個主張符合第1條，因為第1條規定禁止處理個人資料', '這個主張和第1條無關，因為第1條明文只規範政府機關']
+        hint: '第1條寫了哪幾個動作？目的有幾個？'
+        explain: '第1條說，這部法律規範個人資料的「蒐集、處理及利用」，目的是「避免人格權受侵害，並促進個人資料之合理利用」。全面禁止利用，只照顧了第一個目的，和第二個目的不一致，所以是 (2)。(1) 錯：目的不只一個，還有促進合理利用。(3) 錯：第1條是「規範」處理，不是禁止處理。(4) 錯：第1條的文字沒有說只規範政府機關。'
+      en:
+        stem: 'Illustrative scenario: a city councillor proposes: "To protect personality rights, any organisation should be completely banned from using personal data." Going only by the text of Art. 1 of the Personal Data Protection Act, which comment fits best?'
+        options: ['It fits Art. 1, whose only purpose is to prevent harm to personality rights', 'It does not fully fit Art. 1, which also aims to promote the reasonable use of personal data', 'It fits Art. 1, which forbids processing personal data', 'It has nothing to do with Art. 1, which expressly covers only government agencies']
+        hint: 'Which actions does Art. 1 name? How many purposes does it state?'
+        explain: 'Art. 1 says the Act regulates the "collection, processing and use" of personal data, so as "to prevent harm to personality rights and to promote the reasonable use of personal data". A complete ban on use serves only the first purpose and conflicts with the second, so the answer is (2). (1) is wrong: there is more than one purpose; the other is promoting reasonable use. (3) is wrong: Art. 1 regulates processing; it does not forbid it. (4) is wrong: the text of Art. 1 says nothing about covering only government agencies.'
+    answer: 1
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [civ:De-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：某公司用過去十年的錄取紀錄訓練AI篩選履歷；過去錄取的人，大多畢業於少數幾所學校。下列推論哪些合理？（多選）'
+        options: ['AI可能給其他學校畢業的求職者較低的分數', '結果是電腦算出來的，所以不會有偏誤', '偏差的來源之一，是訓練資料反映了過去的錄取決定', '被AI篩掉的求職者想知道理由、提出異議，是這類決定會引起的問題之一', '只要把電腦換成運算更快的，就能消除這種偏誤']
+        hint: 'AI從哪裡學？資料不平均時，結果會怎樣？AI協助的決定影響人時，還要問什麼？'
+        explain: '(1) 對：AI學的是過去的資料，過去錄取的大多來自少數學校，它就可能偏好這些學校，給其他學校的人較低的分數。(3) 對：偏差來自資料：資料反映了過去的決定，輸出就帶著同樣的偏差。(4) 對：本章從「決定」看演算法偏誤：受影響的人知不知道理由、能不能提出異議、錯了誰負責。(2) 錯：電腦算出來只是看起來客觀；資料偏，結果就偏。(5) 錯：問題在資料，不在運算速度；換更快的電腦，學到的還是同樣的資料。'
+      en:
+        stem: 'Illustrative scenario: a company trains an AI to screen job applications on ten years of its hiring records; most of the people it hired came from a few schools. Which inferences are reasonable? (multiple answers)'
+        options: ['The AI may score applicants from other schools lower', 'The results are computed, so they cannot be biased', 'One source of the skew is training data that reflect past hiring decisions', 'Rejected applicants wanting reasons and a way to object is one problem such decisions raise', 'A faster computer would remove this kind of bias']
+        hint: 'What does the AI learn from? What happens when the data are uneven? What else must be asked when an AI-assisted decision affects people?'
+        explain: '(1) is right: the AI learns from past data; most past hires came from a few schools, so it may favour them and score others lower. (3) is right: the skew comes from the data: data that reflect past decisions give output with the same skew. (4) is right: the chapter looks at algorithmic bias from the decision too: do those affected know the reasons, can they object, and who is responsible if it is wrong? (2) is wrong: being computed only makes results look objective; skewed data give skewed results. (5) is wrong: the problem is the data, not computing speed; a faster computer learns from the same data.'
+    answer: [0, 2, 3]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [civ:Df-V-1]
+    text:
+      zh-tw:
+        stem: '小芳說：「開放貿易只對外國有利，對本國沒有好處。」下列哪一項最能用本章教的理由反駁她？'
+        options: ['依比較利益分工，總產量增加，本國消費者也能買到更便宜、更多樣的商品', '開放貿易以後，本國每一個生產者都會得利', '開放貿易以後，本國就不需要再進口任何商品', '開放貿易以後，本國的關稅收入一定增加']
+        hint: '教科書常說的貿易自由化理由有哪三個？其他選項和本章哪一節的結論衝突？'
+        explain: '教科書常說的理由有三個：依比較利益分工使總產量增加、出口廠商的市場變大、消費者買到更便宜更多樣的商品。(1) 正好用了這些理由，說明本國也能得利。(2) 錯：本章的蘋果例子裡，開放進口使國內果農和工人受損，不是每個生產者都得利。(3) 錯：貿易自由化是降低進出口的障礙，開放後本國會進口國內價格高於世界價格的商品，不是不再進口。(4) 錯：貿易自由化包括降低關稅；關稅降低或取消，關稅收入不會因此一定增加。'
+      en:
+        stem: 'Fang says: "Opening trade only helps foreign countries; it does our country no good." Which option best rebuts her with the reasons taught in this chapter?'
+        options: ['Specialising by comparative advantage raises total output, and our consumers get cheaper, more varied goods', 'After opening, every one of our producers gains', 'After opening, our country no longer needs to import anything', 'After opening, our tariff revenue surely rises']
+        hint: 'What three reasons for liberalisation do textbooks commonly give? Which section''s conclusion does each other option contradict?'
+        explain: 'Textbooks commonly give three reasons: specialisation by comparative advantage raises total output, exporting firms gain larger markets, and consumers get cheaper and more varied goods. (1) uses these reasons to show our country gains too. (2) is wrong: in the chapter''s apple example, opening imports hurt domestic farmers and workers, so not every producer gains. (3) is wrong: liberalisation lowers barriers to imports and exports; after opening, a country imports goods whose domestic price is above the world price, rather than importing nothing. (4) is wrong: liberalisation includes cutting tariffs; lower or no tariffs do not make tariff revenue surely rise.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [civ:Df-V-2]
+    verify: m_civics_s116_technology_trade:tt_tariff_revenue
+    text:
+      zh-tw:
+        stem: '示意數據：乙國國內巧克力的需求量和供給量如下表（價格單位為元／盒，數量單位為萬盒）。世界價格每盒40元。乙國開放進口後，又對進口巧克力每盒課15元關稅，國內價格變成55元。乙國政府的關稅收入是多少萬元？$$\begin{array}{c|c|c}\text{價格}&\text{需求量}&\text{供給量}\\ \hline 40&90&30\\ 55&75&45\end{array}$$'
+        options: ['450萬元', '1200萬元', '900萬元', '1125萬元']
+        hint: '先找課關稅後的國內價格，讀出那一列的需求量和供給量，差額是進口量；關稅收入＝每盒關稅×進口量。'
+        explain: '課關稅後國內價格是55元：需求量75萬盒、供給量45萬盒，進口量 $75-45=30$ 萬盒；關稅收入 $15\times30=450$ 萬元。(2) 錯：1200萬元是把世界價格40元當成每盒的關稅（$40\times30$）。(3) 錯：900萬元用了沒有關稅時的進口量 $90-30=60$ 萬盒；課關稅使價格上升、進口量減少。(4) 錯：1125萬元把全部需求量75萬盒都當成進口量，忘了國內供給的45萬盒。'
+      en:
+        stem: 'Illustrative data: the table gives quantity demanded (Qd) and quantity supplied (Qs) of chocolate in country B (price in 元 a box, quantities in 10,000 boxes). The world price is 40 元 a box. After opening to imports, B puts a tariff of 15 元 a box on imported chocolate, and the domestic price becomes 55 元. What is B''s tariff revenue, in 10,000 元?$$\begin{array}{c|c|c}\text{Price}&\text{Qd}&\text{Qs}\\ \hline 40&90&30\\ 55&75&45\end{array}$$'
+        options: ['450', '1200', '900', '1125']
+        hint: 'Find the domestic price with the tariff, read Qd and Qs in that row; the gap is imports. Revenue = tariff per box × imports.'
+        explain: 'With the tariff the domestic price is 55 元: Qd is 75 and Qs is 45 (in 10,000 boxes), so imports are $75-45=30$; revenue is $15\times30=450$ (in 10,000 元). (2) is wrong: 1200 takes the world price of 40 元 as the tariff per box ($40\times30$). (3) is wrong: 900 uses imports without the tariff, $90-30=60$; the tariff raises the price and cuts imports. (4) is wrong: 1125 counts all of Qd, 75, as imports and forgets the 45 supplied at home.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [civ:Df-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：甲國提高進口鋼材的關稅，甲國國內的鋼材價格因此上升。四個人各說了一句話，哪一句的方向和理由都正確？'
+        options: ['小安：甲國的鋼廠會多生產，因為國內價格上升，鋼廠在較高的價格下願意賣更多', '小白：甲國的鋼廠會多生產，因為政府收到的關稅會轉給鋼廠', '小周：用鋼材做機器的甲國工廠會得利，因為進口鋼材變少了', '小林：鋼材的進口量會增加，因為國內價格上升，賣到甲國更划算']
+        hint: '先判斷方向，再看理由是不是本章教的那一條：價格變了以後，供給量和需求量怎麼變？'
+        explain: '本章課關稅的例子：國內價格上升後，國內的供給量增加、需求量減少，進口量變少；國內生產者得利，消費者受損，政府多了關稅收入。(1) 方向和理由都對：價格上升，鋼廠沿著供給線多賣。(2) 錯：方向對，理由錯；本章說關稅收入歸政府，情境也沒有說轉給鋼廠，鋼廠多生產是因為國內價格上升。(3) 錯：鋼材是機器廠的原料，國內價格上升使原料變貴，機器廠受損；開放時用原料的廠商得利，課關稅正好反過來。(4) 錯：國內價格上升時，需求量減少、國內供給量增加，兩者的差額（進口量）變少，不是增加；多出來的價格是關稅，由政府收走。'
+      en:
+        stem: 'Illustrative scenario: country A raises its tariff on imported steel, so the price of steel in A rises. Four people each make a claim. Whose claim has both the right direction and the right reason?'
+        options: ['An: A''s steelworks will produce more, since at the higher domestic price they are willing to sell more', 'Bai: A''s steelworks will produce more, since the government will pass the tariff revenue to them', 'Zhou: A''s machine factories that use steel will gain, since less steel is imported', 'Lin: steel imports will rise, since the higher domestic price makes selling to A more attractive']
+        hint: 'Judge the direction first, then check whether the reason is the one the chapter teaches: when the price changes, what happens to quantity supplied and demanded?'
+        explain: 'In the chapter''s tariff example, a higher domestic price raises domestic quantity supplied, cuts quantity demanded and shrinks imports; domestic producers gain, consumers lose and the government collects tariff revenue. (1) has the right direction and the right reason: at a higher price, the steelworks sell more along the supply curve. (2) is wrong: right direction, wrong reason; the chapter has tariff revenue going to the government, the scenario says nothing of passing it on, and the steelworks produce more because the domestic price rises. (3) is wrong: steel is the machine factories'' input, and a higher domestic price makes it dearer, so they lose; input users gain when trade opens, and a tariff reverses that. (4) is wrong: with a higher domestic price, quantity demanded falls and domestic quantity supplied rises, so the gap, imports, shrinks rather than grows; the extra price is the tariff, collected by the government.'
+    answer: 0
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [civ:Df-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：甲、乙、丙國都是世界貿易組織的會員。甲國對進口茶葉訂了四種可能的做法。哪一種同時符合最惠國待遇和國民待遇？'
+        options: ['對所有會員的茶葉都課8%關稅；進口後，和國產茶葉繳一樣的稅、適用一樣的標示規定', '對乙國的茶葉課5%關稅，對其他會員課8%', '對所有會員的茶葉都課8%關稅，但只有乙國的茶葉，每年最多進口一定的數量', '對所有會員的茶葉都課8%關稅；進口後，只有進口茶葉要多做一項國產茶葉不必做的檢驗']
+        hint: '先問各會員之間有沒有差別，再問進口以後，進口品和國產品有沒有差別。'
+        explain: '最惠國待遇要求各會員之間不差別對待；國民待遇要求進口商品進入國內市場以後，和本國商品待遇一樣。(1) 對各會員的關稅相同，進口後的稅和規定也和國產品一樣，兩個原則都符合。(2) 錯：乙國和其他會員的關稅不同，違反最惠國待遇。(3) 錯：關稅對各會員相同，但配額只限制乙國，各會員之間有差別，違反最惠國待遇。(4) 錯：進口後多一項國產品不必做的檢驗，進口品待遇較差，違反國民待遇。'
+      en:
+        stem: 'Illustrative scenario: countries A, B and C are all WTO members. A considers four policies on imported tea. Which one respects both most-favoured-nation treatment and national treatment?'
+        options: ['An 8% tariff on tea from every member; after import, the same taxes and labelling rules as home-grown tea', 'A 5% tariff on tea from B and 8% on tea from other members', 'An 8% tariff on tea from every member, but a yearly import limit on tea from B only', 'An 8% tariff on tea from every member; after import, an extra test for imported tea only']
+        hint: 'First ask whether members are treated differently; then whether, after import, imported and home-grown goods are.'
+        explain: 'Most-favoured-nation treatment requires no difference between members; national treatment requires imported goods, once in the home market, to be treated like home-made goods. (1) has the same tariff for every member and the same taxes and rules as home-grown tea after import, so it respects both. (2) is wrong: B''s tariff differs from other members'', which breaks most-favoured-nation treatment. (3) is wrong: the tariff is equal across members, but the quota limits B only, so members are treated differently, which breaks most-favoured-nation treatment. (4) is wrong: an extra test that home-grown tea does not need treats imports worse after import, which breaks national treatment.'
+    answer: 0
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [civ:Df-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：甲、乙兩國都是世界貿易組織的會員。甲國對所有會員的進口電動機車都課一樣的關稅；但規定進口電動機車只能在三家指定的商店販售，國產電動機車則哪裡都能賣。乙國的車廠認為吃虧。請指出甲國的做法違反哪一個原則並說明理由，再寫出乙國可以透過世界貿易組織的哪一個角色處理這件事（60字以內）。（非選擇題，3分）'
+        explain: '先寫原則：違反國民待遇（不是最惠國待遇，因為關稅對各會員都一樣）。再寫理由：差別發生在進口以後，進口品要受國產品沒有的販售限制，待遇比國產品差。最後寫角色：會員之間的貿易糾紛，可以依共同的規則交給世界貿易組織解決爭端。'
+      en:
+        stem: 'Illustrative scenario: countries A and B are both WTO members. A puts the same tariff on imported electric scooters from every member, but rules that imported electric scooters may be sold only in three designated shops, while home-made ones may be sold anywhere. B''s scooter makers feel cheated. Name the principle A''s policy breaks and give the reason, then name the WTO role through which B could deal with this (in 60 Chinese characters, or about 45 English words). (Written item, 3 points.)'
+        explain: 'First the principle: it breaks national treatment (not most-favoured-nation treatment, since the tariff is the same for every member). Then the reason: the difference arises after import, where imports face a sales restriction home-made goods do not, so they are treated worse. Finally the role: a trade dispute between members can be taken to the WTO''s dispute settlement under shared rules.'
+    rubric:
+      criteria:
+        - id: principle
+          points: 1
+          text:
+            zh-tw: '指出違反「國民待遇」。寫成「最惠國待遇」不給分。'
+            en: 'Names national treatment. Naming most-favoured-nation treatment earns no mark.'
+        - id: reason
+          points: 1
+          text:
+            zh-tw: '說明理由並連到情境：進口以後，進口電動機車只能在指定商店販售，國產的不受限制，待遇比國產品差。只寫原則名稱而沒有理由，不給這1分。'
+            en: 'Gives a reason tied to the scenario: after import, imported electric scooters may be sold only in designated shops while home-made ones are not restricted, so they are treated worse. Naming the principle with no reason earns no mark here.'
+        - id: role
+          points: 1
+          text:
+            zh-tw: '寫出世界貿易組織「解決爭端」的角色（會員之間的貿易糾紛依共同規則處理）。'
+            en: 'Names the WTO''s role of settling disputes (trade disputes between members handled under shared rules).'
+    model:
+      zh-tw: '違反國民待遇：進口車只能在指定商店賣，國產車不受限，進口後待遇較差；乙國可透過世界貿易組織解決爭端。'
+      en: 'It breaks national treatment: imported scooters may be sold only in designated shops, home-made ones anywhere, so imports are treated worse. B can use the WTO''s dispute settlement.'

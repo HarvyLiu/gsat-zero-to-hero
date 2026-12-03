@@ -1,0 +1,195 @@
+# Practice items for civics/s116-civ-law-data-items (116 sprint, civics exam skills: statute scenarios, data items,
+# level-scored written answers, and the exam-day checklist). This chapter has no curriculum codes (civics.json:
+# codes []), so the items carry none. All original; every setting is illustrative (示意).
+# Statute text in stems is copied exactly from the chapters that quote it (民法§12, §13: citizenship-legal-capacity;
+# 消費者保護法§19(1): civil-rights), with their en renderings. No time-sensitive value is typed except as 題目給定.
+# Worked examples in the chapter, and how each item's QUESTION STRUCTURE differs:
+# - q-turn (library rule, "飲食" not met) and q-agree (a part-time wage agreed below the minimum: does it count?)
+#   are the chapter's two pauses.
+# - q1: counts how many of four people meet BOTH requirements of 民法§13's second sentence, at the boundary ages
+#   ("以上" includes 7; 18 is adult under §12). Closest worked example: the flow-chart TryIt (one person, equal vs
+#   lower); citizenship-legal-capacity's TryIt reads one person's capacity at three ages. Here the task is counting
+#   at the boundaries, so it is computed (check: cdi_capacity_count).
+# - q2: labels the parts of 消保法§19(1) (requirement, requirement, effect, exception) instead of applying the article
+#   to a case (civil-rights q1 applies it to 阿芬; the chapter splits 最低工資法§5 into requirements and effect).
+# - q3: computes turnout from a table with the WRONG denominator (population) on offer; the chapter's chart gives
+#   rates and its Perspective turns rates back into head counts (the other direction). Check: cdi_turnout_table.
+# - q4: a bar chart with a truncated axis described in words; asks which inference holds (percentage points vs
+#   bar heights vs per cent). The chapter's Predict asks for a relative per cent from 80 and 60. Check: cdi_axis.
+# - q5: grades ONE given answer on the chapter's self-check (罪刑法定, concept only); the worked example ranks three
+#   answers to an external-cost item.
+# - q6: the exam-day checklist (which version applies), multi.
+# - q7: written, 比例原則 (適當性): a weekend cycling ban on a riverside path meant to cut river pollution. The
+#   worked written example and TryIt are external costs. law-constitution-rights' TryIt and q-gates (the beach,
+#   typhoon warnings: which gate a year-round closure fails, necessity) and its pigeon item (balancing, the first two
+#   gates given) use other settings and other gates; civil-rights q8 applies any one gate to liquidated damages.
+#   Here the reader must find the failing gate unaided, and the reason must tie the given fact to the aim.
+# Computed keys (q1, q3, q4) are checked in harness/checks/m_civics_s116_civ_law_data_items.py; conceptual keys have
+# an explain that refutes every other option; q7 is a written item with a rubric self-check.
+chapter: civics/s116-civ-law-data-items
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意情境：某校圖書館的規則寫著：「讀者在閱覽室內飲食者，由館員登記一次。」小明的背包裡有一瓶還沒打開的飲料，他走進閱覽室，坐下來看書。依這條規則，小明會被登記嗎？'
+        options: ['會，因為他把飲料帶進了閱覽室', '不會，因為他沒有在閱覽室內飲食', '會，因為規則的目的是保持閱覽室清潔', '要看小明是不是故意的']
+        hint: '規則的前半說「在什麼情況下」，那個情況真的發生了嗎？'
+        explain: '規則的要件是「在閱覽室內飲食」，效果是「登記一次」。小明只是帶著沒打開的飲料，沒有吃也沒有喝，要件不符，效果不發生，所以是 (2)。(1) 錯：規則沒有寫「攜帶飲料」，帶進去不等於飲食。(3) 錯：目的可以幫助理解規則，但效果要等要件發生才跟著來；這裡的要件「飲食」很清楚，小明並沒有做。(4) 錯：要件裡沒有「故意」這一項，是不是故意，不影響結論。'
+      en:
+        stem: 'Illustrative scenario: a school library rule says, "A reader who eats or drinks in the reading room is recorded once by the librarian." Ming has an unopened drink in his bag; he walks into the reading room and sits down to read. Under this rule, is Ming recorded?'
+        options: ['Yes, because he brought a drink into the reading room', 'No, because he did not eat or drink in the reading room', 'Yes, because the rule''s purpose is to keep the room clean', 'It depends on whether Ming meant to break the rule']
+        hint: 'The first half of the rule says "in this situation". Did that situation really happen?'
+        explain: 'The requirement is eating or drinking in the reading room; the effect is being recorded once. Ming only carried an unopened drink and neither ate nor drank, so the requirement is not met and the effect does not follow: (2). (1) is wrong: the rule says nothing about carrying a drink, and bringing one in is not eating or drinking. (3) is wrong: a purpose can help in understanding a rule, but the effect follows only when the requirement happens; here the requirement, eating or drinking, is clear, and Ming did not do it. (4) is wrong: the requirement contains no "on purpose", so intent does not change the conclusion.'
+    answer: 1
+
+  - id: q-agree@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意情境：小芸在早餐店打工，她和老闆講好的時薪，比每小時最低工資少15元，小芸自己也點頭同意了。題目給定：小芸是最低工資法的適用對象。這個講好的時薪，算數嗎？'
+        options: ['算數，雙方都同意了', '不算數，她的工資以每小時最低工資計', '不算數，整份工作契約無效', '算數，但老闆被處罰後才要補差額']
+        hint: '工資有沒有法律定的底線？雙方同意，能不能約定在底線以下？'
+        explain: '最低工資法第5條：雙方議定的工資不得低於最低工資；議定的工資低於最低工資時，以最低工資為工資數額。兩個要件（雙方議定、低於最低工資）都符合，效果是她的工資以每小時最低工資計，所以是 (2)。(1) 錯：要件裡沒有「勞工不同意」這一項，她同意也不影響效果。(3) 錯：效果只說工資數額，沒有說整份契約無效。(4) 錯：第5條的效果不必等老闆被處罰才發生；罰則是另一條規定的事。'
+      en:
+        stem: 'Illustrative scenario: Yun works part-time at a breakfast shop. The hourly wage she agreed with the owner is 15 元 below the hourly minimum wage, and Yun agreed to it herself. Given: Yun is covered by the Minimum Wage Act. Does the agreed hourly wage count?'
+        options: ['Yes, both sides agreed', 'No, she is paid the hourly minimum wage', 'No, the whole job contract is void', 'Yes, but the owner must make up the gap after being fined']
+        hint: 'Does the law set a floor for wages? Can two people agree to go below it?'
+        explain: 'Article 5 of the Minimum Wage Act: the agreed wage shall not be lower than the minimum wage; where it is lower, the minimum wage is the amount of the wage. Both requirements (agreed by both sides, lower than the minimum wage) are met, so the effect is that she is paid the hourly minimum wage: (2). (1) is wrong: the requirements contain no "the worker did not agree", so her agreement does not change the effect. (3) is wrong: the effect covers only the amount of the wage; it does not make the whole contract void. (4) is wrong: Article 5''s effect does not wait for a fine; fines are a matter for another article.'
+    answer: 1
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: []
+    verify: m_civics_s116_civ_law_data_items:cdi_capacity_count
+    text:
+      zh-tw:
+        stem: '題目給定：民法第12條「滿十八歲為成年。」第13條「未滿七歲之未成年人，無行為能力。」「滿七歲以上之未成年人，有限制行為能力。」示意情境：甲6歲，乙剛滿7歲，丙17歲，丁剛滿18歲。依這兩條，四人中有限制行為能力的共有幾位？'
+        options: ['1位', '2位', '3位', '4位']
+        hint: '第13條第二句有兩個要件：「滿七歲以上」和「未成年人」。「以上」包不包括剛好7歲？剛滿18歲還是未成年人嗎？'
+        explain: '第二句的要件是「滿七歲以上」和「未成年人」，兩個都要符合。甲未滿7歲，不符第一個要件（他無行為能力）。乙剛滿7歲，「以上」包括7歲本身，又未成年，兩個要件都符合。丙17歲，兩個都符合。丁剛滿18歲，依第12條已經成年，不符「未成年人」。所以共2位，是 (2)。(1) 是把剛滿7歲的乙排除了，誤以為「以上」不含7歲。(3) 是把剛滿18歲的丁也算進去，忘了第12條。(4) 是四人都算，沒有逐一對照要件。'
+      en:
+        stem: 'Given: Civil Code Art. 12, "A person who has reached eighteen years of age is an adult." Art. 13, "A minor under seven years of age has no capacity to make juridical acts." "A minor of seven years of age or over has limited capacity to make juridical acts." (our translation) Illustrative: A is 6, B has just turned 7, C is 17, and D has just turned 18. Under these two articles, how many of the four have limited capacity?'
+        options: ['1', '2', '3', '4']
+        hint: 'The second sentence of Art. 13 has two requirements: "seven years of age or over" and "a minor". Does "or over" include exactly 7? Is someone who has just turned 18 still a minor?'
+        explain: 'The second sentence requires both "seven years of age or over" and "a minor". A is under 7 and fails the first requirement (A has no capacity). B has just turned 7, and "or over" includes 7 itself, and B is a minor: both met. C, at 17, meets both. D has just turned 18 and is an adult under Art. 12, so fails "a minor". So 2 in all: (2). (1) leaves out B, taking "or over" to exclude 7. (3) counts D as well, forgetting Art. 12. (4) counts all four without checking each requirement.'
+    answer: 1
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '題目給定：消費者保護法第19條第1項「通訊交易或訪問交易之消費者，得於收受商品或接受服務後七日內，以退回商品或書面通知方式解除契約，無須說明理由及負擔任何費用或對價。但通訊交易有合理例外情事者，不在此限。」下列哪一段是這一條的「效果」？'
+        options: ['通訊交易或訪問交易之消費者', '收受商品或接受服務後七日內', '得……解除契約，無須說明理由及負擔任何費用或對價', '但通訊交易有合理例外情事者，不在此限']
+        hint: '要件說「在什麼情況下」，效果說「會發生什麼」。哪一段說的是消費者可以做什麼？'
+        explain: '效果是要件都符合時發生的事：消費者得解除契約，而且無須說明理由、不必負擔費用，所以是 (3)。(1) 錯：這是要件，說的是「誰」：通訊交易或訪問交易的消費者。(2) 錯：這是行使解除權的期限，說的是「什麼時候之內」可以解除，不是效果本身說的「可以做什麼」。(4) 錯：這是例外的句子，說的是某些通訊交易「不在此限」，也就是效果不發生的情形，不是效果本身。'
+      en:
+        stem: 'Given: Consumer Protection Act, Art. 19(1), "A consumer in a distance sale or a door-to-door sale may, within seven days of receiving the goods or service, rescind the contract by returning the goods or by written notice, without giving any reason or bearing any cost or consideration. This does not apply where a distance sale falls under a reasonable exception." (our translation) Which part is this article''s effect?'
+        options: ['A consumer in a distance sale or a door-to-door sale', 'within seven days of receiving the goods or service', 'may … rescind the contract …, without giving any reason or bearing any cost or consideration', 'This does not apply where a distance sale falls under a reasonable exception']
+        hint: 'Requirements say "in this situation"; the effect says "what happens". Which part says what the consumer may do?'
+        explain: 'The effect is what happens when every requirement is met: the consumer may rescind the contract, without giving a reason or bearing any cost: (3). (1) is wrong: it is a requirement, saying who: a consumer in a distance or door-to-door sale. (2) is wrong: it is the time limit for using the right to rescind, saying by when it may be used, not the effect itself, which says what the consumer may do. (4) is wrong: it is the exception, saying that some distance sales are excluded, that is, cases where the effect does not follow; it is not the effect itself.'
+    answer: 2
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: []
+    verify: m_civics_s116_civ_law_data_items:cdi_turnout_table
+    text:
+      zh-tw:
+        stem: '示意數據：甲鎮人口10,000人，乙鎮人口20,000人。兩鎮在同一次選舉的資料如下（單位：人）。$$\begin{array}{c|c|c}\text{鎮}&\text{選舉人數}&\text{投票人數}\\ \hline \text{甲}&8000&6000\\ \text{乙}&12000&8400\end{array}$$題目給定：投票率＝投票人數÷選舉人數。下列哪一個敘述正確？'
+        options: ['甲鎮的投票率較高，高5個百分點', '乙鎮的投票率較高，因為投票的人較多', '甲鎮的投票率是60%，乙鎮是42%', '兩鎮的投票率相同']
+        hint: '投票率的分母是選舉人數，不是人口。分別算出兩鎮的投票率，再相減。'
+        explain: '甲鎮 $6000\div8000=75\%$，乙鎮 $8400\div12000=70\%$，甲鎮較高，高 $75-70=5$ 個百分點，是 (1)。(2) 錯：乙鎮投票的人較多，是因為它的選舉人數較多；比率要除以分母，乙鎮的投票率反而較低。(3) 錯：60%和42%是拿人口當分母算的（$6000\div10000$、$8400\div20000$），題目給定的分母是選舉人數。(4) 錯：75%和70%不同。'
+      en:
+        stem: 'Illustrative data: town A has 10,000 residents and town B 20,000. Their figures for one election, in people (E = electors, V = voters): $$\begin{array}{c|c|c}\text{Town}&E&V\\ \hline \text{A}&8000&6000\\ \text{B}&12000&8400\end{array}$$ Given: turnout = voters ÷ electors. Which statement is correct?'
+        options: ['A''s turnout is higher, by 5 percentage points', 'B''s turnout is higher, because more people voted', 'A''s turnout is 60%, and B''s is 42%', 'The two towns'' turnout is the same']
+        hint: 'Turnout divides by electors, not by residents. Work out each town''s turnout, then subtract.'
+        explain: 'Town A: $6000\div8000=75\%$; town B: $8400\div12000=70\%$. A is higher, by $75-70=5$ percentage points: (1). (2) is wrong: more people voted in B because B has more electors; a rate divides by its denominator, and B''s turnout is in fact lower. (3) is wrong: 60% and 42% divide by the residents ($6000\div10000$, $8400\div20000$), but the given denominator is electors. (4) is wrong: 75% and 70% differ.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: []
+    verify: m_civics_s116_civ_law_data_items:cdi_axis
+    text:
+      zh-tw:
+        stem: '示意情境：某篇報導用長條圖比較甲、乙兩區的投票率。圖的縱軸從70%開始畫，甲區的長條看起來是乙區的2倍高；長條上標的數值是甲區80%、乙區75%。根據這些資訊，下列哪一個推論正確？'
+        options: ['甲區的投票率比乙區高5個百分點', '甲區的投票率是乙區的2倍', '甲區去投票的人比乙區多', '甲區的投票率比乙區高5%']
+        hint: '先看縱軸從哪裡開始。長條的高度量的是從70%往上的那一段，還是整個投票率？'
+        explain: '數值是80%和75%，相差 $80-75=5$ 個百分點，是 (1)。(2) 錯：縱軸從70%開始，長條高度只畫出70%以上的部分：甲 $80-70=10$、乙 $75-70=5$，所以看起來是2倍；實際的比是 $80\div75$，約1.07倍。(3) 錯：題目沒有給兩區的選舉人數，投票率高不代表去投票的人多。(4) 錯：高5個百分點換成相對的比例是 $\frac{5}{75}\approx6.7\%$，不是5%。'
+      en:
+        stem: 'Illustrative scenario: a news report compares the turnout of districts A and B in a bar chart. The vertical axis starts at 70%, and A''s bar looks twice as tall as B''s; the values printed on the bars are A 80% and B 75%. From this, which inference is correct?'
+        options: ['A''s turnout is 5 percentage points higher than B''s', 'A''s turnout is twice B''s', 'More people voted in A than in B', 'A''s turnout is 5% higher than B''s']
+        hint: 'First see where the vertical axis starts. Does a bar''s height show the part above 70%, or the whole turnout?'
+        explain: 'The values are 80% and 75%, a difference of $80-75=5$ percentage points: (1). (2) is wrong: the axis starts at 70%, so the bars show only the part above 70%: A $80-70=10$, B $75-70=5$, which is why A looks twice as tall; the real ratio is $80\div75$, about 1.07. (3) is wrong: the item gives neither district''s number of electors, so higher turnout does not mean more voters. (4) is wrong: 5 percentage points as a relative share is $\frac{5}{75}\approx6.7\%$, not 5%.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意情境：某人在甲年做了一件事，當時沒有任何法律處罰這種行為；到了乙年，才有法律開始處罰它，檢察官想依新法起訴他。題目問：「檢察官的做法違反哪一個刑法原則？請說明理由。」某生只寫：「罪刑法定。」依本章的自評表，這個答案落在哪一級？'
+        options: ['等級2：概念寫對就是滿分', '等級1（1分）：概念對，但沒有說出行為時並無法律明文處罰', '等級0：罪刑法定是錯的概念', '等級0：答案太短，字數不足就不給分']
+        hint: '本章的自評表：等級2要概念加上扣住情境的理由；等級1（1分）是只有概念。這個答案有理由嗎？'
+        explain: '罪刑法定是對的概念：刑法第1條要求處罰以行為時的法律有明文規定者為限，這個人行為時沒有法律處罰，新法不能回頭處罰他。但這個答案只寫了概念，沒有說出「行為時並無法律明文處罰」這個理由，依本章的自評表是等級1的1分，所以是 (2)。(1) 錯：自評表的等級2要概念加上扣住情境的理由。(3) 錯：情境正是行為後才立法處罰，正是罪刑法定處理的情形，概念沒有錯。(4) 錯：自評表看的是概念和理由，不是字數；短但有概念，仍有1分。'
+      en:
+        stem: 'Illustrative scenario: someone did something in year X, when no law punished it; only in year Y did a law begin to punish it, and the prosecutor wants to charge the person under the new law. The item asks: "Which criminal-law principle does the prosecutor''s plan breach? Give the reason." A student writes only: "The principle of legality (罪刑法定)." On this chapter''s self-check, at which level is this answer?'
+        options: ['Level 2: the right concept earns full marks', 'Level 1 (1 point): the right concept, but no reason that no law punished the act when it was done', 'Level 0: the principle of legality is the wrong concept', 'Level 0: the answer is too short, and short answers earn nothing']
+        hint: 'The chapter''s self-check: level 2 needs the concept plus a reason tied to the scenario; level 1 (1 point) is the concept only. Does this answer give a reason?'
+        explain: 'The principle of legality is the right concept: Criminal Code Art. 1 limits punishment to what the law expressly provided at the time of the act; no law punished this act when it was done, and the new law cannot reach back to punish it. But the answer gives only the concept, with no reason that no law punished the act when it was done, so on the self-check it is level 1 at 1 point: (2). (1) is wrong: the self-check''s level 2 needs a reason tied to the scenario as well. (3) is wrong: a law made after the act is exactly the case the principle of legality deals with, so the concept is right. (4) is wrong: the self-check looks at the concept and the reason, not the length; a short answer with the right concept still earns 1 point.'
+    answer: 1
+
+  - id: q6@1
+    type: multi
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '依116學測考試當天適用的規定，下列敘述哪些正確？（多選）'
+        options: ['公民投票權年齡和成年年齡相同', '選舉權年齡和成年年齡相同', '兄弟姊妹仍有特留分', '修憲複決和一般公民投票的通過門檻相同', '談現在的違憲審查，用「憲法法庭判決」這個名稱']
+        hint: '回想速查表：三個年齡、修正前或修正後的民法§1223、兩種門檻、TS-14的名稱。'
+        explain: '(1) 正確：公投法§7的公民投票權年齡和民法§12的成年年齡相同。(3) 正確：民法§1223的修正自公布六個月後才施行，在考試之後，考試當天適用修正前的條文，兄弟姊妹仍有特留分。(5) 正確：現行的憲法審查由憲法法庭以判決作成；「釋字」只用在舊解釋自己的名字。(2) 錯：憲法§130的選舉權年齡比成年年齡高，成年了不代表能在選舉中投票。(4) 錯：一般公投（公投法§29）和修憲複決（增修條文§12）的通過門檻規定不同，見本章速查表。答案是 (1)(3)(5)。'
+      en:
+        stem: 'Under the rules that apply on the day of the 116 GSAT, which statements are correct? (multiple answers)'
+        options: ['The referendum voting age equals the age of majority', 'The voting age for elections equals the age of majority', 'Siblings still have a reserved portion', 'A constitutional-amendment referendum and an ordinary referendum have the same pass threshold', 'For constitutional review today, the name is "judgment of the Constitutional Court"']
+        hint: 'Recall the checklist: the three ages, Civil Code Art. 1223 before or after the amendment, the two thresholds, and the TS-14 names.'
+        explain: '(1) is correct: the referendum age in Referendum Act Art. 7 equals the age of majority in Civil Code Art. 12. (3) is correct: the amendment to Civil Code Art. 1223 takes effect six months after promulgation, after the exam, so on exam day the article before the amendment applies and siblings still have a reserved portion. (5) is correct: constitutional review today is decided by the Constitutional Court in judgments; 釋字 is used only in old interpretations'' own names. (2) is wrong: the voting age for elections in Constitution Art. 130 is higher than the age of majority, so being an adult does not mean you can vote in elections. (4) is wrong: an ordinary referendum (Referendum Act Art. 29) and a constitutional-amendment referendum (Additional Articles, Art. 12) have different pass thresholds; see the checklist. The answer is (1)(3)(5).'
+    answer: [0, 2, 4]
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: []
+    text:
+      zh-tw:
+        stem: '示意情境：某市為了減少河川的汙染，規定河濱自行車道週末禁止騎腳踏車。題目給定：在自行車道騎腳踏車，不會把任何汙染物帶進河川。請指出這項規定最可能違反哪一個原則中的哪一項檢驗，並扣住情境說明理由（40字以內）。（非選擇題，3分）'
+        explain: '概念：比例原則中的適當性：手段要能幫助達成目的。理由要扣住情境：題目給定騎腳踏車不會把汙染物帶進河川，所以週末禁騎不能幫助減少河川汙染，第一道關就過不了。不是必要性：必要性比較的是同樣有效的手段中誰的侵害較小，這項禁令根本沒有幫助達成目的。依本章的自評表：概念對、理由扣住情境是等級2（3分）；概念對、理由沒有扣住情境（例如只寫「手段無法達成目的」）是等級1（2分）；只寫對概念是等級1（1分）；概念錯（包括只寫「比例原則」而沒有指出適當性）或空白是等級0。'
+      en:
+        stem: 'Illustrative scenario: to cut pollution in a river, a city bans cycling on its riverside cycle path at weekends. Given: cycling on the path carries no pollutant into the river. Name the principle, and which of its tests, the ban most likely fails, and give a reason tied to the scenario (within 40 Chinese characters, or about 30 English words). (Written item, 3 points.)'
+        explain: 'Concept: suitability, a test of the principle of proportionality: a means must help achieve its purpose. The reason must be tied to the scenario: it is given that cycling carries no pollutant into the river, so a weekend cycling ban cannot help cut river pollution, and the ban fails the first gate. It is not necessity: necessity compares means that work equally well to find the least harmful, and this ban does not help achieve the purpose at all. On the chapter''s self-check: the right concept with a reason tied to the scenario is level 2 (3 points); the right concept with a reason not tied to it (for example only "the means cannot achieve the purpose") is level 1 (2 points); the right concept alone is level 1 (1 point); the wrong concept (including "proportionality" without naming suitability) or a blank is level 0.'
+    rubric:
+      criteria:
+        - id: concept
+          points: 1
+          text:
+            zh-tw: '寫出比例原則中的適當性。寫成必要性或衡量性，或只寫「比例原則」，這1分不給，下一項也不給分（等級0）。'
+            en: 'Names suitability within the principle of proportionality. Naming necessity or balancing, or only "proportionality", earns no mark here, and the next criterion then earns none either (level 0).'
+        - id: reason
+          points: 2
+          text:
+            zh-tw: '只在概念寫對時給分：理由扣住情境，說出騎腳踏車不會把汙染物帶進河川，所以週末禁騎不能幫助減少河川汙染，給2分（合計等級2）；有理由但沒有扣住情境，例如只寫「手段無法達成目的」，給1分（合計等級1的2分）；沒有理由，給0分（合計等級1的1分）。'
+            en: 'Marked only when the concept is right: a reason tied to the scenario, saying that cycling carries no pollutant into the river so a weekend ban cannot help cut river pollution, earns 2 (level 2 in all); a reason not tied to the scenario, such as only "the means cannot achieve the purpose", earns 1 (level 1 at 2 points in all); no reason earns 0 (level 1 at 1 point in all).'
+    model:
+      zh-tw: '比例原則的適當性：騎車不會把汙染物帶進河川，週末禁騎無法幫助減少河川汙染。'
+      en: 'Suitability, under proportionality: cycling carries no pollutant into the river, so a weekend ban cannot help cut river pollution.'
