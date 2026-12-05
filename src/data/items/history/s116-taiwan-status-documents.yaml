@@ -1,0 +1,199 @@
+# Practice items for history/s116-taiwan-status-documents (116 sprint: 歷Da-Ⅴ-2, international politics and Taiwan's
+# status: treaties, declarations, resolutions and communiqués). CONTESTED chapter: every key rests on what a quoted text
+# says, on a date or party the owner accepted (research/history-batch2-2026-12-05.md), or on the chapter's claim-type
+# rule; no key rests on which reading of Taiwan's status is right, and no option states one as the course's view.
+# Settings marked 示意 are illustrative.
+# Closest worked example for each item, and how the QUESTION STRUCTURE differs:
+# - q-turn / q-2758 are the chapter's own pauses (whether the ROC took part at San Francisco; whether the quoted
+#   operative paragraph of Resolution 2758 contains 「臺灣」).
+# - q1 (order four documents by year, none given) vs the document timeline figure (which rows hold dots up to 1945,
+#   in which decade two rows begin) and the reading-chain figure (which document joins both readings): here the
+#   reader orders named events across document types.
+# - q2 (an illustrative archive folder dated only 民國60年10月: which event it fits) vs the 1941 declaration's
+#   民國三十年 conversion line (a stated conversion, no choice): here the reader converts a NEW date and matches it to
+#   year and month of four events.
+# - q3 (a classmate claims Potsdam Article 8 itself names Taiwan) vs the Cairo TryIt (can Cairo alone show Japan
+#   agreed?) and the surrender-Potsdam-Cairo arrow figure (what each link is): here the reader finds the flaw in a
+#   claim about what ONE article's own words contain (H3, H7).
+# - q4 (which source best answers "what did the US government say about Taiwan's status in 1950") vs the Truman
+#   source card's task (one state's words or joint; what must be awaited): here the reader picks among four sources
+#   by author and date (H7).
+# - q5 (multi: which inferences the quoted Shanghai Communiqué supports) vs the verb-count figure (how many verbs
+#   each side uses) and the Chinese-text/English-text Perspective: here the reader attributes statements to the
+#   right side and rules out claims about the document's kind and about absent parties (H3, H6).
+# - q6 (an illustrative article joins a Cairo sentence and a Truman sentence: place each half on the reading cards'
+#   'rests on' and 'has to explain' lines) vs the reading-chain figure (which document joins both readings, by which
+#   articles), the 'one must be wrong' StudentAsks (why two readings can differ) and the sorting-board TryIt (sort
+#   cards by claim type): here the reader files two NEW documented statements against the cards' own lines (H6, H8).
+# - q7 (written: two NEW illustrative one-line claims, one for each reading; give what each cited text itself says
+#   and why both claims are interpretations) vs the 'to whom' figure (verbs and receivers of three sentences) and the
+#   reading cards (what each reading rests on): here the reader separates a text from a conclusion drawn from it,
+#   for both directions at once (H6).
+# q1 and q2 have computed keys (harness/checks/m_history_s116_taiwan_status_documents.py); every conceptual key has an
+# explain that refutes each other option from the chapter's own teaching.
+chapter: history/s116-taiwan-status-documents
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '1951年，日本和許多同盟國在舊金山簽了對日和約。中華民國有沒有參加？'
+        options: ['有，中華民國是簽約國之一', '沒有，中華民國和中華人民共和國都沒有參加', '沒有，但中華人民共和國參加了', '有，中華民國和中華人民共和國都簽了字']
+        hint: '想一想：簽約的是日本和哪些國家？名單上有沒有中國的政府？'
+        explain: '教科書記載，1951年的舊金山和約由日本和多個同盟國簽署，中華民國和中華人民共和國都沒有參加，所以是 (2)。(1) 錯：中華民國不在簽字名單上；它在1952年另外和日本簽了中日和約。(3) 錯：中華人民共和國也沒有參加。(4) 錯：兩者都沒有參加，更不是兩者都簽了字。'
+      en:
+        stem: 'In 1951 Japan and many Allied states signed a peace treaty in San Francisco. Did the Republic of China take part?'
+        options: ['Yes, the Republic of China was one of the signatories', 'No, neither the Republic of China nor the People''s Republic of China took part', 'No, but the People''s Republic of China took part', 'Yes, both the Republic of China and the People''s Republic of China signed']
+        hint: 'Who signed with Japan? Is any Chinese government on that list?'
+        explain: 'Textbooks record that the 1951 San Francisco treaty was signed by Japan and a number of Allied states, and neither the Republic of China nor the People''s Republic of China took part, so the answer is (2). (1) is wrong: the Republic of China is not on the list; it signed a separate treaty with Japan, the Treaty of Taipei, in 1952. (3) is wrong: the People''s Republic of China did not take part either. (4) is wrong: neither took part, so neither signed.'
+    answer: 1
+
+  - id: q-2758@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '1971年聯合國大會第2758號決議，本章引用的那一段主文，有沒有出現「臺灣」兩個字？'
+        options: ['有，主文寫明臺灣歸中華人民共和國', '沒有：主文寫的是中國在聯合國的代表和席位', '有，主文寫明臺灣以自己的名義留在聯合國', '沒有：主文只處理聯合國的經費']
+        hint: '決議「恢復」誰的權利？「承認」誰的代表？「驅逐」誰的代表？'
+        explain: '引用的主文寫的是：恢復中華人民共和國的一切權利，承認其政府的代表為「中國在聯合國組織的唯一合法代表」，並把「蔣介石的代表」驅逐出去；這段原文沒有出現「臺灣」二字，所以是 (2)。這段決議和臺灣有什麼關係，是爭議地圖的第4題，本課程不回答。(1)(3) 錯：兩者都說主文「寫明」了臺灣，但引用的原文裡沒有「臺灣」二字。(4) 錯：主文處理的是代表和席位，不是經費。'
+      en:
+        stem: 'Does the operative paragraph of UN General Assembly Resolution 2758 (1971), as quoted in this chapter, contain the word "Taiwan"?'
+        options: ['Yes, it states that Taiwan goes to the People''s Republic of China', 'No: it concerns China''s representatives and their place in the UN', 'Yes, it states that Taiwan stays in the UN under its own name', 'No: it deals only with the UN''s budget']
+        hint: 'Whose rights does it "restore"? Whose representatives does it "recognize", and whose does it "expel"?'
+        explain: 'The quoted paragraph restores all rights to the People''s Republic of China, recognizes the representatives of its government as "the only legitimate representatives of China to the United Nations", and expels "the representatives of Chiang Kai-shek"; the word "Taiwan" does not appear, so the answer is (2). What the resolution has to do with Taiwan is question 4 on the map of the dispute, which the course does not answer. (1) and (3) are wrong: both say the paragraph "states" something about Taiwan, but the word is not in the quoted text. (4) is wrong: it concerns representatives and their place, not money.'
+    answer: 1
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '下列四件事，依發生的先後排列，何者正確？甲、聯合國大會通過第2758號決議　乙、舊金山和約簽署　丙、開羅宣言發表　丁、中美共同防禦條約簽署'
+        options: ['丙乙丁甲', '乙丙丁甲', '丙丁乙甲', '丙乙甲丁']
+        hint: '先找戰爭期間的那一件，再找戰後的兩份條約，最後是聯合國的決議。'
+        explain: '丙是1943年開羅宣言發表；乙是1951年舊金山和約簽署；丁是1954年中美共同防禦條約簽署；甲是1971年第2758號決議通過。所以是丙乙丁甲，(1)。(2) 錯：舊金山和約（1951）晚於開羅宣言（1943）。(3) 錯：中美共同防禦條約（1954）晚於舊金山和約（1951）。(4) 錯：第2758號決議（1971）是四件裡最晚的，不能排在中美共同防禦條約（1954）之前。'
+      en:
+        stem: 'Which order of these four events, earliest first, is correct? (A) the UN General Assembly adopts Resolution 2758 (B) the San Francisco treaty is signed (C) the Cairo Declaration is released (D) the Sino-American Mutual Defense Treaty is signed'
+        options: ['CBDA', 'BCDA', 'CDBA', 'CBAD']
+        hint: 'Find the one from the war years first, then the two post-war treaties, then the UN resolution.'
+        explain: '(C) is 1943, the Cairo Declaration; (B) is 1951, the San Francisco treaty; (D) is 1954, the Mutual Defense Treaty; (A) is 1971, Resolution 2758. So the order is CBDA, (1). (2) is wrong: the San Francisco treaty (1951) came after Cairo (1943). (3) is wrong: the Mutual Defense Treaty (1954) came after the San Francisco treaty (1951). (4) is wrong: Resolution 2758 (1971) is the latest of the four and cannot come before the Mutual Defense Treaty (1954).'
+    answer: 0
+    verify: m_history_s116_taiwan_status_documents:tsd_order
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '示意史料：檔案館裡一份卷宗，封面只寫著「民國60年10月」。依本章的年份，卷宗最可能記錄下列哪一件事？'
+        options: ['聯合國大會通過第2758號決議', '美國與中華人民共和國發表上海公報', '日本與中華人民共和國發表聯合聲明', '中美共同防禦條約簽署']
+        hint: '公元＝民國＋1911。換算以後，再對年份和月份。'
+        explain: '公元＝民國＋1911，所以民國60年是 $60+1911=1971$ 年，1971年10月。第2758號決議在1971年10月25日通過，所以是 (1)。(2) 錯：上海公報是1972年2月，即民國61年。(3) 錯：日本與中華人民共和國的聯合聲明是1972年9月，也是民國61年。(4) 錯：中美共同防禦條約在1954年12月簽署，即民國43年。這是用時間判斷史料可能記錄什麼（H7）；卷宗的內容仍要打開來讀才能確定。'
+      en:
+        stem: 'Illustrative source: an archive folder whose cover says only "Republic year 60, month 10" (民國60年10月). Using this chapter''s dates, which event is the folder most likely to record?'
+        options: ['The UN General Assembly adopts Resolution 2758', 'The US and the People''s Republic of China issue the Shanghai Communiqué', 'Japan and the People''s Republic of China issue a joint statement', 'The Sino-American Mutual Defense Treaty is signed']
+        hint: 'Common Era year = Republic year + 1911. Convert, then match year and month.'
+        explain: 'Common Era year = Republic year + 1911, so Republic year 60 is $60+1911=1971$: October 1971. Resolution 2758 was adopted on 25 October 1971, so the answer is (1). (2) is wrong: the Shanghai Communiqué is February 1972, Republic year 61. (3) is wrong: the Japan–PRC joint statement is September 1972, also Republic year 61. (4) is wrong: the Mutual Defense Treaty was signed in December 1954, Republic year 43. This is using dates to judge what a source may record (H7); only opening the folder settles what it does record.'
+    answer: 0
+    verify: m_history_s116_taiwan_status_documents:tsd_folder
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '某同學只讀了《波茨坦宣言》第8條，就在報告裡寫：「這一條自己寫明了臺灣、澎湖要歸還中華民國。」依本章引用的原文，這句話的問題在哪裡？'
+        options: ['第8條沒有寫出臺灣、澎湖，它寫的是《開羅宣言》之條件必將實施；條件是什麼，要回去讀開羅宣言', '第8條是日本單獨發表的，不能代表美、英、中', '第8條只談日本的軍隊，沒有提到日本的主權', '第8條是聯合國大會的決議，不是宣言']
+        hint: '把第8條的原文再讀一次：它寫出了哪些地名？它提到哪一份文件？'
+        explain: '第8條寫的是「《開羅宣言》之條件必將實施」，以及日本之主權限於本州、北海道、九州、四國和其他小島；引用的這一條沒有寫出臺灣、澎湖。要知道「條件」是什麼，要回到開羅宣言，所以是 (1)。這練的是依原文判斷一句說法有沒有根據（H3、H7）。(2) 錯：波茨坦宣言是美、英、中發表的，日本後來在降書中接受它的條件。(3) 錯：第8條明寫「日本之主權必將限於」本州等島。(4) 錯：波茨坦宣言是1945年三國發表的宣言；本章的聯合國大會決議是1971年的第2758號決議。'
+      en:
+        stem: 'A classmate reads only Article 8 of the Potsdam Declaration and writes: "This article itself states that Taiwan and Penghu shall be restored to the Republic of China." By the text quoted in this chapter, what is wrong with this?'
+        options: ['Article 8 names neither Taiwan nor Penghu; it says the terms of the Cairo Declaration shall be carried out, so you must go back to Cairo for the terms', 'Article 8 was issued by Japan alone and cannot speak for the US, Britain and China', 'Article 8 speaks only of Japan''s armed forces and says nothing of Japanese sovereignty', 'Article 8 is a resolution of the UN General Assembly, not a declaration']
+        hint: 'Read Article 8 again: which places does it name, and which document does it mention?'
+        explain: 'Article 8 says "the terms of the Cairo Declaration shall be carried out" and that Japanese sovereignty shall be limited to Honshu, Hokkaido, Kyushu, Shikoku and minor islands; it does not name Taiwan or Penghu. To know the "terms" you must go back to Cairo, so the answer is (1). This practises judging from the text whether a claim is supported (H3, H7). (2) is wrong: the US, Britain and China issued the Potsdam Declaration, and Japan later accepted its terms in the Instrument of Surrender. (3) is wrong: Article 8 says outright that "Japanese sovereignty shall be limited". (4) is wrong: Potsdam is a 1945 declaration by three states; the UN General Assembly resolution in this chapter is Resolution 2758 of 1971.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '小美想研究「1950年韓戰爆發後，美國政府怎麼說臺灣未來的地位」。下列四份史料（都假設找得到），哪一份最適合當作主要證據？'
+        options: ['1950年6月27日美國總統杜魯門的聲明', '1972年上海公報裡美國方面的聲明', '1943年美、英、中發表的開羅宣言', '1979年美國的臺灣關係法']
+        hint: '問題問的是誰、在哪一年說的話？每一份史料是誰、在什麼時候留下的？'
+        explain: '問題問的是美國政府在1950年的說法；杜魯門的聲明是美國總統在1950年6月27日發表的，對「美國政府當時怎麼說」是一手史料，所以是 (1)（H7：判斷史料適合回答什麼問題）。(2) 錯：上海公報是1972年，說明的是那時美國方面寫了什麼，不是1950年。(3) 錯：開羅宣言是1943年三國共同發表，不是1950年美國單方的說法。(4) 錯：臺灣關係法是1979年的美國國內法，晚了將近三十年。'
+      en:
+        stem: 'Mei wants to study "what the US government said about Taiwan''s future status after the Korean War began in 1950". Of these four sources (suppose all can be found), which suits that question best as the main evidence?'
+        options: ['US President Truman''s statement of 27 June 1950', 'The US side''s statement in the 1972 Shanghai Communiqué', 'The Cairo Declaration issued by the US, Britain and China in 1943', 'The US Taiwan Relations Act of 1979']
+        hint: 'Whose words, from which year, does the question ask about? Who left each source, and when?'
+        explain: 'The question asks what the US government said in 1950; Truman''s statement was made by the US president on 27 June 1950, a primary source for what the US government said then, so the answer is (1) (H7: judging which question a source suits). (2) is wrong: the Shanghai Communiqué is from 1972 and shows what the US side wrote then, not in 1950. (3) is wrong: the Cairo Declaration was issued jointly by three states in 1943, not by the US alone in 1950. (4) is wrong: the Taiwan Relations Act is a US domestic law of 1979, nearly thirty years later.'
+    answer: 0
+
+  - id: q5@1
+    type: multi
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '根據本章引用的《上海公報》原文，下列哪些推論有根據？（多選）'
+        options: ['美國方面寫，它「认识到」台湾海峡两边的所有中国人都认为只有一个中国', '美國政府寫，它對這一立場「不提出异议」', '「台湾是中国的一个省」是美國方面在公報中的聲明', '上海公報是中華人民共和國單方發表的宣言', '公報寫出了中華民國政府對這段文字的看法']
+        hint: '每一句話，是寫在「中国方面」那一段，還是「美国方面」那一段？公報是誰發表的？'
+        explain: '(1)(2) 都是美國方面那一段原文寫的，答案是 (1)(2)。(3) 錯：「台湾是中国的一个省」寫在「中国方面重申自己的立场」那一段，是中國方面的話，不是美國方面的。(4) 錯：上海公報是中華人民共和國和美國兩國政府共同發表的公報，兩方各寫一段。(5) 錯：中華民國不是公報的當事方，公報沒有寫它的看法；這正是史料卡「不能說明」的一項。這練的是依脈絡解讀史料、分辨誰說了什麼（H3、H6）。'
+      en:
+        stem: 'Using the text of the Shanghai Communiqué quoted in this chapter, which inferences are supported? (multiple answers)'
+        options: ['The US side writes that it "acknowledges" that all Chinese on either side of the Taiwan Strait maintain there is but one China', 'The US government writes that it "does not challenge" that position', '"Taiwan is a province of China" is the US side''s statement in the communiqué', 'The Shanghai Communiqué is a declaration issued by the People''s Republic of China alone', 'The communiqué states the Republic of China government''s view of this passage']
+        hint: 'Is each sentence in the Chinese side''s paragraph or the US side''s? Who issued the communiqué?'
+        explain: '(1) and (2) are both in the US side''s paragraph, so the answer is (1)(2). (3) is wrong: "Taiwan is a province of China" is in the paragraph where "the Chinese side reaffirmed its position", so it is the Chinese side''s statement, not the US side''s. (4) is wrong: the communiqué was issued jointly by the governments of the People''s Republic of China and the United States, each side writing its own paragraph. (5) is wrong: the Republic of China is not a party to it and its view is not given; this is one of the things the source card says the communiqué cannot show. This practises reading a source in context and telling who said what (H3, H6).'
+    answer: [0, 1]
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：一篇文章把兩句話寫在一起：「開羅宣言寫，要使臺灣、澎湖群島等歸還中華民國；可是1950年杜魯門說，臺灣未來的地位要等待太平洋安全、對日和約或聯合國。」對照本章的兩張讀法卡片，下列哪一項正確？'
+        options: ['前半句的文件列在讀法一的依據裡；後半句的文件列在讀法二的依據裡，也是讀法一「要回答的」一項', '兩句的文件都列在讀法一的依據裡', '前半句的文件列在讀法二的依據裡，因為讀法二認為開羅宣言是簽署的條約', '文章同時寫了兩種讀法依據的文件，所以兩句話裡必有一句與史實不符']
+        hint: '回到兩張卡片：開羅宣言、杜魯門的聲明，各列在哪一張的「依據」？讀法一的「它要回答的」寫了什麼？'
+        explain: '讀法一的「依據」列了1943年開羅宣言；讀法二的「依據」列了1950年杜魯門的聲明，而讀法一「它要回答的」寫著「杜魯門也說地位有待決定」，所以是 (1)。這練的是把一句有出處的話放回各種讀法的依據，看它在哪一種讀法裡是依據、在哪一種是要回答的問題（H6、H8）。(2) 錯：杜魯門的聲明列在讀法二的依據裡，不在讀法一。(3) 錯：開羅宣言不在讀法二的依據裡；讀法二反而說開羅宣言是發表給新聞界的聲明，不是簽署的條約。(4) 錯：兩句都是有出處的事實（宣言的原文、教科書記載的聲明），寫在一起不會讓其中一句變假；兩種讀法依據不同的文件，是解釋的差異，不是有一方的史實錯了。'
+      en:
+        stem: 'Illustrative scenario: an article puts two sentences together: "The Cairo Declaration says Formosa and the Pescadores shall be restored to the Republic of China; but in 1950 Truman said Taiwan''s future status must await security in the Pacific, a peace settlement or the UN." Checked against this chapter''s two reading cards, which is correct?'
+        options: ['The first half''s document is in Reading 1''s "rests on"; the second half''s is in Reading 2''s, and is also something Reading 1 "has to explain"', 'Both halves'' documents are in Reading 1''s "rests on"', 'The first half''s document is in Reading 2''s "rests on", because Reading 2 holds that Cairo is a signed treaty', 'The article cites documents of both readings, so one of its two sentences must be historically false']
+        hint: 'Back to the cards: in which card''s "rests on" are Cairo and Truman''s statement? What does Reading 1 "have to explain"?'
+        explain: 'Reading 1 "rests on" Cairo (1943); Reading 2 "rests on" Truman''s statement (1950), and Reading 1 "has to explain" that "Truman said the status awaited determination", so the answer is (1). This practises filing a documented statement against each reading: where it is evidence, and where it is something to explain (H6, H8). (2) is wrong: Truman''s statement is in Reading 2''s list, not Reading 1''s. (3) is wrong: Cairo is not in Reading 2''s list; Reading 2 says Cairo is a statement released to the press, not a signed treaty. (4) is wrong: both sentences are documented facts (the declaration''s text, the statement as textbooks record it), and putting them together makes neither false; the readings rest on different documents, which is a difference of interpretation, not a false fact on one side.'
+    answer: 0
+
+  - id: q7@1
+    type: mixed
+    origin: original
+    codes: [hist:Da-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：兩篇網路文章各寫了一句。甲：「依《開羅宣言》，臺灣已歸還中華民國。」乙：「依《舊金山和約》，臺灣地位未定。」請依本章引用的原文：（1）分別寫出這兩份文件被引用的那一句，本身寫了什麼；（2）說明甲、乙兩句為什麼都是歷史解釋，而不是原文本身（共110字以內）。（非選擇題，4分）'
+        explain: '（1）開羅宣言那一句寫的是三國的「宗旨」：使日本所竊取於中國之領土，例如東北四省、臺灣、澎湖群島等，「歸還中華民國」；舊金山和約第2條（乙）寫日本「放棄」對臺灣、澎湖的一切權利、權利名義與要求，沒有寫交給誰。（2）兩句都把原文讀成對臺灣地位的結論：開羅宣言寫的是宗旨，沒有說已經歸還；舊金山和約寫的是放棄，沒有「未定」二字。所以兩句都是讀法，要標明是誰的讀法、依據哪些文件，才能寫進有爭議的章節。甲、乙不一定錯，但都不是原文本身。這練的是分辨史料與解釋（H6）。'
+      en:
+        stem: 'Illustrative scenario: two online articles each contain one sentence. A: "Under the Cairo Declaration, Taiwan has been restored to the Republic of China." B: "Under the San Francisco treaty, Taiwan''s status is undetermined." Using the texts quoted in this chapter: (1) state what the quoted sentence of each document itself says; (2) explain why A and B are both historical interpretations rather than the texts themselves (110 Chinese characters, or about 80 English words, in all). (Written item, 4 points.)'
+        explain: '(1) The Cairo sentence states the three powers'' "purpose": that the territories Japan has stolen from the Chinese, such as Manchuria, Formosa and the Pescadores, "shall be restored to the Republic of China"; San Francisco Article 2(b) says Japan "renounces all right, title and claim" to Formosa and the Pescadores, naming no one to receive. (2) Both sentences turn a text into a conclusion about Taiwan''s status: Cairo states a purpose and does not say the restoring has happened; San Francisco says "renounces" and does not contain "undetermined". So both are readings, which a contested chapter must label with whose reading it is and which documents it rests on. A and B are not necessarily wrong, but neither is the text itself. This practises telling sources from interpretations (H6).'
+    rubric:
+      criteria:
+        - id: texts
+          points: 2
+          text:
+            zh-tw: '寫出兩份原文本身的內容：開羅宣言寫三國的宗旨，是使臺灣、澎湖等「歸還中華民國」；舊金山和約寫日本「放棄」臺灣、澎湖的權利，沒有寫交給誰。兩份都對，給2分；只對一份，給1分；把甲、乙的結論當成原文內容（例如寫「開羅宣言寫臺灣已歸還」或「舊金山和約寫地位未定」），該份不給分。'
+            en: 'States what each text itself says: Cairo gives the three powers'' purpose that Formosa and the Pescadores "shall be restored to the Republic of China"; San Francisco has Japan "renounce" Formosa and the Pescadores, naming no one to receive. Both right earns 2; one right earns 1; giving A''s or B''s conclusion as the text''s content (e.g. "Cairo says Taiwan has been restored", "San Francisco says the status is undetermined") earns nothing for that document.'
+        - id: interpretation
+          points: 2
+          text:
+            zh-tw: '說明兩句都是解釋：它們把原文讀成原文沒有寫出的結論（開羅宣言寫宗旨，不是已經歸還；舊金山和約沒有「未定」二字），所以要標明是誰的讀法、依據什麼。說出「是解釋」並指出至少一句原文沒有寫出的結論，給2分；只寫「是解釋」或「是主觀看法」而沒有指出原文和結論的差別，給1分；說其中一句是事實、另一句是解釋，不給分。'
+            en: 'Explains that both are interpretations: each draws from a text a conclusion the text does not state (Cairo states a purpose, not that restoring has happened; San Francisco does not contain "undetermined"), so each must say whose reading it is and what it rests on. Saying "interpretation" and pointing to at least one conclusion the text does not state earns 2; only "interpretation" or "opinion" with no gap between text and conclusion earns 1; calling one a fact and the other an interpretation earns nothing.'
+    model:
+      zh-tw: '（1）開羅宣言寫三國宗旨是使臺灣、澎湖等「歸還中華民國」；舊金山和約寫日本「放棄」臺灣、澎湖的權利，沒寫交給誰。（2）開羅宣言寫的是宗旨，舊金山和約沒有「未定」二字，兩句都是讀法，要標明誰的讀法、依據什麼。'
+      en: '(1) Cairo states the purpose that Formosa and the Pescadores "shall be restored to the Republic of China"; San Francisco has Japan "renounce" them, naming no receiver. (2) Cairo states a purpose, not a completed act, and San Francisco never says "undetermined"; both are readings and must say whose and on what they rest.'

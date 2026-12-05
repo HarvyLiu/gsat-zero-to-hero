@@ -1,0 +1,236 @@
+# Practice items for history/s116-228-white-terror-justice (116 sprint: 歷Db-Ⅴ-2: the 228 Incident, the White Terror
+# and transitional justice). CONTESTED (design 03 §1.5): every key rests on a documented fact (the owner-accepted
+# list in research/history-batch2-2026-12-05.md, or the chapter's quoted texts) or on the chapter's source method,
+# never on a judgement of a policy or person. All original. The quoted sources are the chapter's own SourceCards
+# (佈告戒字第一號, 1949; 《促進轉型正義條例》第1條, 2017; both zh.wikisource, checked 2026-12-05), quoted verbatim;
+# every other setting is an illustrative scenario (示意情境). No official item is copied or redrawn.
+# Closest worked example for each item, and how its QUESTION STRUCTURE differs:
+# - q-turn, q-ends and q-oral are the chapter's own pauses.
+# - q1: closest is the 戒嚴令 SourceCard and its task (whose words is the stated purpose; what can it prove); q1 gives
+#   four report sentences, three read straight off the notice and one TRUE textbook fact the notice does not contain,
+#   and asks for the one beyond the notice (H7: a true claim still needs its own source).
+# - q2: closest is the martial-law timeline figure (which bar and dots lie right of 1987); q2 orders four events
+#   from 1954 to 1991 into a sequence. Computed key: m_history_s116_228_white_terror_justice:tw_order.
+# - q3: closest is q-oral (one source fixed, which question it suits); q3 fixes one question (the committee's
+#   demands) and asks which of four sources suits it, the inverse structure. Every option concerns the demands, so
+#   the key turns on provenance (the demands themselves vs later summaries and a non-witness), not on a keyword.
+# - q4: closest is the claim-type TryIt (sort four sentences, rewrite the unsourced one); q4 gives two finished
+#   versions of the same death-toll range and asks which analysis of the difference is right.
+# - q5: closest is the "who acted first" timeline Perspective (civil row vs government row: years apart); q5 asks
+#   which pair of milestones supports a claim comparing 228 measures with martial-law-period measures of the SAME
+#   kind (a grouping by topic, not by actor). Computed key: tw_pair.
+# - q6: closest is the archive/family Perspective (what each kind of source shows) and the memory StudentAsks;
+#   q6 sets the two kinds against each other in a CONFLICT and asks how a researcher should handle it.
+# - q7: closest is the Predict (1947 to 1995, a span); q7 converts a 民國 year from an interview to 公元 and matches
+#   it to an event, with 柏楊 1968 as the 民國/公元 trap. Computed key: tw_minguo.
+# - q8: closest is the 促轉條例 §1 SourceCard and its task (do the four parts' names appear in the text?); q8 asks
+#   what the article says it deals with, and whether it can prove "transitional justice is complete" (purpose vs
+#   outcome, H7). The card's "cannot show" lists the years of 威權統治時期 and responsibility, not outcomes.
+# Test objectives H1–H9 are the exam specification's (ceec-spec-social), named in the explanations.
+chapter: history/s116-228-white-terror-justice
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    verify: m_history_s116_228_white_terror_justice:tw_first
+    text:
+      zh-tw:
+        stem: '2月28日是國定假日和平紀念日，紀念1947年的二二八事件。下列四件和這段歷史有關的事，哪一件最早發生？'
+        options: ['政府發表二二八事件的研究報告', '總統代表政府道歉', '民間團體開始公開紀念二二八', '2月28日成為國定假日']
+        hint: '這是一個猜測，猜錯沒關係。想一想：最先開始的，一定是政府嗎？'
+        explain: '教科書記載：1987年，二二八和平日促進會開始公開紀念（第3項，最早）。其餘三件都在1990年代，都晚於1987年的民間紀念。'
+      en:
+        stem: '28 February is a national holiday, Peace Memorial Day, remembering the 228 Incident of 1947. Of these four things connected with that history, which happened first?'
+        options: ['The government published a research report on the 228 Incident', 'The president apologised on behalf of the government', 'A civic group began public commemoration of 228', '28 February became a national holiday']
+        hint: 'It is a guess, and a wrong one costs nothing. Does the first step always come from the government?'
+        explain: 'Textbooks record: in 1987 the 228 Peace Day Promotion Association began public commemoration (option 3, the earliest). The other three all came in the 1990s, after the civic commemoration of 1987.'
+    answer: 2
+
+  - id: q-ends@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    text:
+      zh-tw:
+        stem: '1987年，臺灣解除戒嚴。下列關於《懲治叛亂條例》、《戡亂時期檢肅匪諜條例》和刑法第100條的敘述，何者正確？'
+        options: ['三者都在解嚴那一天一起廢止或改變', '兩個條例在1991年廢止，刑法第100條在1992年修正，都晚於解嚴', '兩個條例在解嚴以前就已廢止，只剩刑法第100條', '解嚴以後，三者都沒有再改變']
+        hint: '解嚴、廢止條例、修正刑法，是同一件事嗎？'
+        explain: '教科書記載，兩個條例在1991年廢止，刑法第100條在1992年修正，不再處罰單純的言論或思想；兩者都在1987年解嚴以後（第2項）。第1項錯：解嚴、廢止條例、修正刑法分在三個不同的年份；第3項錯：條例在1991年才廢止，晚於解嚴；第4項錯：解嚴以後，條例被廢止，刑法也修正了。這練的是測驗目標H1：分辨變與不變的時序。'
+      en:
+        stem: 'Martial law was lifted in Taiwan in 1987. Which statement about the Statute for the Punishment of Rebellion, the Statute for Rooting Out Communist Spies and Article 100 of the Criminal Code is correct?'
+        options: ['All three were repealed or changed on the day martial law was lifted', 'The two statutes were repealed in 1991 and Article 100 amended in 1992, both after martial law ended', 'The two statutes had been repealed before martial law was lifted, leaving only Article 100', 'After martial law was lifted, none of the three changed']
+        hint: 'Were lifting martial law, repealing the statutes and amending the Criminal Code one and the same event?'
+        explain: 'Textbooks record that the two statutes were repealed in 1991 and Article 100 was amended in 1992 so that it no longer punished speech or thought alone; both came after martial law was lifted in 1987 (option 2). Option 1 is wrong: the three changes came in three different years. Option 3 is wrong: the statutes were repealed only in 1991, after martial law ended. Option 4 is wrong: after martial law ended, the statutes were repealed and the Criminal Code was amended. This practises test objective H1: the timing of change and continuity.'
+    answer: 1
+
+  - id: q-oral@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：2000年代，一位白色恐怖受難者的女兒接受訪問，說起1950年代父親被帶走以後，家裡怎麼過日子。這份口述最適合回答下列哪一個問題？'
+        options: ['父親被判刑的法律依據是哪一條', '父親被帶走以後，家裡怎麼過日子（以她記得的為限）', '那一年全臺有多少人因政治案件被捕', '父親的判決在法律上是否正確']
+        hint: '說話的人是誰？她親身經歷、記得的是哪一部分？'
+        explain: '口述史料能說明說話的人經歷了什麼、記得什麼；女兒親身經歷的是家裡的生活（第2項）。第1項的法律依據要查判決書之類的檔案；第3項是全臺的統計，一個家庭的口述看不到；第4項是對判決的評價，口述只能說明家屬怎麼看，不能單獨回答。這練的是測驗目標H7：判斷史料適不適合當作某個問題的證據。'
+      en:
+        stem: 'Illustrative scenario: in the 2000s a White Terror victim''s daughter is interviewed about how her family got by after her father was taken away in the 1950s. Which question does this oral account suit best?'
+        options: ['Which law was the legal basis of her father''s sentence', 'How the family got by after her father was taken (as far as she remembers)', 'How many people across Taiwan were arrested in political cases that year', 'Whether her father''s verdict was legally correct']
+        hint: 'Who is speaking? Which part did she live through and remember?'
+        explain: 'Oral history can show what the speaker lived through and remembers; what the daughter lived through was her family''s life (option 2). The legal basis in option 1 needs archives such as the verdict; option 3 asks for island-wide figures, which one family''s account cannot see; option 4 is a judgement of the verdict, on which the account can show only how the family sees it. This practises test objective H7: judging whether a source is fit to be evidence for a given question.'
+    answer: 1
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    text:
+      zh-tw:
+        stem: '臺灣省政府、臺灣省警備總司令部佈告戒字第一號（1949）寫道：「一、本部爲確保本省治安秩序，特自五月二十日零時起，宣告全省戒嚴。」某生只用這份佈告的標題和這句話寫報告。下列哪一句超出了它們能證明的範圍？'
+        options: ['發布機關包括臺灣省警備總司令部', '戒嚴從五月二十日零時起生效', '發布者說，戒嚴是爲了確保治安秩序', '戒嚴期間，平民可以由軍事法庭審判']
+        hint: '四句都對嗎？就算是對的，哪一句在標題和這句話裡都找不到？'
+        explain: '第4項是教科書記載的事實，但佈告的標題和這句話都沒有寫，所以只用它們證明不了，要另找出處（第4項超出範圍）。第1項：標題寫明發布者是臺灣省政府和臺灣省警備總司令部；第2項：這句話寫「自五月二十日零時起」；第3項：這句話寫「爲確保本省治安秩序」，寫成「發布者說」就是有出處的事實。一句話對，不等於這份史料能證明它。這練的是測驗目標H7。'
+      en:
+        stem: 'Notice Jie No. 1 of the Taiwan Provincial Government and the Taiwan Provincial Garrison Command (1949) reads: "1. To secure public order in this province, this Command hereby declares martial law throughout the province from 00:00 on 20 May." (our translation) A student writes a report using only the notice''s title and this line. Which sentence goes beyond what they can prove?'
+        options: ['The issuers included the Taiwan Provincial Garrison Command', 'Martial law took effect from 00:00 on 20 May', 'The issuer said martial law was to secure public order', 'Under martial law, civilians could be tried by military courts']
+        hint: 'Are all four true? Even if one is true, which can you find in neither the title nor the line?'
+        explain: 'Option 4 is a fact textbooks record, but neither the title nor the line says it, so they alone cannot prove it: it needs its own source (option 4 goes beyond). Option 1: the title names the Taiwan Provincial Government and the Taiwan Provincial Garrison Command as issuers; option 2: the line says "from 00:00 on 20 May"; option 3: the line says "to secure public order in this province", and writing "the issuer said" makes it a sourced fact. A true sentence is not the same as one this source can prove. This practises test objective H7.'
+    answer: 3
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    verify: m_history_s116_228_white_terror_justice:tw_order
+    text:
+      zh-tw:
+        stem: '某生把四件事依發生的先後排列。甲：雷震被捕。乙：鄒族領袖高一生遭處決。丙：高雄發生美麗島事件。丁：《懲治叛亂條例》廢止。正確的先後是：'
+        options: ['甲→乙→丙→丁', '乙→甲→丙→丁', '乙→甲→丁→丙', '甲→丙→乙→丁']
+        hint: '先替每一件事寫上年份，再排。'
+        explain: '教科書記載：高一生遭處決在1954年（乙），雷震被捕在1960年（甲），美麗島事件在1979年（丙），《懲治叛亂條例》在1991年廢止（丁），所以是乙→甲→丙→丁（第2項）。第1項把1960年排在1954年之前；第3項把1991年排在1979年之前；第4項把1979年排在1954年之前。這練的是測驗目標H1：時序。'
+      en:
+        stem: 'A student puts four events in the order they happened. A: Lei Chen is arrested. B: Kao Yi-sheng, a Tsou leader, is executed. C: the Formosa Incident takes place in Kaohsiung. D: the Statute for the Punishment of Rebellion is repealed. The correct order is:'
+        options: ['A → B → C → D', 'B → A → C → D', 'B → A → D → C', 'A → C → B → D']
+        hint: 'Write a year next to each event first, then order them.'
+        explain: 'Textbooks record: Kao Yi-sheng was executed in 1954 (B), Lei Chen was arrested in 1960 (A), the Formosa Incident was in 1979 (C), and the Statute for the Punishment of Rebellion was repealed in 1991 (D), so the order is B → A → C → D (option 2). Option 1 puts 1960 before 1954; option 3 puts 1991 before 1979; option 4 puts 1979 before 1954. This practises test objective H1: chronology.'
+    answer: 1
+
+  - id: q3@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    text:
+      zh-tw:
+        stem: '若要回答「二二八事件處理委員會在1947年3月初，向政府提出了哪些要求？」下列四份史料都談到這些要求，哪一份最適合當作主要證據？'
+        options: ['委員會提出的〈處理大綱〉本身', '示意：一本後來的研究著作裡，摘要委員會要求的一段', '示意情境：2010年代，一位委員的孫子接受訪問，說起祖父當年提出的要求', '示意：一本後來的教科書裡，介紹委員會要求的一段']
+        hint: '四份都談到要求。哪一份是提出要求的人當時自己留下的？其他三份，是誰、在什麼時候寫下或說出的？'
+        explain: '〈處理大綱〉就是委員會當時提出的要求，對這個問題是一手史料（第1項）。第2、4項是後來的人摘要或介紹的，是二手史料：它們可能有用，但本身也要依據〈處理大綱〉這類一手史料，摘要時還可能有取捨。第3項的孫子當時不在場，他的口述能說明家族怎麼記得，不能直接說明委員會當時提出的內容。這練的是測驗目標H7：判斷史料適不適合當作某個問題的證據。'
+      en:
+        stem: 'To answer "what demands did the committee to settle the 228 Incident put to the government in early March 1947?", all four sources below mention those demands. Which suits best as the main evidence?'
+        options: ['The committee''s Outline for Settlement itself', 'Illustrative: a passage in a later research book summarising the committee''s demands', 'Illustrative scenario: in the 2010s a committee member''s grandson is interviewed about the demands his grandfather made', 'Illustrative: a passage in a later textbook introducing the committee''s demands']
+        hint: 'All four mention the demands. Which was left at the time by the people who made them? Who wrote or said the other three, and when?'
+        explain: 'The Outline for Settlement is the committee''s demands themselves, a primary source for this question (option 1). Options 2 and 4 are later summaries, secondary sources: they may help, but they too rest on primary sources such as the Outline, and a summary may leave things out. In option 3 the grandson was not there, so his account can show how the family remembers, not directly what the committee demanded. This practises test objective H7: judging whether a source is fit to be evidence for a given question.'
+    answer: 0
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    text:
+      zh-tw:
+        stem: '兩位同學寫到二二八事件的死亡人數。甲寫：「二二八事件死了大約一萬八千到兩萬八千人。」乙寫：「行政院研究二二八事件小組的《二二八事件研究報告》（1992）估計，死亡約一萬八千到兩萬八千人。」依本章的寫法，下列分析何者最恰當？'
+        options: ['甲寫得比較直接，所以比較可信', '乙寫明了誰估計、哪一年發表，是有出處的事實；甲把一份報告的估計寫成了沒有出處的確定說法', '兩句的數字相同，所以兩種寫法沒有差別', '乙寫的是某人的解釋，所以不能當作事實使用']
+        hint: '兩句的數字一樣。差別在哪裡：讀的人能不能知道是誰估的？'
+        explain: '乙說出估計者和發表年份，讀者可以去查那份報告，是有出處的事實（事實是「這份報告這樣估計」）；甲沒有出處，又把一個估計的範圍寫成確定的說法（第2項）。第1項錯：寫得直接，不會讓一句話變得有根據；第3項錯：數字相同，出處不同，讀者能核對的程度就不同；第4項錯：「某報告估計多少」是可以核對的事實，不是解釋。這練的是測驗目標H6：分辨史料、事實與解釋。'
+      en:
+        stem: 'Two students write about the death toll of the 228 Incident. A writes: "About 18,000 to 28,000 people died in the 228 Incident." B writes: "The Executive Yuan''s 228 Incident study group, in its Research Report on the 228 Incident (1992), estimated about 18,000 to 28,000 dead." Following this chapter''s method, which analysis is most appropriate?'
+        options: ['A is more direct, so more believable', 'B names who estimated and when it was published, a sourced fact; A turns one report''s estimate into an unsourced, firm claim', 'The numbers are the same, so the two versions do not differ', 'B gives someone''s interpretation, so it cannot be used as fact']
+        hint: 'The numbers are the same. Where is the difference: can the reader tell who made the estimate?'
+        explain: 'B names the estimator and the year, so the reader can check the report: it is a sourced fact (the fact being "this report estimated this"). A has no source and states an estimated range as a firm claim (option 2). Option 1 is wrong: being direct does not give a sentence a basis. Option 3 is wrong: same numbers, but different sources, so the reader can check them to different degrees. Option 4 is wrong: "a report estimated so much" is a fact that can be checked, not an interpretation. This practises test objective H6: telling sources, facts and interpretations apart.'
+    answer: 1
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    verify: m_history_s116_228_white_terror_justice:tw_pair
+    text:
+      zh-tw:
+        stem: '某生說：「二二八事件的轉型正義措施，比戒嚴時期審判案件的同類措施更早開始。」下列哪一組里程碑最能支持這句話？'
+        options: ['1995年的二二八補償條例，與1998年的戒嚴時期審判案件補償條例', '1995年的二二八紀念碑落成，與1997年的和平紀念日', '2017年的《促進轉型正義條例》，與2018年成立的促進轉型正義委員會', '1992年的《二二八事件研究報告》，與1995年總統代表政府道歉']
+        hint: '要比較的是「二二八」和「戒嚴時期審判案件」，而且是同一類措施。哪一組的兩項，一項屬於前者、一項屬於後者？'
+        explain: '第1項的兩項都是補償：1995年《二二八事件處理及補償條例》是二二八的，1998年《戒嚴時期不當叛亂暨匪諜審判案件補償條例》是戒嚴時期審判案件的，而且二二八的早3年，能支持這句話。第2、4項的兩項都和二二八有關，沒有戒嚴時期審判案件的措施可以比較；第3項的條例和委員會處理的是整體的轉型正義，不是分屬兩者。注意：一組例子只能「支持」，不能證明所有措施都是如此。這練的是測驗目標H4：運用史料說明。'
+      en:
+        stem: 'A student says: "Transitional-justice measures for the 228 Incident began earlier than measures of the same kind for martial-law trial cases." Which pair of milestones best supports this?'
+        options: ['the 1995 228 compensation act, and the 1998 compensation act for martial-law trial cases', 'the 1995 228 Memorial Monument, and Peace Memorial Day in 1997', 'the 2017 Act on Promoting Transitional Justice, and the Transitional Justice Commission set up in 2018', 'the 1992 Research Report on the 228 Incident, and the president''s apology on behalf of the government in 1995']
+        hint: 'The comparison is between 228 and martial-law trial cases, and between measures of the same kind. In which pair is one for the first and one for the second?'
+        explain: 'Both milestones in option 1 are redress: the 1995 228 Incident Disposition and Compensation Act is for 228, the 1998 compensation act for improper rebellion and espionage trials is for martial-law trial cases, and the 228 one came 3 years earlier, so it supports the claim. In options 2 and 4 both milestones concern 228, leaving no martial-law-trial measure to compare; in option 3 the act and the commission deal with transitional justice as a whole, not one with each. Note that one pair can only support the claim, not prove it for every measure. This practises test objective H4: explaining with sources.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    text:
+      zh-tw:
+        stem: '示意情境：研究者找到兩份史料。一份是1950年代的判決書，判定某人有罪；另一份是2010年代這個人家屬的口述，說他當年只是參加了讀書會。研究者應該如何處理這兩份史料？'
+        options: ['判決書是當時的官方文件，所以它的說法就是事實', '口述來自受難者家屬，所以它的說法一定正確', '兩份都是史料：判決書能說明法院當時怎麼認定，口述能說明家屬怎麼記得；要回答他實際做了什麼，還要找其他史料比對', '兩份說法互相矛盾，所以兩份都不能使用']
+        hint: '每一份各是誰留下的、站在哪一方？各能證明什麼？'
+        explain: '判決書是審判的一方留下的，能說明法院當時怎麼認定；口述是承受後果的一方後來說的，能說明家屬怎麼記得；兩份都要判斷，要回答「他實際做了什麼」，還得找其他史料比對（第3項）。第1項錯：官方、當時，不等於它的說法就是事實，本章說過離事件近不一定比較正確；第2項錯：說話的人是誰，也不能讓說法自動成立；第4項錯：說法矛盾，正是要比對的理由，不是丟掉史料的理由。這練的是測驗目標H7和H8。'
+      en:
+        stem: 'Illustrative scenario: a researcher finds two sources. One is a verdict from the 1950s finding a person guilty; the other is an oral account from the 2010s by that person''s family, saying he had only joined a reading group. How should the researcher handle them?'
+        options: ['The verdict is an official document from the time, so what it says is fact', 'The account comes from a victim''s family, so it must be right', 'Both are sources: the verdict shows how the court judged at the time, the account how the family remembers; to know what he actually did, compare them with other sources', 'The two contradict each other, so neither can be used']
+        hint: 'Who left each one, and on which side? What can each prove?'
+        explain: 'The verdict was left by the side that tried him and shows how the court judged at the time; the oral account was told later by the side that bore the consequences and shows how the family remembers. Both must be judged, and "what did he actually do?" needs other sources to compare (option 3). Option 1 is wrong: official and from the time does not make its claim fact; the chapter showed that closer to the event is not always more accurate. Option 2 is wrong: who is speaking does not make a claim stand by itself. Option 4 is wrong: a contradiction is a reason to compare, not to throw sources away. This practises test objectives H7 and H8.'
+    answer: 2
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-2]
+    verify: m_history_s116_228_white_terror_justice:tw_minguo
+    text:
+      zh-tw:
+        stem: '示意情境：一份口述訪談的逐字稿裡，受訪者說，她記得「民國68年冬天」發生的一件事。若要用檔案核對這段話，下列哪一件事和她說的時間相符？'
+        options: ['美麗島事件', '柏楊被捕', '雷震被捕', '陳文成被發現死在臺大']
+        hint: '先換算：民國元年是1912年，公元 = 民國 + 1911。'
+        explain: '民國68年是 $68+1911=1979$ 年；1979年12月10日，高雄發生美麗島事件，正是那一年的冬天（第1項）。第2項柏楊被捕在1968年：把民國68年直接當成1968年就會選錯；第3項雷震被捕在1960年；第4項陳文成事件在1981年。用口述以前先換算紀年，再拿檔案核對，這練的是測驗目標H3：在脈絡中解讀史料。'
+      en:
+        stem: 'Illustrative scenario: in the transcript of an oral-history interview, the speaker says she remembers something that happened "in the winter of Republic year 68". To check this against archives, which event matches the time she gives?'
+        options: ['The Formosa Incident', 'Bo Yang is arrested', 'Lei Chen is arrested', 'Chen Wen-chen is found dead at National Taiwan University']
+        hint: 'Convert first: Republic year 1 is 1912, so CE = Republic year + 1911.'
+        explain: 'Republic year 68 is $68+1911=1979$; on 10 December 1979 the Formosa Incident took place in Kaohsiung, that very winter (option 1). Option 2, Bo Yang''s arrest, was in 1968: reading Republic year 68 as 1968 leads to it. Option 3, Lei Chen''s arrest, was in 1960; option 4, Chen Wen-chen''s death, was in 1981. Convert the dating in an oral account first, then check it against archives: this practises test objective H3, reading sources in context.'
+    answer: 0
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [hist:Db-V-2]
+    text:
+      zh-tw:
+        stem: '《促進轉型正義條例》第1條（2017年制定公布）寫道：「威權統治時期違反自由民主憲政秩序之不法行為與結果，其轉型正義相關處理事宜，依本條例規劃、推動之。」（1）依這段條文，這部條例要處理的對象是什麼？（2）某生說：「有了這一條，就證明轉型正義已經完成了。」這段條文能不能證明這句話？說明理由。（共70字以內）（非選擇題，3分）'
+        explain: '（1）條文寫明，要處理的是「威權統治時期違反自由民主憲政秩序之不法行為與結果」。（2）不能：條文寫的是這部法律要「規劃、推動」的目的和範圍，是立法時說要做的事；做到哪裡、有沒有完成，要另查之後施行的紀錄，例如促進轉型正義委員會的工作。法條是一手史料，但它證明的是「法律這樣寫」，不是「事情已經做完」。這練的是測驗目標H3和H7。'
+      en:
+        stem: 'Article 1 of the Act on Promoting Transitional Justice (made and promulgated in 2017) says: "Matters of transitional justice concerning unlawful acts, and their results, that violated the liberal democratic constitutional order during the period of authoritarian rule shall be planned and promoted under this Act." (our translation) (1) According to this sentence, what does the Act deal with? (2) A student says: "This article proves that transitional justice has been completed." Can the article prove that? Give the reason. (in 70 Chinese characters, or about 50 English words, in all) (Written item, 3 points.)'
+        explain: '(1) The article says it deals with "unlawful acts, and their results, that violated the liberal democratic constitutional order during the period of authoritarian rule". (2) No: the article states the purpose and scope the Act is to "plan and promote", what the law set out to do when it was made; how far it has gone, and whether it is complete, needs the later records of how it was carried out, such as the work of the Transitional Justice Commission. A statute is a primary source, but it proves "the law says this", not "the work is done". This practises test objectives H3 and H7.'
+    rubric:
+      criteria:
+        - id: object
+          points: 1
+          text:
+            zh-tw: '寫出條文要處理的對象：威權統治時期違反自由民主憲政秩序的不法行為與結果（意思相近即可）。'
+            en: 'States what the article deals with: unlawful acts, and their results, that violated the liberal democratic constitutional order during the period of authoritarian rule (equivalent wording accepted).'
+        - id: verdict
+          points: 1
+          text:
+            zh-tw: '判斷「不能證明」。'
+            en: 'Judges that the article cannot prove it.'
+        - id: reason
+          points: 1
+          text:
+            zh-tw: '說明理由：條文寫的是要規劃、推動的目的或範圍（法律說要做的事），完成與否要另查施行的紀錄。只有在判斷「不能證明」時，才給這1分；只寫「條文沒寫」而沒有說出目的與結果的差別，不給這1分。'
+            en: 'Gives the reason: the article states a purpose or scope to be planned and promoted (what the law set out to do), so completion needs separate records of how it was carried out. This mark is given only if the verdict mark is earned; "the article does not say so" without the difference between purpose and outcome earns no mark here.'
+    model:
+      zh-tw: '（1）威權統治時期違反自由民主憲政秩序的不法行為與結果。（2）不能。條文寫的是要規劃推動的目的和範圍，做到哪裡要另查施行的紀錄。'
+      en: '(1) Unlawful acts, and their results, that violated the liberal democratic constitutional order under authoritarian rule. (2) No: it states what is to be planned and promoted, a purpose; whether it is done needs records of how it was carried out.'

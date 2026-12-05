@@ -18,7 +18,7 @@ const addendum = (name: string): string => fileURLToPath(new URL(`../../research
 const ADDENDA: Record<string, string[]> = {
   '2026-12-02': [addendum('civics-statutes-2026-12-02.md')],
   '2026-12-03': [addendum('civics-statutes-2026-12-03.md'), addendum('civics-batch3-2026-12-03.md'), addendum('civics-batch4-2026-12-03.md')],
-  '2026-12-05': [addendum('history-batch1-2026-12-05.md')],
+  '2026-12-05': [addendum('history-batch1-2026-12-05.md'), addendum('history-batch2-2026-12-05.md')],
 };
 const addendumText = (date: string): string => ADDENDA[date].map((f) => readFileSync(f, 'utf8')).join('\n');
 

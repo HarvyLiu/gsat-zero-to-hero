@@ -48,6 +48,7 @@ Each writer reads **the model chapter for its Part**, **the chapter right before
 | Practice papers (mock) | `math/s116-mock-a` | no pacing targets apply to a paper |
 | 地理 116 sprint, batch 1 | `earth/s116-climate-change` | reviewed against these targets (2,376 words, 21 moments, 113 words per moment, 2 predictions, 4 StudentAsks); reads data and maps about human impacts, the closest science chapter to geography (2026-11-28) |
 | 地理 from batch 2; 公民 and 歷史 until their own first batch is reviewed | the best-paced reviewed geography chapter | same paper and voice; then each subject switches to its own best-paced reviewed chapter |
+| 歷史 from batch 2 (owner, 2026-12-05) | the closest reviewed 歷史 chapter by topic: `history/s116-modern-state-democracy` (documents and dated steps; 24 moments, 112 words per moment), `history/s116-how-we-know-the-past` (source criticism and testimony; 22, 123), `history/s116-economy-and-cultures` (land, tax, who pays whom; 22, 122), `history/s116-indigenous-and-migrants` (migration, naming; 24, 112) | batch 1 is reviewed; contested chapters also read the sovereignty section of `civics/s116-state-and-government` and the Dd-Ⅴ-2 section of `civics/s116-multiculture-global` for the 「爭議地圖」 format |
 | 社會綜合 cross-subject chapter | `inquiry/s116x-one-context-four-subjects` | the same task (one context, every subject's lens) |
 | 社會 mock | `inquiry/s116-sci-mock` | a 混合題組 paper built by subject part-writers plus an assembler, closer to the 社會 layout than the math mock |
 
