@@ -1,0 +1,232 @@
+# Practice items for history/s116-modern-state-democracy (116 sprint: 歷Da-Ⅴ-1, Da-Ⅴ-3, Db-Ⅴ-1, Db-Ⅴ-3: from local
+# to central; schooling, the two 「國語」 movements and infrastructure; human rights and political and social movements
+# under Japanese rule; post-war social movements). All original; every setting marked 示意 is illustrative. Facts come
+# only from the owner-accepted list (research/history-batch1-2026-12-05.md) and the chapter's teaching; keys rest on
+# those facts, the 課綱 wording or the chapter's claim-type rule, never on which side or policy is better.
+# Closest worked example for each item, and how the QUESTION STRUCTURE differs:
+# - q-turn / q-kokugo / q-before87 are the chapter's own pauses (whether 金馬 were in 臺灣府; whether the two 「國語」
+#   were one language; whether movements began only after 1987).
+# - q1 (convert a 民國 date on an illustrative Kinmen document and judge a classmate's "it must be fake") vs the
+#   martial-law Predict (a duration) and the two-band figure (which band ends later): here the reader converts a
+#   民國 year and tests a claim about a source's date against both periods (H7).
+# - q2 (order four schooling and railway events, no years given) vs the 「國語」 two-column figure (which boxes change
+#   home life) and the infrastructure paragraph: here the reader orders events across two strands from memory.
+# - q3 (which inferences an illustrative 1950s school rule supports) vs q-kokugo (which language each 「國語」 was) and
+#   the petition TryIt (whose view a source carries): here the reader separates what a rule shows from behaviour
+#   and homes (H6, H7).
+# - q4 (which source suits a NEW question: how petitioners later remembered the movement) vs the petition TryIt
+#   (whose view; check against the government side) and how-we-know-the-past's memoir Perspective (a memoir is
+#   first-hand for how its writer wants to be remembered): here the gap is later memory, not the government's
+#   view, and all four options are plausible sources about the petitions (H7).
+# - q5 (match people to organisations or posts) vs nothing worked as a matching task: the people appear only in the
+#   chapter's lists (H2).
+# - q6 (classify a new illustrative demand into the 課綱's five movement types) vs the 1980s dot figure (count
+#   before and after 1987) and the demands-vs-laws Perspective: no worked task classifies a new case.
+# - q7 (one unattributed verdict: which ADDITION makes it an interpretation with a name on it) vs how-we-know-the-
+#   past q6 (find the sentence that fits no kind) and its "one point, three ways" Perspective (rewrites one verdict
+#   as a worked example): here the reader picks the missing element of the rule among four edits (H6).
+# - q8 (written: one similarity and one difference between movements under Japanese rule and post-war movements)
+#   vs the two Perspectives that each read one period (demands vs rules; demands vs later laws): here the reader
+#   compares across periods (H1).
+# q1 and q2 have computed keys (harness/checks/m_history_s116_modern_state_democracy.py); the other conceptual keys
+# have an explain that refutes every other option.
+chapter: history/s116-modern-state-democracy
+items:
+  - id: q-turn@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-1]
+    text:
+      zh-tw:
+        stem: '清帝國時期，臺灣府隸屬福建省。當時的金門和馬祖，也歸臺灣府管嗎？'
+        options: ['是，金門、馬祖都屬於臺灣府', '不是，金門、馬祖屬於福建的府，不屬於臺灣府', '不是，金門、馬祖當時不屬於清帝國', '是，清帝國把所有的島嶼都交給臺灣府管']
+        hint: '「臺澎金馬」這個說法，是從清帝國時期就有的嗎？'
+        explain: '清帝國時期，金門、馬祖屬於福建的府，不屬於臺灣府，所以是 (2)。四地一起成為政府實際統治的範圍，是1949年以後的事。(1) 錯：金馬不屬於臺灣府。(3) 錯：金馬屬於福建的府，福建是清帝國的一省，所以金馬是在清帝國之內。(4) 錯：金門、馬祖也是島嶼，卻屬於福建的府，可見並不是所有島嶼都歸臺灣府。'
+      en:
+        stem: 'Under the Qing Empire, Taiwan Prefecture belonged to Fujian Province. Were Kinmen and Matsu also governed by Taiwan Prefecture then?'
+        options: ['Yes, Kinmen and Matsu both belonged to Taiwan Prefecture', 'No, Kinmen and Matsu belonged to prefectures of Fujian, not to Taiwan Prefecture', 'No, Kinmen and Matsu were not part of the Qing Empire then', 'Yes, the Qing put every island under Taiwan Prefecture']
+        hint: 'Did people already speak of "Taiwan, Penghu, Kinmen and Matsu" under the Qing?'
+        explain: 'Under the Qing, Kinmen and Matsu belonged to prefectures of Fujian, not to Taiwan Prefecture, so the answer is (2). The four became one area actually governed by the government only after 1949. (1) is wrong: Kinmen and Matsu were not in Taiwan Prefecture. (3) is wrong: they belonged to prefectures of Fujian, a Qing province, so they were inside the Qing Empire. (4) is wrong: Kinmen and Matsu are islands too, yet they belonged to Fujian''s prefectures, so not every island was put under Taiwan Prefecture.'
+    answer: 1
+
+  - id: q-kokugo@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-3]
+    text:
+      zh-tw:
+        stem: '日治時期和戰後，政府都推行「國語」。兩次的「國語」，是同一種語言嗎？'
+        options: ['是，兩次都是華語', '是，兩次都是日語', '不是：日治時期的「國語」是日語，戰後的「國語」是華語', '不是：日治時期的「國語」是華語，戰後的「國語」是日語']
+        hint: '日治時期是誰在統治臺灣？那個政府的「國語」會是哪一種語言？'
+        explain: '日治時期的「國語」是日語，戰後的「國語」是華語，所以是 (3)；同一個詞在不同政權下指不同的語言，課綱因此寫成「國語」運動，加上引號。(1) 錯：日治時期推行的是日語，例如1896年設國語傳習所。(2) 錯：戰後1946年設臺灣省國語推行委員會，推行的是華語。(4) 錯：把兩個時期的語言對調了。'
+      en:
+        stem: 'Under Japanese rule and after the war, governments both promoted a "national language" (國語). Was it the same language both times?'
+        options: ['Yes, Mandarin both times', 'Yes, Japanese both times', 'No: under Japanese rule it was Japanese; after the war, Mandarin', 'No: under Japanese rule it was Mandarin; after the war, Japanese']
+        hint: 'Who ruled Taiwan under Japanese rule, and what would that government''s "national language" be?'
+        explain: 'Under Japanese rule the "national language" was Japanese; after the war it was Mandarin, so the answer is (3); the same word meant a different language under each regime, and the curriculum writes the movements with it in quotation marks. (1) is wrong: Japanese rule promoted Japanese, for example through the national-language institutes of 1896. (2) is wrong: the 1946 promotion committee promoted Mandarin. (4) swaps the two periods.'
+    answer: 2
+
+  - id: q-before87@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-3]
+    text:
+      zh-tw:
+        stem: '1987年臺灣解嚴。消費者、婦女、環保這些社會運動，是解嚴以後才開始的嗎？'
+        options: ['是：這些運動都在解嚴之後才出現', '不是：有些在解嚴之前就已出現，解嚴以後社會運動的空間更大', '不是：這些運動都在1949年戒嚴開始以前就出現了', '是：解嚴當天，這些運動才同時出現']
+        hint: '消費者文教基金會和婦女新知，各成立於哪一年？'
+        explain: '1980年消費者文教基金會成立、1982年婦女新知成立、1986年鹿港反杜邦，都在1987年解嚴之前；本章的資料也記載，解嚴以後社會運動有了更大的空間。所以是 (2)。(1) 錯：上面幾件都早於1987年。(3) 錯：這些組織和運動都在1980年代，晚於1949年。(4) 錯：它們分散在1980到1989年，並不是同一天出現。'
+      en:
+        stem: 'Martial law in Taiwan was lifted in 1987. Did social movements for consumers, women and the environment only begin after it was lifted?'
+        options: ['Yes: they all appeared after the lifting', 'No: some appeared before it, and movements had more room after it', 'No: they all appeared before martial law began in 1949', 'Yes: they all appeared together on the day it was lifted']
+        hint: 'In which years were the Consumers'' Foundation and the Awakening Foundation founded?'
+        explain: 'The Consumers'' Foundation (1980), the Awakening Foundation (1982) and the Lukang anti-DuPont campaign (1986) all came before martial law was lifted in 1987; the chapter''s sources also record that movements had more room after the lifting. So the answer is (2). (1) is wrong: those three come before 1987. (3) is wrong: these groups and campaigns date from the 1980s, after 1949. (4) is wrong: they are spread over 1980 to 1989, not one day.'
+    answer: 1
+
+  - id: q1@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-1]
+    text:
+      zh-tw:
+        stem: '示意史料：一份金門的公文，日期寫著「民國78年」，內容提到戰地政務。小明說：「這份公文一定是假的，因為臺灣在1987年就解嚴了。」依本章的年份，下列判斷何者正確？'
+        options: ['小明對：民國78年在1987年以後，戰地政務那時已經結束', '小明錯：民國78年是1989年，金門、馬祖的戰地政務到1992年才結束', '小明對：民國78年是1978年，那時還沒有戰地政務', '小明錯：民國78年是1967年，那時臺灣還在戒嚴']
+        hint: '先把民國換成公元；再想：1987年解除的是哪裡的戒嚴？金馬的戰地政務到哪一年？'
+        explain: '公元＝民國＋1911，所以民國78年是 $78+1911=1989$ 年。1987年解除的是臺灣的戒嚴；金門、馬祖的戰地政務從1956年到1992年，1989年還在實施，所以公文提到戰地政務並不矛盾，小明的理由不成立，答案是 (2)。這是判斷史料能不能當證據（H7）：日期和內容要對照正確的時期。(1) 錯：金馬的戰地政務到1992年才結束，1989年還沒有結束。(3) 錯：換算錯了（不是1900＋78），而且1978年也在1956到1992年之間，已經有戰地政務。(4) 錯：換算錯了，民國78年不是1967年。'
+      en:
+        stem: 'Illustrative source: a Kinmen government document is dated "Republic year 78" (民國78年) and mentions battlefield administration. Ming says, "It must be fake, because martial law in Taiwan was lifted in 1987." Using this chapter''s years, which judgement is correct?'
+        options: ['Ming is right: Republic year 78 comes after 1987, when battlefield administration had ended', 'Ming is wrong: Republic year 78 is 1989, and battlefield administration in Kinmen and Matsu lasted until 1992', 'Ming is right: Republic year 78 is 1978, before battlefield administration began', 'Ming is wrong: Republic year 78 is 1967, when Taiwan was still under martial law']
+        hint: 'First convert the Republic year to the Common Era; then ask where martial law was lifted in 1987, and when battlefield administration ended.'
+        explain: 'Common Era year = Republic year + 1911, so Republic year 78 is $78+1911=1989$. What was lifted in 1987 was martial law in Taiwan; battlefield administration in Kinmen and Matsu ran from 1956 to 1992 and was still in force in 1989, so a document mentioning it is not a contradiction, Ming''s reason fails, and the answer is (2). This is judging whether a source can serve as evidence (H7): its date and content must be checked against the right period. (1) is wrong: battlefield administration ended only in 1992, so it had not ended by 1989. (3) is wrong: the conversion is wrong (it is not 1900 + 78), and 1978 also lies within 1956 to 1992, when battlefield administration was already in force. (4) is wrong: the conversion is wrong; Republic year 78 is not 1967.'
+    answer: 1
+    verify: m_history_s116_modern_state_democracy:msd_kinmen_doc
+
+  - id: q2@1
+    type: single
+    origin: original
+    codes: [hist:Da-V-3]
+    text:
+      zh-tw:
+        stem: '下列四件事，依發生的先後排列，何者正確？甲、縱貫鐵路通車　乙、公學校設立　丙、鐵路由基隆延到新竹　丁、公學校與小學校改為共學'
+        options: ['丙乙甲丁', '乙丙甲丁', '丙甲乙丁', '乙甲丙丁']
+        hint: '劉銘傳時期的鐵路，和日治時期的事，哪一個比較早？'
+        explain: '丙是劉銘傳時期，1893年鐵路延到新竹；乙是1898年設公學校；甲是1908年縱貫鐵路通車；丁是1922年改為共學。所以是丙乙甲丁，(1)。(2) 錯：公學校（1898）晚於鐵路延到新竹（1893）。(3) 錯：縱貫鐵路（1908）晚於公學校（1898）。(4) 錯：鐵路延到新竹（1893）是四件裡最早的，不能排在第三。'
+      en:
+        stem: 'Which order of these four events, earliest first, is correct? (A) the north–south trunk railway opens (B) public schools are set up (C) the railway is extended from Keelung to Hsinchu (D) public and primary schools change to shared schooling'
+        options: ['CBAD', 'BCAD', 'CABD', 'BACD']
+        hint: 'Which comes first: the railway under Liu Mingchuan, or events under Japanese rule?'
+        explain: '(C) is from Liu Mingchuan''s time, the railway reaching Hsinchu in 1893; (B) is 1898, public schools; (A) is 1908, the trunk railway; (D) is 1922, shared schooling. So the order is CBAD, (1). (2) is wrong: public schools (1898) came after the railway reached Hsinchu (1893). (3) is wrong: the trunk railway (1908) came after public schools (1898). (4) is wrong: the railway reaching Hsinchu (1893) is the earliest of the four, not third.'
+    answer: 0
+    verify: m_history_s116_modern_state_democracy:msd_order
+
+  - id: q3@1
+    type: multi
+    origin: original
+    codes: [hist:Da-V-3]
+    text:
+      zh-tw:
+        stem: '示意史料：一份1950年代某中學的校規寫著：「在校內一律說國語。」根據這份史料和本章的內容，下列哪些推論有根據？（多選）'
+        options: ['這所學校當時要求學生在校內說國語', '這裡的「國語」是華語', '這所學校的每一位學生都遵守了這條校規', '當時臺灣的家庭在家裡都只說國語', '這裡的「國語」是日語']
+        hint: '校規說的是「要求」，還是「結果」？它管得到學校以外的地方嗎？'
+        explain: '(1) 校規本身就是這項要求的直接證據。(2) 1950年代是戰後，戰後的「國語」是華語，學校中限制「方言」也是本章記載的事。答案是 (1)(2)。(3) 錯：校規只能說明有這項要求，不能說明每個人都照做；要知道實際情形，還要找其他史料，例如當時學生的回憶。(4) 錯：一所學校的校規管的是校內，不能說明全臺灣的家庭在家裡說什麼。(5) 錯：日語是日治時期的「國語」，1950年代已是戰後。這練的是分辨史料能說明什麼（H6、H7）。'
+      en:
+        stem: 'Illustrative source: a 1950s secondary school''s rules say, "Only the national language is to be spoken at school." Using this source and the chapter, which inferences are supported? (multiple answers)'
+        options: ['The school then required students to speak the national language at school', 'The "national language" here is Mandarin', 'Every student at the school obeyed the rule', 'Families in Taiwan then spoke only the national language at home', 'The "national language" here is Japanese']
+        hint: 'Does a rule record a demand or a result? Does it reach beyond the school?'
+        explain: '(1) The rule itself is direct evidence of the demand. (2) The 1950s are post-war, when the "national language" was Mandarin, and limits on "dialects" in schools are recorded in the chapter. The answer is (1)(2). (3) is wrong: a rule shows only that the demand existed, not that everyone followed it; for what actually happened you need other sources, such as students'' recollections. (4) is wrong: one school''s rules govern the school, and say nothing about what all families in Taiwan spoke at home. (5) is wrong: Japanese was the "national language" under Japanese rule, and the 1950s were post-war. This practises telling what a source can show (H6, H7).'
+    answer: [0, 1]
+
+  - id: q4@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-1]
+    text:
+      zh-tw:
+        stem: '小華想研究「臺灣議會設置請願運動的參與者，多年以後怎麼回顧這場運動」。下列四份史料（都假設找得到），哪一份最適合當作主要證據？'
+        options: ['一位參與者晚年出版的回憶錄', '1921年提出的第一次請願書', '臺灣總督府處理這些請願的公文', '1934年提出的最後一次請願書']
+        hint: '問題問的是哪一方、在什麼時候的想法？每一份史料是誰、在什麼時候留下的？'
+        explain: '問題問的是參與者「多年以後」的回顧；參與者晚年寫的回憶錄，對「他怎麼回顧、希望別人怎麼記得這場運動」是一手史料（第1項；H7：判斷史料適合回答什麼問題）。不過回憶錄寫給別人看，可能替作者說話，用來說明當年發生的事時，還要和其他紀錄對照。第2項、第4項錯：請願書是當時提出的，記下的是請願當時的要求，不是多年以後的回顧。第3項錯：總督府的公文帶著政府一方的觀點，記的是處理的經過，不是參與者的回顧。'
+      en:
+        stem: 'Hua wants to study "how participants in the Petition Movement for the Establishment of a Taiwan Parliament looked back on it many years later". Of these four sources (suppose all can be found), which suits that question best as the main evidence?'
+        options: ['A memoir published late in life by a participant', 'The first petition, of 1921', 'The Government-General''s papers on handling the petitions', 'The last petition, of 1934']
+        hint: 'Whose thinking, and at what time, does the question ask about? Who left each source, and when?'
+        explain: 'The question is about participants looking back "many years later"; a memoir a participant wrote late in life is a primary source for how he looked back and wanted the movement remembered (option 1; H7: judging which question a source suits). Since a memoir is written for others and may speak up for its author, it still needs checking against other records when used for what happened at the time. Options 2 and 4 are wrong: petitions were written at the time and record the demands then, not a look back years later. Option 3 is wrong: the Government-General''s papers carry the government side''s view and record how it handled the petitions, not the participants'' memories.'
+    answer: 0
+
+  - id: q5@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-1]
+    text:
+      zh-tw:
+        stem: '下列人物與組織或職位的配對，何者正確？'
+        options: ['謝雪紅——臺灣共產黨的創立者之一', '劉銘傳——臺灣文化協會', '蔣渭水——臺灣省國語推行委員會', '林獻堂——臺灣第一任巡撫']
+        hint: '先把每個人放回他或她的時期：清帝國、日治時期，還是戰後？'
+        explain: '1928年臺灣共產黨成立，謝雪紅是創立者之一，所以是 (1)。(2) 錯：劉銘傳是清帝國時期臺灣的第一任巡撫；臺灣文化協會是1921年日治時期成立的。(3) 錯：蔣渭水和1921年成立的臺灣文化協會相連；國語推行委員會是戰後1946年設立的。(4) 錯：第一任巡撫是劉銘傳；林獻堂和日治時期的臺灣文化協會相連。'
+      en:
+        stem: 'Which pairing of a person with an organisation or post is correct?'
+        options: ['Hsieh Hsueh-hung: one of the founders of the Taiwanese Communist Party', 'Liu Mingchuan: the Taiwan Cultural Association', 'Chiang Wei-shui: the provincial committee promoting the national language', 'Lin Hsien-tang: Taiwan''s first governor']
+        hint: 'First put each person back in their period: the Qing, Japanese rule, or post-war?'
+        explain: 'The Taiwanese Communist Party was founded in 1928, with Hsieh Hsueh-hung among its founders, so the answer is (1). (2) is wrong: Liu Mingchuan was Taiwan''s first governor under the Qing; the Taiwan Cultural Association was founded in 1921, under Japanese rule. (3) is wrong: Chiang Wei-shui is linked with the Taiwan Cultural Association of 1921; the promotion committee was set up after the war, in 1946. (4) is wrong: the first governor was Liu Mingchuan; Lin Hsien-tang is linked with the Taiwan Cultural Association under Japanese rule.'
+    answer: 0
+
+  - id: q6@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-3]
+    text:
+      zh-tw:
+        stem: '示意情境：一個團體上街，要求電視和廣播增加某個族群語言的節目，讓下一代聽得到、學得會。依課綱列出的戰後社會運動類別，這最接近哪一類？'
+        options: ['消費者運動', '族群平權運動', '居住權運動', '環保運動']
+        hint: '它爭的是誰的什麼？本章哪一件事也和母語有關？'
+        explain: '它要的是一個族群的語言在媒體上有一席之地，和本章列在族群平權運動下的1988年客家「還我母語」運動同一類，所以是 (2)。(1) 錯：消費者運動爭的是買東西、用服務的人的權益，例如1980年成立的消費者文教基金會。(3) 錯：居住權運動爭的是住的問題，例如1989年的無殼蝸牛運動。(4) 錯：環保運動爭的是環境，例如鹿港反杜邦、後勁反五輕。'
+      en:
+        stem: 'Illustrative scenario: a group takes to the streets, asking TV and radio for more programmes in one ethnic group''s language, so the next generation can hear and learn it. Among the post-war movement types the curriculum lists, which is this closest to?'
+        options: ['consumer movement', 'ethnic-equality movement', 'housing-rights movement', 'environmental movement']
+        hint: 'Whose what is it claiming? Which event in the chapter was also about a mother tongue?'
+        explain: 'It asks for a place in the media for an ethnic group''s language, the same kind of demand as the 1988 Hakka "Give Back My Mother Tongue" movement that the chapter lists under ethnic equality, so the answer is (2). (1) is wrong: the consumer movement is about the rights of people who buy goods and use services, such as the Consumers'' Foundation of 1980. (3) is wrong: the housing-rights movement is about housing, such as the Shell-less Snail movement of 1989. (4) is wrong: the environmental movement is about the environment, such as the Lukang and Houjin campaigns.'
+    answer: 1
+
+  - id: q7@1
+    type: single
+    origin: original
+    codes: [hist:Db-V-3]
+    text:
+      zh-tw:
+        stem: '某同學的報告寫：「這些運動非常成功，是臺灣最重要的進步。」依本章的寫法，這一句不能照原樣留下。下列哪一種修改，才能讓它成為「標明是誰的解釋」？'
+        options: ['在句子前面加上這些運動發生的年份', '寫出這是誰的看法，以及他根據哪些史料、用什麼標準說「成功」', '把「非常成功」改成「極為成功」，語氣更肯定', '在句子後面加上「這是大家都知道的事」']
+        hint: '「標明是誰的解釋」要說出哪兩件事？'
+        explain: '標明是誰的解釋，要說出是誰的看法、他根據什麼；遇到「成功」這種評價，還要問用什麼標準，所以是 (2)。這練的是分辨事實與評價（H6）。(1) 錯：年份是事實，加上去以後，評價仍然沒有名字、沒有根據。(3) 錯：換一個更強的形容詞，仍是沒有署名的評價。(4) 錯：「大家」不是一個可以查核的人，也沒有說根據什麼。'
+      en:
+        stem: 'A classmate''s report says: "These movements were a great success, Taiwan''s most important progress." By this chapter''s rule the sentence cannot stay as it is. Which change makes it an interpretation with a name on it?'
+        options: ['Add the years in which the movements took place', 'Say whose view it is, which sources they rely on, and by what standard they call it a "success"', 'Change "a great success" to "an enormous success", to sound surer', 'Add "as everyone knows" at the end']
+        hint: 'What two things must an interpretation with a name on it say?'
+        explain: 'An interpretation with a name on it says whose view it is and what it rests on; with a judgement such as "success", also ask by what standard. So the answer is (2). This practises telling facts from judgements (H6). (1) is wrong: years are facts, and adding them still leaves the judgement with no name and no basis. (3) is wrong: a stronger adjective is still an unattributed judgement. (4) is wrong: "everyone" is not a person anyone can check, and it says nothing about what the view rests on.'
+    answer: 1
+
+  - id: q8@1
+    type: mixed
+    origin: original
+    codes: [hist:Db-V-1, hist:Db-V-3]
+    text:
+      zh-tw:
+        stem: '比較日治時期的農民、勞工運動，和戰後的社會運動。請寫出兩者的一項相同處和一項不同處，並各舉本章的一個組織或事件為例（共70字以內）。（非選擇題，4分）'
+        explain: '相同處要寫出概念：兩個時期都是人們組織起來，爭取某一群人的權益（課綱：日治時期「爭取農民和勞工權益」；戰後有消費者、性別平等等運動），並各舉一例，例如1926年臺灣農民組合、1982年婦女新知。不同處要說出兩邊各自的處境或訴求：日治時期是在殖民統治下向殖民者爭取，1930年代初這些組織受到壓制；戰後的運動有些在解嚴前出現，1987年解嚴以後空間更大；或訴求不同，日治時期是農民和勞工，戰後擴及消費者、性別、族群、居住和環境。這練的是變遷與延續（H1）。'
+      en:
+        stem: 'Compare peasant and labour movements under Japanese rule with post-war social movements. Write one similarity and one difference, each with an organisation or event from this chapter as an example (70 Chinese characters, or about 50 English words, in all). (Written item, 4 points.)'
+        explain: 'The similarity needs the idea: in both periods people organised to claim the rights and interests of a group (the curriculum: under Japanese rule, fighting for "the rights and interests of peasants and workers"; after the war, consumer, gender-equality and other movements), with an example from each, such as the Taiwan Peasants'' Union (1926) and the Awakening Foundation (1982). The difference must state each side''s situation or demands: under Japanese rule, claims were made to the colonisers under colonial rule, and the organisations were suppressed in the early 1930s; some post-war movements appeared before martial law was lifted and had more room after 1987; or the demands differ, peasants and workers then, consumers, gender, ethnic groups, housing and the environment later. This practises change and continuity (H1).'
+    rubric:
+      criteria:
+        - id: similarity
+          points: 2
+          text:
+            zh-tw: '寫出相同處：兩個時期都是人們組織起來爭取某一群人的權益，並各舉一個本章的組織或事件（如臺灣農民組合、婦女新知）。只寫「都是運動」而沒有「組織起來爭取權益」這個概念，不給這2分；概念對但只舉一個時期的例子，給1分。'
+            en: 'States the similarity: in both periods people organised to claim a group''s rights and interests, with an organisation or event from the chapter for each period (e.g. the Taiwan Peasants'' Union, the Awakening Foundation). "Both are movements" without the idea of organising to claim rights earns neither point; the right idea with an example from only one period earns 1.'
+        - id: difference
+          points: 2
+          text:
+            zh-tw: '寫出不同處，而且兩邊都說到：處境（日治時期向殖民者爭取、1930年代初受壓制；戰後解嚴以後空間更大），或訴求（農民、勞工；消費者、性別、族群、居住、環境）。只寫「時代不同」而沒有說出兩邊各自的處境或訴求，不給這2分；只說出一邊，給1分。'
+            en: 'States a difference covering both sides: the situation (claims to the colonisers and suppression in the early 1930s; more room after martial law was lifted), or the demands (peasants and workers; consumers, gender, ethnic groups, housing, environment). "Different times" without each side''s situation or demands earns neither point; one side only earns 1.'
+    model:
+      zh-tw: '相同：都組織起來爭取權益，如臺灣農民組合、婦女新知。不同：日治時期向殖民者爭取，1930年代初受壓制；戰後解嚴後空間更大。'
+      en: 'Same: people organised to claim rights, e.g. the Taiwan Peasants'' Union and the Awakening Foundation. Different: under Japanese rule they faced the colonisers and were suppressed in the early 1930s; post-war movements had more room after 1987.'
